@@ -1,0 +1,72 @@
+[
+  {
+    "id": "01_female",
+    "label": "01 · Female / 女性獨立",
+    "meshes": 79,
+    "combos": 110,
+    "size_kb": 153
+  },
+  {
+    "id": "02_mounts",
+    "label": "02 · Mounts / 戰馬坐騎",
+    "meshes": 323,
+    "combos": 1295,
+    "size_kb": 1373
+  },
+  {
+    "id": "03_northern_western_europe",
+    "label": "03 · N. & W. Europe / 北歐與西歐",
+    "meshes": 1896,
+    "combos": 5151,
+    "size_kb": 9311
+  },
+  {
+    "id": "04_southern_mediterranean",
+    "label": "04 · S. Europe & Med. / 南歐與地中海",
+    "meshes": 2080,
+    "combos": 6717,
+    "size_kb": 12189
+  },
+  {
+    "id": "05_eastern_slavic",
+    "label": "05 · E. Europe & Slavic / 東歐與斯拉夫",
+    "meshes": 1540,
+    "combos": 3138,
+    "size_kb": 5939
+  },
+  {
+    "id": "06_middle_eastern_islamic",
+    "label": "06 · Middle East / 中東與伊斯蘭",
+    "meshes": 754,
+    "combos": 1941,
+    "size_kb": 3470
+  },
+  {
+    "id": "07_east_asian",
+    "label": "07 · East Asia / 東亞與中華",
+    "meshes": 909,
+    "combos": 1142,
+    "size_kb": 1901
+  },
+  {
+    "id": "08_mesoamerican",
+    "label": "08 · Mesoamerica / 美洲與原住民",
+    "meshes": 211,
+    "combos": 231,
+    "size_kb": 443
+  },
+  {
+    "id": "09_fantasy",
+    "label": "09 · Fantasy / 奇幻與異世界",
+    "meshes": 1732,
+    "combos": 2645,
+    "size_kb": 3859
+  },
+  {
+    "id": "10_other_shared",
+    "label": "10 · Other & Shared / 其他與通用",
+    "meshes": 1180,
+    "combos": 2172,
+    "size_kb": 3827
+  }
+]

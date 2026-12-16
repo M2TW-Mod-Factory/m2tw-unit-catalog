@@ -23,16 +23,16 @@ sidebar_position: 0
 
 | 分類 | Wiki 目錄 | 獨立 Mesh 數 | 皮膚組合數 |
 |:---|:---|---:|---:|
-| 女性獨立（所有模組女性角色與兵模） | [01_female/README.md](01_female/README.md) | 79 | 110 |
-| 戰馬與坐騎（戰馬、駱駝、戰象與奇幻坐騎） | [02_mounts/README.md](02_mounts/README.md) | 323 | 1,295 |
-| 北歐與西歐文化圈 | [03_northern_western_europe/README.md](03_northern_western_europe/README.md) | 1,896 | 5,151 |
-| 南歐與地中海文化圈 | [04_southern_mediterranean/README.md](04_southern_mediterranean/README.md) | 2,080 | 6,717 |
-| 東歐與斯拉夫文化圈 | [05_eastern_slavic/README.md](05_eastern_slavic/README.md) | 1,540 | 3,138 |
-| 中東、北非與伊斯蘭文化圈 | [06_middle_eastern_islamic/README.md](06_middle_eastern_islamic/README.md) | 754 | 1,941 |
-| 東亞與中華文化圈 | [07_east_asian/README.md](07_east_asian/README.md) | 909 | 1,142 |
-| 美洲與原住民文化圈 | [08_mesoamerican/README.md](08_mesoamerican/README.md) | 211 | 231 |
-| 奇幻與異世界模組（Hyrule / TES / Beleriand / Thera） | [09_fantasy/README.md](09_fantasy/README.md) | 1,732 | 2,645 |
-| 其他與共用模型 | [10_other_shared/README.md](10_other_shared/README.md) | 1,180 | 2,172 |
+| 女性獨立（所有模組女性角色與兵模） | [Open Codex / 開啟圖鑑](/codex?cat=01_female) | 79 | 110 |
+| 戰馬與坐騎（戰馬、駱駝、戰象與奇幻坐騎） | [Open Codex / 開啟圖鑑](/codex?cat=02_mounts) | 323 | 1,295 |
+| 北歐與西歐文化圈 | [Open Codex / 開啟圖鑑](/codex?cat=03_northern_western_europe) | 1,896 | 5,151 |
+| 南歐與地中海文化圈 | [Open Codex / 開啟圖鑑](/codex?cat=04_southern_mediterranean) | 2,080 | 6,717 |
+| 東歐與斯拉夫文化圈 | [Open Codex / 開啟圖鑑](/codex?cat=05_eastern_slavic) | 1,540 | 3,138 |
+| 中東、北非與伊斯蘭文化圈 | [Open Codex / 開啟圖鑑](/codex?cat=06_middle_eastern_islamic) | 754 | 1,941 |
+| 東亞與中華文化圈 | [Open Codex / 開啟圖鑑](/codex?cat=07_east_asian) | 909 | 1,142 |
+| 美洲與原住民文化圈 | [Open Codex / 開啟圖鑑](/codex?cat=08_mesoamerican) | 211 | 231 |
+| 奇幻與異世界模組（Hyrule / TES / Beleriand / Thera） | [Open Codex / 開啟圖鑑](/codex?cat=09_fantasy) | 1,732 | 2,645 |
+| 其他與共用模型 | [Open Codex / 開啟圖鑑](/codex?cat=10_other_shared) | 1,180 | 2,172 |
 
 
 ---

@@ -50,10 +50,15 @@ const config = {
         title: 'M2TW Visual Codex',
         items: [
           {
+            to: '/codex',
+            label: 'Codex / 圖鑑瀏覽',
+            position: 'left',
+          },
+          {
             type: 'docSidebar',
             sidebarId: 'catalogSidebar',
             position: 'left',
-            label: 'Catalog / 圖鑑',
+            label: 'Guide / 說明',
           },
           {
             href: 'https://github.com/M2TW-Mod-Factory/m2tw-unit-catalog',
