@@ -227,7 +227,7 @@ def main():
         skel_records[kl]["slots"] = get_merged_slots(kl)
         skel_records[kl]["parent"] = skel_parents.get(kl, "")
 
-    # Classify each animation set into Rig Family & Weapon Style (animations are independent; no primary/secondary role!)
+    # Classify each animation set into Rig Family & Weapon Style (separated cleanly: 1H sword, 1H mace, 1H axe, dagger, spear, pike/halberd, 2H, bow, crossbow, gunpowder)
     def classify_anim(sk_low: str):
         if "primary" in sk_low or "shield" in sk_low:
             return "weapons", "attachment"
@@ -239,18 +239,24 @@ def main():
         if is_human:
             if any(k in sk_low for k in ("crossbow", "xbow", "arbalest")):
                 return "humanoid", "crossbow"
-            if any(k in sk_low for k in ("bow", "archer", "sling", "javelin")):
+            if any(k in sk_low for k in ("bow", "archer", "sling")):
                 return "humanoid", "bow"
-            if any(k in sk_low for k in ("musket", "arquebus", "handgun", "rifle", "gun")):
+            if any(k in sk_low for k in ("musket", "arquebus", "handgun", "rifle", "gun", "pistol")):
                 return "humanoid", "gunpowder"
-            if any(k in sk_low for k in ("2h", "two_handed", "halberd", "great_sword", "greatsword", "polearm")):
+            if any(k in sk_low for k in ("2h", "two_handed", "great_sword", "greatsword")):
                 return "humanoid", "two_handed"
-            if any(k in sk_low for k in ("spear", "pike", "lance")):
-                return "humanoid", "spear_pike"
+            if any(k in sk_low for k in ("pike", "halberd", "polearm")):
+                return "humanoid", "pike_halberd"
+            if any(k in sk_low for k in ("spear", "lance", "javelin")):
+                return "humanoid", "spear_javelin"
             if any(k in sk_low for k in ("knife", "dagger")):
                 return "humanoid", "knife_dagger"
-            if any(k in sk_low for k in ("sword", "mace", "axe", "shield")):
-                return "humanoid", "sword_shield"
+            if "axe" in sk_low:
+                return "humanoid", "axe_1h"
+            if "mace" in sk_low:
+                return "humanoid", "mace_1h"
+            if "sword" in sk_low:
+                return "humanoid", "sword_1h"
             return "humanoid", "other"
         return "fantasy_nonhuman", "nonhuman"
 
@@ -277,32 +283,7 @@ def main():
                 sks = d.get("skeletons", [])
                 weps = [s for s in sks if "primary" in s.lower() or "secondary" in s.lower() or "shield" in s.lower()]
                 return rm, f"{mod_id}:{key}", weps
-        # Fallback by topology & weapon style (with matching attachment!)
-        topo_fb = {
-            "005203d9bf9e": ("vanilla@m2tw", "mount_camel", False),
-            "879b936e549d": ("vanilla@m2tw", "mount_elephant", False),
-            "2dc55ee33136": ("vanilla@m2tw", "mount_barded_horse", False),
-            "b680dc30a438": ("vanilla@m2tw", "mount_barded_horse", False),
-        }.get(tsha)
-        if topo_fb:
-            rm = load_rep_model(topo_fb[0], topo_fb[1], use_secondary=topo_fb[2])
-            if rm is not None:
-                return rm, f"{topo_fb[0]}:{topo_fb[1]} (topo fallback)", []
-        fb = {
-            "bow": ("vanilla@m2tw", "archer_militia", False),
-            "crossbow": ("vanilla@m2tw", "peasant_crossbowmen", False),
-            "spear_pike": ("vanilla@m2tw", "armored_sergeants", False),
-            "two_handed": ("vanilla@m2tw", "baltest_2hswordsman", False),
-            "gunpowder": ("vanilla@m2tw", "arquebusiers", False),
-            "knife_dagger": ("vanilla@m2tw", "peasant_archers", True),
-        }.get(wstyle)
-        if fb:
-            rm = load_rep_model(fb[0], fb[1], use_secondary=fb[2])
-            if rm is not None:
-                return rm, f"{fb[0]}:{fb[1]} (style fallback)", []
-        if rig == "mount":
-            return rep_mount, "vanilla@m2tw:mount_barded_horse (fallback)", []
-        return rep_human, "vanilla@m2tw:dismounted_feudal_knights (fallback)", []
+        return None, "", []
 
     def pick_key_slots(slots: dict):
         picked = []
@@ -496,10 +477,8 @@ def main():
 
         rep, rep_unit, weapon_skeletons = pick_rep_for_anim(sl, rig, weapon_style, tsha)
         strip_img_name = ""
-        if hier and hier.get("valid") and key_slots:
+        if rep is not None and hier and hier.get("valid") and key_slots:
             is_mount_skel = tsha in ("2dc55ee33136", "005203d9bf9e", "b680dc30a438", "0c74f46d5923")
-            is_rider_anim = (not is_mount_skel) and len(hier["bones"]) >= 19 and any(k in sl for k in ("_hr_", "_cr_", "hr_", "cr_", "rider", "cavalry"))
-            mp = (camel_posed if ("_cr_" in sl or "camel" in sl) else horse_posed) if is_rider_anim else None
             tiles = []
             for lbl, sname, cas_p in key_slots:
                 an_sha = global_cas.get(cas_p) or global_cas.get(Path(cas_p).name)
@@ -509,7 +488,7 @@ def main():
                 if not anim.get("valid"):
                     continue
                 try:
-                    tile = render_posed_tile(rep, hier, anim, yaw=42.0 if (is_mount_skel or mp is not None) else 26.0, mount_posed=mp)
+                    tile = render_posed_tile(rep, hier, anim, yaw=42.0 if is_mount_skel else 26.0, mount_posed=None)
                     draw = ImageDraw.Draw(tile)
                     draw.rectangle([2, 142, 158, 158], fill=(20, 24, 30, 200))
                     draw.text((5, 144), f"{lbl}: {sname[:16]}", fill=(230, 235, 240, 255))
