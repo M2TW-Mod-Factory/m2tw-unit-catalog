@@ -120,23 +120,24 @@ export default function CodexPage() {
     if (q) setQuery(q);
     if (m === 'anim') setMode('anim');
 
-    fetch(manifestUrl)
+    const v = '?v=20261216c';
+    fetch(manifestUrl + v)
       .then((r) => r.json())
       .then(setManifest)
       .catch(() => {});
-    fetch(animUrl)
+    fetch(animUrl + v)
       .then((r) => r.json())
       .then(setAnimSets)
       .catch(() => {});
-    fetch(orphanUrl)
+    fetch(orphanUrl + v)
       .then((r) => r.json())
       .then(setOrphanAnims)
       .catch(() => {});
-    fetch(topoUrl)
+    fetch(topoUrl + v)
       .then((r) => r.json())
       .then(setTopologies)
       .catch(() => {});
-    fetch(catTopoUrl)
+    fetch(catTopoUrl + v)
       .then((r) => r.json())
       .then(setCatTopoIndex)
       .catch(() => {});
@@ -148,7 +149,7 @@ export default function CodexPage() {
     setPage(1);
     setModFilter('');
     setLabelFilter('');
-    fetch(`${dataPrefix}${cat}.json`)
+    fetch(`${dataPrefix}${cat}.json?v=20261216c`)
       .then((r) => r.json())
       .then((data) => {
         setMeshes(data);
@@ -496,6 +497,58 @@ export default function CodexPage() {
           </div>
         )}
 
+        {mode === 'model' && (
+          <div className="codex-tabs">
+            {[
+              { id: '', label: `All / 全部 (${meshes.length})` },
+              { id: 'curated', label: `✓ Curated / 已人工確認 (${meshes.filter((m) => m.curated).length})` },
+              { id: 'uncurated', label: `○ Uncurated / 待整理 (${meshes.filter((m) => !m.curated).length})` },
+            ].map((st) => (
+              <button
+                key={st.id || 'all-status'}
+                type="button"
+                className={`codex-tab ${curatedFilter === st.id ? 'active' : ''}`}
+                onClick={() => {
+                  setCuratedFilter(st.id);
+                  setPage(1);
+                }}
+              >
+                <span>{st.label}</span>
+              </button>
+            ))}
+            {availableLabels.length > 0 && (
+              <>
+                <span style={{ alignSelf: 'center', opacity: 0.4, padding: '0 4px' }}>|</span>
+                <button
+                  type="button"
+                  className={`codex-tab ${labelFilter === '' ? 'active' : ''}`}
+                  onClick={() => {
+                    setLabelFilter('');
+                    setPage(1);
+                  }}
+                >
+                  <span>All Labels</span>
+                </button>
+                {availableLabels.map((lb) => (
+                  <button
+                    key={lb}
+                    type="button"
+                    className={`codex-tab ${labelFilter === lb ? 'active' : ''}`}
+                    onClick={() => {
+                      setLabelFilter(labelFilter === lb ? '' : lb);
+                      setPage(1);
+                    }}
+                  >
+                    <span>
+                      {lb} ({meshes.filter((m) => (m.labels || []).includes(lb)).length})
+                    </span>
+                  </button>
+                ))}
+              </>
+            )}
+          </div>
+        )}
+
         <div className="codex-toolbar">
           <input
             type="text"
@@ -512,52 +565,21 @@ export default function CodexPage() {
             }}
           />
           {mode === 'model' && (
-            <>
-              <select
-                className="codex-select"
-                value={modFilter}
-                onChange={(e) => {
-                  setModFilter(e.target.value);
-                  setPage(1);
-                }}
-              >
-                <option value="">All Mods ({availableMods.length})</option>
-                {availableMods.map((mod) => (
-                  <option key={mod} value={mod}>
-                    {mod}
-                  </option>
-                ))}
-              </select>
-              {availableLabels.length > 0 && (
-                <select
-                  className="codex-select"
-                  value={labelFilter}
-                  onChange={(e) => {
-                    setLabelFilter(e.target.value);
-                    setPage(1);
-                  }}
-                >
-                  <option value="">All Labels ({availableLabels.length})</option>
-                  {availableLabels.map((lb) => (
-                    <option key={lb} value={lb}>
-                      {lb}
-                    </option>
-                  ))}
-                </select>
-              )}
-              <select
-                className="codex-select"
-                value={curatedFilter}
-                onChange={(e) => {
-                  setCuratedFilter(e.target.value);
-                  setPage(1);
-                }}
-              >
-                <option value="">All Status ({meshes.length})</option>
-                <option value="curated">✓ Curated / 已人工確認 ({meshes.filter((m) => m.curated).length})</option>
-                <option value="uncurated">○ Uncurated / 待整理 ({meshes.filter((m) => !m.curated).length})</option>
-              </select>
-            </>
+            <select
+              className="codex-select"
+              value={modFilter}
+              onChange={(e) => {
+                setModFilter(e.target.value);
+                setPage(1);
+              }}
+            >
+              <option value="">All Mods ({availableMods.length})</option>
+              {availableMods.map((mod) => (
+                <option key={mod} value={mod}>
+                  {mod}
+                </option>
+              ))}
+            </select>
           )}
           {mode === 'anim' && (
             <div style={{ display: 'flex', gap: 6 }}>
