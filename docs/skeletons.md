@@ -347,6 +347,7 @@ sidebar_position: 1
 | [`fs_heavy_horse_brawler`](/?q=fs_heavy_horse_brawler) | 3 | `fs_horse` | `fall_of_constantinople@2.0.13`, `roc_lma_ix@1.0`, `rocss_m2ex@1.00` (+2) |
 | [`fs_bigocto`](/?q=fs_bigocto) | 2 | `fs_horse` | `hyrule@11.0`, `hyrule@4.7` |
 | [`fs_boar`](/?q=fs_boar) | 2 | `fs_horse` | `hyrule@11.0`, `hyrule@4.7` |
+| [`fs_chariot`](/?q=fs_chariot) | 2 | `fs_chariot` | `hansoul_totalwar@1.0`, `hyrule@11.0`, `hyrule@4.7` (+5) |
 | [`fs_goat`](/?q=fs_goat) | 2 | `fs_goat`, `mtw2_knifeman`, `wardog` | `hyrule@11.0`, `hyrule@4.7` |
 | [`fs_heavy_horse_marka`](/?q=fs_heavy_horse_marka) | 2 | `fs_horse_marka` | `hansoul_totalwar@1.0`, `rise_of_tang@1.0`, `sigh_of_empire@1.0` (+3) |
 | [`fs_heavy_horse_marka_lancer_and_ha`](/?q=fs_heavy_horse_marka_lancer_and_ha) | 2 | `fs_horse_marka` | `fall_of_constantinople@2.0.13`, `roc_lma_ix@1.0`, `rocss_m2ex@1.00` (+2) |
@@ -362,11 +363,13 @@ sidebar_position: 1
 | [`fs_elgassus`](/?q=fs_elgassus) | 1 | — | — |
 | [`fs_giantorhat`](/?q=fs_giantorhat) | 1 | `med_spidergo` | `hyrule@4.7` |
 | [`fs_gohnest`](/?q=fs_gohnest) | 1 | `MTW2_Largeman2`, `MTW2_Nest` | `hyrule@4.7` |
+| [`fs_goron_ram`](/?q=fs_goron_ram) | 1 | `MTW2_Goron_Ram` | `hyrule@11.0`, `hyrule@4.7` |
 | [`fs_hawk`](/?q=fs_hawk) | 1 | `MTW2_Hawk`, `wardog` | `hyrule@11.0`, `hyrule@4.7` |
 | [`fs_helma`](/?q=fs_helma) | 1 | `fs_horse` | `hyrule@11.0`, `hyrule@4.7` |
 | [`fs_horse_brawler`](/?q=fs_horse_brawler) | 1 | `fs_horse` | `fall_of_constantinople@2.0.13`, `roc_lma_ix@1.0`, `rocss_m2ex@1.00` (+2) |
 | [`fs_horse_marka_charger`](/?q=fs_horse_marka_charger) | 1 | `fs_horse_marka` | `fall_of_constantinople@2.0.13`, `roc_lma_ix@1.0`, `rocss_m2ex@1.00` (+2) |
 | [`fs_loftwing`](/?q=fs_loftwing) | 1 | `fs_horse` | `hyrule@11.0`, `hyrule@4.7` |
+| [`fs_slof_wagon`](/?q=fs_slof_wagon) | 1 | `fs_slof_wagon` | `1648_thirty_years_of_war@2.0`, `testw@2.02.2` |
 | [`fs_small_elephant`](/?q=fs_small_elephant) | 1 | `med_elephant` | `hyrule@11.0`, `hyrule@4.7` |
 | [`fs_spiderswarm`](/?q=fs_spiderswarm) | 1 | `MTW2_Gohma_Larva`, `med_elephant` | `hyrule@11.0`, `hyrule@4.7` |
 | [`fs_spiderswarm_primary`](/?q=fs_spiderswarm_primary) | 1 | — | — |
@@ -383,7 +386,6 @@ sidebar_position: 1
 | `fs_camel_lancer_and_ha` | 0 | `animations`, `camel` | `fall_of_constantinople@2.0.13`, `roc_lma_ix@1.0`, `rocss_m2ex@1.00` (+2) |
 | `fs_camel_warg` | 0 | `animations`, `warg_camel` | `hansoul_totalwar@1.0`, `wars_of_beleriand@1.0` |
 | `fs_champion_horse` | 0 | `fs_horse` | `testw@2.02.2` |
-| `fs_chariot` | 0 | `fs_chariot` | `hansoul_totalwar@1.0`, `hyrule@11.0`, `hyrule@4.7` (+5) |
 | `fs_chariot2` | 0 | `fs_chariot` | `testw@2.02.2` |
 | `fs_dog` | 0 | `animations`, `wardog` | `1648_thirty_years_of_war@2.0`, `thera@4.0` |
 | `fs_ent_elephant` | 0 | `ent_elephant` | `hansoul_totalwar@1.0`, `wars_of_beleriand@1.0` |
@@ -396,7 +398,6 @@ sidebar_position: 1
 | `fs_fast_horse_marka_lancer_and_ha` | 0 | `fs_horse_marka` | `fall_of_constantinople@2.0.13`, `roc_lma_ix@1.0`, `rocss_m2ex@1.00` (+2) |
 | `fs_fbeastc` | 0 | `FbeastC` | `hansoul_totalwar@1.0`, `wars_of_beleriand@1.0` |
 | `fs_flying_horse` | 0 | `fs_horse` | `thera@4.0` |
-| `fs_goron_ram` | 0 | `MTW2_Goron_Ram` | `hyrule@11.0`, `hyrule@4.7` |
 | `fs_goron_rama` | 0 | `MTW2_Goronbig` | `hyrule@4.7` |
 | `fs_heavy_goat` | 0 | `fs_goat` | `hyrule@11.0`, `hyrule@4.7` |
 | `fs_heavy_horse_1.2` | 0 | `fs_horse` | `testw@2.02.2` |
@@ -410,7 +411,6 @@ sidebar_position: 1
 | `fs_plow` | 0 | `fs_goat`, `mtw2_knifeman`, `wardog` | `hyrule@11.0` |
 | `fs_sauron_elephant` | 0 | `sauron_elephant` | `hansoul_totalwar@1.0`, `wars_of_beleriand@1.0` |
 | `fs_screemer_fly` | 0 | `Warhammer_Screemer` | `testw@2.02.2` |
-| `fs_slof_wagon` | 0 | `fs_slof_wagon` | `1648_thirty_years_of_war@2.0`, `testw@2.02.2` |
 | `fs_slof_wagon_wheel_death` | 0 | `fs_slof_wagon` | `1648_thirty_years_of_war@2.0`, `testw@2.02.2` |
 | `fs_spidera` | 0 | `spiderA` | `hansoul_totalwar@1.0`, `wars_of_beleriand@1.0` |
 | `fs_spiderc` | 0 | `spiderC` | `hansoul_totalwar@1.0`, `wars_of_beleriand@1.0` |
@@ -429,17 +429,35 @@ sidebar_position: 1
 | `fs_wolfc` | 0 | `wolfC` | `hansoul_totalwar@1.0`, `wars_of_beleriand@1.0` |
 | `fs_wolfdog` | 0 | `wardog` | `thera@4.0` |
 
-## 攻城與工程器具骨架 / Siege & Engineering Skeletons (13)
+## 攻城與工程器具骨架 / Siege & Engineering Skeletons (31)
 
 | Skeleton / 骨架 | Codex Meshes | Compatible Animation Packs / 對應動作包 | Mods / 來源模組 |
 |:---|---:|:---|:---|
 | [`mtw2_ballista`](/?q=mtw2_ballista) | 24 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `mtw2_knifeman`, `siege_Crew` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
+| [`ballista`](/?q=ballista) | 21 | — | — |
+| [`catapult`](/?q=catapult) | 16 | — | — |
 | [`mtw2_catapult`](/?q=mtw2_catapult) | 12 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `mtw2_knifeman`, `siege_Crew` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
+| [`bombard`](/?q=bombard) | 10 | — | — |
+| [`basilisk`](/?q=basilisk) | 9 | — | — |
+| [`cannon`](/?q=cannon) | 6 | — | — |
+| [`fs_warwagon`](/?q=fs_warwagon) | 6 | `fs_warwagon` | `1648_thirty_years_of_war@2.0`, `fall_of_constantinople@2.0.13`, `rise_of_tang@1.0` (+6) |
+| [`mortar`](/?q=mortar) | 6 | — | — |
+| [`tortoise_ram`](/?q=tortoise_ram) | 6 | — | — |
+| [`trebuchet`](/?q=trebuchet) | 6 | — | — |
+| [`great_bell_tower_standard`](/?q=great_bell_tower_standard) | 5 | — | — |
 | [`mtw2_goron_ram`](/?q=mtw2_goron_ram) | 5 | `MTW2_Goron_Ram` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_goron_ram_primary`](/?q=mtw2_goron_ram_primary) | 5 | `MTW2_Goron_Ram` | `hyrule@11.0`, `hyrule@4.7` |
+| [`ramrod0`](/?q=ramrod0) | 4 | — | — |
+| [`serpentine`](/?q=serpentine) | 4 | — | — |
+| [`cannon ball0`](/?q=cannon ball0) | 3 | — | — |
+| [`town_ladder`](/?q=town_ladder) | 3 | — | — |
+| [`fs_warwagon_chariot`](/?q=fs_warwagon_chariot) | 2 | `fs_warwagon` | `1648_thirty_years_of_war@2.0`, `fall_of_constantinople@2.0.13`, `rise_of_tang@1.0` (+6) |
 | [`mtw2_trebuchet`](/?q=mtw2_trebuchet) | 2 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `mtw2_knifeman`, `siege_Crew` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
-| `fs_warwagon` | 0 | `fs_warwagon` | `1648_thirty_years_of_war@2.0`, `fall_of_constantinople@2.0.13`, `rise_of_tang@1.0` (+6) |
-| `fs_warwagon_chariot` | 0 | `fs_warwagon` | `1648_thirty_years_of_war@2.0`, `fall_of_constantinople@2.0.13`, `rise_of_tang@1.0` (+6) |
+| [`ballista arrow0`](/?q=ballista arrow0) | 1 | — | — |
+| [`great_bombard`](/?q=great_bombard) | 1 | — | — |
+| [`huge_bombard`](/?q=huge_bombard) | 1 | — | — |
+| [`middle_tower`](/?q=middle_tower) | 1 | — | — |
+| [`siege_tower`](/?q=siege_tower) | 1 | — | — |
 | `fs_warwagon_wheel_death` | 0 | `fs_warwagon` | `1648_thirty_years_of_war@2.0`, `fall_of_constantinople@2.0.13`, `rise_of_tang@1.0` (+6) |
 | `mtw2_dwarf_ballista` | 0 | `MTW2_Crew`, `MTW2_Dwarf_Crew`, `MTW2_Dwarf_Knifeman`, `MTW2_Knifeman`, `siege_Crew` (+1) | `hansoul_totalwar@1.0`, `thera@4.0`, `wars_of_beleriand@1.0` |
 | `mtw2_dwarf_catapult` | 0 | `MTW2_Crew`, `MTW2_Dwarf_Crew`, `MTW2_Dwarf_Knifeman`, `MTW2_Knifeman`, `siege_Crew` (+1) | `hansoul_totalwar@1.0`, `thera@4.0`, `wars_of_beleriand@1.0` |
@@ -447,7 +465,7 @@ sidebar_position: 1
 | `warhammer_dwarf_ballista` | 0 | `Warhammer_Dwarf_Knifeman`, `Warhammer_Dwarf_crew`, `Warhammer_Dwarf_siege_Crew` | `testw@2.02.2` |
 | `warhammer_dwarf_catapult` | 0 | `Warhammer_Dwarf_Knifeman`, `Warhammer_Dwarf_crew`, `Warhammer_Dwarf_siege_Crew` | `testw@2.02.2` |
 
-## 武器與盾牌附掛骨架 / Weapon & Shield Attachment Skeletons (193)
+## 武器與盾牌附掛骨架 / Weapon & Shield Attachment Skeletons (218)
 
 | Skeleton / 骨架 | Codex Meshes | Compatible Animation Packs / 對應動作包 | Mods / 來源模組 |
 |:---|---:|:---|:---|
@@ -455,11 +473,14 @@ sidebar_position: 1
 | [`mtw2_sword_primary`](/?q=mtw2_sword_primary) | 3,735 | `New_Swordman` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
 | [`mtw2_mace_primary`](/?q=mtw2_mace_primary) | 1,200 | `MTW2_Mace` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
 | [`mtw2_spear_primary`](/?q=mtw2_spear_primary) | 781 | `New_Swordman` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
+| [`shield`](/?q=shield) | 696 | — | — |
 | [`mtw2_bowman_primary`](/?q=mtw2_bowman_primary) | 637 | `MTW2_Bowman` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
+| [`primaryactive0`](/?q=primaryactive0) | 510 | — | — |
 | [`mtw2_non_shield`](/?q=mtw2_non_shield) | 480 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `MTW2_Swordsman`, `mtw2_knifeman` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+17) |
 | [`mtw2_pike_primary`](/?q=mtw2_pike_primary) | 446 | `MTW2_Pike` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+20) |
 | [`mtw2_2h_axe_primary`](/?q=mtw2_2h_axe_primary) | 399 | `MTW2_2H_Axe` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+20) |
 | [`mtw2_knife_primary`](/?q=mtw2_knife_primary) | 332 | `mtw2_knifeman` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
+| [`shield0`](/?q=shield0) | 300 | — | — |
 | [`mtw2_javelin_primary`](/?q=mtw2_javelin_primary) | 248 | `MTW2_Javelin`, `mtw2_knifeman` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
 | [`mtw2_non_shield_fast`](/?q=mtw2_non_shield_fast) | 233 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `MTW2_Swordsman`, `mtw2_knifeman` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+17) |
 | [`mtw2_crossbow_primary`](/?q=mtw2_crossbow_primary) | 231 | `MTW2_Crossbow` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
@@ -468,7 +489,9 @@ sidebar_position: 1
 | [`mtw2_spear_primary_new`](/?q=mtw2_spear_primary_new) | 150 | `New_Swordman` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+11) |
 | [`mtw2_2hswordsman_primary`](/?q=mtw2_2hswordsman_primary) | 145 | `MTW2_2HSwordsman` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
 | [`mtw2_musket_primary`](/?q=mtw2_musket_primary) | 140 | `MTW2_Musket` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
+| [`shieldactive0`](/?q=shieldactive0) | 104 | — | — |
 | [`mtw2_arquebus_primary`](/?q=mtw2_arquebus_primary) | 84 | `MTW2_Musket` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
+| [`shieldpassive0`](/?q=shieldpassive0) | 63 | — | — |
 | [`mtw2_zora_mage_primary`](/?q=mtw2_zora_mage_primary) | 60 | `MTW2_Mace` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_kokiri_primary`](/?q=mtw2_kokiri_primary) | 49 | `MTW2_Kokiri` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_darknut_primary`](/?q=mtw2_darknut_primary) | 41 | `MTW2_Largeman` | `hyrule@11.0`, `hyrule@4.7` |
@@ -478,6 +501,7 @@ sidebar_position: 1
 | [`mtw2_largeman_primary`](/?q=mtw2_largeman_primary) | 26 | `MTW2_Largeman` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_deku_primary`](/?q=mtw2_deku_primary) | 25 | `MTW2_Deku` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_moblin_primary`](/?q=mtw2_moblin_primary) | 25 | `MTW2_Moblin` | `hyrule@11.0`, `hyrule@4.7` |
+| [`primaryactive`](/?q=primaryactive) | 21 | — | — |
 | [`mtw2_axe_new_primary`](/?q=mtw2_axe_new_primary) | 18 | `MTW2_Axe_New` | `sship@0.99b3` |
 | [`mtw2_fairy_primary`](/?q=mtw2_fairy_primary) | 17 | `MTW2_Fairy` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_slow_halberd_primary_aggressive`](/?q=mtw2_slow_halberd_primary_aggressive) | 17 | `MTW2_2HSwordsman`, `MTW2_2H_Axe`, `MTW2_Crew`, `MTW2_Halberd`, `MTW2_Knifeman` (+2) | `broken_crescent_kingdoms@2.4`, `dlv_ext@6.2`, `fall_of_constantinople@2.0.13` (+8) |
@@ -488,6 +512,7 @@ sidebar_position: 1
 | [`mtw2_mao_primary`](/?q=mtw2_mao_primary) | 11 | — | — |
 | [`mtw2_gohma_larva_primary`](/?q=mtw2_gohma_larva_primary) | 9 | `MTW2_Gohma_Larva` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_kokiri_sling_primary`](/?q=mtw2_kokiri_sling_primary) | 9 | `MTW2_Kokiri_Sling` | `hyrule@11.0`, `hyrule@4.7` |
+| [`primaryactive1`](/?q=primaryactive1) | 8 | — | — |
 | [`mtw2_goronsmall_primary`](/?q=mtw2_goronsmall_primary) | 7 | `MTW2_Goronsmall` | `hyrule@4.7` |
 | [`mtw2_halberd_primary_aggressive`](/?q=mtw2_halberd_primary_aggressive) | 7 | `MTW2_2HSwordsman`, `MTW2_2H_Axe`, `MTW2_Crew`, `MTW2_Halberd`, `MTW2_Knifeman` (+2) | `broken_crescent_kingdoms@2.4`, `dlv_ext@6.2`, `fall_of_constantinople@2.0.13` (+9) |
 | [`mtw2_tinyfairy_primary`](/?q=mtw2_tinyfairy_primary) | 7 | `MTW2_Mace` | `hyrule@11.0`, `hyrule@4.7` |
@@ -496,6 +521,7 @@ sidebar_position: 1
 | [`mtw2_kokiri_spear_primary`](/?q=mtw2_kokiri_spear_primary) | 6 | `New_Swordman` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_lizalfos_primary`](/?q=mtw2_lizalfos_primary) | 6 | `MTW2_Lizalfos` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_scorpion_primary`](/?q=mtw2_scorpion_primary) | 6 | `MTW2_Mace`, `MTW2_Subrosian` | `hyrule@11.0`, `hyrule@4.7`, `testw@2.02.2` |
+| [`shieldstrap`](/?q=shieldstrap) | 6 | — | — |
 | [`mtw2_giant_primary`](/?q=mtw2_giant_primary) | 5 | `MTW2_Mace` | `thera@4.0` |
 | [`mtw2_hawkx_primary`](/?q=mtw2_hawkx_primary) | 5 | `MTW2_Hawk` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_subrosian_primary`](/?q=mtw2_subrosian_primary) | 5 | `MTW2_Subrosian` | `hyrule@11.0`, `hyrule@4.7` |
@@ -505,6 +531,7 @@ sidebar_position: 1
 | [`mtw2_pistol_primary`](/?q=mtw2_pistol_primary) | 4 | `mtw2_knifeman` | `thera@4.0` |
 | [`mtw2_wizzrobe1_primary`](/?q=mtw2_wizzrobe1_primary) | 4 | `MTW2_Mace` | `hyrule@11.0` |
 | [`mtw2_wizzrobea_primary`](/?q=mtw2_wizzrobea_primary) | 4 | `MTW2_Mace` | `hyrule@4.7` |
+| [`shieldpallet`](/?q=shieldpallet) | 4 | — | — |
 | [`fs_vaati_primary`](/?q=fs_vaati_primary) | 3 | — | — |
 | [`mtw2_2h_axe_elite_primary`](/?q=mtw2_2h_axe_elite_primary) | 3 | `MTW2_2H_Axe` | `broken_crescent_kingdoms@2.4`, `dlv_ext@6.2` |
 | [`mtw2_deadarms_primary`](/?q=mtw2_deadarms_primary) | 3 | `MTW2_Deadhand`, `MTW2_Mace` | `hyrule@11.0`, `hyrule@4.7` |
@@ -513,6 +540,10 @@ sidebar_position: 1
 | [`mtw2_peahat_primary`](/?q=mtw2_peahat_primary) | 3 | `MTW2_Mace` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_yook_primary`](/?q=mtw2_yook_primary) | 3 | `MTW2_Yook` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_zora_heal_primary`](/?q=mtw2_zora_heal_primary) | 3 | `MTW2_Heal`, `MTW2_Mace` | `hyrule@11.0`, `hyrule@4.7` |
+| [`shield_boss`](/?q=shield_boss) | 3 | — | — |
+| [`shield_cover`](/?q=shield_cover) | 3 | — | — |
+| [`shield_legs`](/?q=shield_legs) | 3 | — | — |
+| [`shieldmaormer`](/?q=shieldmaormer) | 3 | — | — |
 | [`mtw2_darkspear_primary`](/?q=mtw2_darkspear_primary) | 2 | `New_Swordman` | `hyrule@4.7` |
 | [`mtw2_dethl_primary`](/?q=mtw2_dethl_primary) | 2 | — | — |
 | [`mtw2_fairyground_primary`](/?q=mtw2_fairyground_primary) | 2 | `MTW2_Fairy` | `hyrule@4.7` |
@@ -534,6 +565,9 @@ sidebar_position: 1
 | [`mtw2_sling_primary`](/?q=mtw2_sling_primary) | 2 | `mtw2_knifeman` | `thera@4.0` |
 | [`mtw2_staldra_primary`](/?q=mtw2_staldra_primary) | 2 | `MTW2_Mace`, `MTW2_Staldra` | `hyrule@4.7` |
 | [`mtw2_volvagia_small_primary`](/?q=mtw2_volvagia_small_primary) | 2 | `MTW2_Mace`, `MTW2_Volvagia` | `hyrule@4.7` |
+| [`shieldbase`](/?q=shieldbase) | 2 | — | — |
+| [`shieldhandle`](/?q=shieldhandle) | 2 | — | — |
+| [`shieldragada`](/?q=shieldragada) | 2 | — | — |
 | [`mtw2_argox_primary`](/?q=mtw2_argox_primary) | 1 | — | — |
 | [`mtw2_armosdm_primary`](/?q=mtw2_armosdm_primary) | 1 | `MTW2_ArmosDM`, `MTW2_Mace` | `hyrule@4.7` |
 | [`mtw2_armostp_primary`](/?q=mtw2_armostp_primary) | 1 | `MTW2_ArmosTP`, `MTW2_Mace` | `hyrule@4.7` |
@@ -555,53 +589,46 @@ sidebar_position: 1
 | [`mtw2_ghirahim_primary`](/?q=mtw2_ghirahim_primary) | 1 | — | — |
 | [`mtw2_gohma_trapdoor_primary`](/?q=mtw2_gohma_trapdoor_primary) | 1 | `MTW2_Gohma_Juvi` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_hawky_primary`](/?q=mtw2_hawky_primary) | 1 | `MTW2_Hawk` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_horror_primary`](/?q=mtw2_horror_primary) | 1 | — | — |
-| [`mtw2_hylia_primary`](/?q=mtw2_hylia_primary) | 1 | — | — |
-| [`mtw2_kokciv1_primary`](/?q=mtw2_kokciv1_primary) | 1 | `MTW2_Kokiri` | `hyrule@11.0` |
-| [`mtw2_lizalfos_bow_primary`](/?q=mtw2_lizalfos_bow_primary) | 1 | `MTW2_Lizalfos_Bow` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_majora_primary`](/?q=mtw2_majora_primary) | 1 | — | — |
-| [`mtw2_monkey_primary`](/?q=mtw2_monkey_primary) | 1 | `MTW2_Monkey` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_powersword_primary`](/?q=mtw2_powersword_primary) | 1 | `MTW2_Mace` | `dlv_ext@6.2` |
-| [`mtw2_rito_primary`](/?q=mtw2_rito_primary) | 1 | — | — |
-| [`mtw2_scorpion2_primary`](/?q=mtw2_scorpion2_primary) | 1 | `MTW2_Subrosian` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_shuangshouj_primary`](/?q=mtw2_shuangshouj_primary) | 1 | — | — |
-| [`mtw2_songsayer_primary`](/?q=mtw2_songsayer_primary) | 1 | `MTW2_Mace` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_spear2_primary`](/?q=mtw2_spear2_primary) | 1 | — | — |
-| [`mtw2_suicide_bomb_primary`](/?q=mtw2_suicide_bomb_primary) | 1 | `MTW2_Kokiri_Sling` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_talldarknut_primary`](/?q=mtw2_talldarknut_primary) | 1 | — | — |
-| [`mtw2_una_primary`](/?q=mtw2_una_primary) | 1 | — | — |
-| [`mtw2_volvagia_primary`](/?q=mtw2_volvagia_primary) | 1 | `MTW2_Mace`, `MTW2_Volvagia` | `hyrule@11.0`, `hyrule@4.7` |
 
-> *Showing top 120 of 193 skeletons in this group.*
+> *Showing top 120 of 218 skeletons in this group.*
 
-## 奇幻、女性與特殊骨架 / Fantasy, Female & Special Skeletons (342)
+## 奇幻、女性與特殊骨架 / Fantasy, Female & Special Skeletons (368)
 
 | Skeleton / 骨架 | Codex Meshes | Compatible Animation Packs / 對應動作包 | Mods / 來源模組 |
 |:---|---:|:---|:---|
+| [`weapon`](/?q=weapon) | 882 | — | — |
 | [`mtw2_spear`](/?q=mtw2_spear) | 680 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `MTW2_Spear`, `mtw2_knifeman` (+1) | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
+| [`secondaryactive0`](/?q=secondaryactive0) | 223 | — | — |
 | [`mtw2_pike`](/?q=mtw2_pike) | 158 | `MTW2_2HSwordsman`, `MTW2_Crew`, `MTW2_Halberd`, `MTW2_Knifeman`, `MTW2_Pike` (+2) | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
 | [`mtw2_spear_new`](/?q=mtw2_spear_new) | 150 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `MTW2_Spear`, `MTW2_Spear_new` (+1) | `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4`, `dlv_ext@6.2` (+10) |
 | [`mtw2_fast_spear`](/?q=mtw2_fast_spear) | 64 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `MTW2_Spear`, `mtw2_knifeman` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
 | [`mtw2_kokiri`](/?q=mtw2_kokiri) | 40 | `MTW2_Kokiri` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_darknut`](/?q=mtw2_darknut) | 39 | `MTW2_Largeman` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_zora_mage`](/?q=mtw2_zora_mage) | 32 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `mtw2_knifeman` | `hyrule@11.0`, `hyrule@4.7` |
+| [`equipment0`](/?q=equipment0) | 31 | — | — |
 | [`mtw2_largeman`](/?q=mtw2_largeman) | 25 | `MTW2_Largeman` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_deku`](/?q=mtw2_deku) | 24 | `MTW2_Deku` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_moblin`](/?q=mtw2_moblin) | 24 | `MTW2_Moblin` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_aggressive_pike`](/?q=mtw2_aggressive_pike) | 21 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Pike`, `mtw2_knifeman` | `broken_crescent_kingdoms@2.4`, `dlv_ext@6.2`, `fall_of_constantinople@2.0.13` (+9) |
 | [`mtw2_goron`](/?q=mtw2_goron) | 21 | `MTW2_Goron` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_slow_pike`](/?q=mtw2_slow_pike) | 18 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Pike`, `mtw2_knifeman` | `1648_thirty_years_of_war@2.0`, `bellum_crucis@7.0`, `broken_crescent_kingdoms@2.4` (+21) |
+| [`equipment1`](/?q=equipment1) | 17 | — | — |
 | [`mtw2_fairy`](/?q=mtw2_fairy) | 17 | `MTW2_Fairy` | `hyrule@11.0`, `hyrule@4.7` |
+| [`quiver`](/?q=quiver) | 15 | — | — |
 | [`mtw2_jiank`](/?q=mtw2_jiank) | 14 | — | — |
+| [`equipment5`](/?q=equipment5) | 12 | — | — |
+| [`equipment`](/?q=equipment) | 11 | — | — |
 | [`mtw2_goronbig`](/?q=mtw2_goronbig) | 11 | `MTW2_Goronbig` | `hyrule@4.7` |
 | [`mtw2_greatfairy`](/?q=mtw2_greatfairy) | 11 | `MTW2_Largeman` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_mao`](/?q=mtw2_mao) | 11 | — | — |
+| [`equipment2`](/?q=equipment2) | 10 | — | — |
 | [`mtw2_slow_aggressive_pike`](/?q=mtw2_slow_aggressive_pike) | 10 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Pike`, `mtw2_knifeman` | `broken_crescent_kingdoms@2.4`, `dlv_ext@6.2`, `fall_of_constantinople@2.0.13` (+9) |
 | [`mtw2_2swords`](/?q=mtw2_2swords) | 9 | `MTW2_2H_Axe`, `MTW2_Mace`, `MTW2_Swordsman`, `Mad_2Swords`, `mtw2_knifeman` | `thera@4.0` |
 | [`mtw2_gohma_larva`](/?q=mtw2_gohma_larva) | 9 | `MTW2_Gohma_Larva` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_largemanb`](/?q=mtw2_largemanb) | 9 | `MTW2_Largeman2` | `hyrule@4.7` |
 | [`mtw2_largeman2`](/?q=mtw2_largeman2) | 8 | `MTW2_Largeman2` | `hyrule@11.0` |
 | [`mtw2_goronsmall`](/?q=mtw2_goronsmall) | 7 | `MTW2_Goronsmall` | `hyrule@4.7` |
+| [`holster`](/?q=holster) | 6 | — | — |
 | [`mtw2_aqua_mage`](/?q=mtw2_aqua_mage) | 6 | `MTW2_Mace` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_blue_mage`](/?q=mtw2_blue_mage) | 6 | `MTW2_Mace` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_daixuangong`](/?q=mtw2_daixuangong) | 6 | — | — |
@@ -610,6 +637,7 @@ sidebar_position: 1
 | [`mtw2_kokiri_spear`](/?q=mtw2_kokiri_spear) | 6 | `MTW2_Kokiri`, `MTW2_Kokiri_Spear` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_lizalfos`](/?q=mtw2_lizalfos) | 6 | `MTW2_Lizalfos` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_scorpion`](/?q=mtw2_scorpion) | 6 | `MTW2_Scorpion` | `hyrule@11.0`, `hyrule@4.7`, `testw@2.02.2` |
+| [`scabbard`](/?q=scabbard) | 6 | — | — |
 | [`fs_greatdekutree`](/?q=fs_greatdekutree) | 5 | `med_elephant` | `hyrule@11.0`, `hyrule@4.7` |
 | [`fs_sulkaris`](/?q=fs_sulkaris) | 5 | `MTW2_Largeman2` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_barricade`](/?q=mtw2_barricade) | 5 | `MTW2_Constructs`, `med_elephant` | `hyrule@11.0`, `hyrule@4.7` |
@@ -620,6 +648,8 @@ sidebar_position: 1
 | [`mtw2_subrosian`](/?q=mtw2_subrosian) | 5 | `MTW2_Subrosian` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_testudo`](/?q=mtw2_testudo) | 5 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `MTW2_Swordsman`, `Mad_testudo` (+1) | `thera@4.0` |
 | [`mtw2_tinyfairy`](/?q=mtw2_tinyfairy) | 5 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `mtw2_knifeman` | `hyrule@11.0`, `hyrule@4.7` |
+| [`equipment3`](/?q=equipment3) | 4 | — | — |
+| [`equipment4`](/?q=equipment4) | 4 | — | — |
 | [`fs_vaati`](/?q=fs_vaati) | 4 | `MTW2_Largeman` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_aeralfos`](/?q=mtw2_aeralfos) | 4 | `MTW2_Lizalfos2` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_civ1`](/?q=mtw2_civ1) | 4 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `mtw2_knifeman` | `hyrule@11.0` |
@@ -629,6 +659,10 @@ sidebar_position: 1
 | [`mtw2_redead`](/?q=mtw2_redead) | 4 | `MTW2_Mace` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_wizzrobe1`](/?q=mtw2_wizzrobe1) | 4 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `mtw2_knifeman` | `hyrule@11.0` |
 | [`mtw2_wizzrobea`](/?q=mtw2_wizzrobea) | 4 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `mtw2_knifeman` | `hyrule@4.7` |
+| [`bolts`](/?q=bolts) | 3 | — | — |
+| [`culverin`](/?q=culverin) | 3 | — | — |
+| [`great_cross_standard`](/?q=great_cross_standard) | 3 | — | — |
+| [`mangonel`](/?q=mangonel) | 3 | — | — |
 | [`mtw2_deadarms`](/?q=mtw2_deadarms) | 3 | `MTW2_Crew`, `MTW2_Deadhand`, `MTW2_Knifeman`, `mtw2_knifeman` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_goronsmroll`](/?q=mtw2_goronsmroll) | 3 | `MTW2_Goronsmall` | `hyrule@4.7` |
 | [`mtw2_lizalfos2`](/?q=mtw2_lizalfos2) | 3 | `MTW2_Lizalfos2` | `hyrule@11.0`, `hyrule@4.7` |
@@ -639,8 +673,13 @@ sidebar_position: 1
 | [`mtw2_wind_mage`](/?q=mtw2_wind_mage) | 3 | `MTW2_Mace` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_yook`](/?q=mtw2_yook) | 3 | `MTW2_Yook` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_zora_heal`](/?q=mtw2_zora_heal) | 3 | `MTW2_Crew`, `MTW2_Heal`, `MTW2_Knifeman`, `MTW2_Mace`, `mtw2_knifeman` | `hyrule@11.0`, `hyrule@4.7` |
+| [`rocket_launcher`](/?q=rocket_launcher) | 3 | — | — |
+| [`equipment20`](/?q=equipment20) | 2 | — | — |
+| [`equipment6`](/?q=equipment6) | 2 | — | — |
+| [`equipment7`](/?q=equipment7) | 2 | — | — |
 | [`fs_dekutree`](/?q=fs_dekutree) | 2 | `med_elephant` | `hyrule@11.0`, `hyrule@4.7` |
 | [`fs_kingdodongo`](/?q=fs_kingdodongo) | 2 | `med_elephant` | `hyrule@11.0`, `hyrule@4.7`, `wars_of_beleriand@1.0` |
+| [`monster_ribault`](/?q=monster_ribault) | 2 | — | — |
 | [`mtw2_bigflail`](/?q=mtw2_bigflail) | 2 | `MTW2_Bigflail`, `MTW2_Largeman`, `MTW2_Mace` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_darkspear`](/?q=mtw2_darkspear) | 2 | `MTW2_Darkspear`, `MTW2_Largeman`, `mtw2_knifeman` | `hyrule@4.7` |
 | [`mtw2_dethl`](/?q=mtw2_dethl) | 2 | `MTW2_Bongo` | `hyrule@11.0`, `hyrule@4.7` |
@@ -666,37 +705,16 @@ sidebar_position: 1
 | [`mtw2_stabubble`](/?q=mtw2_stabubble) | 2 | `MTW2_Bubble`, `MTW2_Mace` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_staldra`](/?q=mtw2_staldra) | 2 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `MTW2_Staldra`, `mtw2_knifeman` | `hyrule@4.7` |
 | [`mtw2_volvagia_small`](/?q=mtw2_volvagia_small) | 2 | `MTW2_Volvagia` | `hyrule@4.7` |
+| [`ribault`](/?q=ribault) | 2 | — | — |
+| [`secondaryactive1`](/?q=secondaryactive1) | 2 | — | — |
 | [`fs_dodongo`](/?q=fs_dodongo) | 1 | `fs_horse` | `hyrule@11.0`, `hyrule@4.7` |
 | [`fs_dragon`](/?q=fs_dragon) | 1 | `dragon`, `med_elephant` | `hyrule@4.7` |
 | [`fs_dragon_small`](/?q=fs_dragon_small) | 1 | `dragon`, `med_elephant` | `hyrule@4.7` |
 | [`fs_ganon`](/?q=fs_ganon) | 1 | `MTW2_Largeman2` | `hyrule@11.0`, `hyrule@4.7` |
+| [`heliopolis`](/?q=heliopolis) | 1 | — | — |
+| [`holstersw`](/?q=holstersw) | 1 | — | — |
 | [`mtw2_2hswordspike`](/?q=mtw2_2hswordspike) | 1 | `MTW2_2HSwordsman`, `MTW2_2H_Axe` | `broken_crescent_kingdoms@2.4`, `dlv_ext@6.2` |
 | [`mtw2_argox`](/?q=mtw2_argox) | 1 | `MTW2_Argo` | `hyrule@11.0`, `hyrule@4.7` |
 | [`mtw2_armosdm`](/?q=mtw2_armosdm) | 1 | `MTW2_ArmosDM`, `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `mtw2_knifeman` | `hyrule@4.7` |
-| [`mtw2_armostp`](/?q=mtw2_armostp) | 1 | `MTW2_ArmosTP`, `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `mtw2_knifeman` | `hyrule@4.7` |
-| [`mtw2_baba`](/?q=mtw2_baba) | 1 | `MTW2_Deku` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_beamosa`](/?q=mtw2_beamosa) | 1 | `MTW2_BeamosA`, `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `mtw2_knifeman` | `hyrule@4.7` |
-| [`mtw2_bloat`](/?q=mtw2_bloat) | 1 | `MTW2_Argo`, `MTW2_Bloat` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_bongo`](/?q=mtw2_bongo) | 1 | `MTW2_Bongo` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_cannibal`](/?q=mtw2_cannibal) | 1 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `mtw2_knifeman` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_civa`](/?q=mtw2_civa) | 1 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Mace`, `mtw2_knifeman` | `hyrule@4.7` |
-| [`mtw2_deadhand`](/?q=mtw2_deadhand) | 1 | `MTW2_Deadhand` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_door`](/?q=mtw2_door) | 1 | `MTW2_Largeman2` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_drummer`](/?q=mtw2_drummer) | 1 | `MTW2_Drummer` | `1648_thirty_years_of_war@2.0` |
-| [`mtw2_elephant_hrarcher`](/?q=mtw2_elephant_hrarcher) | 1 | — | — |
-| [`mtw2_fast_goron_bomber`](/?q=mtw2_fast_goron_bomber) | 1 | `MTW2_Goron` | `hyrule@11.0` |
-| [`mtw2_fast_pilum`](/?q=mtw2_fast_pilum) | 1 | `MTW2_Spear` | `bellum_crucis@7.0`, `hansoul_totalwar@1.0`, `sigh_of_empire@1.0` (+1) |
-| [`mtw2_fi`](/?q=mtw2_fi) | 1 | `MTW2_Fi` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_firethrower`](/?q=mtw2_firethrower) | 1 | `MTW2_Musket` | `thera@4.0` |
-| [`mtw2_fuk`](/?q=mtw2_fuk) | 1 | — | — |
-| [`mtw2_fused`](/?q=mtw2_fused) | 1 | `MTW2_Fused` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_ghirahim`](/?q=mtw2_ghirahim) | 1 | `MTW2_Ghirahim` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_gohma_trapdoor`](/?q=mtw2_gohma_trapdoor) | 1 | `MTW2_Gohma_Juvi` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_goron_bomber`](/?q=mtw2_goron_bomber) | 1 | `MTW2_Goron`, `MTW2_Goron_Bomber`, `MTW2_Goronsmall` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_hawky`](/?q=mtw2_hawky) | 1 | `MTW2_Crew`, `MTW2_Hawk`, `MTW2_Knifeman`, `mtw2_knifeman` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_horror`](/?q=mtw2_horror) | 1 | `MTW2_Horror` | `hyrule@11.0`, `hyrule@4.7` |
-| [`mtw2_kokciv1`](/?q=mtw2_kokciv1) | 1 | `MTW2_Crew`, `MTW2_Knifeman`, `MTW2_Kokiri`, `MTW2_Mace`, `mtw2_knifeman` | `hyrule@11.0` |
-| [`mtw2_largeman3`](/?q=mtw2_largeman3) | 1 | `MTW2_Largeman` | `hyrule@11.0` |
-| [`mtw2_lizalfos_bow`](/?q=mtw2_lizalfos_bow) | 1 | `MTW2_Lizalfos`, `MTW2_Lizalfos_Bow`, `MTW2_Mace`, `mtw2_knifeman` | `hyrule@11.0`, `hyrule@4.7` |
 
-> *Showing top 120 of 342 skeletons in this group.*
+> *Showing top 120 of 368 skeletons in this group.*

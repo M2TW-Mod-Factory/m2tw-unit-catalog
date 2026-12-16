@@ -9,9 +9,9 @@
   {
     "id": "02_mounts",
     "label": "02 · Mounts / 戰馬坐騎",
-    "meshes": 224,
-    "combos": 1092,
-    "size_kb": 968
+    "meshes": 211,
+    "combos": 1076,
+    "size_kb": 950
   },
   {
     "id": "03_fantasy_nonhuman",
@@ -75,5 +75,19 @@
     "meshes": 516,
     "combos": 686,
     "size_kb": 1235
+  },
+  {
+    "id": "12_siege_engines",
+    "label": "12 · Siege & Engineering / 攻城與工程器具",
+    "meshes": 125,
+    "combos": 130,
+    "size_kb": 87
+  },
+  {
+    "id": "13_weapons_shields",
+    "label": "13 · Weapons & Shields / 武器與盾牌",
+    "meshes": 1491,
+    "combos": 33579,
+    "size_kb": 14824
   }
 ]
