@@ -564,7 +564,9 @@ export default function CodexPage() {
                   <div key={m.msha + m.key} className="codex-card" onClick={() => openMesh(m)}>
                     <div className="codex-card-img">
                       <img src={`${imgPrefix}${rep.cid}__front.webp`} alt={m.key} loading="lazy" />
-                      <span className="codex-skin-pill">{m.skins.length} skins</span>
+                      <span className="codex-skin-pill">
+                        {new Set(m.skins.map((s) => s.dsha || s.csha)).size} textures
+                      </span>
                     </div>
                     <div className="codex-card-body">
                       <div className="codex-card-title" title={m.key}>
@@ -719,14 +721,8 @@ export default function CodexPage() {
                       </>
                     )}
                   </div>
-                  {selectedMesh.variants_msha && selectedMesh.variants_msha.length > 1 && (
-                    <div className="codex-modal-sub">
-                      Merged Variants ({selectedMesh.variants_msha.length}):{' '}
-                      {selectedMesh.variants_msha.map((v) => v.key).join(', ')}
-                    </div>
-                  )}
                   <div className="codex-modal-sub">
-                    Skeletons / Actions:{' '}
+                    Skeletons:{' '}
                     {selectedMesh.skels.map((s) => (
                       <button
                         key={s}
@@ -768,11 +764,40 @@ export default function CodexPage() {
               </div>
 
               <div className="codex-modal-body">
-                {selectedMesh.skins.map((s) => (
-                  <div key={s.csha} className="codex-skin-block">
+                {(() => {
+                  const byTex = new Map();
+                  for (const s of selectedMesh.skins) {
+                    const key = s.dsha || s.csha;
+                    if (!byTex.has(key)) {
+                      byTex.set(key, {
+                        rep: s,
+                        count: 1,
+                        facs: new Set(s.fac ? [s.fac] : []),
+                        mods: new Set(s.mod ? [s.mod] : []),
+                        headSpecs: new Set(s.head_spec ? [s.head_spec] : []),
+                        occs: new Set(s.occ ? [s.occ] : []),
+                      });
+                    } else {
+                      const g = byTex.get(key);
+                      g.count += 1;
+                      if (s.fac) g.facs.add(s.fac);
+                      if (s.mod) g.mods.add(s.mod);
+                      if (s.head_spec) g.headSpecs.add(s.head_spec);
+                      if (s.occ) g.occs.add(s.occ);
+                    }
+                  }
+                  return Array.from(byTex.values()).map(({ rep: s, count, facs, mods, headSpecs, occs }) => {
+                    const facStr = Array.from(facs).slice(0, 5).join(', ') + (facs.size > 5 ? ` (+${facs.size - 5})` : '');
+                    const modStr = Array.from(mods).join(', ');
+                    const headSpecStr = Array.from(headSpecs).join(' || ');
+                    const occList = Array.from(occs);
+                    const occStr = occList.slice(0, 4).join(', ') + (occList.length > 4 ? ` (+${occList.length - 4} more)` : '');
+                    return (
+                  <div key={s.dsha || s.csha} className="codex-skin-block">
                     <div className="codex-skin-head">
                       <strong>
-                        {s.code} · {s.fac} ({s.mod})
+                        {s.code} · {facStr} ({modStr})
+                        {count > 1 ? ` · ×${count}` : ''}
                         {s.mkey && s.mkey !== selectedMesh.key ? ` · Mesh: ${s.mkey}` : ''}
                       </strong>
                       <div className="codex-copy-row">
@@ -797,11 +822,11 @@ export default function CodexPage() {
                       )}
                     </div>
 
-                    {(s.heads || s.head_spec) && (
+                    {(s.heads || headSpecStr) && (
                       <div className="codex-heads">
                         <div className="codex-heads-label">
                           Supported Heads / Helmets:{' '}
-                          {s.head_spec ? <code>{s.head_spec}</code> : null}
+                          {headSpecStr ? <code>{headSpecStr}</code> : null}
                         </div>
                         {s.heads && (
                           <img src={`${imgPrefix}${s.cid}__heads.webp`} alt={`${s.code} heads`} loading="lazy" />
@@ -811,7 +836,7 @@ export default function CodexPage() {
 
                     <div className="codex-meta-grid">
                       <div>
-                        <b>Occurrences:</b> {s.occ}
+                        <b>Occurrences:</b> {occStr}
                       </div>
                       <div>
                         <b>Diffuse Path:</b> <code>{s.dp}</code>
@@ -820,14 +845,13 @@ export default function CodexPage() {
                         <b>Body Submeshes:</b> {s.sub}
                       </div>
                       <div>
-                        <b>Animations:</b> {s.act}
-                      </div>
-                      <div>
                         <b>Stripped Weapons:</b> {s.wep}
                       </div>
                     </div>
                   </div>
-                ))}
+                    );
+                  });
+                })()}
               </div>
             </div>
           </div>
