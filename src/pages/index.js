@@ -40,7 +40,7 @@ const RIG_TABS = [
     id: 'siege',
     code: 'SK-SGE',
     label: 'SK-SGE · Tactical Siege / 戰術攻城器具',
-    topos: ['142808a09497', 'd856ab2bc047', '77eeff9629a8'],
+    topos: ['142808a09497', 'd856ab2bc047', '77eeff9629a8', '58af5046df83'],
     cats: ['12_siege_engines'],
   },
   { id: 'weapons', code: 'SK-WEP', label: 'SK-WEP · Weapons & Shields / 武器與盾牌', topos: [], cats: ['13_weapons_shields'] },
@@ -79,6 +79,7 @@ function CopyBtn({ label, value }) {
 export default function CodexPage() {
   const manifestUrl = useBaseUrl('/data/manifest.json');
   const animUrl = useBaseUrl('/data/animations_codex.json');
+  const orphanUrl = useBaseUrl('/data/orphan_animations.json');
   const topoUrl = useBaseUrl('/data/skeleton_topologies.json');
   const catTopoUrl = useBaseUrl('/data/codex_topo_index.json');
   const dataPrefix = useBaseUrl('/data/');
@@ -91,9 +92,11 @@ export default function CodexPage() {
   const [weaponSub, setWeaponSub] = useState('');
   const [animStyle, setAnimStyle] = useState('');
   const [topoFilter, setTopoFilter] = useState('');
+  const [showOrphans, setShowOrphans] = useState(false);
 
   const [meshes, setMeshes] = useState([]);
   const [animSets, setAnimSets] = useState([]);
+  const [orphanAnims, setOrphanAnims] = useState([]);
   const [topologies, setTopologies] = useState([]);
   const [catTopoIndex, setCatTopoIndex] = useState({});
   const [loading, setLoading] = useState(true);
@@ -123,6 +126,10 @@ export default function CodexPage() {
       .then((r) => r.json())
       .then(setAnimSets)
       .catch(() => {});
+    fetch(orphanUrl)
+      .then((r) => r.json())
+      .then(setOrphanAnims)
+      .catch(() => {});
     fetch(topoUrl)
       .then((r) => r.json())
       .then(setTopologies)
@@ -131,7 +138,7 @@ export default function CodexPage() {
       .then((r) => r.json())
       .then(setCatTopoIndex)
       .catch(() => {});
-  }, [manifestUrl, animUrl, topoUrl, catTopoUrl]);
+  }, [manifestUrl, animUrl, orphanUrl, topoUrl, catTopoUrl]);
 
   useEffect(() => {
     if (mode !== 'model') return;
@@ -216,6 +223,7 @@ export default function CodexPage() {
     setWeaponSub('');
     setAnimStyle('');
     setTopoFilter('');
+    setShowOrphans(rigId === 'stratmap');
     setPage(1);
     if (rigId === 'stratmap') {
       setMode('anim');
@@ -230,13 +238,17 @@ export default function CodexPage() {
 
   const skelNameToTopo = useMemo(() => {
     const map = {};
-    animSets.forEach((a) => {
+    [...animSets, ...orphanAnims].forEach((a) => {
       if (a.topo_sha256) {
-        map[a.name.toLowerCase()] = { sk_code: a.sk_code, topo_sha256: a.topo_sha256, bone_count: a.bone_count };
+        const info = { sk_code: a.sk_code, topo_sha256: a.topo_sha256, bone_count: a.bone_count };
+        map[a.name.toLowerCase()] = info;
+        (a.variants || []).forEach((v) => {
+          map[v.toLowerCase()] = info;
+        });
       }
     });
     return map;
-  }, [animSets]);
+  }, [animSets, orphanAnims]);
 
   const availableMods = useMemo(() => {
     const s = new Set();
@@ -269,30 +281,34 @@ export default function CodexPage() {
     });
   }, [meshes, query, modFilter, cat, weaponSub, topoFilter, skelNameToTopo]);
 
+  const matchAnimFilter = (a, q) => {
+    if (a.rig !== rig) return false;
+    if (topoFilter && a.topo_sha256 !== topoFilter) return false;
+    if (animStyle && a.weapon_style !== animStyle) return false;
+    if (!q) return true;
+    return (
+      a.name.toLowerCase().includes(q) ||
+      (a.variants || []).some((v) => v.toLowerCase().includes(q)) ||
+      (a.topo_sha256 || '').toLowerCase().includes(q) ||
+      (a.sk_code || '').toLowerCase().includes(q) ||
+      (a.rep_unit || '').toLowerCase().includes(q) ||
+      (a.weapon_skeletons || []).some((w) => w.toLowerCase().includes(q)) ||
+      a.slots_preview.some((s) => s.toLowerCase().includes(q)) ||
+      a.mods.some((m) => m.toLowerCase().includes(q))
+    );
+  };
+
   const filteredAnims = useMemo(() => {
     const q = query.trim().toLowerCase();
-    const rigTopos = new Set(activeRigObj.topos || []);
-    return animSets.filter((a) => {
-      if (topoFilter) {
-        if (a.topo_sha256 !== topoFilter) return false;
-      } else if (rigTopos.size > 0) {
-        if (!rigTopos.has(a.topo_sha256) && a.rig !== rig) return false;
-      }
-      if (animStyle && a.weapon_style !== animStyle) return false;
-      if (!q) return true;
-      return (
-        a.name.toLowerCase().includes(q) ||
-        (a.topo_sha256 || '').toLowerCase().includes(q) ||
-        (a.sk_code || '').toLowerCase().includes(q) ||
-        (a.rep_unit || '').toLowerCase().includes(q) ||
-        (a.weapon_skeletons || []).some((w) => w.toLowerCase().includes(q)) ||
-        a.slots_preview.some((s) => s.toLowerCase().includes(q)) ||
-        a.mods.some((m) => m.toLowerCase().includes(q))
-      );
-    });
-  }, [animSets, activeRigObj, rig, topoFilter, animStyle, query]);
+    return animSets.filter((a) => matchAnimFilter(a, q));
+  }, [animSets, rig, topoFilter, animStyle, query]);
 
-  const activeList = mode === 'model' ? filteredMeshes : filteredAnims;
+  const filteredOrphans = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return orphanAnims.filter((a) => matchAnimFilter(a, q));
+  }, [orphanAnims, rig, topoFilter, animStyle, query]);
+
+  const activeList = mode === 'model' ? filteredMeshes : showOrphans ? filteredOrphans : filteredAnims;
   const totalPages = Math.max(1, Math.ceil(activeList.length / PAGE_SIZE));
   const curPage = Math.min(page, totalPages);
   const pageItems = activeList.slice((curPage - 1) * PAGE_SIZE, curPage * PAGE_SIZE);
@@ -488,11 +504,39 @@ export default function CodexPage() {
               ))}
             </select>
           )}
+          {mode === 'anim' && (
+            <div style={{ display: 'flex', gap: 6 }}>
+              {rig !== 'stratmap' && (
+                <button
+                  type="button"
+                  className={`codex-tab ${!showOrphans ? 'active' : ''}`}
+                  onClick={() => {
+                    setShowOrphans(false);
+                    setPage(1);
+                  }}
+                >
+                  Visual Previews ({filteredAnims.length})
+                </button>
+              )}
+              <button
+                type="button"
+                className={`codex-tab ${showOrphans ? 'active' : ''}`}
+                onClick={() => {
+                  setShowOrphans(true);
+                  setPage(1);
+                }}
+              >
+                {rig === 'stratmap' ? `Stratmap Table (${filteredOrphans.length})` : `Orphan / Unlinked Table (${filteredOrphans.length})`}
+              </button>
+            </div>
+          )}
           <div className="codex-count">
             {mode === 'model'
               ? loading
                 ? 'Loading...'
                 : `${filteredMeshes.length.toLocaleString()} meshes`
+              : showOrphans
+              ? `${filteredOrphans.length.toLocaleString()} table rows`
               : `${filteredAnims.length.toLocaleString()} animation sets`}
           </div>
         </div>
@@ -530,6 +574,37 @@ export default function CodexPage() {
               })}
             </div>
           )
+        ) : showOrphans ? (
+          <div style={{ overflowX: 'auto' }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.85rem' }}>
+              <thead>
+                <tr style={{ borderBottom: '1px solid var(--ifm-color-emphasis-300)', textAlign: 'left' }}>
+                  <th style={{ padding: '6px 8px' }}>Skeleton / 骨架</th>
+                  <th style={{ padding: '6px 8px' }}>Topo / 拓樸</th>
+                  <th style={{ padding: '6px 8px' }}>Style</th>
+                  <th style={{ padding: '6px 8px' }}>Slots</th>
+                  <th style={{ padding: '6px 8px' }}>Variants / 合併子動作</th>
+                  <th style={{ padding: '6px 8px' }}>Mods</th>
+                </tr>
+              </thead>
+              <tbody>
+                {pageItems.map((a) => (
+                  <tr key={a.name} style={{ borderBottom: '1px solid var(--ifm-color-emphasis-200)' }}>
+                    <td style={{ padding: '6px 8px' }}>
+                      <code>{a.name}</code>
+                    </td>
+                    <td style={{ padding: '6px 8px' }}>
+                      {a.sk_code} · <code>{a.topo_sha256 || '-'}</code> ({a.bone_count}b)
+                    </td>
+                    <td style={{ padding: '6px 8px' }}>{a.weapon_style}</td>
+                    <td style={{ padding: '6px 8px' }}>{a.slot_count}</td>
+                    <td style={{ padding: '6px 8px' }}>{(a.variants || []).join(', ') || '-'}</td>
+                    <td style={{ padding: '6px 8px' }}>{a.mods.join(', ')}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         ) : (
           <div className="codex-anim-list">
             {pageItems.map((a) => (
@@ -544,6 +619,11 @@ export default function CodexPage() {
                     )}{' '}
                     <span className="codex-badge">{a.weapon_style}</span>{' '}
                     <span className="codex-badge">{a.slot_count} slots</span>
+                    {a.variants && a.variants.length > 0 && (
+                      <span className="codex-badge" title={a.variants.join(', ')}>
+                        +{a.variants.length} merged variants
+                      </span>
+                    )}
                   </div>
                   <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
                     {a.topo_sha256 && <CopyBtn label="TopoSHA" value={a.topo_sha256} />}
@@ -560,19 +640,20 @@ export default function CodexPage() {
                     </button>
                   </div>
                 </div>
-                {a.img ? (
+                {a.img && (
                   <div className="codex-heads">
                     <img src={`${imgPrefix}${a.img}`} alt={`${a.name} keyframes`} loading="lazy" />
-                  </div>
-                ) : (
-                  <div style={{ fontSize: '0.8rem', opacity: 0.65 }}>
-                    (No `.cas` pack keyframes found in DB for this custom set)
                   </div>
                 )}
                 <div className="codex-meta-grid">
                   {a.rep_unit && (
                     <div>
                       <b>Preview Unit:</b> <code>{a.rep_unit}</code>
+                    </div>
+                  )}
+                  {a.variants && a.variants.length > 0 && (
+                    <div>
+                      <b>Merged Variants:</b> {a.variants.join(', ')}
                     </div>
                   )}
                   {a.weapon_skeletons && a.weapon_skeletons.length > 0 && (

@@ -263,20 +263,13 @@ def main():
         return "fantasy_nonhuman", "nonhuman"
 
     def pick_rep_for_anim(sl: str, rig: str, wstyle: str, tsha: str = ""):
-        hits = anim_to_units.get(sl, [])
-        if not hits:
-            cur_s = skel_parents.get(sl, "")
-            seen = {sl}
-            while cur_s and cur_s not in seen and not hits:
-                seen.add(cur_s)
-                hits = anim_to_units.get(cur_s, [])
-                cur_s = skel_parents.get(cur_s, "")
+        hits = list(anim_to_units.get(sl, []))
         if not hits:
             cand = re.sub(r"(_?\d+\.\d+|_fast|_slow|_charger|_brawler|_lancer_and_ha|_dup\d+)$", "", sl)
             cand = re.sub(r"^(fast_|slow_|mtw2_fast_|mtw2_slow_)", lambda m: "mtw2_" if m.group(1).startswith("mtw2_") else "", cand)
-            hits = anim_to_units.get(cand, [])
-        # Prefer idx == 0 (primary body anim on that unit) and vanilla@m2tw
-        ranked = sorted(hits, key=lambda h: (0 if h[0] == 0 else 1, 0 if h[1] == "vanilla@m2tw" else 1, h[2]))
+            hits = list(anim_to_units.get(cand, []))
+        # Prefer idx == 0 (primary body anim on that unit), non-baltest real units, and vanilla@m2tw
+        ranked = sorted(hits, key=lambda h: (0 if h[0] == 0 else 1, 1 if h[2].startswith("baltest_") else 0, 0 if h[1] == "vanilla@m2tw" else 1, h[2]))
         for idx, mod_id, key, d in ranked:
             if rig == "humanoid" and idx > 1:
                 continue
@@ -456,17 +449,46 @@ def main():
         proc = subprocess.run([RENDER_BIN], input=bytes(payload), capture_output=True, check=True)
         return Image.frombytes("RGBA", (w * ss, h * ss), proc.stdout).resize((w, h), Image.Resampling.LANCZOS)
 
+    # Consolidate speed/supplemental variants into their canonical parent animation set
+    canonical_variants = {}  # root_sl -> [variant_names]
+    merged_into = {}         # child_sl -> root_sl
+    for sl, info in skel_records.items():
+        par = info.get("parent", "")
+        raw_cnt = info.get("raw_slot_count", len(info["slots"]))
+        is_speed_var = bool(re.search(r"(_?\d+\.\d+|_fast|_slow|_heavy|_light|_dup\d+)$|^(fast_|slow_|mtw2_fast_|mtw2_slow_)", sl))
+        if par and par in skel_records and (raw_cnt < 25 or is_speed_var):
+            # Walk up to root canonical parent
+            cur_p = par
+            seen_p = {sl}
+            while cur_p in skel_records and skel_records[cur_p].get("parent") in skel_records and (
+                skel_records[cur_p].get("raw_slot_count", 0) < 25
+                or bool(re.search(r"(_?\d+\.\d+|_fast|_slow|_heavy|_light|_dup\d+)$|^(fast_|slow_|mtw2_fast_|mtw2_slow_)", cur_p))
+            ) and cur_p not in seen_p:
+                seen_p.add(cur_p)
+                cur_p = skel_records[cur_p]["parent"]
+            merged_into[sl] = cur_p
+            canonical_variants.setdefault(cur_p, []).append(info["name"])
+            # Also merge mod list & slots into canonical parent if needed
+            skel_records[cur_p]["mods"].update(info["mods"])
+
     anim_codex = []
+    orphan_codex = []
     rendered_strips = 0
     topo_anim_counts = {}
+    all_name_to_tsha = {}
     for sl, info in sorted(skel_records.items()):
         rig, weapon_style = classify_anim(sl)
         if rig == "weapons":
             continue
+        tsha = resolve_topo(sl)
+        if tsha:
+            all_name_to_tsha[sl] = tsha
+        if sl in merged_into:
+            continue
+
         slots = info["slots"]
         key_slots = pick_key_slots(slots)
 
-        tsha = resolve_topo(sl)
         hier = topo_to_hier.get(tsha)
         if not hier:
             sk_sha = global_cas.get(f"data/animations/_skeletons/{sl}.cas")
@@ -508,12 +530,10 @@ def main():
                 strip_img_name = out_name
                 rendered_strips += 1
 
-        if tsha:
-            topo_anim_counts[tsha] = topo_anim_counts.get(tsha, 0) + 1
-
-        anim_codex.append({
+        entry = {
             "name": info["name"],
             "parent": info.get("parent", ""),
+            "variants": sorted(set(canonical_variants.get(sl, []))),
             "rig": rig,
             "topo_sha256": tsha,
             "bone_count": topo_meta[tsha]["bone_count"] if tsha in topo_meta else 0,
@@ -525,7 +545,13 @@ def main():
             "slots_preview": list(slots.keys())[:16],
             "mods": sorted(info["mods"])[:6],
             "img": strip_img_name,
-        })
+        }
+        if strip_img_name:
+            if tsha:
+                topo_anim_counts[tsha] = topo_anim_counts.get(tsha, 0) + 1
+            anim_codex.append(entry)
+        else:
+            orphan_codex.append(entry)
 
     # Assign deterministic short codes SK-01, SK-02... to unique skeleton topologies sorted by usage
     sorted_topos = sorted(topo_meta.values(), key=lambda x: (-topo_anim_counts.get(x["topo_sha256"], 0), -len(x["names"]), x["topo_sha256"]))
@@ -547,9 +573,11 @@ def main():
 
     for a in anim_codex:
         a["sk_code"] = tsha_to_code.get(a["topo_sha256"], "SK-UNRESOLVED")
+    for a in orphan_codex:
+        a["sk_code"] = tsha_to_code.get(a["topo_sha256"], "SK-UNRESOLVED")
 
     # Build codex_topo_index.json by scanning actual Model Codex JSONs (so UI never shows empty topo/category tabs!)
-    name_to_tsha = {a["name"].lower(): a["topo_sha256"] for a in anim_codex if a.get("topo_sha256")}
+    name_to_tsha = dict(all_name_to_tsha)
     name_to_tsha.update(skel_to_topo)
     cat_topo_counts = {}
     for cat_file in sorted(DATA_DIR.glob("[0-9][0-9]_*.json")):
@@ -578,7 +606,11 @@ def main():
         json.dumps(anim_codex, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
-    print(f"Animation Codex done! {len(topo_list)} unique skeleton topologies, {len(anim_codex)} sets, {rendered_strips} keyframe preview strips rendered!")
+    (DATA_DIR / "orphan_animations.json").write_text(
+        json.dumps(orphan_codex, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
+    print(f"Animation Codex done! {len(topo_list)} topologies, {len(anim_codex)} canonical sets with previews, {len(orphan_codex)} orphan/strat sets in table!")
 
 
 if __name__ == "__main__":
