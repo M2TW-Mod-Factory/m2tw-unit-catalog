@@ -233,7 +233,27 @@ export default function CodexPage() {
                     Mesh SHA256: <code>{selectedMesh.msha}</code> · Path: <code>{selectedMesh.mp}</code>
                   </div>
                   <div className="codex-modal-sub">
-                    Skeletons: {selectedMesh.skels.map((s) => <code key={s} style={{ marginRight: 6 }}>{s}</code>)}
+                    Skeletons:{' '}
+                    {selectedMesh.skels.map((s) => (
+                      <button
+                        key={s}
+                        type="button"
+                        className="codex-copy-btn"
+                        style={{ marginRight: 6 }}
+                        onClick={() => {
+                          setQuery(s);
+                          setPage(1);
+                          closeMesh();
+                        }}
+                        title={`Filter Codex by skeleton: ${s}`}
+                      >
+                        {s}
+                      </button>
+                    ))}
+                    {' · '}
+                    <a href="/guide/skeletons" target="_blank" rel="noreferrer">
+                      Skeleton & Animation Guide
+                    </a>
                     {' · '}
                     <a
                       href={`https://github.com/M2TW-Mod-Factory/m2tw-unit-catalog/blob/main/catalog_md/${cat}/${selectedMesh.md}`}
@@ -271,12 +291,14 @@ export default function CodexPage() {
                     <div className="codex-views">
                       <figure>
                         <img src={`${imgPrefix}${s.cid}__front.webp`} alt={`${s.code} front`} loading="lazy" />
-                        <figcaption>Front T-pose (Unarmed)</figcaption>
+                        <figcaption>{cat === '13_weapons_shields' ? '3/4 View' : 'Front T-pose (Unarmed)'}</figcaption>
                       </figure>
-                      <figure>
-                        <img src={`${imgPrefix}${s.cid}__back.webp`} alt={`${s.code} back`} loading="lazy" />
-                        <figcaption>Back T-pose (Unarmed)</figcaption>
-                      </figure>
+                      {cat !== '13_weapons_shields' && (
+                        <figure>
+                          <img src={`${imgPrefix}${s.cid}__back.webp`} alt={`${s.code} back`} loading="lazy" />
+                          <figcaption>Back T-pose (Unarmed)</figcaption>
+                        </figure>
+                      )}
                     </div>
 
                     {s.heads && (
