@@ -210,8 +210,12 @@ def main():
             return "humanoid", "other"
         return "fantasy_nonhuman", "nonhuman"
 
-    def pick_rep_for_anim(sl: str, rig: str, wstyle: str):
+    def pick_rep_for_anim(sl: str, rig: str, wstyle: str, tsha: str = ""):
         hits = anim_to_units.get(sl, [])
+        if not hits:
+            cand = re.sub(r"(_?\d+\.\d+|_fast|_slow|_charger|_brawler|_lancer_and_ha|_dup\d+)$", "", sl)
+            cand = re.sub(r"^(fast_|slow_|mtw2_fast_|mtw2_slow_)", lambda m: "mtw2_" if m.group(1).startswith("mtw2_") else "", cand)
+            hits = anim_to_units.get(cand, [])
         # Prefer idx == 0 (primary body anim on that unit) and vanilla@m2tw
         ranked = sorted(hits, key=lambda h: (0 if h[0] == 0 else 1, 0 if h[1] == "vanilla@m2tw" else 1, h[2]))
         for idx, mod_id, key, d in ranked:
@@ -222,12 +226,22 @@ def main():
                 sks = d.get("skeletons", [])
                 weps = [s for s in sks if "primary" in s.lower() or "secondary" in s.lower() or "shield" in s.lower()]
                 return rm, f"{mod_id}:{key}", weps
-        # Fallback by weapon style
+        # Fallback by topology & weapon style (with matching attachment!)
+        topo_fb = {
+            "005203d9bf9e": ("vanilla@m2tw", "mount_camel", False),
+            "879b936e549d": ("vanilla@m2tw", "mount_elephant", False),
+            "2dc55ee33136": ("vanilla@m2tw", "mount_barded_horse", False),
+            "b680dc30a438": ("vanilla@m2tw", "mount_barded_horse", False),
+        }.get(tsha)
+        if topo_fb:
+            rm = load_rep_model(topo_fb[0], topo_fb[1], use_secondary=topo_fb[2])
+            if rm is not None:
+                return rm, f"{topo_fb[0]}:{topo_fb[1]} (topo fallback)", []
         fb = {
-            "bow": ("vanilla@m2tw", "peasant_archers", False),
+            "bow": ("vanilla@m2tw", "archer_militia", False),
             "crossbow": ("vanilla@m2tw", "peasant_crossbowmen", False),
-            "spear_pike": ("vanilla@m2tw", "spear_militia", False),
-            "two_handed": ("vanilla@m2tw", "dismounted_english_knights", False),
+            "spear_pike": ("vanilla@m2tw", "armored_sergeants", False),
+            "two_handed": ("vanilla@m2tw", "baltest_2hswordsman", False),
             "gunpowder": ("vanilla@m2tw", "arquebusiers", False),
             "knife_dagger": ("vanilla@m2tw", "peasant_archers", True),
         }.get(wstyle)
@@ -262,7 +276,7 @@ def main():
                 picked.append(found)
         return picked
 
-    def render_posed_tile(rep_model, hier, anim, yaw=26.0, pitch=10.0, w=160, h=160):
+    def pose_rep(rep_model, hier, anim):
         g, im0, im1, use_secondary, has_shield = rep_model
         bones = hier["bones"]
         nb = min(len(bones), anim["nbones"])
@@ -331,9 +345,67 @@ def main():
                 for i in set(idxs):
                     if i not in scaled: uv[i*2] *= 2.0; scaled.add(i)
             indices.extend(idxs); tslots.extend([slot]*(len(idxs)//3))
+        return g["vertex_count"], pos, uv, nrm, indices, tslots, im0, im1
+
+    def build_idle_mount(model_key, skel_key):
+        rm = load_rep_model("vanilla@m2tw", model_key)
+        mh = topo_to_hier.get(skel_to_topo.get(skel_key, ""))
+        if not rm or not mh:
+            return None
+        srec = skel_records.get(skel_key)
+        if not srec:
+            return None
+        kslots = pick_key_slots(srec["slots"])
+        for lbl, _, cas_p in kslots:
+            if lbl == "Idle":
+                an_sha = global_cas.get(cas_p) or global_cas.get(Path(cas_p).name)
+                if an_sha:
+                    an = parse_pack_anim_bytes(read_blob(an_sha))
+                    if an.get("valid"):
+                        return pose_rep(rm, mh, an)
+        return None
+
+    horse_posed = build_idle_mount("mount_barded_horse", "fs_horse")
+    camel_posed = build_idle_mount("mount_camel", "fs_camel")
+
+    def render_posed_tile(rep_model, hier, anim, yaw=26.0, pitch=10.0, w=160, h=160, mount_posed=None):
+        vcount, pos, uv, nrm, indices, tslots, im0, im1 = pose_rep(rep_model, hier, anim)
+        if mount_posed is not None:
+            mv, mpos, muv, mnrm, mind, mtslots, mim0, _ = mount_posed
+            # Pack rider im0 (top half) + mount mim0 (bottom half) into one atlas for slot 0
+            aw = max(im0.width, mim0.width)
+            ah = im0.height + mim0.height
+            # Actually keep equal halves so v*0.5 and v*0.5+0.5 map cleanly
+            hw = max(im0.width, mim0.width)
+            hh = max(im0.height, mim0.height)
+            atlas = Image.new("RGBA", (hw, hh * 2))
+            atlas.paste(im0.resize((hw, hh), Image.Resampling.BILINEAR), (0, 0))
+            atlas.paste(mim0.resize((hw, hh), Image.Resampling.BILINEAR), (0, hh))
+            im0 = atlas
+            for i in range(vcount):
+                if any(tslots[t] == 0 for t in ()) or True:
+                    pass
+            # Remap slot 0 vertices of rider to top half, mount to bottom half
+            slot0_verts = set()
+            for ti, sl_id in enumerate(tslots):
+                if sl_id == 0:
+                    slot0_verts.add(indices[ti*3]); slot0_verts.add(indices[ti*3+1]); slot0_verts.add(indices[ti*3+2])
+            for vi in slot0_verts:
+                vf = uv[vi*2+1] % 1.0
+                uv[vi*2+1] = vf * 0.5
+            muv_mapped = list(muv)
+            for vi in range(mv):
+                vf = muv_mapped[vi*2+1] % 1.0
+                muv_mapped[vi*2+1] = vf * 0.5 + 0.5
+            pos = pos + mpos
+            uv = uv + muv_mapped
+            nrm = nrm + mnrm
+            indices = indices + [idx + vcount for idx in mind]
+            tslots = tslots + [0] * len(mtslots)
+            vcount += mv
 
         payload = bytearray()
-        payload.extend(struct.pack("<I", g["vertex_count"]))
+        payload.extend(struct.pack("<I", vcount))
         payload.extend(struct.pack(f"<{len(pos)}f", *pos))
         payload.extend(struct.pack(f"<{len(uv)}f", *uv))
         payload.extend(struct.pack(f"<{len(nrm)}f", *nrm))
@@ -371,10 +443,12 @@ def main():
             if sk_sha:
                 hier = parse_skeleton_hierarchy_bytes(read_blob(sk_sha))
 
-        rep, rep_unit, weapon_skeletons = pick_rep_for_anim(sl, rig, weapon_style)
+        rep, rep_unit, weapon_skeletons = pick_rep_for_anim(sl, rig, weapon_style, tsha)
         strip_img_name = ""
         if hier and hier.get("valid") and key_slots:
             is_mount_skel = tsha in ("2dc55ee33136", "005203d9bf9e", "b680dc30a438", "0c74f46d5923")
+            is_rider_anim = (not is_mount_skel) and len(hier["bones"]) >= 19 and any(k in sl for k in ("_hr_", "_cr_", "hr_", "cr_", "rider", "cavalry"))
+            mp = (camel_posed if ("_cr_" in sl or "camel" in sl) else horse_posed) if is_rider_anim else None
             tiles = []
             for lbl, sname, cas_p in key_slots:
                 an_sha = global_cas.get(cas_p) or global_cas.get(Path(cas_p).name)
@@ -384,7 +458,7 @@ def main():
                 if not anim.get("valid"):
                     continue
                 try:
-                    tile = render_posed_tile(rep, hier, anim, yaw=42.0 if is_mount_skel else 26.0)
+                    tile = render_posed_tile(rep, hier, anim, yaw=42.0 if (is_mount_skel or mp is not None) else 26.0, mount_posed=mp)
                     draw = ImageDraw.Draw(tile)
                     draw.rectangle([2, 142, 158, 158], fill=(20, 24, 30, 200))
                     draw.text((5, 144), f"{lbl}: {sname[:16]}", fill=(230, 235, 240, 255))

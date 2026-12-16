@@ -9,6 +9,7 @@ const RIG_TABS = [
     id: 'humanoid',
     code: 'SK-HUM',
     label: 'SK-HUM · Humanoid / 人形骨架',
+    topos: ['58af5046df83', '39f9e1d18671', '2d59b6c276c9', '4266b481c51a', '1b6dd6c84bf0', '537c8a930d31', 'd3389cdc26c6', 'e7ac406e280d'],
     cats: [
       '01_female',
       '04_fantasy_humanoid',
@@ -21,10 +22,28 @@ const RIG_TABS = [
       '11_other_shared',
     ],
   },
-  { id: 'mount', code: 'SK-MNT', label: 'SK-MNT · Mount / 坐騎骨架', cats: ['02_mounts'] },
-  { id: 'fantasy_nonhuman', code: 'SK-NON', label: 'SK-NON · Non-Human / 奇幻非人骨架', cats: ['03_fantasy_nonhuman'] },
-  { id: 'siege', code: 'SK-SGE', label: 'SK-SGE · Siege / 攻城器具骨架', cats: ['12_siege_engines'] },
-  { id: 'weapons', code: 'SK-WEP', label: 'SK-WEP · Weapons & Shields / 武器與盾牌', cats: ['13_weapons_shields'] },
+  {
+    id: 'mount',
+    code: 'SK-MNT',
+    label: 'SK-MNT · Mount / 坐騎骨架',
+    topos: ['2dc55ee33136', '879b936e549d', '34fdacd9a91c', '005203d9bf9e', 'b680dc30a438', '0c74f46d5923', 'b0e86cf4ce32'],
+    cats: ['02_mounts'],
+  },
+  {
+    id: 'fantasy_nonhuman',
+    code: 'SK-NON',
+    label: 'SK-NON · Non-Human / 奇幻非人骨架',
+    topos: ['72ce5df4512e', 'c16a4bdd30c6', '2c892a860554', 'da338ef4d2ff'],
+    cats: ['03_fantasy_nonhuman'],
+  },
+  {
+    id: 'siege',
+    code: 'SK-SGE',
+    label: 'SK-SGE · Siege / 攻城器具骨架',
+    topos: ['142808a09497', 'd856ab2bc047', '77eeff9629a8'],
+    cats: ['12_siege_engines'],
+  },
+  { id: 'weapons', code: 'SK-WEP', label: 'SK-WEP · Weapons & Shields / 武器與盾牌', topos: [], cats: ['13_weapons_shields'] },
 ];
 
 const WEAPON_SUBCATS = [
@@ -136,6 +155,7 @@ export default function CodexPage() {
     setSelectedMesh(null);
     setWeaponSub('');
     setAnimStyle('');
+    setTopoFilter('');
     setPage(1);
     const rt = RIG_TABS.find((x) => x.id === rigId);
     if (rt && rt.cats.length > 0) {
@@ -186,8 +206,13 @@ export default function CodexPage() {
 
   const filteredAnims = useMemo(() => {
     const q = query.trim().toLowerCase();
+    const rigTopos = new Set(activeRigObj.topos || []);
     return animSets.filter((a) => {
-      if (topoFilter && a.topo_sha256 !== topoFilter) return false;
+      if (topoFilter) {
+        if (a.topo_sha256 !== topoFilter) return false;
+      } else if (rigTopos.size > 0) {
+        if (!rigTopos.has(a.topo_sha256) && a.rig !== rig) return false;
+      }
       if (animStyle && a.weapon_style !== animStyle) return false;
       if (!q) return true;
       return (
@@ -200,7 +225,7 @@ export default function CodexPage() {
         a.mods.some((m) => m.toLowerCase().includes(q))
       );
     });
-  }, [animSets, topoFilter, animStyle, query]);
+  }, [animSets, activeRigObj, rig, topoFilter, animStyle, query]);
 
   const activeList = mode === 'model' ? filteredMeshes : filteredAnims;
   const totalPages = Math.max(1, Math.ceil(activeList.length / PAGE_SIZE));
@@ -239,6 +264,46 @@ export default function CodexPage() {
           ))}
         </div>
 
+        {/* Tier 1B: Exact Skeleton Topology Tabs (topo_sha256) under selected SK-* */}
+        {activeRigObj.topos && activeRigObj.topos.length > 0 && (
+          <div className="codex-tabs" style={{ marginBottom: 8 }}>
+            <button
+              type="button"
+              className={`codex-tab ${topoFilter === '' ? 'active' : ''}`}
+              onClick={() => {
+                setTopoFilter('');
+                setPage(1);
+              }}
+            >
+              <span>All {activeRigObj.code} Topos / 全部拓樸</span>
+            </button>
+            {activeRigObj.topos.map((tsha) => {
+              const t = topologies.find((x) => x.topo_sha256 === tsha);
+              return (
+                <button
+                  key={tsha}
+                  type="button"
+                  className={`codex-tab ${topoFilter === tsha ? 'active' : ''}`}
+                  onClick={() => {
+                    setTopoFilter(tsha);
+                    setPage(1);
+                  }}
+                  title={t ? `Bones: ${t.bones_preview.join(', ')}` : tsha}
+                >
+                  <span>
+                    {t ? `${t.sk_code} · ${t.topo_sha256}` : tsha}
+                  </span>
+                  {t && (
+                    <span className="codex-badge">
+                      {t.bone_count}b · {t.anim_count}
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </div>
+        )}
+
         {/* Tier 2: Model Codex vs Animation Codex */}
         {rig !== 'weapons' && (
           <div className="codex-tabs" style={{ marginBottom: 10 }}>
@@ -260,7 +325,7 @@ export default function CodexPage() {
                 setPage(1);
               }}
             >
-              Animation Codex / 動作圖鑑 ({animSets.length})
+              Animation Codex / 動作圖鑑 ({filteredAnims.length})
             </button>
           </div>
         )}
@@ -350,23 +415,6 @@ export default function CodexPage() {
               setPage(1);
             }}
           />
-          <select
-            className="codex-select"
-            value={topoFilter}
-            onChange={(e) => {
-              setTopoFilter(e.target.value);
-              setPage(1);
-            }}
-          >
-            <option value="">All Skeleton Topologies ({topologies.length})</option>
-            {topologies
-              .filter((t) => t.anim_count > 0 || t.skel_names_count > 0)
-              .map((t) => (
-                <option key={t.topo_sha256} value={t.topo_sha256}>
-                  {t.sk_code} · {t.topo_sha256} ({t.bone_count} bones · {t.anim_count} sets)
-                </option>
-              ))}
-          </select>
           {mode === 'model' && (
             <select
               className="codex-select"
