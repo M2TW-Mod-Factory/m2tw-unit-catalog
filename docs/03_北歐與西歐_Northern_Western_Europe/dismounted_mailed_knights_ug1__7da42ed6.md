@@ -1,0 +1,93 @@
+# `dismounted_mailed_knights_ug1`
+
+> **分類**：北歐與西歐文化圈 ｜ **Mesh SHA256**：`7da42ed6a3825469cd073e41889d5a3daddd43581bfe6ad556977bc94a137402` ｜ **收錄皮膚數**：4 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_INDEX_總目錄.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/sandy_units/en_lmail_hmail/dismounted_mailed_knights_ug1_lod0.mesh`
+- **可對應骨架**：`MTW2_2H_Axe`, `MTW2_2H_Axe_primary`
+- **引用兵種**：sship@0.99b3: dismounted mailed knights (Axe Mailed Foot Knights)
+
+---
+
+## M2-15131｜派系皮膚：`denmark`
+- **短碼**：`M2-15131` ｜ **組合 SHA256**：`66ba9b049d75ace6de0de9278b7af4ff63ba4b6caa2a79513226e0e894ee58a0`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/66ba9b049d75ace6__front.webp) | ![back](/images/66ba9b049d75ace6__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/66ba9b049d75ace6__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `7da42ed6a3825469cd073e41889d5a3daddd43581bfe6ad556977bc94a137402`<br>Diffuse: `a21a053a2e5159d991dbe5c659486715b5644975460191f99b98595d0a3f3a43`<br>Attachment: `7d3fb0155d43dbb01b65cce561ad644347c59bea9f49b594637d1de70f33f9ee`<br>Normal: `5486fbd174c01fd848f1f1f1ec87c787e883b91588c7d4a793830d923a0f019b` |
+| **出處** | `sship@0.99b3`/dismounted_mailed_knights_ug1(`denmark`), `sship@0.99b3`/dismounted_mailed_knights_ug1(`norway`) |
+| **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_denmark.texture` |
+| **素體子網格** | `face`: face_01 (+4), `belt`: belt_01, `hands`: hands_02, `legs`: legs_02 (+1), `body`: body_01 (+5), `helmet`: cap_02 (+5), `sangle`: sangle_01 (+1) |
+| **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 197 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06, kite_shield_07), `primaryactive0` (2h_axe_01, 2h_axe_02, 2h_axe_03), `scabbard` (scabbard_01, scabbard_02)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_scotland.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_spain.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_aragon.texture` |
+
+---
+
+## M2-15132｜派系皮膚：`france`
+- **短碼**：`M2-15132` ｜ **組合 SHA256**：`ef1e688256133ef32a0c6ab82e039f93f8f7ce206963eb135c0ead29f114d6c4`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/ef1e688256133ef3__front.webp) | ![back](/images/ef1e688256133ef3__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/ef1e688256133ef3__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `7da42ed6a3825469cd073e41889d5a3daddd43581bfe6ad556977bc94a137402`<br>Diffuse: `82c337c499972b17f02c4c07f9dc5cc0a0e91bdd5bc572a1f7ab58bde0aaf487`<br>Attachment: `573228b18630af1ae8c56efa7aced50b6be3be2fa9dec13bb45f0c7c7345ad6f`<br>Normal: `5486fbd174c01fd848f1f1f1ec87c787e883b91588c7d4a793830d923a0f019b` |
+| **出處** | `sship@0.99b3`/dismounted_mailed_knights_ug1(`france`) |
+| **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_france.texture` |
+| **素體子網格** | `face`: face_01 (+4), `belt`: belt_01, `hands`: hands_02, `legs`: legs_02 (+1), `body`: body_01 (+5), `helmet`: cap_02 (+5), `sangle`: sangle_01 (+1) |
+| **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 197 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06, kite_shield_07), `primaryactive0` (2h_axe_01, 2h_axe_02, 2h_axe_03), `scabbard` (scabbard_01, scabbard_02)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_scotland.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_spain.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_aragon.texture` |
+
+---
+
+## M2-15133｜派系皮膚：`hre`
+- **短碼**：`M2-15133` ｜ **組合 SHA256**：`8a8a7516ce7b375860af14e8a25222ef70f0c70af3dea38428006a9d999b08e3`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/8a8a7516ce7b3758__front.webp) | ![back](/images/8a8a7516ce7b3758__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/8a8a7516ce7b3758__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `7da42ed6a3825469cd073e41889d5a3daddd43581bfe6ad556977bc94a137402`<br>Diffuse: `aaaa7d7314d3dc882a857c6d681ba6844d56082756a8644f96f75613cbaadf4f`<br>Attachment: `cfa295835d8b1127d428bd70d0d5f1fbe267839291e9ae1e7ef340fc52558c44`<br>Normal: `5486fbd174c01fd848f1f1f1ec87c787e883b91588c7d4a793830d923a0f019b` |
+| **出處** | `sship@0.99b3`/dismounted_mailed_knights_ug1(`hre`) |
+| **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_hre.texture` |
+| **素體子網格** | `face`: face_01 (+4), `belt`: belt_01, `hands`: hands_02, `legs`: legs_02 (+1), `body`: body_01 (+5), `helmet`: cap_02 (+5), `sangle`: sangle_01 (+1) |
+| **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 197 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06, kite_shield_07), `primaryactive0` (2h_axe_01, 2h_axe_02, 2h_axe_03), `scabbard` (scabbard_01, scabbard_02)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_scotland.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_spain.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_aragon.texture` |
+
+---
+
+## M2-15134｜派系皮膚：`scotland`
+- **短碼**：`M2-15134` ｜ **組合 SHA256**：`55650bfb639ddb9aff1d378dfc3e341aa4dae6d1e87a51b6f5c5a2c3b073a14e`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/55650bfb639ddb9a__front.webp) | ![back](/images/55650bfb639ddb9a__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/55650bfb639ddb9a__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `7da42ed6a3825469cd073e41889d5a3daddd43581bfe6ad556977bc94a137402`<br>Diffuse: `17b597fd30110d590b88d9b6b06c644496da3afcd95973ee65f8912076ff7a76`<br>Attachment: `b112eed8bfb90011642551ea484e15867ece55f5496dd05851c48c1082c56a10`<br>Normal: `5486fbd174c01fd848f1f1f1ec87c787e883b91588c7d4a793830d923a0f019b` |
+| **出處** | `sship@0.99b3`/dismounted_mailed_knights_ug1(`scotland`) |
+| **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_scotland.texture` |
+| **素體子網格** | `face`: face_01 (+4), `belt`: belt_01, `hands`: hands_02, `legs`: legs_02 (+1), `body`: body_01 (+5), `helmet`: cap_02 (+5), `sangle`: sangle_01 (+1) |
+| **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 197 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06, kite_shield_07), `primaryactive0` (2h_axe_01, 2h_axe_02, 2h_axe_03), `scabbard` (scabbard_01, scabbard_02)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_scotland.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_spain.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_aragon.texture` |
+
+---

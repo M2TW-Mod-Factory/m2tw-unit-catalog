@@ -1,0 +1,30 @@
+# `tartar_lancers_ug1`
+
+> **分類**：東歐與斯拉夫文化圈 ｜ **Mesh SHA256**：`66dfa42f7b507ec6730cfcec1d61b64c3a3c3c6e2a206a35cc7524d532971b0c` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_INDEX_總目錄.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/as_lamellar_heavy/tartar_lancers_ug1_lod0.mesh`
+- **可對應骨架**：`MTW2_HR_Spear`, `MTW2_HR_Sword`, `MTW2_Spear_primary`, `fs_test_shield`, `MTW2_Sword_Primary`
+- **引用兵種**：（戰馬／共用模型或僅供 modeldb 調用）
+
+---
+
+## M2-03206｜派系皮膚：`lithuania`
+- **短碼**：`M2-03206` ｜ **組合 SHA256**：`14eec65d7b4d2d41f497db1af9432881d8d44851c859a31d374ffdaf475bbeb2`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/14eec65d7b4d2d41__front.webp) | ![back](/images/14eec65d7b4d2d41__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/14eec65d7b4d2d41__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `66dfa42f7b507ec6730cfcec1d61b64c3a3c3c6e2a206a35cc7524d532971b0c`<br>Diffuse: `0c22f137aeea6f2d2faf656d2b75df3f2cc5308d6909d15a925f7303270ee719`<br>Attachment: `e62bb3803a9209822e677f875385b60311f1decd848fde22a0e62c8574d4006c`<br>Normal: `4691ba16529c3406b18768fc674ae0320485e1f4f92ca63051a8899dc01e9bf9` |
+| **出處** | `roc_lma_ix@1.0`/tartar_lancers_ug1(`lithuania`) |
+| **皮膚路徑** | `unit_models/_units/as_lamellar_heavy/textures/as_lamellar_lithuania.texture` |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+1), `attachments2`: attatchment_01 (+2), `hands`: hands_01, `legs`: legs_01 (+1), `helmet`: helmet_01 (+2), `attachments1`: attatchment_headress_01 (+4), `head`: head_02 (+5), `attachments3`: equip (+1) |
+| **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sabre secondary_2), `secondaryactive1` (sabre secondary_4), `primaryactive0` (long spear_11), `primaryactive1` (long spear_12), `shield0` (small round plain_47, small round plain_48, small round plain_49, small round plain_50, small round plain_51, small round plain_52, small round plain_53, small round plain_54, small round plain_55, small round plain_56)<br>配件貼圖：`unit_models/AttachmentSets/Final Asian_slave_diff.texture`, `unit_models/AttachmentSets/Final Asian_lithuania_diff.texture`, `unit_models/AttachmentSets/Final Asian_cumans_diff.texture` |
+
+---

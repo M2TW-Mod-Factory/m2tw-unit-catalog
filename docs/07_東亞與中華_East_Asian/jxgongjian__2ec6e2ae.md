@@ -1,0 +1,30 @@
+# `jxgongjian`
+
+> **分類**：東亞與中華文化圈 ｜ **Mesh SHA256**：`2ec6e2aeae41b36b3f0a25e6ab00b790a79b6ea9e20403bd01c0adcda0f65335` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_INDEX_總目錄.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/qing/luwanggong_lod0.mesh`
+- **可對應骨架**：`MTW2_Fast_Bowman`, `MTW2_Non_Shield_Fast`, `MTW2_Bowman_Primary`, `MTW2_Sword_Primary`
+- **引用兵種**：（戰馬／共用模型或僅供 modeldb 調用）
+
+---
+
+## M2-00219｜派系皮膚：`denmark`
+- **短碼**：`M2-00219` ｜ **組合 SHA256**：`aa38e8698ec1b646ca5a56b8e5f5589882f8199dfb44fff4479b52ae1508770e`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/aa38e8698ec1b646__front.webp) | ![back](/images/aa38e8698ec1b646__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/aa38e8698ec1b646__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `2ec6e2aeae41b36b3f0a25e6ab00b790a79b6ea9e20403bd01c0adcda0f65335`<br>Diffuse: `d3da442ef686f097776ebed524845a95de0e0ceeda16e3b366af6ad6a33a116f`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `866f117163ccffab94d53e599fcd89b53178a5a868bc3d28822971cb3894acf5` |
+| **出處** | `hansoul_totalwar@1.0`/jxgongjian(`denmark`), `hansoul_totalwar@1.0`/jxgongjian(`slave`) |
+| **皮膚路徑** | `unit_models/qing/textures/zcgbubing.texture` |
+| **素體子網格** | `kuzi`: kuzi, `xiezi`: xiezi, `helmet`: Helmet_01 (+4), `attachments1`: shoulder, `head`: head_01, `body`: body_03, `heidi`: heidi_01, `yaodai`: yaodai_01, `attachments5`: nozhni_01, `jiandai`: jiandai_01 |
+| **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
+
+---

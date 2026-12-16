@@ -1,0 +1,30 @@
+# `gen_bodyguard_ug1`
+
+> **分類**：南歐與地中海文化圈 ｜ **Mesh SHA256**：`062f14bab3e64fede7f8145c7aa59e30b978afeb87cdc075dfdebd3c3bcf541f` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_INDEX_總目錄.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/genoa/gen_bodyguards_ug1_lod0.mesh`
+- **可對應骨架**：`MTW2_Halberd_Secondary`, `MTW2_Pike_primary`
+- **引用兵種**：roc_lma_ix@1.0: genoese ducal guard (Ducale Guardia Genovesi), rocss_m2ex@1.00: genoese ducal guard (Genoese Ducal Guard), rocss_uno@1.0: genoese ducal guard (Genoese Ducal Guard), tsardoms@3.0.15: genoese ducal guard (Genoese Condotta Guard)
+
+---
+
+## M2-21401｜派系皮膚：`milan`
+- **短碼**：`M2-21401` ｜ **組合 SHA256**：`f0d25baf9edf1d5a4254a170e2960d409db18ddc967c5d8ccb7d376abef6efd9`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/f0d25baf9edf1d5a__front.webp) | ![back](/images/f0d25baf9edf1d5a__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/f0d25baf9edf1d5a__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `062f14bab3e64fede7f8145c7aa59e30b978afeb87cdc075dfdebd3c3bcf541f`<br>Diffuse: `b52a8c3d940ba20fc73a4f86dd4c1732af765e6063ac74504ed7ebd96548aab0`<br>Attachment: `9b4d11f3c05f177535d36597d3e081421c0cc2e2ba62e23b6a265132b9a75ee5`<br>Normal: `563af270a418b322586010713e70063a8058aa5402afaf05811b77be49150034` |
+| **出處** | `roc_lma_ix@1.0`/gen_bodyguard_ug1(`milan`), `roc_lma_ix@1.0`/gen_bodyguard_ug1(`slave`), `rocss_m2ex@1.00`/gen_bodyguard_ug1(`milan`), `rocss_m2ex@1.00`/gen_bodyguard_ug1(`slave`), `rocss_m2ex@1.00`/gen_bodyguard_ug1(`venice`), `rocss_uno@1.0`/gen_bodyguard_ug1(`milan`) ...（共 10 處） |
+| **皮膚路徑** | `unit_models/_units/genoa/textures/gen_bodyguard.texture` |
+| **素體子網格** | `occhio_l`: occhio_l1, `occhio_r`: occhio_r1, `cercine`: cercine_01 (+2), `faccia`: faccia_01 (+1), `attachments`: baudrier_1 (+1), `hands`: hands_02, `armour`: milanese_armour_04 (+1), `helmet`: helmet1 (+5) |
+| **動作清單** | `MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (voulge_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/genoa/attachments/gen_bodyguard_att.texture` |
+
+---

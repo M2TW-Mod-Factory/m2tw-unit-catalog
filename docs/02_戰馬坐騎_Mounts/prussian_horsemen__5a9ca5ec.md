@@ -1,0 +1,45 @@
+# `prussian_horsemen`
+
+> **分類**：戰馬與坐騎（戰馬、駱駝、戰象與奇幻坐騎） ｜ **Mesh SHA256**：`5a9ca5ec33198ab3a09f1cea13b816dff91e821d158241c4895417f772ee646b` ｜ **收錄皮膚數**：2 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_INDEX_總目錄.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/bi_ostomen_gwent/prussian_horsemen_lod0.mesh`
+- **可對應骨架**：`MTW2_HR_Spear`, `MTW2_HR_Sword`, `MTW2_HR_spear_Primary`, `fs_test_shield`, `MTW2_Sword_Primary`
+- **引用兵種**：crpfr@1.0: prussian horsemen (Prussian Horsemen)
+
+---
+
+## M2-09757｜派系皮膚：`prussia`
+- **短碼**：`M2-09757` ｜ **組合 SHA256**：`9904f43c2be44581dddd11b3c6a6daea1eda27702e7f9158e2f8b34d2dd1a076`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/9904f43c2be44581__front.webp) | ![back](/images/9904f43c2be44581__back.webp) |
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `5a9ca5ec33198ab3a09f1cea13b816dff91e821d158241c4895417f772ee646b`<br>Diffuse: `f2137d9a532a8071359f78be71a3861578cfbf75620f6383b3387de64586d9a4`<br>Attachment: `1ea2c1dfd77c3d1cb6a4d2fdff5a36b26c9648a1a67df07684868072a67f5d9e`<br>Normal: `2905e24a0a564bd06a75c27668f46ed52de4df23d0c3229ca091c51648e37591` |
+| **出處** | `crpfr@1.0`/prussian_horsemen(`prussia`) |
+| **皮膚路徑** | `unit_models/_units/bi_ostomen_gwent/textures/bi_ostomen_gwent_prussia.texture` |
+| **素體子網格** | `legs`: Legs_01 (+2), `arms`: Arms_Long_01 (+5), `body`: Body_01 (+5), `head`: Head_Helm_01 (+6) |
+| **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99), `secondaryactive0` (sword secondary_24, sword secondary_25, sword secondary_26), `secondaryactive1` (sword secondary_30, sword secondary_31, sword secondary_32), `primaryactive0` (cav spear_54)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_prussia_diff.texture` |
+
+---
+
+## M2-09758｜派系皮膚：`prussia`
+- **短碼**：`M2-09758` ｜ **組合 SHA256**：`561c1fa21ef928947511ab86853067b6598820a8c459ff21d7b8a5dbc5da2766`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/561c1fa21ef92894__front.webp) | ![back](/images/561c1fa21ef92894__back.webp) |
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `5a9ca5ec33198ab3a09f1cea13b816dff91e821d158241c4895417f772ee646b`<br>Diffuse: `1041797cbb7807dfaff669a7903d9ed1e98efafd16c824a0ab03b77d3a14d517`<br>Attachment: `1ea2c1dfd77c3d1cb6a4d2fdff5a36b26c9648a1a67df07684868072a67f5d9e`<br>Normal: `2905e24a0a564bd06a75c27668f46ed52de4df23d0c3229ca091c51648e37591` |
+| **出處** | `crpfr@1.0`/prussian_horsemen_ug1(`prussia`) |
+| **皮膚路徑** | `unit_models/_units/bi_ostomen_gwent/textures/bi_upg_ostomen_gwent_prussia.texture` |
+| **素體子網格** | `legs`: Legs_01 (+2), `arms`: Arms_Long_01 (+5), `body`: Body_01 (+5), `head`: Head_Helm_01 (+6) |
+| **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99), `secondaryactive0` (sword secondary_24, sword secondary_25, sword secondary_26), `secondaryactive1` (sword secondary_30, sword secondary_31, sword secondary_32), `primaryactive0` (cav spear_54)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_prussia_diff.texture` |
+
+---

@@ -1,0 +1,30 @@
+# `serbian_flag_royal`
+
+> **分類**：東歐與斯拉夫文化圈 ｜ **Mesh SHA256**：`49751192510e7f161daa6f2fd016c4c01211b82916673227131fb5f279e32932` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_INDEX_總目錄.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/serbia/serbian_flag_officer_royal_lod0.mesh`
+- **可對應骨架**：`MTW2_Spear_new`, `MTW2_Spear_primary_new`, `MTW2_HR_Sword_new`, `MTW2_Sword_Primary_new`
+- **引用兵種**：（戰馬／共用模型或僅供 modeldb 調用）
+
+---
+
+## M2-02778｜派系皮膚：`serbia`
+- **短碼**：`M2-02778` ｜ **組合 SHA256**：`eb46ee54fda7a7a9824b4a59e57b7e6bf4ce822f253b9d4995bec7df1ee327d0`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/eb46ee54fda7a7a9__front.webp) | ![back](/images/eb46ee54fda7a7a9__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/eb46ee54fda7a7a9__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `49751192510e7f161daa6f2fd016c4c01211b82916673227131fb5f279e32932`<br>Diffuse: `57cac41b609b6b99ddec9628d28ef07e8c21a02465ddb90e8e97de283fb00d58`<br>Attachment: `19c68838b088a59047a0161f094dbd8554c7df1f1967b9e9a6cbbe845053055a`<br>Normal: `650fd334750e128e96a4a3f855506035acb75ad1bd6e427cdec31b8c7b8d3d29` |
+| **出處** | `fall_of_constantinople@2.0.13`/serbian_flag_royal(`serbia`), `tsardoms@3.0.15`/serbian_flag_royal(`serbia`) |
+| **皮膚路徑** | `unit_models/_units/serbia/textures/serbian_senior_officer.texture` |
+| **素體子網格** | `hands`: Hourglass_Gauntlets_01 (+1), `arms`: Arms_01 (+1), `pole`: Pole_01, `body`: Body_01, `helmet`: Bascinet_01 (+1), `head`: Head_01 (+3), `attachments3`: Scabbard_01, `legs`: Leg_1 (+1), `stirrup`: stirrup1 |
+| **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Sword_01, Sword_02, Sword_03, Mace_01, Mace_02)<br>配件貼圖：`unit_models/_Units/serbia/attachments/serbian_officer_att.texture` |
+
+---

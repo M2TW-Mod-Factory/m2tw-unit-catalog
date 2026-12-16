@@ -1,0 +1,30 @@
+# `auxilly_halberds_ug1`
+
+> **分類**：奇幻與異世界模組（Hyrule / TES / Beleriand / Thera） ｜ **Mesh SHA256**：`8a4cd929a035bf0db4039774545211270f3bb46900ea8c9718da822fbf42a4ef` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_INDEX_總目錄.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/imperial/eauh_ug_lod0.mesh`
+- **可對應骨架**：`MTW2_Spear`, `MTW2_Spear_primary`, `fs_test_shield`
+- **引用兵種**：testw@2.02.2: auxilly halberds (Когорта ауксилиев (копейщики))
+
+---
+
+## M2-05850｜派系皮膚：`england`
+- **短碼**：`M2-05850` ｜ **組合 SHA256**：`90062a5f1b7d14d20a3675e938be5fb01070750f08f8b2d314ba09e63facb3d2`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/90062a5f1b7d14d2__front.webp) | ![back](/images/90062a5f1b7d14d2__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/90062a5f1b7d14d2__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `8a4cd929a035bf0db4039774545211270f3bb46900ea8c9718da822fbf42a4ef`<br>Diffuse: `df91ae151cc1a7c896ae9f77043e56f1d47faec6144a3d01d11dd18489ef2a4e`<br>Attachment: `df91ae151cc1a7c896ae9f77043e56f1d47faec6144a3d01d11dd18489ef2a4e`<br>Normal: `cb23d74c2e3eb6d9f23c9783fd2b1e1aefb5396f3feea5ef827ca19eb1468c55` |
+| **出處** | `testw@2.02.2`/auxilly_halberds_ug1(`england`), `testw@2.02.2`/auxilly_halberds_ug1(`slave`) |
+| **皮膚路徑** | `unit_models/_units/imperial/textures/eaui_tx.texture` |
+| **素體子網格** | `legs`: Legs 2, `body`: Body 5, `arms`: Arms 2-2 (+1), `boots`: Plane03, `gauntles`: Plane04, `head`: Head_01 (+3), `plates`: Box03, `kkk`: Plane01, `koltsanaheade`: Head 6 |
+| **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 167 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (Shield)<br>配件貼圖：`unit_models/_Units/imperial/textures/eaui_tx.texture` |
+
+---

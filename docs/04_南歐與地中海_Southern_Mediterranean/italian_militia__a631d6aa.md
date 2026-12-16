@@ -1,0 +1,114 @@
+# `italian_militia`
+
+> **分類**：南歐與地中海文化圈 ｜ **Mesh SHA256**：`a631d6aa1b7dd49c38d5868c81d891db6c8be30e325a3263cd47e61216cd9045` ｜ **收錄皮膚數**：5 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_INDEX_總目錄.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/en_peasant_padded/italian_militia_lod0.mesh`
+- **可對應骨架**：`MTW2_Spear`, `MTW2_Spear_primary`, `fs_test_shield`
+- **引用兵種**：roc_lma_ix@1.0: italian militia (Milizia)
+
+---
+
+## M2-21519｜派系皮膚：`milan`
+- **短碼**：`M2-21519` ｜ **組合 SHA256**：`ec580d8ab60cec3c26b28c9be2ae7a6a0fa80afd17a61a7147c0eb7049892c35`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/ec580d8ab60cec3c__front.webp) | ![back](/images/ec580d8ab60cec3c__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/ec580d8ab60cec3c__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `a631d6aa1b7dd49c38d5868c81d891db6c8be30e325a3263cd47e61216cd9045`<br>Diffuse: `b997281005a1090420aae4a86618181cc88c182d02c73192c4b904365f120fab`<br>Attachment: `5ec5d7acf2051c18a14af3a2edf0c772781a013a16ff124912f6f2720ca42ba4`<br>Normal: `37738cbefce019d3dc4ca2260780f16a4ce4ea080824c23397cd78d508c75fae` |
+| **出處** | `roc_lma_ix@1.0`/italian_militia(`milan`) |
+| **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_milan.texture` |
+| **素體子網格** | `helmet`: cap_01 (+1), `hands`: hands_01 (+1), `belt`: belt, `body`: body_01 (+3), `legs`: legs_01 (+2) |
+| **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_01, spear_03, spear_04), `sidearm` (axe_01, axe_02), `shield0` (round_shield_01, round_shield_02, round_shield_02, round_shield_04, round_shield_05, round_shield_06)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_milan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture`, `unit_models/AttachmentSets/Final Italian_slave_diff.texture` |
+
+---
+
+## M2-21520｜派系皮膚：`papal_states`
+- **短碼**：`M2-21520` ｜ **組合 SHA256**：`6baca35585a07426340ca703d92dd5ed1df463f8bb7943a59ed592f96e532df6`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/6baca35585a07426__front.webp) | ![back](/images/6baca35585a07426__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/6baca35585a07426__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `a631d6aa1b7dd49c38d5868c81d891db6c8be30e325a3263cd47e61216cd9045`<br>Diffuse: `8138b383626cfba7138710aa97e7db14b49381f82bbe7f6bf01501a4856fd0bc`<br>Attachment: `849a588eab0142ba5dcd6cd55fb0fce00ee1fc934933bed8858576cea32a3ba3`<br>Normal: `37738cbefce019d3dc4ca2260780f16a4ce4ea080824c23397cd78d508c75fae` |
+| **出處** | `roc_lma_ix@1.0`/italian_militia(`papal_states`) |
+| **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_papal_states.texture` |
+| **素體子網格** | `helmet`: cap_01 (+1), `hands`: hands_01 (+1), `belt`: belt, `body`: body_01 (+3), `legs`: legs_01 (+2) |
+| **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_01, spear_03, spear_04), `sidearm` (axe_01, axe_02), `shield0` (round_shield_01, round_shield_02, round_shield_02, round_shield_04, round_shield_05, round_shield_06)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_milan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture`, `unit_models/AttachmentSets/Final Italian_slave_diff.texture` |
+
+---
+
+## M2-21521｜派系皮膚：`sicily`
+- **短碼**：`M2-21521` ｜ **組合 SHA256**：`cf4844ef6a3768d4abf92332a3c88ae8c7147a098aca1485ee861f8cb168fa63`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/cf4844ef6a3768d4__front.webp) | ![back](/images/cf4844ef6a3768d4__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/cf4844ef6a3768d4__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `a631d6aa1b7dd49c38d5868c81d891db6c8be30e325a3263cd47e61216cd9045`<br>Diffuse: `dfdf2511ec73e8a9eaed248b62dc42cb945b6e03736797a535c4d630bd08bb5f`<br>Attachment: `4aa965948d1c42c0bcb1b32987a47b501a6871ccfb77ea7cb7721e190f226b99`<br>Normal: `37738cbefce019d3dc4ca2260780f16a4ce4ea080824c23397cd78d508c75fae` |
+| **出處** | `roc_lma_ix@1.0`/italian_militia(`sicily`) |
+| **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_sicily.texture` |
+| **素體子網格** | `helmet`: cap_01 (+1), `hands`: hands_01 (+1), `belt`: belt, `body`: body_01 (+3), `legs`: legs_01 (+2) |
+| **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_01, spear_03, spear_04), `sidearm` (axe_01, axe_02), `shield0` (round_shield_01, round_shield_02, round_shield_02, round_shield_04, round_shield_05, round_shield_06)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_milan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture`, `unit_models/AttachmentSets/Final Italian_slave_diff.texture` |
+
+---
+
+## M2-21522｜派系皮膚：`slave`
+- **短碼**：`M2-21522` ｜ **組合 SHA256**：`69948c10ad6011d79ae500329974f8ea3b9d819ada2709b6a9fd0427ae737d92`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/69948c10ad6011d7__front.webp) | ![back](/images/69948c10ad6011d7__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/69948c10ad6011d7__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `a631d6aa1b7dd49c38d5868c81d891db6c8be30e325a3263cd47e61216cd9045`<br>Diffuse: `3381cd746e4ccf12d59cead75ea8980de9d928dcf2c7df342a46df46b0f32999`<br>Attachment: `7779a33fd85c3319d10b85243596ac6f925fda27cf4e463c79f8e684bd1c3eaf`<br>Normal: `37738cbefce019d3dc4ca2260780f16a4ce4ea080824c23397cd78d508c75fae` |
+| **出處** | `roc_lma_ix@1.0`/italian_militia(`slave`) |
+| **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_rebels.texture` |
+| **素體子網格** | `helmet`: cap_01 (+1), `hands`: hands_01 (+1), `belt`: belt, `body`: body_01 (+3), `legs`: legs_01 (+2) |
+| **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_01, spear_03, spear_04), `sidearm` (axe_01, axe_02), `shield0` (round_shield_01, round_shield_02, round_shield_02, round_shield_04, round_shield_05, round_shield_06)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_milan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture`, `unit_models/AttachmentSets/Final Italian_slave_diff.texture` |
+
+---
+
+## M2-21523｜派系皮膚：`venice`
+- **短碼**：`M2-21523` ｜ **組合 SHA256**：`8cbf9af64cc8c686165c998466ed1c5bf90ca7a580e215e3604bf9ae9a67975b`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/8cbf9af64cc8c686__front.webp) | ![back](/images/8cbf9af64cc8c686__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/8cbf9af64cc8c686__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `a631d6aa1b7dd49c38d5868c81d891db6c8be30e325a3263cd47e61216cd9045`<br>Diffuse: `3adae3923ab721c133ee015fbb356817d00be29d00844a138dc6e3945877cce1`<br>Attachment: `93ed52c4615d6446581355f586e72cbd3833bf61c25fcf68d7bc92371f5c89b8`<br>Normal: `37738cbefce019d3dc4ca2260780f16a4ce4ea080824c23397cd78d508c75fae` |
+| **出處** | `roc_lma_ix@1.0`/italian_militia(`venice`) |
+| **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_venice.texture` |
+| **素體子網格** | `helmet`: cap_01 (+1), `hands`: hands_01 (+1), `belt`: belt, `body`: body_01 (+3), `legs`: legs_01 (+2) |
+| **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_01, spear_03, spear_04), `sidearm` (axe_01, axe_02), `shield0` (round_shield_01, round_shield_02, round_shield_02, round_shield_04, round_shield_05, round_shield_06)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_milan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture`, `unit_models/AttachmentSets/Final Italian_slave_diff.texture` |
+
+---

@@ -1,0 +1,30 @@
+# `gen_bodyguard_ug1`
+
+> **分類**：其他與共用模型 ｜ **Mesh SHA256**：`8d0b3c0c31255c7c7fc806ac55b0f91b0cb763f26a291b5f88f6669057d17cec` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_INDEX_總目錄.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/genoa/gen_bodyguards_ug1_lod0.mesh`
+- **可對應骨架**：`MTW2_2H_Axe`, `MTW2_Pike_primary`
+- **引用兵種**：fall_of_constantinople@2.0.13: genoese ducal guard (Genoese Ducal Guard)
+
+---
+
+## M2-17329｜派系皮膚：`genoa`
+- **短碼**：`M2-17329` ｜ **組合 SHA256**：`c4fdf17e2f725426fe0a63722089eec5df5ae479e03663cda8ce58cd9b9898b2`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/c4fdf17e2f725426__front.webp) | ![back](/images/c4fdf17e2f725426__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/c4fdf17e2f725426__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `8d0b3c0c31255c7c7fc806ac55b0f91b0cb763f26a291b5f88f6669057d17cec`<br>Diffuse: `b52a8c3d940ba20fc73a4f86dd4c1732af765e6063ac74504ed7ebd96548aab0`<br>Attachment: `433cc26f4e67f6cdf73eb97acbaf3df4513f789e401bdb28c49ac55ec4c671e1`<br>Normal: `563af270a418b322586010713e70063a8058aa5402afaf05811b77be49150034` |
+| **出處** | `fall_of_constantinople@2.0.13`/gen_bodyguard_ug1(`byzantium`), `fall_of_constantinople@2.0.13`/gen_bodyguard_ug1(`genoa`), `fall_of_constantinople@2.0.13`/gen_bodyguard_ug1(`slave`) |
+| **皮膚路徑** | `unit_models/_units/genoa/textures/gen_bodyguard.texture` |
+| **素體子網格** | `occhio_l`: occhio_l1, `occhio_r`: occhio_r1, `cercine`: cercine_01 (+2), `faccia`: faccia_01 (+1), `attachments`: baudrier_1 (+1), `hands`: hands_02, `armour`: milanese_armour_04 (+1), `helmet`: helmet1 (+5) |
+| **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 197 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05), `primaryactive0` (voulge_01, halberd_02, halberd_03, halberd_04)<br>配件貼圖：`unit_models/_Units/genoa/attachments/gen_bodyguard_att.texture` |
+
+---

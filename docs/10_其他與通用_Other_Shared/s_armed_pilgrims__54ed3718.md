@@ -1,0 +1,27 @@
+# `s_armed_pilgrims`
+
+> **分類**：其他與共用模型 ｜ **Mesh SHA256**：`54ed3718ebb4adfb10da5eeef1e6540341952f3ac56e7a2a3ee92ecf1bc7ae28` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_INDEX_總目錄.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/en_lmail_hmail/s_armed_pilgrims_lod0.mesh`
+- **可對應骨架**：`MTW2_Mace`, `MTW2_Mace_Primary`, `fs_test_shield`
+- **引用兵種**：sship@0.99b3: religious fanatics (Pilgrim Militia)
+
+---
+
+## M2-18034｜派系皮膚：`merc`
+- **短碼**：`M2-18034` ｜ **組合 SHA256**：`0f0eb3d6247ee6cf839b887e22c085f3038fa397016a65d631d47ffefe01e8a9`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/0f0eb3d6247ee6cf__front.webp) | ![back](/images/0f0eb3d6247ee6cf__back.webp) |
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `54ed3718ebb4adfb10da5eeef1e6540341952f3ac56e7a2a3ee92ecf1bc7ae28`<br>Diffuse: `d273f0aa102bc183741d0c6ee7ae9c2f99cd2a3348355ff071d1e690567f1c9b`<br>Attachment: `71ebc2a92853277c87b4dfa8d2e2c975d6598de35e1db07cac59d5259a79fcca`<br>Normal: `f634a8fe3a1746fd9ce380dfcedc7ae98ab37040e69ea4d28314546626bd4f71` |
+| **出處** | `sship@0.99b3`/s_armed_pilgrims(`merc`) |
+| **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/sud_armed_pilgrims.texture` |
+| **素體子網格** | `hands`: hands_01 (+1), `body`: body_01 (+8), `legs`: legs_01 (+2), `sidearm`: side_dague_01 (+1), `face`: face_01 (+5), `cou`: cou_01 |
+| **動作清單** | `MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 185 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (round_shield_04, round_shield_01, round_shield_02, round_shield_03), `primaryactive0` (scythe_02, spear_01, mace_01, axe_01, sword_01)<br>配件貼圖：`unit_models/kahvi_units/textures/crusader_atta_heavy_diff.texture` |
+
+---

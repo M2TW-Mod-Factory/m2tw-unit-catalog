@@ -1,0 +1,81 @@
+# `gor_flagman5`
+
+> **分類**：奇幻與異世界模組（Hyrule / TES / Beleriand / Thera） ｜ **Mesh SHA256**：`576f863899db47c0d025e8d1acec912a0cfc0b62351f9004d7f75b2121dc8a9b` ｜ **收錄皮膚數**：4 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_INDEX_總目錄.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/goron/gor_flagman5_lod0.mesh`
+- **可對應骨架**：`MTW2_HR_Goron`, `MTW2_Goron_Primary`, `fs_test_shield`
+- **引用兵種**：（戰馬／共用模型或僅供 modeldb 調用）
+
+---
+
+## M2-04690｜派系皮膚：`goron`
+- **短碼**：`M2-04690` ｜ **組合 SHA256**：`ef144e273526a899ab65d2504d0604a82951ef89aad3d257089a02800fa66bfb`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/ef144e273526a899__front.webp) | ![back](/images/ef144e273526a899__back.webp) |
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `576f863899db47c0d025e8d1acec912a0cfc0b62351f9004d7f75b2121dc8a9b`<br>Diffuse: `521639d73bee30cafc692e47cc994970b9cde59e12a9e132a34e5569734acaad`<br>Attachment: `4bce06db2c6d522aa742a2930040c36cf0bac327e572da4b977b1079d24342e3`<br>Normal: `f27628766c3ab82530271e8fa495f4e791a9be919285bf9abbce40d021142af1` |
+| **出處** | `hyrule@11.0`/gor_flagman5(`goron`), `hyrule@11.0`/gor_flagman5(`slave`) |
+| **皮膚路徑** | `unit_models/_units/goron/textures/gor_main2.texture` |
+| **素體子網格** | `body`: goron_01 (+3), `arms`: belt_01, `legs`: flag_01 |
+| **動作清單** | `MTW2_HR_Goron` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 85 項)<br>`MTW2_Goron_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/_Units/flags/textures/gor_flags1.texture`, `unit_models/_Units/flags/textures/maj_gor_flags1.texture` |
+
+---
+
+## M2-04691｜派系皮膚：`majora`
+- **短碼**：`M2-04691` ｜ **組合 SHA256**：`7aef16ece0eedadb6b99299255fb363d3ea2f6e7c823cea7c014a65e056a7203`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/7aef16ece0eedadb__front.webp) | ![back](/images/7aef16ece0eedadb__back.webp) |
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `576f863899db47c0d025e8d1acec912a0cfc0b62351f9004d7f75b2121dc8a9b`<br>Diffuse: `fdc1d7f8c500e0ea664f2d1be4a4f600f705273f496da3685873a421b08d5fd0`<br>Attachment: `53659ca0c767b8706e71c41a828c94ebfddbd5cce7c3f152009cefc2b116ef43`<br>Normal: `e40909579b18f1fdb854c5f49048d0a612eb8e1dcbe5fc7dd8c973645da7b6be` |
+| **出處** | `hyrule@11.0`/gor_flagman5(`majora`) |
+| **皮膚路徑** | `unit_models/_units/majora/textures/maj_gor1.texture` |
+| **素體子網格** | `body`: goron_01 (+3), `arms`: belt_01, `legs`: flag_01 |
+| **動作清單** | `MTW2_HR_Goron` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 85 項)<br>`MTW2_Goron_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/_Units/flags/textures/gor_flags1.texture`, `unit_models/_Units/flags/textures/maj_gor_flags1.texture` |
+
+---
+
+## M2-05501｜派系皮膚：`goron`
+- **短碼**：`M2-05501` ｜ **組合 SHA256**：`ab0667394c85504b26f9b1d0cfd14637d147e8648bb617d8ef512a99bb780a05`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/ab0667394c85504b__front.webp) | ![back](/images/ab0667394c85504b__back.webp) |
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `576f863899db47c0d025e8d1acec912a0cfc0b62351f9004d7f75b2121dc8a9b`<br>Diffuse: `771ca7afa9bba78f34d6b8f3f8e8fb02dfab6c47eb0c4f475bd6f02e6148c432`<br>Attachment: `4bce06db2c6d522aa742a2930040c36cf0bac327e572da4b977b1079d24342e3`<br>Normal: `c7b4c20038268caf2607828ebba2c4dd9b23254cce6dd4758cfc0e792a42ebca` |
+| **出處** | `hyrule@4.7`/gor_flagman5(`goron`), `hyrule@4.7`/gor_flagman5(`slave`) |
+| **皮膚路徑** | `unit_models/_units/goron/textures/gor_main2.texture` |
+| **素體子網格** | `body`: goron_01 (+3), `arms`: belt_01, `legs`: flag_01 |
+| **動作清單** | `MTW2_HR_Goron` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 85 項)<br>`MTW2_Goron_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/_Units/flags/textures/gor_flags1.texture`, `unit_models/_Units/flags/textures/maj_flags1.texture` |
+
+---
+
+## M2-05502｜派系皮膚：`majora`
+- **短碼**：`M2-05502` ｜ **組合 SHA256**：`f4591f5e81914bc90787fa4032cf1809be11ac40ebdd9ab18430482792233958`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/f4591f5e81914bc9__front.webp) | ![back](/images/f4591f5e81914bc9__back.webp) |
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `576f863899db47c0d025e8d1acec912a0cfc0b62351f9004d7f75b2121dc8a9b`<br>Diffuse: `fdc1d7f8c500e0ea664f2d1be4a4f600f705273f496da3685873a421b08d5fd0`<br>Attachment: `9ce47d1146d48f73b869d21055c43b817ae0ad918467b8f0b12690f26f78e657`<br>Normal: `e40909579b18f1fdb854c5f49048d0a612eb8e1dcbe5fc7dd8c973645da7b6be` |
+| **出處** | `hyrule@4.7`/gor_flagman5(`majora`) |
+| **皮膚路徑** | `unit_models/_units/majora/textures/maj_gor1.texture` |
+| **素體子網格** | `body`: goron_01 (+3), `arms`: belt_01, `legs`: flag_01 |
+| **動作清單** | `MTW2_HR_Goron` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 85 項)<br>`MTW2_Goron_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/_Units/flags/textures/gor_flags1.texture`, `unit_models/_Units/flags/textures/maj_flags1.texture` |
+
+---
