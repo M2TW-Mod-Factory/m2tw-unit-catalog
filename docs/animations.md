@@ -4,8 +4,9 @@ sidebar_position: 2
 
 # Animation Sets (`.cas` Packs) / 動作包分類目錄
 
-> Each `.cas` animation folder represents a reusable animation set. Multiple skeletons often share the same `.cas` movement/combat clips.
-> 每個 `.cas` 動作資料夾代表一組可重用的動作包；多個骨架常會共用同一套移動／戰鬥 `.cas` 動作。
+> Each animation set (`MTW2_Swordsman`, `MTW2_Fast_Bowman`, `MTW2_Spear`, etc.) is **independent** and named after a **weapon style** — there is no inherent "primary" or "secondary" property on an animation set. Whether it is used as a primary or secondary weapon depends on the unit's `battle_models.modeldb` entry (`skeletons` list), while `*_Primary` / `*_Secondary` entries in `descr_skeleton.txt` are weapon-bone attachment skeletons.
+>
+> 每個動作組（如 `MTW2_Swordsman`、`MTW2_Fast_Bowman`、`MTW2_Spear`）皆為**獨立**的武器動作集，本身沒有主／副之分；主武器（Primary）與副武器（Secondary）是由兵種在 `battle_models.modeldb` 中的設定決定，而 `*_Primary` / `*_Secondary` 則是掛載武器模型用的骨骼節點。
 
 | Animation Pack / 動作包 | `.cas` Clips | Bound Skeletons / 綁定骨架 | Sample Clips / 動作範例 |
 |:---|---:|:---|:---|

@@ -74,20 +74,49 @@ def main():
         global_cas[norm] = sha
         global_cas[Path(norm).name] = sha
 
-    # Load a clean representative humanoid model (dismounted_feudal_knights) and horse (mount_barded_horse)
-    def load_rep_model(mod_id, key):
-        dj = cur.execute(
-            "SELECT c.doc_json FROM mod_record_refs m JOIN config_records c ON m.record_sha256=c.record_sha256 WHERE m.mod_id=? AND m.kind='modeldb' AND m.record_key=? LIMIT 1",
-            (mod_id, key),
-        ).fetchone()[0]
+    # Build anim_name -> matching modeldb units (to render each animation with a matching unit + weapon!)
+    anim_to_units = {}
+    for mod_id, key, dj in cur.execute("""
+        SELECT m.mod_id, m.record_key, c.doc_json
+        FROM mod_record_refs m JOIN config_records c ON m.record_sha256=c.record_sha256
+        WHERE m.kind = 'modeldb'
+    """):
         d = json.loads(dj)
+        sks = [s.lower() for s in d.get("skeletons", [])]
+        for idx, s in enumerate(sks):
+            anim_to_units.setdefault(s, []).append((idx, mod_id, key, d))
+
+    rep_cache = {}
+
+    def load_rep_model(mod_id, key, d=None, use_secondary=False):
+        ck = (mod_id, key.lower(), use_secondary)
+        if ck in rep_cache:
+            return rep_cache[ck]
+        if d is None:
+            dj = cur.execute(
+                "SELECT c.doc_json FROM mod_record_refs m JOIN config_records c ON m.record_sha256=c.record_sha256 WHERE m.mod_id=? AND m.kind='modeldb' AND m.record_key=? LIMIT 1",
+                (mod_id, key),
+            ).fetchone()[0]
+            d = json.loads(dj)
         mp = d["meshes"][0].replace("\\", "/").lower()
-        tp = d["faction_textures"][0]["diffuse_path"].replace("\\", "/").lower()
-        ap = d["att_textures"][0].replace("\\", "/").lower() if d.get("att_textures") else ""
+        ftex = d.get("faction_textures") or []
+        tp = ftex[0]["diffuse_path"].replace("\\", "/").lower() if ftex else ""
+        ap = ""
+        fatts = d.get("faction_attachments") or []
+        if fatts and fatts[0].get("att_diffuse_path"):
+            ap = fatts[0]["att_diffuse_path"].replace("\\", "/").lower()
+        elif d.get("att_textures"):
+            ap = d["att_textures"][0].replace("\\", "/").lower()
+        if (mod_id, mp) not in file_map or (mod_id, tp) not in file_map:
+            return None
         g = extract_mesh_geometry_bytes(read_blob(file_map[(mod_id, mp)]))
         im0 = decode_tex(read_blob(file_map[(mod_id, tp)]))
         im1 = decode_tex(read_blob(file_map[(mod_id, ap)])) if ap and (mod_id, ap) in file_map else None
-        return g, im0, im1
+        sks_low = " ".join(s.lower() for s in d.get("skeletons", []))
+        has_shield = "shield" in sks_low
+        res = (g, im0, im1, use_secondary, has_shield)
+        rep_cache[ck] = res
+        return res
 
     rep_human = load_rep_model("vanilla@m2tw", "dismounted_feudal_knights")
     rep_mount = load_rep_model("vanilla@m2tw", "mount_barded_horse")
@@ -107,21 +136,61 @@ def main():
         if len(sd.get("slots", {})) > len(skel_records[kl]["slots"]):
             skel_records[kl]["slots"] = sd.get("slots", {})
 
-    # Classify each animation set into Rig Family & Primary vs Secondary
+    # Classify each animation set into Rig Family & Weapon Style (animations are independent; no primary/secondary role!)
     def classify_anim(sk_low: str):
         if "primary" in sk_low or "shield" in sk_low:
             return "weapons", "attachment"
         if sk_low.startswith("fs_") and not any(k in sk_low for k in ("warwagon", "dragon", "ganon", "dekutree", "dodongo", "vaati", "sulkaris")):
-            return "mount", "primary"
+            return "mount", "mount"
         if any(k in sk_low for k in ("catapult", "trebuchet", "ballista", "bombard", "mortar", "serpentine", "basilisk", "cannon", "warwagon", "steamtank", "ram", "tower", "ladder")):
-            return "siege", "primary"
-        if any(k in sk_low for k in ("mtw2_hr_", "mtw2_cr_")):
-            role = "secondary" if any(k in sk_low for k in ("sword", "mace", "knife")) else "primary"
-            return "humanoid", role
-        if any(k in sk_low for k in ("swordsman", "spear", "pike", "mace", "axe", "halberd", "knifeman", "2h_", "two_handed", "bowman", "crossbow", "musket", "javelin", "arquebus", "handgun", "sling", "crew", "peasant", "princess", "witch")):
-            role = "secondary" if any(k in sk_low for k in ("knifeman", "swordsman", "mace")) and "2h" not in sk_low and "two_handed" not in sk_low else "primary"
-            return "humanoid", role
-        return "fantasy_nonhuman", "primary"
+            return "siege", "siege"
+        is_human = any(k in sk_low for k in ("mtw2_", "swordsman", "spear", "pike", "mace", "axe", "halberd", "knifeman", "2h_", "two_handed", "bowman", "crossbow", "musket", "javelin", "arquebus", "handgun", "sling", "crew", "peasant", "princess", "witch", "dagger", "archer", "rifle"))
+        if is_human:
+            if any(k in sk_low for k in ("crossbow", "xbow", "arbalest")):
+                return "humanoid", "crossbow"
+            if any(k in sk_low for k in ("bow", "archer", "sling", "javelin")):
+                return "humanoid", "bow"
+            if any(k in sk_low for k in ("musket", "arquebus", "handgun", "rifle", "gun")):
+                return "humanoid", "gunpowder"
+            if any(k in sk_low for k in ("2h", "two_handed", "halberd", "great_sword", "greatsword", "polearm")):
+                return "humanoid", "two_handed"
+            if any(k in sk_low for k in ("spear", "pike", "lance")):
+                return "humanoid", "spear_pike"
+            if any(k in sk_low for k in ("knife", "dagger")):
+                return "humanoid", "knife_dagger"
+            if any(k in sk_low for k in ("sword", "mace", "axe", "shield")):
+                return "humanoid", "sword_shield"
+            return "humanoid", "other"
+        return "fantasy_nonhuman", "nonhuman"
+
+    def pick_rep_for_anim(sl: str, rig: str, wstyle: str):
+        hits = anim_to_units.get(sl, [])
+        # Prefer idx == 0 (primary body anim on that unit) and vanilla@m2tw
+        ranked = sorted(hits, key=lambda h: (0 if h[0] == 0 else 1, 0 if h[1] == "vanilla@m2tw" else 1, h[2]))
+        for idx, mod_id, key, d in ranked:
+            if rig == "humanoid" and idx > 1:
+                continue
+            rm = load_rep_model(mod_id, key, d=d, use_secondary=(idx == 1))
+            if rm is not None:
+                sks = d.get("skeletons", [])
+                weps = [s for s in sks if "primary" in s.lower() or "secondary" in s.lower() or "shield" in s.lower()]
+                return rm, f"{mod_id}:{key}", weps
+        # Fallback by weapon style
+        fb = {
+            "bow": ("vanilla@m2tw", "peasant_archers", False),
+            "crossbow": ("vanilla@m2tw", "peasant_crossbowmen", False),
+            "spear_pike": ("vanilla@m2tw", "spear_militia", False),
+            "two_handed": ("vanilla@m2tw", "dismounted_english_knights", False),
+            "gunpowder": ("vanilla@m2tw", "arquebusiers", False),
+            "knife_dagger": ("vanilla@m2tw", "peasant_archers", True),
+        }.get(wstyle)
+        if fb:
+            rm = load_rep_model(fb[0], fb[1], use_secondary=fb[2])
+            if rm is not None:
+                return rm, f"{fb[0]}:{fb[1]} (style fallback)", []
+        if rig == "mount":
+            return rep_mount, "vanilla@m2tw:mount_barded_horse (fallback)", []
+        return rep_human, "vanilla@m2tw:dismounted_feudal_knights (fallback)", []
 
     def pick_key_slots(slots: dict):
         picked = []
@@ -147,7 +216,7 @@ def main():
         return picked
 
     def render_posed_tile(rep_model, hier, anim, yaw=26.0, pitch=10.0, w=160, h=160):
-        g, im0, im1 = rep_model
+        g, im0, im1, use_secondary, has_shield = rep_model
         bones = hier["bones"]
         nb = min(len(bones), anim["nbones"])
         f = anim["nframes"] // 2
@@ -163,6 +232,7 @@ def main():
             sm[i] = m4mul(wm[i], ib2m4(bones[i]["inv_bind"]))
         for k in range(nb, 26):
             sm[k] = sm[min(12, nb - 1)]
+        sm_l = sm[min(16, nb - 1)]
 
         pos = list(g["positions"])
         nrm = list(g["normals"])
@@ -171,11 +241,13 @@ def main():
             vx, vy, vz = pos[v * 3], pos[v * 3 + 1], pos[v * 3 + 2]
             bPrim, bSec = bi[v * 2 + 1], bi[v * 2]
             wPrim, wSec = bw[v * 2], bw[v * 2 + 1]
+            use_left_hand = (bPrim >= nb and vx < -0.15)
             if bPrim >= 26:
                 bPrim = 0; wPrim = 1.0; wSec = 0.0
             if bSec >= 26:
                 bSec = bPrim; wSec = 0.0
-            m0 = sm[bPrim]; m1 = sm[bSec]
+            m0 = sm_l if use_left_hand else sm[bPrim]
+            m1 = sm_l if (bSec >= nb and vx < -0.15) else sm[bSec]
             sx0 = m0[0] * vx + m0[4] * vy + m0[8] * vz + m0[12]
             sy0 = m0[1] * vx + m0[5] * vy + m0[9] * vz + m0[13]
             sz0 = m0[2] * vx + m0[6] * vy + m0[10] * vz + m0[14]
@@ -190,6 +262,17 @@ def main():
         uv = list(g["uvs"]); indices = []; tslots = []; scaled = set()
         for grp, items in g["groups"].items():
             if not items: continue
+            gl = grp.lower()
+            if gl.startswith(("primaryinactive", "secondaryinactive")):
+                continue
+            if use_secondary:
+                if gl.startswith(("primaryactive", "shield")):
+                    continue
+            else:
+                if gl.startswith("secondaryactive"):
+                    continue
+                if gl.startswith("shield") and not has_shield:
+                    continue
             idxs = items[0]["indices"]
             u_min = min(uv[i*2] for i in idxs); u_max = max(uv[i*2] for i in idxs)
             slot = 0
@@ -223,7 +306,7 @@ def main():
     anim_codex = []
     rendered_strips = 0
     for sl, info in sorted(skel_records.items()):
-        rig, role = classify_anim(sl)
+        rig, weapon_style = classify_anim(sl)
         if rig == "weapons":
             continue
         slots = info["slots"]
@@ -236,11 +319,11 @@ def main():
         elif not sk_sha and rig == "mount":
             sk_sha = global_cas.get("data/animations/_skeletons/fs_horse.cas")
 
+        rep, rep_unit, weapon_skeletons = pick_rep_for_anim(sl, rig, weapon_style)
         strip_img_name = ""
         if sk_sha and key_slots:
             hier = parse_skeleton_hierarchy_bytes(read_blob(sk_sha))
             if hier.get("valid"):
-                rep = rep_mount if rig == "mount" else rep_human
                 tiles = []
                 for lbl, sname, cas_p in key_slots:
                     an_sha = global_cas.get(cas_p) or global_cas.get(Path(cas_p).name)
@@ -276,7 +359,9 @@ def main():
             "name": info["name"],
             "rig": rig,
             "rig_code": RIG_CODES.get(rig, "SK-HUM"),
-            "role": role,
+            "weapon_style": weapon_style,
+            "rep_unit": rep_unit,
+            "weapon_skeletons": weapon_skeletons,
             "slot_count": len(slots),
             "slots_preview": list(slots.keys())[:16],
             "mods": sorted(info["mods"])[:6],

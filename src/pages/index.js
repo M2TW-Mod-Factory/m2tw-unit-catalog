@@ -61,7 +61,7 @@ export default function CodexPage() {
   const [mode, setMode] = useState('model'); // 'model' | 'anim'
   const [cat, setCat] = useState('01_female');
   const [weaponSub, setWeaponSub] = useState('');
-  const [animRole, setAnimRole] = useState(''); // '' | 'primary' | 'secondary'
+  const [animStyle, setAnimStyle] = useState(''); // '' | 'sword_shield' | 'spear_pike' | 'two_handed' | 'bow' | 'crossbow' | 'gunpowder' | 'knife_dagger' | 'other'
 
   const [meshes, setMeshes] = useState([]);
   const [animSets, setAnimSets] = useState([]);
@@ -128,6 +128,7 @@ export default function CodexPage() {
     setRig(rigId);
     setSelectedMesh(null);
     setWeaponSub('');
+    setAnimStyle('');
     setPage(1);
     const rt = RIG_TABS.find((x) => x.id === rigId);
     if (rt && rt.cats.length > 0) {
@@ -166,15 +167,17 @@ export default function CodexPage() {
     const q = query.trim().toLowerCase();
     return animSets.filter((a) => {
       if (a.rig !== rig) return false;
-      if (animRole && a.role !== animRole) return false;
+      if (animStyle && a.weapon_style !== animStyle) return false;
       if (!q) return true;
       return (
         a.name.toLowerCase().includes(q) ||
+        (a.rep_unit || '').toLowerCase().includes(q) ||
+        (a.weapon_skeletons || []).some((w) => w.toLowerCase().includes(q)) ||
         a.slots_preview.some((s) => s.toLowerCase().includes(q)) ||
         a.mods.some((m) => m.toLowerCase().includes(q))
       );
     });
-  }, [animSets, rig, animRole, query]);
+  }, [animSets, rig, animStyle, query]);
 
   const activeList = mode === 'model' ? filteredMeshes : filteredAnims;
   const totalPages = Math.max(1, Math.ceil(activeList.length / PAGE_SIZE));
@@ -278,19 +281,25 @@ export default function CodexPage() {
           </div>
         )}
 
-        {mode === 'anim' && rig !== 'weapons' && (
+        {mode === 'anim' && rig === 'humanoid' && (
           <div className="codex-tabs">
             {[
               { id: '', label: 'All Actions / 全部動作' },
-              { id: 'primary', label: 'Primary / 主動作' },
-              { id: 'secondary', label: 'Secondary / 副動作' },
+              { id: 'sword_shield', label: 'Sword & Shield / 劍盾' },
+              { id: 'spear_pike', label: 'Spear & Pike / 長槍長戟' },
+              { id: 'two_handed', label: '2H / 雙手武器' },
+              { id: 'bow', label: 'Bow / 弓箭' },
+              { id: 'crossbow', label: 'Crossbow / 弩' },
+              { id: 'gunpowder', label: 'Gunpowder / 火器' },
+              { id: 'knife_dagger', label: 'Knife / 短刀' },
+              { id: 'other', label: 'Other / 其他' },
             ].map((r) => (
               <button
                 key={r.id || 'all'}
                 type="button"
-                className={`codex-tab ${animRole === r.id ? 'active' : ''}`}
+                className={`codex-tab ${animStyle === r.id ? 'active' : ''}`}
                 onClick={() => {
-                  setAnimRole(r.id);
+                  setAnimStyle(r.id);
                   setPage(1);
                 }}
               >
@@ -377,7 +386,7 @@ export default function CodexPage() {
                 <div className="codex-skin-head">
                   <div>
                     <strong>{a.name}</strong>{' '}
-                    <span className="codex-badge">{a.role}</span>{' '}
+                    <span className="codex-badge">{a.weapon_style}</span>{' '}
                     <span className="codex-badge">{a.slot_count} slots</span>
                   </div>
                   <button
@@ -402,6 +411,16 @@ export default function CodexPage() {
                   </div>
                 )}
                 <div className="codex-meta-grid">
+                  {a.rep_unit && (
+                    <div>
+                      <b>Preview Unit:</b> <code>{a.rep_unit}</code>
+                    </div>
+                  )}
+                  {a.weapon_skeletons && a.weapon_skeletons.length > 0 && (
+                    <div>
+                      <b>Linked Weapons:</b> {a.weapon_skeletons.join(', ')}
+                    </div>
+                  )}
                   <div>
                     <b>Slots:</b> {a.slots_preview.map((s) => `\`${s}\``).join(', ')}
                   </div>
