@@ -8,8 +8,8 @@ const RIG_TABS = [
   {
     id: 'humanoid',
     code: 'SK-HUM',
-    label: 'SK-HUM · Humanoid / 人形骨架',
-    topos: ['58af5046df83', '39f9e1d18671', '2d59b6c276c9', '4266b481c51a', '1b6dd6c84bf0', '537c8a930d31', 'd3389cdc26c6', 'e7ac406e280d'],
+    label: 'SK-HUM · Tactical Humanoid / 戰術人形',
+    topos: ['58af5046df83', '39f9e1d18671', '4266b481c51a', '1b6dd6c84bf0', '537c8a930d31', 'd3389cdc26c6', 'e7ac406e280d'],
     cats: [
       '01_female',
       '04_fantasy_humanoid',
@@ -25,25 +25,32 @@ const RIG_TABS = [
   {
     id: 'mount',
     code: 'SK-MNT',
-    label: 'SK-MNT · Mount / 坐騎骨架',
+    label: 'SK-MNT · Tactical Mount / 戰術坐騎',
     topos: ['2dc55ee33136', '879b936e549d', '34fdacd9a91c', '005203d9bf9e', 'b680dc30a438', '0c74f46d5923', 'b0e86cf4ce32'],
     cats: ['02_mounts'],
   },
   {
     id: 'fantasy_nonhuman',
     code: 'SK-NON',
-    label: 'SK-NON · Non-Human / 奇幻非人骨架',
-    topos: ['72ce5df4512e', 'c16a4bdd30c6', '2c892a860554', 'da338ef4d2ff'],
+    label: 'SK-NON · Tactical Non-Human / 戰術奇幻非人',
+    topos: ['72ce5df4512e', 'c16a4bdd30c6', '2c892a860554'],
     cats: ['03_fantasy_nonhuman'],
   },
   {
     id: 'siege',
     code: 'SK-SGE',
-    label: 'SK-SGE · Siege / 攻城器具骨架',
+    label: 'SK-SGE · Tactical Siege / 戰術攻城器具',
     topos: ['142808a09497', 'd856ab2bc047', '77eeff9629a8'],
     cats: ['12_siege_engines'],
   },
   { id: 'weapons', code: 'SK-WEP', label: 'SK-WEP · Weapons & Shields / 武器與盾牌', topos: [], cats: ['13_weapons_shields'] },
+  {
+    id: 'stratmap',
+    code: 'SK-STR',
+    label: 'SK-STR · Stratmap / 戰略地圖專用',
+    topos: ['2d59b6c276c9', 'da338ef4d2ff'],
+    cats: [],
+  },
 ];
 
 const WEAPON_SUBCATS = [
@@ -210,6 +217,11 @@ export default function CodexPage() {
     setAnimStyle('');
     setTopoFilter('');
     setPage(1);
+    if (rigId === 'stratmap') {
+      setMode('anim');
+    } else if (rigId === 'weapons') {
+      setMode('model');
+    }
     const rt = RIG_TABS.find((x) => x.id === rigId);
     if (rt && rt.cats.length > 0) {
       setCat(rt.cats[0]);
@@ -346,7 +358,7 @@ export default function CodexPage() {
         )}
 
         {/* Tier 2: Model Codex vs Animation Codex */}
-        {rig !== 'weapons' && (
+        {rig !== 'weapons' && rig !== 'stratmap' && (
           <div className="codex-tabs" style={{ marginBottom: 10 }}>
             <button
               type="button"
