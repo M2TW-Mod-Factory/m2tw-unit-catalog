@@ -8,13 +8,18 @@ const config = {
   organizationName: 'M2TW-Mod-Factory',
   projectName: 'm2tw-unit-catalog',
   onBrokenLinks: 'warn',
-  onBrokenMarkdownLinks: 'warn',
+  future: {
+    experimental_faster: true,
+  },
   i18n: {
     defaultLocale: 'en',
     locales: ['en'],
   },
   markdown: {
     format: 'md',
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
   },
   presets: [
     [
