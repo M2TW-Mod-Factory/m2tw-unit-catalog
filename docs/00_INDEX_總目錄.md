@@ -27,18 +27,14 @@ sidebar_position: 0
 
 ---
 
-## 版權聲明、原作者致謝與 Showcase 立場（Copyright, Credits & Notice）
+## Copyright, Credits & Non-Commercial Showcase Notice
 
-1. **Non-Commercial Showcase & Technical Reference / 非營利 Showcase 與技術索引用途**  
-   This Wiki (`codex.kiwireich.com`) is a non-commercial visual index and compatibility showcase for **M2EX-Mod-Factory**, intended solely for modders to compare unit/mount appearances, skeletons, and animation slots.  
-   本 Wiki 圖鑑（`codex.kiwireich.com`）為 **M2EX-Mod-Factory** 之視覺索引 Showcase，僅供模組開發者與玩家進行非營利的外觀比對、骨架與動畫相容性研究之用。
-2. **No Original Binary Assets Included / 不包含任何原始遊戲或 Mod 二進位資產**  
-   This repository **does NOT contain or distribute** any original `.mesh`, `.texture`, `.dds`, `.tga`, `.cas`, or `.pack` files—only 2D unarmed T-pose preview renders and SHA-256 metadata. Users must legally own *Medieval II: Total War* and obtain mods from their original authors.  
-   本倉庫與網站 **完全不包含、亦不提供下載** 任何原始遊戲與第三方 Mod 之二進位資產（`.mesh`、`.texture`、`.dds`、`.tga`、`.cas`、`.pack` 等），僅展示純素體／無武裝之靜態 T-pose 2D 預覽圖與結構化 SHA-256 中繼索引。
-3. **Attribution & Ownership / 版權歸屬與致謝**  
+1. **Non-Commercial Showcase & Technical Reference**  
+   This Wiki (`codex.kiwireich.com`) is a non-commercial visual index and compatibility showcase for **M2EX-Mod-Factory**, intended solely for modders to compare unit/mount appearances, skeletons, and animation slots.
+2. **No Original Binary Assets Included**  
+   This repository **does NOT contain or distribute** any original `.mesh`, `.texture`, `.dds`, `.tga`, `.cas`, or `.pack` files—only 2D unarmed T-pose preview renders and SHA-256 metadata. Users must legally own *Medieval II: Total War* and obtain mods from their original authors.
+3. **Attribution & Ownership**  
    - *Medieval II: Total War* and *Kingdoms* assets belong to **Creative Assembly / SEGA**.  
-   - Community mod assets (*1648*, *Bellum Crucis*, *Broken Crescent*, *CRPFR*, *DLV*, *Fall of Constantinople*, *Hansoul*, *Hyrule: Total War*, *Rise of Tang*, *ROCSS*, *Sigh of Empire*, *SSHIP*, *TESTW*, *Thera*, *Tsardoms*, *Wars of Beleriand*, etc.) belong to their respective original authors and teams.  
-   - 原版與資料片美術版權歸 **Creative Assembly / SEGA** 所有；各社群 Mod 之原創模型與貼圖版權均歸各自原作者與製作團隊所有。
-4. **Removal & Contact / 移除與聯繫窗口**  
-   If any mod author or rights holder has any concerns, please open a [GitHub Issue](https://github.com/M2TW-Mod-Factory/m2tw-unit-catalog/issues) and we will promptly update or remove the relevant entries.  
-   若任何原 Mod 作者或版權方對收錄與展示有任何疑慮，請透過本倉庫的 [GitHub Issues](https://github.com/M2TW-Mod-Factory/m2tw-unit-catalog/issues) 聯繫，我們將立即協助標註修正或移除相關條目。
+   - Community mod assets (*1648*, *Bellum Crucis*, *Broken Crescent*, *CRPFR*, *DLV*, *Fall of Constantinople*, *Hansoul*, *Hyrule: Total War*, *Rise of Tang*, *ROCSS*, *Sigh of Empire*, *SSHIP*, *TESTW*, *Thera*, *Tsardoms*, *Wars of Beleriand*, etc.) belong to their respective original authors and teams.
+4. **Removal & Contact**  
+   If any mod author or rights holder has any concerns, please open a [GitHub Issue](https://github.com/M2TW-Mod-Factory/m2tw-unit-catalog/issues) and we will promptly update or remove the relevant entries.
