@@ -1,8 +1,8 @@
 // @ts-check
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'M2TW 全模組兵模與戰馬圖鑑',
-  tagline: '30 個模組 · 無武裝 T-pose 正背面雙視角 · 骨架／動作／武裝／SHA256 索引',
+  title: 'M2TW Unit & Mount Visual Codex',
+  tagline: '30 Mods · Unarmed T-pose Front & Back · Skeletons, Animations, Equipment & SHA-256 Index',
   url: 'https://codex.kiwireich.com',
   baseUrl: '/',
   organizationName: 'M2TW-Mod-Factory',
@@ -10,8 +10,8 @@ const config = {
   onBrokenLinks: 'warn',
   onBrokenMarkdownLinks: 'warn',
   i18n: {
-    defaultLocale: 'zh-Hant',
-    locales: ['zh-Hant'],
+    defaultLocale: 'en',
+    locales: ['en'],
   },
   markdown: {
     format: 'md',
@@ -41,13 +41,13 @@ const config = {
         respectPrefersColorScheme: false,
       },
       navbar: {
-        title: 'M2TW 兵模與戰馬圖鑑',
+        title: 'M2TW Visual Codex',
         items: [
           {
             type: 'docSidebar',
             sidebarId: 'catalogSidebar',
             position: 'left',
-            label: '文化圈分類',
+            label: 'Catalog / 圖鑑',
           },
           {
             href: 'https://github.com/M2TW-Mod-Factory/m2tw-unit-catalog',
@@ -58,7 +58,7 @@ const config = {
       },
       footer: {
         style: 'dark',
-        copyright: 'M2TW-Mod-Factory · M2EX Unit & Mount Visual Catalog',
+        copyright: 'M2TW-Mod-Factory · M2EX Unit & Mount Visual Codex',
       },
     }),
 };
