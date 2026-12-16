@@ -4,3 +4,4 @@ build/
 build.log
 images_sample/
 _tools/*.o
+webp.log
