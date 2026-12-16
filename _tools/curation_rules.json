@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "description": "Manual curation overrides for M2TW Visual Codex categories and independent labels.",
+  "moves": {
+    "04_fantasy_humanoid": {
+      "keys": [
+        "banshee",
+        "bounded",
+        "fairy_captain",
+        "fairy_general",
+        "fairy_queen",
+        "great_fairya",
+        "great_fairyb",
+        "great_fairyc",
+        "great_fairyd",
+        "heraldseasons",
+        "humanoid_fairy",
+        "radiant",
+        "redoran_women",
+        "twili_sorceress",
+        "undine",
+        "venus",
+        "veran_fairy"
+      ],
+      "labels": []
+    },
+    "03_fantasy_nonhuman": {
+      "keys": [
+        "bubble1",
+        "drove",
+        "fai_flagman1",
+        "fai_flagman2",
+        "fai_flagman3",
+        "fai_flagman4",
+        "fai_flagman5",
+        "fai_flagman6",
+        "fai_flagman7",
+        "fai_flagman8",
+        "gohma_captain",
+        "gohma_general",
+        "green_fairy",
+        "huskus3",
+        "majora_mask",
+        "majora_seeker",
+        "mistwalker",
+        "oocca_scout1",
+        "pink_fairy",
+        "silent_stalker",
+        "strays",
+        "surveyor",
+        "violet_fairy"
+      ],
+      "labels": []
+    },
+    "02_mounts": [
+      {
+        "keys": ["mount_broodmother", "mount_matriarch"],
+        "labels": ["mount:creature"]
+      },
+      {
+        "keys": ["mount_gerudo"],
+        "labels": ["mount:horse"]
+      }
+    ]
+  },
+  "default_labels": {
+    "01_female": ["female"]
+  }
+}

@@ -102,6 +102,8 @@ export default function CodexPage() {
   const [loading, setLoading] = useState(true);
   const [query, setQuery] = useState('');
   const [modFilter, setModFilter] = useState('');
+  const [labelFilter, setLabelFilter] = useState('');
+  const [curatedFilter, setCuratedFilter] = useState(''); // '' | 'curated' | 'uncurated'
   const [page, setPage] = useState(1);
   const [selectedMesh, setSelectedMesh] = useState(null);
 
@@ -145,6 +147,7 @@ export default function CodexPage() {
     setLoading(true);
     setPage(1);
     setModFilter('');
+    setLabelFilter('');
     fetch(`${dataPrefix}${cat}.json`)
       .then((r) => r.json())
       .then((data) => {
@@ -256,11 +259,20 @@ export default function CodexPage() {
     return Array.from(s).sort();
   }, [meshes]);
 
+  const availableLabels = useMemo(() => {
+    const s = new Set();
+    meshes.forEach((m) => (m.labels || []).forEach((lb) => s.add(lb)));
+    return Array.from(s).sort();
+  }, [meshes]);
+
   const filteredMeshes = useMemo(() => {
     const q = query.trim().toLowerCase();
     return meshes.filter((m) => {
       if (cat === '13_weapons_shields' && weaponSub && m.subcat !== weaponSub) return false;
       if (modFilter && !m.skins.some((s) => s.mod === modFilter)) return false;
+      if (labelFilter && !(m.labels || []).includes(labelFilter)) return false;
+      if (curatedFilter === 'curated' && !m.curated) return false;
+      if (curatedFilter === 'uncurated' && m.curated) return false;
       if (topoFilter) {
         const hasTopo = m.skels.some((sk) => skelNameToTopo[sk.toLowerCase()]?.topo_sha256 === topoFilter);
         if (!hasTopo) return false;
@@ -270,7 +282,8 @@ export default function CodexPage() {
         m.key.toLowerCase().includes(q) ||
         m.msha.toLowerCase().includes(q) ||
         (m.bsha || '').toLowerCase().includes(q) ||
-        (m.tsha || '').toLowerCase().includes(q)
+        (m.tsha || '').toLowerCase().includes(q) ||
+        (m.labels || []).some((lb) => lb.toLowerCase().includes(q))
       )
         return true;
       if ((m.variants_msha || []).some((v) => v.key.toLowerCase().includes(q) || v.msha.toLowerCase().includes(q))) return true;
@@ -289,7 +302,7 @@ export default function CodexPage() {
           s.occ.toLowerCase().includes(q)
       );
     });
-  }, [meshes, query, modFilter, cat, weaponSub, topoFilter, skelNameToTopo]);
+  }, [meshes, query, modFilter, labelFilter, curatedFilter, cat, weaponSub, topoFilter, skelNameToTopo]);
 
   const matchAnimFilter = (a, q) => {
     if (a.rig !== rig) return false;
@@ -499,21 +512,52 @@ export default function CodexPage() {
             }}
           />
           {mode === 'model' && (
-            <select
-              className="codex-select"
-              value={modFilter}
-              onChange={(e) => {
-                setModFilter(e.target.value);
-                setPage(1);
-              }}
-            >
-              <option value="">All Mods ({availableMods.length})</option>
-              {availableMods.map((mod) => (
-                <option key={mod} value={mod}>
-                  {mod}
-                </option>
-              ))}
-            </select>
+            <>
+              <select
+                className="codex-select"
+                value={modFilter}
+                onChange={(e) => {
+                  setModFilter(e.target.value);
+                  setPage(1);
+                }}
+              >
+                <option value="">All Mods ({availableMods.length})</option>
+                {availableMods.map((mod) => (
+                  <option key={mod} value={mod}>
+                    {mod}
+                  </option>
+                ))}
+              </select>
+              {availableLabels.length > 0 && (
+                <select
+                  className="codex-select"
+                  value={labelFilter}
+                  onChange={(e) => {
+                    setLabelFilter(e.target.value);
+                    setPage(1);
+                  }}
+                >
+                  <option value="">All Labels ({availableLabels.length})</option>
+                  {availableLabels.map((lb) => (
+                    <option key={lb} value={lb}>
+                      {lb}
+                    </option>
+                  ))}
+                </select>
+              )}
+              <select
+                className="codex-select"
+                value={curatedFilter}
+                onChange={(e) => {
+                  setCuratedFilter(e.target.value);
+                  setPage(1);
+                }}
+              >
+                <option value="">All Status ({meshes.length})</option>
+                <option value="curated">✓ Curated / 已人工確認 ({meshes.filter((m) => m.curated).length})</option>
+                <option value="uncurated">○ Uncurated / 待整理 ({meshes.filter((m) => !m.curated).length})</option>
+              </select>
+            </>
           )}
           {mode === 'anim' && (
             <div style={{ display: 'flex', gap: 6 }}>
@@ -570,11 +614,13 @@ export default function CodexPage() {
                     </div>
                     <div className="codex-card-body">
                       <div className="codex-card-title" title={m.key}>
+                        {m.curated ? '✓ ' : ''}
                         {m.key}
                       </div>
                       <div className="codex-card-code">
                         {codeRange}
                         {topo ? ` · ${topo.sk_code} (${topo.topo_sha256.slice(0, 8)})` : ''}
+                        {(m.labels || []).length > 0 ? ` · [${m.labels.join(', ')}]` : ''}
                       </div>
                       <div className="codex-card-skel" title={m.skels.join(', ')}>
                         {m.skels.length ? m.skels.join(', ') : 'No skeleton'}
@@ -705,7 +751,18 @@ export default function CodexPage() {
             <div className="codex-modal" onClick={(e) => e.stopPropagation()}>
               <div className="codex-modal-header">
                 <div>
-                  <h2 style={{ margin: 0 }}>{selectedMesh.key}</h2>
+                  <h2 style={{ margin: 0 }}>
+                    {selectedMesh.key}
+                    {(selectedMesh.labels || []).map((lb) => (
+                      <span
+                        key={lb}
+                        className="codex-copy-btn"
+                        style={{ marginLeft: 8, fontSize: '0.7rem', verticalAlign: 'middle' }}
+                      >
+                        {lb}
+                      </span>
+                    ))}
+                  </h2>
                   <div className="codex-modal-sub">
                     Mesh SHA256: <code>{selectedMesh.msha}</code> · Path: <code>{selectedMesh.mp}</code>
                     {selectedMesh.tsha && (
