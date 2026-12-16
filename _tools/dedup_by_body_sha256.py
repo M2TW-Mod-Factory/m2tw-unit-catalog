@@ -20,6 +20,8 @@ WEAPON_PREFIXES = (
     "scabbard",
     "holster",
     "bolts",
+    "attachment",
+    "fodero",
 )
 
 

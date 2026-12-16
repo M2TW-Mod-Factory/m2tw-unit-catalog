@@ -21,6 +21,8 @@ WEAPON_PREFIXES = (
     "scabbard",
     "holster",
     "bolts",
+    "attachment",
+    "fodero",
 )
 HEAD_PREFIXES = ("head", "helmet")
 
@@ -108,14 +110,13 @@ def main():
         order = []
         for m in meshes:
             msha = m["msha"]
-            if m.get("tsha"):
-                torso_cache[msha] = m["tsha"]
-                for v in m.get("variants_msha") or []:
-                    torso_cache[v["msha"]] = m["tsha"]
             if msha not in torso_cache:
                 raw = read_blob(msha)
                 torso_cache[msha] = compute_torso_sha256(raw) if raw else msha
             tsha = torso_cache[msha]
+            for v in m.get("variants_msha") or []:
+                if v["msha"] not in torso_cache:
+                    torso_cache[v["msha"]] = tsha
 
             # Stamp exact mesh + head_spec onto each skin before merging
             enriched_skins = []
