@@ -9,6 +9,7 @@ const config = {
   projectName: 'm2tw-unit-catalog',
   onBrokenLinks: 'warn',
   future: {
+    v4: true,
     faster: true,
   },
   i18n: {
