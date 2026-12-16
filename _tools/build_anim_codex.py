@@ -12,6 +12,7 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, "/home/kiwi/M2TW_Dev/M2EX-Mod-Factory/packages/m2tw-mesh")
 from m2tw_mesh.cas_anim import parse_pack_anim_bytes, parse_skeleton_hierarchy_bytes
 from m2tw_mesh.cas_idx import iter_skeleton_dat_entries
+from m2tw_mesh.cas_mesh import parse_cas_skinned_bytes
 from m2tw_mesh.mesh import extract_mesh_geometry_bytes
 
 DB_PATH = "/home/kiwi/M2TW_Dev/m2ex-data-vault/db/factory.db"
@@ -155,6 +156,73 @@ def main():
         for idx, s in enumerate(sks):
             anim_to_units.setdefault(s, []).append((idx, mod_id, key, d))
 
+    # Parse descr_model_strat* files so SK-STR stratmap skeletons get their native skinned .cas models!
+    strat_to_models = {}
+    for mod_id, rp, fsha in cur.execute("SELECT mod_id, rel_path, sha256 FROM files WHERE lower(rel_path) LIKE '%descr_model_strat%'").fetchall():
+        txt = read_blob(fsha).decode("utf-8", errors="ignore")
+        cur_type, cur_skel, cur_tex, cur_cas = "", "", "", ""
+        def _flush_strat():
+            if cur_skel and cur_cas:
+                strat_to_models.setdefault(cur_skel, []).append((mod_id, cur_type, cur_cas, cur_tex))
+        for line in txt.splitlines():
+            s = line.split(";")[0].strip()
+            if not s:
+                continue
+            low = s.lower()
+            kw = low.split(None, 1)[0]
+            if kw == "type" and " " in s or "\t" in s:
+                parts_kw = s.split(None, 1)
+                if parts_kw[0].lower() == "type" and len(parts_kw) == 2:
+                    _flush_strat()
+                    cur_type = parts_kw[1].strip()
+                    cur_skel, cur_tex, cur_cas = "", "", ""
+                    continue
+            if kw == "skeleton":
+                parts_kw = s.split(None, 1)
+                if len(parts_kw) == 2:
+                    cur_skel = parts_kw[1].strip().lower()
+            elif kw == "texture" and not cur_tex:
+                parts = s.split(",", 1)
+                if len(parts) == 2:
+                    cur_tex = parts[1].strip().replace("\\", "/").lower()
+            elif kw in ("model_flexi_m", "model_flexi_c", "model_flexi") and not cur_cas:
+                parts_kw = s.split(None, 1)
+                if len(parts_kw) == 2:
+                    cur_cas = parts_kw[1].split(",")[0].strip().replace("\\", "/").lower()
+        _flush_strat()
+
+    def load_strat_rep(mod_id, cas_p, tex_p):
+        ck = ("strat", mod_id, cas_p, tex_p)
+        if ck in rep_cache:
+            return rep_cache[ck]
+        c_sha = file_map.get((mod_id, cas_p)) or file_map.get((mod_id, "data/" + cas_p)) or global_cas.get(cas_p) or global_cas.get("data/" + cas_p)
+        if not c_sha:
+            return None
+        g = parse_cas_skinned_bytes(read_blob(c_sha), rel_path=cas_p)
+        if not g.get("valid"):
+            return None
+        t_cands = []
+        if tex_p:
+            t_cands.extend([tex_p, tex_p + ".dds", "data/" + tex_p, "data/" + tex_p + ".dds"])
+        for tr in g.get("texture_refs", []):
+            trl = tr.lower()
+            t_cands.extend([trl, trl + ".dds", "data/" + trl, "data/" + trl + ".dds", "models_strat/" + trl, "models_strat/" + trl + ".dds"])
+        im0 = None
+        for tc in t_cands:
+            tsha = file_map.get((mod_id, tc))
+            if tsha:
+                try:
+                    im0 = decode_tex(read_blob(tsha))
+                    break
+                except Exception:
+                    pass
+        if im0 is None:
+            im0 = Image.new("RGBA", (64, 64), (160, 160, 165, 255))
+        g["is_cas"] = True
+        res = (g, im0, None, False, False)
+        rep_cache[ck] = res
+        return res
+
     rep_cache = {}
 
     def load_rep_model(mod_id, key, d=None, use_secondary=False):
@@ -265,6 +333,15 @@ def main():
         return "fantasy_nonhuman", "nonhuman"
 
     def pick_rep_for_anim(sl: str, rig: str, wstyle: str, tsha: str = ""):
+        if rig == "stratmap" or sl in strat_to_models:
+            shits = strat_to_models.get(sl, [])
+            if not shits and sl in skel_parents:
+                shits = strat_to_models.get(skel_parents[sl], [])
+            shits = sorted(shits, key=lambda x: (0 if x[0] == "vanilla@m2tw" else 1, x[1]))
+            for mod_id, ctype, cas_p, tex_p in shits:
+                rm = load_strat_rep(mod_id, cas_p, tex_p)
+                if rm is not None:
+                    return rm, f"{mod_id}:{ctype}", []
         hits = list(anim_to_units.get(sl, []))
         if not hits:
             cand = re.sub(r"(_?\d+\.\d+|_fast|_slow|_charger|_brawler|_lancer_and_ha|_dup\d+)$", "", sl)
@@ -286,8 +363,8 @@ def main():
         picked = []
         want = [
             ("Idle", ["stand_a_idle", "stand_c_idle", "stand", "idle", "default"]),
-            ("Ready", ["attack_missile_ready", "ready"]),
-            ("Hit", ["at_overhead", "at_mid", "attack_missile_release", "attack", "charge_jump_attack", "charge"]),
+            ("Ready", ["attack_missile_ready", "ready", "walk"]),
+            ("Hit", ["at_overhead", "at_mid", "attack_missile_release", "attack", "charge_jump_attack", "charge", "victory", "build_settlement"]),
         ]
         used_cas = set()
         for label, cands in want:
@@ -326,6 +403,20 @@ def main():
 
         pos = list(g["positions"])
         nrm = list(g["normals"])
+        if g.get("is_cas"):
+            bi = g["bone_indices"]
+            for v in range(g["vertex_count"]):
+                vx, vy, vz = pos[v * 3], pos[v * 3 + 1], pos[v * 3 + 2]
+                b = bi[v] if bi[v] < nb else 0
+                m = wm[b]
+                pos[v * 3] = m[0] * vx + m[4] * vy + m[8] * vz + m[12]
+                pos[v * 3 + 1] = m[1] * vx + m[5] * vy + m[9] * vz + m[13]
+                pos[v * 3 + 2] = m[2] * vx + m[6] * vy + m[10] * vz + m[14]
+            uv = list(g["uvs"])
+            indices = list(g["indices"])
+            tslots = [0] * (len(indices) // 3)
+            return g["vertex_count"], pos, uv, nrm, indices, tslots, im0, None, (0.0, 0.0, 0.0)
+
         bi, bw = g["bone_indices"], g["bone_weights"]
         for v in range(g["vertex_count"]):
             vx, vy, vz = pos[v * 3], pos[v * 3 + 1], pos[v * 3 + 2]
@@ -383,26 +474,31 @@ def main():
         saddle_pos = (wm[si][12], wm[si][13], wm[si][14]) if nb > 0 else (0.0, 0.0, 0.0)
         return g["vertex_count"], pos, uv, nrm, indices, tslots, im0, im1, saddle_pos
 
-    def build_idle_mount(model_key, skel_key):
+    def build_tpose_mount(model_key, saddle_offset=(0.0, 0.0, 0.0)):
         rm = load_rep_model("vanilla@m2tw", model_key)
-        mh = topo_to_hier.get(skel_to_topo.get(skel_key, ""))
-        if not rm or not mh:
+        if not rm:
             return None
-        srec = skel_records.get(skel_key)
-        if not srec:
-            return None
-        kslots = pick_key_slots(srec["slots"])
-        for lbl, _, cas_p in kslots:
-            if lbl == "Idle":
-                an_sha = global_cas.get(cas_p) or global_cas.get(Path(cas_p).name)
-                if an_sha:
-                    an = parse_pack_anim_bytes(read_blob(an_sha))
-                    if an.get("valid"):
-                        return pose_rep(rm, mh, an)
-        return None
+        g, im0, im1, _, _ = rm
+        uv = list(g["uvs"])
+        indices = []
+        scaled = set()
+        for grp, items in g["groups"].items():
+            if not items:
+                continue
+            idxs = items[0]["indices"]
+            u_max = max(uv[i * 2] for i in idxs)
+            if u_max <= 0.51:
+                for i in set(idxs):
+                    if i not in scaled:
+                        uv[i * 2] *= 2.0
+                        scaled.add(i)
+            indices.extend(idxs)
+        tslots = [0] * (len(indices) // 3)
+        return g["vertex_count"], list(g["positions"]), uv, list(g["normals"]), indices, tslots, im0, None, saddle_offset
 
-    horse_posed = build_idle_mount("mount_armoured_horse", "fs_horse") or build_idle_mount("mount_barded_horse", "fs_horse")
-    camel_posed = build_idle_mount("mount_camel", "fs_camel")
+    horse_posed = build_tpose_mount("mount_armoured_horse", (0.0, 0.0, 0.0)) or build_tpose_mount("mount_barded_horse", (0.0, 0.0, 0.0))
+    camel_posed = build_tpose_mount("mount_camel", (0.0, 1.5177, 0.1061))
+    elephant_posed = build_tpose_mount("mount_elephant", (0.0, 0.95, 0.0))
 
     def build_static_siege(mesh_name, tex_name):
         mrow = cur.execute("SELECT sha256 FROM files WHERE lower(replace(rel_path, '\\', '/')) LIKE ? LIMIT 1", (f"%siege_engines/{mesh_name}",)).fetchone()
@@ -411,17 +507,30 @@ def main():
             return None
         g = extract_mesh_geometry_bytes(read_blob(mrow[0]))
         im0 = decode_tex(read_blob(trow[0]))
-        pos = list(g["positions"])
-        # Offset siege engine slightly to +X/+Z so crewman stands beside it clearly
+        raw_pos = g["positions"]
+        pos = list(raw_pos)
+        # Offset siege engine cleanly beside/behind crewman
         for v in range(g["vertex_count"]):
-            pos[v * 3] += 0.95
-            pos[v * 3 + 2] -= 0.25
+            pos[v * 3] += 0.75
+            pos[v * 3 + 2] += 0.55
         uv = list(g["uvs"])
         nrm = list(g["normals"])
+        raw_indices = []
+        body_items = g["groups"].get("body") or []
+        if body_items:
+            raw_indices.extend(body_items[0]["indices"])
+        else:
+            for grp, items in g["groups"].items():
+                if items and "shadow" not in grp.lower() and "smoke" not in grp.lower() and "ball" not in grp.lower():
+                    raw_indices.extend(items[0]["indices"])
+        # Filter out baked muzzle-smoke spheres in front of cannon barrels (raw z < -1.55)
+        is_cannon = any(k in mesh_name for k in ("culverin", "bombard", "basilisk", "serpentine", "cannon"))
         indices = []
-        for grp, items in g["groups"].items():
-            if items:
-                indices.extend(items[0]["indices"])
+        for ti in range(0, len(raw_indices), 3):
+            i0, i1, i2 = raw_indices[ti], raw_indices[ti + 1], raw_indices[ti + 2]
+            if is_cannon and (raw_pos[i0 * 3 + 2] < -1.55 or raw_pos[i1 * 3 + 2] < -1.55 or raw_pos[i2 * 3 + 2] < -1.55):
+                continue
+            indices.extend((i0, i1, i2))
         tslots = [0] * (len(indices) // 3)
         return g["vertex_count"], pos, uv, nrm, indices, tslots, im0, None, (0.0, 0.0, 0.0)
 
@@ -532,9 +641,10 @@ def main():
         slots = info["slots"]
         key_slots = pick_key_slots(slots)
 
-        hier = topo_to_hier.get(tsha)
-        if not hier:
-            sk_sha = global_cas.get(f"data/animations/_skeletons/{sl}.cas")
+        sk_own = global_cas.get(f"data/animations/_skeletons/{sl}.cas")
+        hier = parse_skeleton_hierarchy_bytes(read_blob(sk_own)) if (rig == "stratmap" and sk_own) else topo_to_hier.get(tsha)
+        if not hier or not hier.get("valid"):
+            sk_sha = sk_own
             if not sk_sha and rig == "humanoid":
                 sk_sha = global_cas.get("data/animations/_skeletons/mtw2_swordsman.cas")
             elif not sk_sha and rig == "mount":
@@ -547,7 +657,12 @@ def main():
         if rep is not None and hier and hier.get("valid") and key_slots:
             is_mount_skel = tsha in ("2dc55ee33136", "005203d9bf9e", "b680dc30a438", "0c74f46d5923")
             is_rider_anim = (not is_mount_skel) and len(hier["bones"]) >= 19 and any(k in sl for k in ("_hr_", "_cr_", "hr_", "cr_", "rider", "cavalry"))
-            mp = (camel_posed if ("_cr_" in sl or "camel" in sl) else horse_posed) if is_rider_anim else None
+            if weapon_style == "elephant_crew":
+                mp = elephant_posed
+            elif is_rider_anim:
+                mp = camel_posed if ("_cr_" in sl or "camel" in sl) else horse_posed
+            else:
+                mp = None
             if mp is None and rig == "siege":
                 for sk_k, sp_val in siege_props.items():
                     if sk_k in sl and sp_val is not None:
@@ -573,7 +688,7 @@ def main():
                 strip = Image.new("RGBA", (160 * len(tiles), 160), (30, 34, 42, 255))
                 for i_t, t_im in enumerate(tiles):
                     strip.paste(t_im, (i_t * 160, 0))
-                out_name = f"anim_{hashlib.sha256((sl + '|' + rep_unit + '|v4').encode()).hexdigest()[:12]}.webp"
+                out_name = f"anim_{hashlib.sha256((sl + '|' + rep_unit + '|v6').encode()).hexdigest()[:12]}.webp"
                 strip.save(IMG_DIR / out_name, "WEBP", quality=82, method=4)
                 strip_img_name = out_name
                 rendered_strips += 1

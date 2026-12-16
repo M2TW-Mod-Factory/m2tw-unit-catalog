@@ -223,7 +223,7 @@ export default function CodexPage() {
     setWeaponSub('');
     setAnimStyle('');
     setTopoFilter('');
-    setShowOrphans(rigId === 'stratmap');
+    setShowOrphans(false);
     setPage(1);
     if (rigId === 'stratmap') {
       setMode('anim');
@@ -507,18 +507,16 @@ export default function CodexPage() {
           )}
           {mode === 'anim' && (
             <div style={{ display: 'flex', gap: 6 }}>
-              {rig !== 'stratmap' && (
-                <button
-                  type="button"
-                  className={`codex-tab ${!showOrphans ? 'active' : ''}`}
-                  onClick={() => {
-                    setShowOrphans(false);
-                    setPage(1);
-                  }}
-                >
-                  Visual Previews ({filteredAnims.length})
-                </button>
-              )}
+              <button
+                type="button"
+                className={`codex-tab ${!showOrphans ? 'active' : ''}`}
+                onClick={() => {
+                  setShowOrphans(false);
+                  setPage(1);
+                }}
+              >
+                Visual Previews ({filteredAnims.length})
+              </button>
               <button
                 type="button"
                 className={`codex-tab ${showOrphans ? 'active' : ''}`}
@@ -527,7 +525,7 @@ export default function CodexPage() {
                   setPage(1);
                 }}
               >
-                {rig === 'stratmap' ? `Stratmap Table (${filteredOrphans.length})` : `Orphan / Unlinked Table (${filteredOrphans.length})`}
+                Orphan / Unlinked Table ({filteredOrphans.length})
               </button>
             </div>
           )}
