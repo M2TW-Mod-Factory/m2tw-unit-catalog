@@ -1,0 +1,51 @@
+# `pruss_militia_senior_sp_ug1`
+
+> **分類**：東歐與斯拉夫文化圈 ｜ **Mesh SHA256**：`042395f50b4e6479919d67458d5d6f50a0a3b435bc492ab7b9b7d0d3f02f9cab` ｜ **收錄皮膚數**：2 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_index.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/rus/models/rus_prussian_militia_lod0.mesh`
+- **可對應骨架**：`MTW2_Spear`, `MTW2_Spear_primary`, `fs_test_shield`
+- **引用兵種**：sship@0.99b3: smolensk infantry (Eastern Spearmen)
+
+---
+
+## M2-01595｜派系皮膚：`russia`
+- **短碼**：`M2-01595` ｜ **組合 SHA256**：`68be69a635ef03afd065d44baa62069e606be5ce81e8e3eb56d9ae8af391a913`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/68be69a635ef03af__front.webp) | ![back](/images/68be69a635ef03af__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/68be69a635ef03af__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `042395f50b4e6479919d67458d5d6f50a0a3b435bc492ab7b9b7d0d3f02f9cab`<br>Diffuse: `eee6f5af1c0d3d2ff8dde8324ef9537e67ffff258732d7d87b7838357c25e4b5`<br>Attachment: `e3bb7440a28ebc4ad175ad7c9c5988364a82adfaa80e911f7962f5fad4342021`<br>Normal: `1aa40db043b85a98b3f3843566aa134c94bb5f4ca259141f48946638ce5ce9e9` |
+| **出處** | `broken_crescent_kingdoms@2.4`/pruss_militia_senior_sp_ug1(`polock`), `broken_crescent_kingdoms@2.4`/pruss_militia_senior_sp_ug1(`russia`), `broken_crescent_kingdoms@2.4`/smolensk_infantry(`polock`), `broken_crescent_kingdoms@2.4`/smolensk_infantry(`russia`), `roc_lma_ix@1.0`/smolensk_infantry(`bulgaria`), `roc_lma_ix@1.0`/smolensk_infantry(`kievan_rus`) ...（共 8 處） |
+| **皮膚路徑** | `unit_models/rus/textures/rus_prusian_militia.texture` |
+| **素體子網格** | `helmet`: helmet_02 (+4), `head`: face_01 (+2), `legs`: leg_01 (+2), `body`: body_01 (+3), `attachments1`: bag_06 (+5), `attachments0`: nosh_03 (+2) |
+| **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 156 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment4` (barmica_01, barmica_02, barmica_03), `primaryactive0` (spear_05, spear_01, spear_02, spear_03, spear_04), `shield0` (shield_06, shield_01, shield_02, shield_03, shield_04, shield_05)<br>配件貼圖：`unit_models/rus/attachments/rus_equipment_base_kiy.texture`, `unit_models/rus/attachments/rus_equipment_base_suz.texture`, `unit_models/rus/attachments/rus_equipment_base_nov.texture`, `unit_models/rus/attachments/rus_equipment_base_reb.texture` |
+
+---
+
+## M2-03191｜派系皮膚：`poland`
+- **短碼**：`M2-03191` ｜ **組合 SHA256**：`7d847fecde06034eb1c040402e0e13c489466c1fbea26f0cdf3e7a057c5e5af2`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/7d847fecde06034e__front.webp) | ![back](/images/7d847fecde06034e__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/7d847fecde06034e__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `042395f50b4e6479919d67458d5d6f50a0a3b435bc492ab7b9b7d0d3f02f9cab`<br>Diffuse: `eee6f5af1c0d3d2ff8dde8324ef9537e67ffff258732d7d87b7838357c25e4b5`<br>Attachment: `a8ce521eb9ace815da86083f059fb4d0fa17e2ffc58e6a6d0fcaf1dd7bff3992`<br>Normal: `1aa40db043b85a98b3f3843566aa134c94bb5f4ca259141f48946638ce5ce9e9` |
+| **出處** | `roc_lma_ix@1.0`/smolensk_infantry(`merc`), `roc_lma_ix@1.0`/smolensk_infantry(`poland`), `roc_lma_ix@1.0`/smolensk_infantry(`slave`), `sship@0.99b3`/smolensk_infantry(`slave`) |
+| **皮膚路徑** | `unit_models/rus/textures/rus_prusian_militia.texture` |
+| **素體子網格** | `helmet`: helmet_02 (+4), `head`: face_01 (+2), `legs`: leg_01 (+2), `body`: body_01 (+3), `attachments1`: bag_06 (+5), `attachments0`: nosh_03 (+2) |
+| **動作清單** | `MTW2_Fast_Spear` (`default`, `run`)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment4` (barmica_01, barmica_02, barmica_03), `primaryactive0` (spear_05, spear_01, spear_02, spear_03, spear_04), `shield0` (shield_06, shield_01, shield_02, shield_03, shield_04, shield_05)<br>配件貼圖：`unit_models/rus/attachments/rus_equipment_base_kiy.texture`, `unit_models/rus/attachments/rus_equipment_base_suz.texture`, `unit_models/rus/attachments/rus_equipment_base_nov.texture`, `unit_models/rus/attachments/rus_equipment_base_reb.texture` |
+
+---

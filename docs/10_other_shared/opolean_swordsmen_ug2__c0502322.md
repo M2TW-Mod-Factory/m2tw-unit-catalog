@@ -1,0 +1,30 @@
+# `opolean_swordsmen_ug2`
+
+> **分類**：其他與共用模型 ｜ **Mesh SHA256**：`c0502322b154a8cdcf902aeda1b6ab99c814dfab0b86aac64286b0cad944c0ec` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_index.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/en_lmail_hmail/opolean_swordsmen_ug2_lod0.mesh`
+- **可對應骨架**：`MTW2_2HSwordsman`, `MTW2_2HSwordsman_Primary`
+- **引用兵種**：crpfr@1.0: opolean swordsmen (Opolean Swordsmen)
+
+---
+
+## M2-16871｜派系皮膚：`slave`
+- **短碼**：`M2-16871` ｜ **組合 SHA256**：`4b184f28bc9991471ae9b514fb49797a0b513d59502564fa84f065a47cfe5792`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/4b184f28bc999147__front.webp) | ![back](/images/4b184f28bc999147__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/4b184f28bc999147__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `c0502322b154a8cdcf902aeda1b6ab99c814dfab0b86aac64286b0cad944c0ec`<br>Diffuse: `f30b58dc64595c1363c504ef4f860d126c235959743289b8cb6dcd715d120214`<br>Attachment: `28cb80c09be5f9e78bfe69ca5789727ddbcd2c8bdf6362d99e215618bf37bc37`<br>Normal: `ed432197d02e6549507899227f8f5b622d9f09cb1e8bf8b72ca10695b58573c1` |
+| **出處** | `crpfr@1.0`/opolean_swordsmen_ug2(`slave`) |
+| **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/en_lmail_hmail_rebels.texture` |
+| **素體子網格** | `arms`: arms_Lmail_01 (+4), `legs`: legs_01 (+3), `hands`: hands_01, `body`: H_mail_body_01 (+2), `head`: Barrel_Helmet_03 (+2), `attachments3`: teeth |
+| **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 208 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (claymore_65), `primaryactive1` (claymore_66)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_opole_diff.texture`, `unit_models/AttachmentSets/Final European Archer_slave_diff.texture` |
+
+---

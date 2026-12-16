@@ -1,0 +1,30 @@
+# `cossack_musketeers`
+
+> **分類**：南歐與地中海文化圈 ｜ **Mesh SHA256**：`ebaa0eb7c9c6653115b10e557d63650e5b1fa22c55cf4f438db9a0acb22a79d8` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_index.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/ee_peasant_leather/cossack_musketeers_lod0.mesh`
+- **可對應骨架**：`MTW2_Fast_Musket`, `MTW2_Non_Shield_Fast`, `MTW2_Musket_Primary`, `MTW2_Sword_Primary`
+- **引用兵種**：crpfr@1.0: cossack musketeers (Cossack Musketeers)
+
+---
+
+## M2-19214｜派系皮膚：`papal_states`
+- **短碼**：`M2-19214` ｜ **組合 SHA256**：`6915943eb3790c0f7a95dca47ccb27fe87a3df94f256a5d2bc5f02951a0a0328`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/6915943eb3790c0f__front.webp) | ![back](/images/6915943eb3790c0f__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/6915943eb3790c0f__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `ebaa0eb7c9c6653115b10e557d63650e5b1fa22c55cf4f438db9a0acb22a79d8`<br>Diffuse: `f0539c2c005267a1eb8a0103b654c48083c3edc4888eea40b934047978ecb890`<br>Attachment: `361dcb21c4130999fd72fe1e3835d0c38fa9c7d66dd07f66bec617a654172369`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
+| **出處** | `crpfr@1.0`/cossack_musketeers(`papal_states`) |
+| **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_polock.texture` |
+| **素體子網格** | `head`: head_08 (+6), `body`: Body 08 (+2), `legs`: legs 08 (+2), `arms`: Arms09 (+2), `helmet`: Hat, `hands`: hands_06 |
+| **動作清單** | `MTW2_Fast_Musket` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (musket_30), `primaryactive1` (musket_31), `ramrod0` (hand ramrod_42), `equipment20` (powderhorn_46, powderhorn_47)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_russia_diff.texture`, `unit_models/AttachmentSets/Final European CB Gun_novgorod_diff.texture` |
+
+---

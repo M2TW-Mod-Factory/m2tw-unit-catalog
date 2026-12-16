@@ -1,0 +1,27 @@
+# `great_deku_tree`
+
+> **分類**：奇幻與異世界模組（Hyrule / TES / Beleriand / Thera） ｜ **Mesh SHA256**：`d6dbdbcc4d2270880dae8ff9bd258ee93bbd59d9af56de238b95579beb202b91` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_index.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/kokiri/kok_greatdekutree_lod0.mesh`
+- **可對應骨架**：`fs_greatdekutree`
+- **引用兵種**：hyrule@4.7: the great deku tree (The Great Deku Tree)
+
+---
+
+## M2-05515｜派系皮膚：`kokiri`
+- **短碼**：`M2-05515` ｜ **組合 SHA256**：`76e5732b964626b54d57d0695df7cf152f3731d03fc89064012f88c8f1125f9c`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/76e5732b964626b5__front.webp) | ![back](/images/76e5732b964626b5__back.webp) |
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `d6dbdbcc4d2270880dae8ff9bd258ee93bbd59d9af56de238b95579beb202b91`<br>Diffuse: `84bfb3843d77f86d320e9cdda49903c7143f74e9454f4a36ccbe448747f925a3`<br>Normal: `d0f606ad0753db4584c6ac1890f26b096d4ea434adbac5ab66faaa486a02b335` |
+| **出處** | `hyrule@4.7`/great_deku_tree(`kokiri`), `hyrule@4.7`/great_deku_tree(`majora`), `hyrule@4.7`/great_deku_tree(`slave`) |
+| **皮膚路徑** | `unit_models/_units/kokiri/textures/kok_tree.texture` |
+| **素體子網格** | `body`: body_01 |
+| **動作清單** | `fs_greatdekutree` (`attack_mid_centre_1`, `attack_mid_high_1`, `attack_mid_low_1`, `charge`, `charge_attack`, `default`, `die_backward_1`, `die_forward_1` 等 31 項) |
+| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+
+---

@@ -1,0 +1,30 @@
+# `polish_shooters`
+
+> **分類**：東歐與斯拉夫文化圈 ｜ **Mesh SHA256**：`87e94de3713aed48374d0589758418e8ac7c977ddae3294852cdf54cdcf0d2b9` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_index.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/en_peasant_padded/polish_shooters_lod0.mesh`
+- **可對應骨架**：`MTW2_HR_Crossbow`, `MTW2_HR_Mace`, `MTW2_HR_Crossbow_Primary`, `fs_test_shield`, `MTW2_Mace_Primary`
+- **引用兵種**：bellum_crucis@7.0: polish shooters (Strzelcy konni)
+
+---
+
+## M2-01479｜派系皮膚：`poland`
+- **短碼**：`M2-01479` ｜ **組合 SHA256**：`84ecb6a6094b05d2ad7802d394f573baa433d96c72c61667810163f446af9e05`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/84ecb6a6094b05d2__front.webp) | ![back](/images/84ecb6a6094b05d2__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/84ecb6a6094b05d2__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `87e94de3713aed48374d0589758418e8ac7c977ddae3294852cdf54cdcf0d2b9`<br>Diffuse: `1a5bb86972e1a9237541ed791785c2a9edbdd190a55140f1fbdf72cadf3941eb`<br>Attachment: `86f225345def473eecf8b5359e8bfcd21c44332e282f57176c9d3052fb788003`<br>Normal: `8ac0b8e5cb590d58694b4678f1378e52f901c75e080c0139f596c2ce2bb751a4` |
+| **出處** | `bellum_crucis@7.0`/polish_shooters(`barons`), `bellum_crucis@7.0`/polish_shooters(`poland`) |
+| **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_poland.texture` |
+| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `body`: Padded_body_01 (+2), `helmet`: helmet01 (+1), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `collo`: collo, `barba`: barba_01 (+1) |
+| **動作清單** | `MTW2_HR_Crossbow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (1h axe secondary_18), `secondaryactive1` (1h axe secondary_19, 1h axe secondary_20, 1h axe secondary_21), `primaryactive0` (cav crossbow_27), `primaryactive1` (cav crossbow_28), `equipment0` (cb quiver_41), `shieldactive0` (lithuanian plain back_73, lithuanian plain back_74, lithuanian plain back_75, lithuanian plain back_76, lithuanian plain back_77), `shieldpassive0` (lithuanian plain back_78, lithuanian plain back_79, lithuanian plain back_80, lithuanian plain back_81, lithuanian plain back_82)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_poland_diff.texture`, `unit_models/AttachmentSets/Final European CB Gun_slave_diff.texture` |
+
+---

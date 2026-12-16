@@ -1,0 +1,30 @@
+# `husaria_refbg`
+
+> **分類**：奇幻與異世界模組（Hyrule / TES / Beleriand / Thera） ｜ **Mesh SHA256**：`fee60dbf015cfe1ee52e9232557fc384ba4caf3233b08883f574d68f9631578c` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_index.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/poland/husaria_refbg_lod0.mesh`
+- **可對應骨架**：`MTW2_HR_Sword`, `MTW2_Sword_Primary`, `fs_test_shield`
+- **引用兵種**：thera@4.0: drl bodyguard (Boyar Guard)
+
+---
+
+## M2-06550｜派系皮膚：`poland`
+- **短碼**：`M2-06550` ｜ **組合 SHA256**：`16a26c636739e171dd66cc56110741aa437bd866c1caec3326813e0df1f0d258`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/16a26c636739e171__front.webp) | ![back](/images/16a26c636739e171__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/16a26c636739e171__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `fee60dbf015cfe1ee52e9232557fc384ba4caf3233b08883f574d68f9631578c`<br>Diffuse: `94b1b73028c7ce03dabd9c8e015012b55c16895ffb02ac8c18ed8869c404ed37`<br>Attachment: `1f6da674333d576d3d08f6ce12d0616239f250890f33bd3bef021ba189480384`<br>Normal: `cc1db857875bec28d1719473539bb9bd77602b59b075c81ad54e4c62d310b2c6` |
+| **出處** | `thera@4.0`/husaria_refbg(`cehia`), `thera@4.0`/husaria_refbg(`poland`), `thera@4.0`/husaria_refbg(`slave`) |
+| **皮膚路徑** | `unit_models/_units/poland/textures/husaria_ref.texture` |
+| **素體子網格** | `body`: rn_plate_body_01 (+1), `hands`: hands_01, `head`: head_20 (+2), `helmet`: rn_half_plate_helmet_04 (+1), `attachments5`: nasal2 (+1), `attachments4`: dolny_helm, `arms`: arms_Lmail_01 (+1), `attachments2`: rn_plate_shoulder_armor, `attachments1`: karwasze, `legs`: Legs 3 (+1), `attachments7`: skrzydla |
+| **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (cape_22, cape_23, cape_24), `primaryactive0` (scimitar secondary_3)<br>配件貼圖：`unit_models/_Units/Poland/textures/husaria_ref2.texture` |
+
+---

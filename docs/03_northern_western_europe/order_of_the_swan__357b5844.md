@@ -1,0 +1,30 @@
+# `order_of_the_swan`
+
+> **分類**：北歐與西歐文化圈 ｜ **Mesh SHA256**：`357b58441001989386d37e18e901113038d518a97255c3a90aeca2d8b8a10104` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_index.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/cm_standard/order_of_the_swan_lod0.mesh`
+- **可對應骨架**：`MTW2_HR_Lance`, `MTW2_HR_Sword`, `MTW2_HR_Lance_Primary`, `fs_test_shield`, `MTW2_Sword_Primary`
+- **引用兵種**：crpfr@1.0: order of the swan (Order of the Swan)
+
+---
+
+## M2-12591｜派系皮膚：`hre`
+- **短碼**：`M2-12591` ｜ **組合 SHA256**：`2d80c7b2c3fe86313674bf1f184370e8d03d52ba4e77fa3161e59a0dd3018069`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/2d80c7b2c3fe8631__front.webp) | ![back](/images/2d80c7b2c3fe8631__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/2d80c7b2c3fe8631__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `357b58441001989386d37e18e901113038d518a97255c3a90aeca2d8b8a10104`<br>Diffuse: `381601a1f350b5190c47a3a70104a46977814af36f128607b37b814cb313c034`<br>Attachment: `ad1fd954502cd661d2407ec00fb67d8cf253ba9c39d3d61e6aaaaa742e2bea47`<br>Normal: `10555def85842b9e146135c6cdad2a08e1ae9d6f314f1d1bd1e1622900c0ae64` |
+| **出處** | `crpfr@1.0`/order_of_the_swan(`france`), `crpfr@1.0`/order_of_the_swan(`hre`) |
+| **皮膚路徑** | `unit_models/_units/cm_standard/textures/cm_standard_swanorder.texture` |
+| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `arms`: arms_Lmail_02 (+1), `body`: H_mail_body_01 (+5), `head`: Barrel_Helmet_03 (+2) |
+| **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 71 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword secondary_4, sword secondary_5, sword secondary_6), `secondaryactive1` (sword secondary_10, sword secondary_11, sword secondary_12), `shield0` (heater alt_17, heater alt_18, heater alt_19, heater alt_20), `primaryactive0` (heavy lance_21, heavy lance_22, heavy lance_23, heavy lance_24, heavy lance_25, heavy lance_26, heavy lance_27, heavy lance_28, heavy lance_29, heavy lance_30, heavy lance_31), `primaryactive1` (heavy lance_32, heavy lance_33, heavy lance_34, heavy lance_35, heavy lance_36, heavy lance_37, heavy lance_38, heavy lance_39, heavy lance_40, heavy lance_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Crusader_swan_diff.texture` |
+
+---

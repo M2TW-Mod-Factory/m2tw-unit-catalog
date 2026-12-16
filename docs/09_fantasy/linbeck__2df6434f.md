@@ -1,0 +1,27 @@
+# `linbeck`
+
+> **分類**：奇幻與異世界模組（Hyrule / TES / Beleriand / Thera） ｜ **Mesh SHA256**：`2df6434f162c461eae4da08356598b9c8979418027d8351afdf73dd57f194871` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_index.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/_units/labrynna/hyl_linebeck1_lod0.mesh`
+- **可對應骨架**：`MTW2_Non_Shield`, `MTW2_Sword_Primary`, `MTW2_HR_Non_Shield`, `MTW2_Elephant_Crew`
+- **引用兵種**：（戰馬／共用模型或僅供 modeldb 調用）
+
+---
+
+## M2-04927｜派系皮膚：`labrynna`
+- **短碼**：`M2-04927` ｜ **組合 SHA256**：`319f3e1fdbd783aa872504f66a77b3707abd587e80131dce6b0c1f3064887e06`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/319f3e1fdbd783aa__front.webp) | ![back](/images/319f3e1fdbd783aa__back.webp) |
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `2df6434f162c461eae4da08356598b9c8979418027d8351afdf73dd57f194871`<br>Diffuse: `a2b6f16491e4a2e4bb3d7310661afa7367a993e90d446e964ee25fb23d7306af`<br>Attachment: `a2b6f16491e4a2e4bb3d7310661afa7367a993e90d446e964ee25fb23d7306af`<br>Normal: `0ca1eaa0fc636f168822a3d394052230c211f49fae9676cd508c4db993e1cfd4` |
+| **出處** | `hyrule@11.0`/linbeck(`labrynna`), `hyrule@11.0`/linbeck(`merc`), `hyrule@11.0`/linbeck(`slave`) |
+| **皮膚路徑** | `unit_models/_units/labrynna/textures/hyl_newh2.texture` |
+| **素體子網格** | `body`: body_01, `head`: head_01, `legs`: coat_01, `arms`: weap_01 |
+| **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
+| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/_Units/labrynna/textures/hyl_newh2.texture` |
+
+---

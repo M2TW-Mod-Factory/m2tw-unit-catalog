@@ -1,0 +1,27 @@
+# `manqingtaijian`
+
+> **分類**：東亞與中華文化圈 ｜ **Mesh SHA256**：`25b9fa820b7d0fcb13784d16bbb8bd375eb9f8eff70228c4219c234c606fb9c1` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_index.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/qing/manqintaijian_lod0.mesh`
+- **可對應骨架**：`MTW2_Spear_new`, `MTW2_Spear_primary_new`, `MTW2_HR_Sword_new`, `MTW2_Sword_Primary_new`
+- **引用兵種**：（戰馬／共用模型或僅供 modeldb 調用）
+
+---
+
+## M2-00324｜派系皮膚：`byzantium`
+- **短碼**：`M2-00324` ｜ **組合 SHA256**：`57a8bb61c18c73cf6d1efe7986729c22d6ccb32b3dd8b1e0b26b659b4e97e404`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/57a8bb61c18c73cf__front.webp) | ![back](/images/57a8bb61c18c73cf__back.webp) |
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `25b9fa820b7d0fcb13784d16bbb8bd375eb9f8eff70228c4219c234c606fb9c1`<br>Diffuse: `3590ddb07b72ceb1a818c230b2c4d4104265cd5904d39c237038e27f56e896a7`<br>Attachment: `3590ddb07b72ceb1a818c230b2c4d4104265cd5904d39c237038e27f56e896a7`<br>Normal: `eacbde7de23020565ee7a3e3841570d85716f8e19ae5c76d72b1c07a3efdde61` |
+| **出處** | `hansoul_totalwar@1.0`/manqingtaijian(`byzantium`), `hansoul_totalwar@1.0`/manqingtaijian(`merc`), `hansoul_totalwar@1.0`/manqingtaijian(`slave`) |
+| **皮膚路徑** | `unit_models/qing/textures/manqingtaijian.texture` |
+| **素體子網格** | `shenti`: shenti, `huangshan`: huangshan, `xiezi`: xiezi, `maozi`: maozi, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
+| **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/manqingtaijian.texture` |
+
+---

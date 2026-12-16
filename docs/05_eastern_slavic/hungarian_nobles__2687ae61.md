@@ -1,0 +1,30 @@
+# `hungarian_nobles`
+
+> **分類**：東歐與斯拉夫文化圈 ｜ **Mesh SHA256**：`2687ae615a906f5691aa7415f64d8eb2a2ca3ab23ed81c2287cb76811fbdac1e` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_index.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/cumans/models/alan_druzhina_aldarov_lod0.mesh`
+- **可對應骨架**：`MTW2_HR_Bow`, `MTW2_HR_Sword`, `MTW2_HR_Bow_Primary`, `fs_test_shield`, `MTW2_Sword_Primary`
+- **引用兵種**：sship@0.99b3: hungarian nobles (Magyar Nobles)
+
+---
+
+## M2-03952｜派系皮膚：`hungary`
+- **短碼**：`M2-03952` ｜ **組合 SHA256**：`0996106f0a30b84e291fcca25d58d9916ac2cc50672fa4abaac6f27898e8efad`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/0996106f0a30b84e__front.webp) | ![back](/images/0996106f0a30b84e__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/0996106f0a30b84e__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `2687ae615a906f5691aa7415f64d8eb2a2ca3ab23ed81c2287cb76811fbdac1e`<br>Diffuse: `1bac69fc5966545f4c58952c408d9d79f50bf8c3b86cedcf31fa5245122ae3a2`<br>Attachment: `ff92b3e65d42587d0fcf16f8b1420f022d223719850f7e46c9d54109f04174d9`<br>Normal: `f4a14fc4025fb70a8a9f9326536125d6ad84a2ae8212a5649bca65828b4675ce` |
+| **出處** | `sship@0.99b3`/hungarian_nobles(`hungary`), `sship@0.99b3`/hungarian_nobles_ug1(`hungary`) |
+| **皮膚路徑** | `unit_models/cumans/textures/hungarian_nobles.texture` |
+| **素體子網格** | `legs`: leg_03 (+2), `helmet`: helmet_07 (+6), `head`: head_05 (+4), `body`: body_04 (+3), `attachments6`: flaga_04 (+3), `attachments3`: saadak_l_01 (+2), `attachments7`: nozh_01 (+2), `attachments4`: nozhhy_01 (+1), `attachments5`: sumka_01 (+1), `attachments2`: kolchan_u_u_01 (+5) |
+| **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 101 項)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (weapon_bow_01, weapon_bow_02), `secondaryactive0` (weapon_sablia_01, weapon_sablia_02), `shieldpassive0` (midle_shield_01, midle_shield_02, midle_shield_03, midle_shield_04, midle_shield_05, midle_shield_06, midle_shield_07, midle_shield_08, midle_shield_10, midle_shield_09, midle_shield_11, midle_shield_12, midle_shield_13), `shieldactive0` (midle_shield_14, midle_shield_15, midle_shield_16, midle_shield_17, midle_shield_18, midle_shield_19, midle_shield_20, midle_shield_21, midle_shield_22, midle_shield_23, midle_shield_24, midle_shield_25, midle_shield_26)<br>配件貼圖：`unit_models/cumans/attachments/hung_equipment_base.texture` |
+
+---

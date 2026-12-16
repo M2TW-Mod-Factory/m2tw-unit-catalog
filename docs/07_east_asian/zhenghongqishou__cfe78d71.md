@@ -1,0 +1,30 @@
+# `zhenghongqishou`
+
+> **分類**：東亞與中華文化圈 ｜ **Mesh SHA256**：`cfe78d712e55d36fabbfe394d0719e6f2ad36b2bde14aa7cd00d31648b2f3273` ｜ **收錄皮膚數**：1 ｜ [返回分類目錄](README.md) ｜ [總目錄](../00_index.md)
+
+- **Mesh 路徑（LOD0）**：`unit_models/qing/zhenghongqishou_lod0.mesh`
+- **可對應骨架**：`MTW2_Spear_new`, `MTW2_Spear_primary_new`, `MTW2_HR_Sword_new`, `MTW2_Sword_Primary_new`
+- **引用兵種**：（戰馬／共用模型或僅供 modeldb 調用）
+
+---
+
+## M2-00694｜派系皮膚：`byzantium`
+- **短碼**：`M2-00694` ｜ **組合 SHA256**：`5fe6045f38a652ee863ef39510082943e505dea911613e0767f65ddf21d2dd0e`
+
+| 正面 T-pose（無武裝） | 背面 T-pose（無武裝） |
+|:---:|:---:|
+| ![front](/images/5fe6045f38a652ee__front.webp) | ![back](/images/5fe6045f38a652ee__back.webp) |
+
+**頭部／頭盔變體特寫**：
+![heads](/images/5fe6045f38a652ee__heads.webp)
+
+| 項目 | 詳細資料 |
+|:---|:---|
+| **精準資產 SHA256** | Mesh: `cfe78d712e55d36fabbfe394d0719e6f2ad36b2bde14aa7cd00d31648b2f3273`<br>Diffuse: `0ac9bd62a7fa1ce35f43515ee1beb82110f02329d194dadc7919058063530bef`<br>Attachment: `470f96520b619436ed21d1aed9625fb5165928028901977c5b40c84f1735abde`<br>Normal: `46b2a5eb20991d65702193d183cbdb0a011df32f7f91bd43f81bc50ea40fd56e` |
+| **出處** | `hansoul_totalwar@1.0`/zhenghongqishou(`byzantium`), `hansoul_totalwar@1.0`/zhenghongqishou(`slave`) |
+| **皮膚路徑** | `unit_models/qing/textures/baiqizh.texture` |
+| **素體子網格** | `limbs`: limbs_01, `body`: body1, `head`: face_01 (+2), `foot`: foot_01, `helmet`: heavy_helmet_03 |
+| **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/Zhengdaqingqizi.texture` |
+
+---
