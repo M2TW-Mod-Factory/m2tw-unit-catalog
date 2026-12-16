@@ -266,7 +266,8 @@ export default function CodexPage() {
         if (!hasTopo) return false;
       }
       if (!q) return true;
-      if (m.key.toLowerCase().includes(q) || m.msha.toLowerCase().includes(q)) return true;
+      if (m.key.toLowerCase().includes(q) || m.msha.toLowerCase().includes(q) || (m.bsha || '').toLowerCase().includes(q)) return true;
+      if ((m.variants_msha || []).some((v) => v.key.toLowerCase().includes(q) || v.msha.toLowerCase().includes(q))) return true;
       if (m.edu.toLowerCase().includes(q)) return true;
       if (m.skels.some((sk) => sk.toLowerCase().includes(q) || skelNameToTopo[sk.toLowerCase()]?.topo_sha256?.includes(q) || skelNameToTopo[sk.toLowerCase()]?.sk_code?.toLowerCase().includes(q))) return true;
       return m.skins.some(
@@ -696,7 +697,19 @@ export default function CodexPage() {
                   <h2 style={{ margin: 0 }}>{selectedMesh.key}</h2>
                   <div className="codex-modal-sub">
                     Mesh SHA256: <code>{selectedMesh.msha}</code> · Path: <code>{selectedMesh.mp}</code>
+                    {selectedMesh.bsha && (
+                      <>
+                        {' '}
+                        · Body SHA256: <code>{selectedMesh.bsha.slice(0, 12)}</code>
+                      </>
+                    )}
                   </div>
+                  {selectedMesh.variants_msha && selectedMesh.variants_msha.length > 1 && (
+                    <div className="codex-modal-sub">
+                      Merged Weapon-Mesh Variants ({selectedMesh.variants_msha.length}):{' '}
+                      {selectedMesh.variants_msha.map((v) => v.key).join(', ')}
+                    </div>
+                  )}
                   <div className="codex-modal-sub">
                     Skeletons / Actions:{' '}
                     {selectedMesh.skels.map((s) => (
