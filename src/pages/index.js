@@ -4,6 +4,37 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 const PAGE_SIZE = 36;
 
+const RIG_TABS = [
+  {
+    id: 'humanoid',
+    code: 'SK-HUM',
+    label: 'SK-HUM · Humanoid / 人形骨架',
+    cats: [
+      '01_female',
+      '04_fantasy_humanoid',
+      '05_northern_western_europe',
+      '06_southern_mediterranean',
+      '07_eastern_slavic',
+      '08_middle_eastern_islamic',
+      '09_east_asian',
+      '10_mesoamerican',
+      '11_other_shared',
+    ],
+  },
+  { id: 'mount', code: 'SK-MNT', label: 'SK-MNT · Mount / 坐騎骨架', cats: ['02_mounts'] },
+  { id: 'fantasy_nonhuman', code: 'SK-NON', label: 'SK-NON · Non-Human / 奇幻非人骨架', cats: ['03_fantasy_nonhuman'] },
+  { id: 'siege', code: 'SK-SGE', label: 'SK-SGE · Siege / 攻城器具骨架', cats: ['12_siege_engines'] },
+  { id: 'weapons', code: 'SK-WEP', label: 'SK-WEP · Weapons & Shields / 武器與盾牌', cats: ['13_weapons_shields'] },
+];
+
+const WEAPON_SUBCATS = [
+  { id: '', label: 'All Weapons / 全部' },
+  { id: 'melee', label: 'Melee / 近戰主副武器' },
+  { id: 'ranged', label: 'Ranged & Gunpowder / 遠程與火器' },
+  { id: 'shield', label: 'Shields / 盾牌' },
+  { id: 'quiver_equip', label: 'Quivers & Equip / 箭袋與配件' },
+];
+
 function CopyBtn({ label, value }) {
   const [copied, setCopied] = useState(false);
   if (!value) return null;
@@ -21,12 +52,19 @@ function CopyBtn({ label, value }) {
 
 export default function CodexPage() {
   const manifestUrl = useBaseUrl('/data/manifest.json');
+  const animUrl = useBaseUrl('/data/animations_codex.json');
   const dataPrefix = useBaseUrl('/data/');
   const imgPrefix = useBaseUrl('/images/');
 
   const [manifest, setManifest] = useState([]);
+  const [rig, setRig] = useState('humanoid');
+  const [mode, setMode] = useState('model'); // 'model' | 'anim'
   const [cat, setCat] = useState('01_female');
+  const [weaponSub, setWeaponSub] = useState('');
+  const [animRole, setAnimRole] = useState(''); // '' | 'primary' | 'secondary'
+
   const [meshes, setMeshes] = useState([]);
+  const [animSets, setAnimSets] = useState([]);
   const [loading, setLoading] = useState(true);
   const [query, setQuery] = useState('');
   const [modFilter, setModFilter] = useState('');
@@ -37,15 +75,27 @@ export default function CodexPage() {
     const params = new URLSearchParams(window.location.search);
     const c = params.get('cat');
     const q = params.get('q');
-    if (c) setCat(c);
+    const m = params.get('mode');
+    if (c) {
+      setCat(c);
+      const foundRig = RIG_TABS.find((rt) => rt.cats.includes(c));
+      if (foundRig) setRig(foundRig.id);
+    }
     if (q) setQuery(q);
+    if (m === 'anim') setMode('anim');
+
     fetch(manifestUrl)
       .then((r) => r.json())
       .then(setManifest)
       .catch(() => {});
-  }, [manifestUrl]);
+    fetch(animUrl)
+      .then((r) => r.json())
+      .then(setAnimSets)
+      .catch(() => {});
+  }, [manifestUrl, animUrl]);
 
   useEffect(() => {
+    if (mode !== 'model') return;
     setLoading(true);
     setPage(1);
     setModFilter('');
@@ -66,7 +116,24 @@ export default function CodexPage() {
         }
       })
       .catch(() => setLoading(false));
-  }, [cat, dataPrefix]);
+  }, [cat, mode, dataPrefix]);
+
+  const activeRigObj = RIG_TABS.find((rt) => rt.id === rig) || RIG_TABS[0];
+  const rigManifestCats = useMemo(() => {
+    const map = Object.fromEntries(manifest.map((x) => [x.id, x]));
+    return activeRigObj.cats.map((cid) => map[cid]).filter(Boolean);
+  }, [manifest, activeRigObj]);
+
+  const selectRig = (rigId) => {
+    setRig(rigId);
+    setSelectedMesh(null);
+    setWeaponSub('');
+    setPage(1);
+    const rt = RIG_TABS.find((x) => x.id === rigId);
+    if (rt && rt.cats.length > 0) {
+      setCat(rt.cats[0]);
+    }
+  };
 
   const availableMods = useMemo(() => {
     const s = new Set();
@@ -74,9 +141,10 @@ export default function CodexPage() {
     return Array.from(s).sort();
   }, [meshes]);
 
-  const filtered = useMemo(() => {
+  const filteredMeshes = useMemo(() => {
     const q = query.trim().toLowerCase();
     return meshes.filter((m) => {
+      if (cat === '13_weapons_shields' && weaponSub && m.subcat !== weaponSub) return false;
       if (modFilter && !m.skins.some((s) => s.mod === modFilter)) return false;
       if (!q) return true;
       if (m.key.toLowerCase().includes(q) || m.msha.toLowerCase().includes(q)) return true;
@@ -92,11 +160,26 @@ export default function CodexPage() {
           s.occ.toLowerCase().includes(q)
       );
     });
-  }, [meshes, query, modFilter]);
+  }, [meshes, query, modFilter, cat, weaponSub]);
 
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const filteredAnims = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return animSets.filter((a) => {
+      if (a.rig !== rig) return false;
+      if (animRole && a.role !== animRole) return false;
+      if (!q) return true;
+      return (
+        a.name.toLowerCase().includes(q) ||
+        a.slots_preview.some((s) => s.toLowerCase().includes(q)) ||
+        a.mods.some((m) => m.toLowerCase().includes(q))
+      );
+    });
+  }, [animSets, rig, animRole, query]);
+
+  const activeList = mode === 'model' ? filteredMeshes : filteredAnims;
+  const totalPages = Math.max(1, Math.ceil(activeList.length / PAGE_SIZE));
   const curPage = Math.min(page, totalPages);
-  const pageItems = filtered.slice((curPage - 1) * PAGE_SIZE, curPage * PAGE_SIZE);
+  const pageItems = activeList.slice((curPage - 1) * PAGE_SIZE, curPage * PAGE_SIZE);
 
   const openMesh = (m) => {
     setSelectedMesh(m);
@@ -113,76 +196,162 @@ export default function CodexPage() {
     window.history.replaceState({}, '', url.toString());
   };
 
-  const selectCat = (id) => {
-    setCat(id);
-    setSelectedMesh(null);
-    const url = new URL(window.location.href);
-    url.searchParams.set('cat', id);
-    url.searchParams.delete('mesh');
-    window.history.replaceState({}, '', url.toString());
-  };
-
   return (
-    <Layout title="Visual Codex / 圖鑑瀏覽" description="M2TW Unit & Mount Visual Codex">
+    <Layout title="M2TW Visual Codex" description="M2TW Unit, Mount, Weapon & Animation Visual Codex">
       <div className="codex-wrap">
-        <div className="codex-tabs">
-          {manifest.map((c) => (
+        {/* Tier 1: Top-level Skeleton / Rig Family */}
+        <div className="codex-tabs" style={{ marginBottom: 8 }}>
+          {RIG_TABS.map((rt) => (
             <button
-              key={c.id}
+              key={rt.id}
               type="button"
-              className={`codex-tab ${cat === c.id ? 'active' : ''}`}
-              onClick={() => selectCat(c.id)}
+              className={`codex-tab ${rig === rt.id ? 'active' : ''}`}
+              onClick={() => selectRig(rt.id)}
             >
-              <span>{c.label}</span>
-              <span className="codex-badge">{c.meshes}</span>
+              <span>{rt.label}</span>
             </button>
           ))}
         </div>
+
+        {/* Tier 2: Model Codex vs Animation Codex */}
+        {rig !== 'weapons' && (
+          <div className="codex-tabs" style={{ marginBottom: 10 }}>
+            <button
+              type="button"
+              className={`codex-tab ${mode === 'model' ? 'active' : ''}`}
+              onClick={() => {
+                setMode('model');
+                setPage(1);
+              }}
+            >
+              Model Codex / 模型圖鑑
+            </button>
+            <button
+              type="button"
+              className={`codex-tab ${mode === 'anim' ? 'active' : ''}`}
+              onClick={() => {
+                setMode('anim');
+                setPage(1);
+              }}
+            >
+              Animation Codex / 動作圖鑑 ({animSets.filter((a) => a.rig === rig).length})
+            </button>
+          </div>
+        )}
+
+        {/* Tier 3: Subcategories (Culture / Weapon Subcat / Primary vs Secondary) */}
+        {mode === 'model' && rigManifestCats.length > 1 && (
+          <div className="codex-tabs">
+            {rigManifestCats.map((c) => (
+              <button
+                key={c.id}
+                type="button"
+                className={`codex-tab ${cat === c.id ? 'active' : ''}`}
+                onClick={() => {
+                  setCat(c.id);
+                  setSelectedMesh(null);
+                  setPage(1);
+                }}
+              >
+                <span>{c.label}</span>
+                <span className="codex-badge">{c.meshes}</span>
+              </button>
+            ))}
+          </div>
+        )}
+
+        {mode === 'model' && cat === '13_weapons_shields' && (
+          <div className="codex-tabs">
+            {WEAPON_SUBCATS.map((ws) => (
+              <button
+                key={ws.id || 'all'}
+                type="button"
+                className={`codex-tab ${weaponSub === ws.id ? 'active' : ''}`}
+                onClick={() => {
+                  setWeaponSub(ws.id);
+                  setPage(1);
+                }}
+              >
+                <span>{ws.label}</span>
+              </button>
+            ))}
+          </div>
+        )}
+
+        {mode === 'anim' && rig !== 'weapons' && (
+          <div className="codex-tabs">
+            {[
+              { id: '', label: 'All Actions / 全部動作' },
+              { id: 'primary', label: 'Primary / 主動作' },
+              { id: 'secondary', label: 'Secondary / 副動作' },
+            ].map((r) => (
+              <button
+                key={r.id || 'all'}
+                type="button"
+                className={`codex-tab ${animRole === r.id ? 'active' : ''}`}
+                onClick={() => {
+                  setAnimRole(r.id);
+                  setPage(1);
+                }}
+              >
+                <span>{r.label}</span>
+              </button>
+            ))}
+          </div>
+        )}
 
         <div className="codex-toolbar">
           <input
             type="text"
             className="codex-search"
-            placeholder="Search Short Code (M2-00001), SHA256, Mesh, Faction, Skeleton, Unit..."
+            placeholder={
+              mode === 'model'
+                ? 'Search Short Code (M2-00001), SHA256, Mesh, Faction, Skeleton, Unit...'
+                : 'Search Animation Set (MTW2_Swordsman, MTW2_Spear, fs_horse...) or Slot...'
+            }
             value={query}
             onChange={(e) => {
               setQuery(e.target.value);
               setPage(1);
             }}
           />
-          <select
-            className="codex-select"
-            value={modFilter}
-            onChange={(e) => {
-              setModFilter(e.target.value);
-              setPage(1);
-            }}
-          >
-            <option value="">All Mods ({availableMods.length})</option>
-            {availableMods.map((mod) => (
-              <option key={mod} value={mod}>
-                {mod}
-              </option>
-            ))}
-          </select>
+          {mode === 'model' && (
+            <select
+              className="codex-select"
+              value={modFilter}
+              onChange={(e) => {
+                setModFilter(e.target.value);
+                setPage(1);
+              }}
+            >
+              <option value="">All Mods ({availableMods.length})</option>
+              {availableMods.map((mod) => (
+                <option key={mod} value={mod}>
+                  {mod}
+                </option>
+              ))}
+            </select>
+          )}
           <div className="codex-count">
-            {loading ? 'Loading...' : `${filtered.length.toLocaleString()} meshes`}
+            {mode === 'model'
+              ? loading
+                ? 'Loading...'
+                : `${filteredMeshes.length.toLocaleString()} meshes`
+              : `${filteredAnims.length.toLocaleString()} animation sets`}
           </div>
         </div>
 
-        {loading ? (
-          <div className="codex-loading">Loading category data...</div>
-        ) : (
-          <>
+        {mode === 'model' ? (
+          loading ? (
+            <div className="codex-loading">Loading category data...</div>
+          ) : (
             <div className="codex-grid">
               {pageItems.map((m) => {
                 const rep = m.skins[0];
                 const codeRange =
-                  m.skins.length === 1
-                    ? rep.code
-                    : `${rep.code} ~ ${m.skins[m.skins.length - 1].code}`;
+                  m.skins.length === 1 ? rep.code : `${rep.code} ~ ${m.skins[m.skins.length - 1].code}`;
                 return (
-                  <div key={m.msha} className="codex-card" onClick={() => openMesh(m)}>
+                  <div key={m.msha + m.key} className="codex-card" onClick={() => openMesh(m)}>
                     <div className="codex-card-img">
                       <img src={`${imgPrefix}${rep.cid}__front.webp`} alt={m.key} loading="lazy" />
                       <span className="codex-skin-pill">{m.skins.length} skins</span>
@@ -200,28 +369,66 @@ export default function CodexPage() {
                 );
               })}
             </div>
-
-            <div className="codex-pager">
-              <button
-                type="button"
-                disabled={curPage <= 1}
-                onClick={() => setPage((p) => Math.max(1, p - 1))}
-              >
-                Prev
-              </button>
-              <span>
-                Page {curPage} / {totalPages}
-              </span>
-              <button
-                type="button"
-                disabled={curPage >= totalPages}
-                onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-              >
-                Next
-              </button>
-            </div>
-          </>
+          )
+        ) : (
+          <div className="codex-anim-list">
+            {pageItems.map((a) => (
+              <div key={a.name} className="codex-skin-block">
+                <div className="codex-skin-head">
+                  <div>
+                    <strong>{a.name}</strong>{' '}
+                    <span className="codex-badge">{a.role}</span>{' '}
+                    <span className="codex-badge">{a.slot_count} slots</span>
+                  </div>
+                  <button
+                    type="button"
+                    className="codex-copy-btn"
+                    onClick={() => {
+                      setQuery(a.name);
+                      setMode('model');
+                      setPage(1);
+                    }}
+                  >
+                    Filter Models Using {a.name} →
+                  </button>
+                </div>
+                {a.img ? (
+                  <div className="codex-heads">
+                    <img src={`${imgPrefix}${a.img}`} alt={`${a.name} keyframes`} loading="lazy" />
+                  </div>
+                ) : (
+                  <div style={{ fontSize: '0.8rem', opacity: 0.65 }}>
+                    (No `.cas` pack keyframes found in DB for this custom set)
+                  </div>
+                )}
+                <div className="codex-meta-grid">
+                  <div>
+                    <b>Slots:</b> {a.slots_preview.map((s) => `\`${s}\``).join(', ')}
+                  </div>
+                  <div>
+                    <b>Mods:</b> {a.mods.join(', ')}
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
         )}
+
+        <div className="codex-pager">
+          <button type="button" disabled={curPage <= 1} onClick={() => setPage((p) => Math.max(1, p - 1))}>
+            Prev
+          </button>
+          <span>
+            Page {curPage} / {totalPages}
+          </span>
+          <button
+            type="button"
+            disabled={curPage >= totalPages}
+            onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+          >
+            Next
+          </button>
+        </div>
 
         {selectedMesh && (
           <div className="codex-modal-backdrop" onClick={closeMesh}>
@@ -233,7 +440,7 @@ export default function CodexPage() {
                     Mesh SHA256: <code>{selectedMesh.msha}</code> · Path: <code>{selectedMesh.mp}</code>
                   </div>
                   <div className="codex-modal-sub">
-                    Skeletons:{' '}
+                    Skeletons / Actions:{' '}
                     {selectedMesh.skels.map((s) => (
                       <button
                         key={s}
@@ -245,7 +452,7 @@ export default function CodexPage() {
                           setPage(1);
                           closeMesh();
                         }}
-                        title={`Filter Codex by skeleton: ${s}`}
+                        title={`Filter Codex by: ${s}`}
                       >
                         {s}
                       </button>
@@ -254,18 +461,20 @@ export default function CodexPage() {
                     <a href="/guide/skeletons" target="_blank" rel="noreferrer">
                       Skeleton & Animation Guide
                     </a>
-                    {' · '}
-                    <a
-                      href={`https://github.com/M2TW-Mod-Factory/m2tw-unit-catalog/blob/main/catalog_md/${cat}/${selectedMesh.md}`}
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      Raw Markdown on GitHub
-                    </a>
+                    {selectedMesh.md && (
+                      <>
+                        {' · '}
+                        <a
+                          href={`https://github.com/M2TW-Mod-Factory/m2tw-unit-catalog/blob/main/catalog_md/${cat}/${selectedMesh.md}`}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          Raw Markdown on GitHub
+                        </a>
+                      </>
+                    )}
                   </div>
-                  {selectedMesh.edu && (
-                    <div className="codex-modal-sub">Units: {selectedMesh.edu}</div>
-                  )}
+                  {selectedMesh.edu && <div className="codex-modal-sub">Units: {selectedMesh.edu}</div>}
                 </div>
                 <button type="button" className="codex-close-btn" onClick={closeMesh}>
                   ✕
@@ -309,11 +518,21 @@ export default function CodexPage() {
                     )}
 
                     <div className="codex-meta-grid">
-                      <div><b>Occurrences:</b> {s.occ}</div>
-                      <div><b>Diffuse Path:</b> <code>{s.dp}</code></div>
-                      <div><b>Body Submeshes:</b> {s.sub}</div>
-                      <div><b>Animations:</b> {s.act}</div>
-                      <div><b>Stripped Weapons:</b> {s.wep}</div>
+                      <div>
+                        <b>Occurrences:</b> {s.occ}
+                      </div>
+                      <div>
+                        <b>Diffuse Path:</b> <code>{s.dp}</code>
+                      </div>
+                      <div>
+                        <b>Body Submeshes:</b> {s.sub}
+                      </div>
+                      <div>
+                        <b>Animations:</b> {s.act}
+                      </div>
+                      <div>
+                        <b>Stripped Weapons:</b> {s.wep}
+                      </div>
                     </div>
                   </div>
                 ))}
