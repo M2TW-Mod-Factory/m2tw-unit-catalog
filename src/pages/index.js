@@ -53,6 +53,7 @@ function CopyBtn({ label, value }) {
 export default function CodexPage() {
   const manifestUrl = useBaseUrl('/data/manifest.json');
   const animUrl = useBaseUrl('/data/animations_codex.json');
+  const topoUrl = useBaseUrl('/data/skeleton_topologies.json');
   const dataPrefix = useBaseUrl('/data/');
   const imgPrefix = useBaseUrl('/images/');
 
@@ -61,10 +62,12 @@ export default function CodexPage() {
   const [mode, setMode] = useState('model'); // 'model' | 'anim'
   const [cat, setCat] = useState('01_female');
   const [weaponSub, setWeaponSub] = useState('');
-  const [animStyle, setAnimStyle] = useState(''); // '' | 'sword_shield' | 'spear_pike' | 'two_handed' | 'bow' | 'crossbow' | 'gunpowder' | 'knife_dagger' | 'other'
+  const [animStyle, setAnimStyle] = useState('');
+  const [topoFilter, setTopoFilter] = useState('');
 
   const [meshes, setMeshes] = useState([]);
   const [animSets, setAnimSets] = useState([]);
+  const [topologies, setTopologies] = useState([]);
   const [loading, setLoading] = useState(true);
   const [query, setQuery] = useState('');
   const [modFilter, setModFilter] = useState('');
@@ -92,7 +95,11 @@ export default function CodexPage() {
       .then((r) => r.json())
       .then(setAnimSets)
       .catch(() => {});
-  }, [manifestUrl, animUrl]);
+    fetch(topoUrl)
+      .then((r) => r.json())
+      .then(setTopologies)
+      .catch(() => {});
+  }, [manifestUrl, animUrl, topoUrl]);
 
   useEffect(() => {
     if (mode !== 'model') return;
@@ -136,6 +143,16 @@ export default function CodexPage() {
     }
   };
 
+  const skelNameToTopo = useMemo(() => {
+    const map = {};
+    animSets.forEach((a) => {
+      if (a.topo_sha256) {
+        map[a.name.toLowerCase()] = { sk_code: a.sk_code, topo_sha256: a.topo_sha256, bone_count: a.bone_count };
+      }
+    });
+    return map;
+  }, [animSets]);
+
   const availableMods = useMemo(() => {
     const s = new Set();
     meshes.forEach((m) => m.skins.forEach((sk) => s.add(sk.mod)));
@@ -147,10 +164,14 @@ export default function CodexPage() {
     return meshes.filter((m) => {
       if (cat === '13_weapons_shields' && weaponSub && m.subcat !== weaponSub) return false;
       if (modFilter && !m.skins.some((s) => s.mod === modFilter)) return false;
+      if (topoFilter) {
+        const hasTopo = m.skels.some((sk) => skelNameToTopo[sk.toLowerCase()]?.topo_sha256 === topoFilter);
+        if (!hasTopo) return false;
+      }
       if (!q) return true;
       if (m.key.toLowerCase().includes(q) || m.msha.toLowerCase().includes(q)) return true;
       if (m.edu.toLowerCase().includes(q)) return true;
-      if (m.skels.some((sk) => sk.toLowerCase().includes(q))) return true;
+      if (m.skels.some((sk) => sk.toLowerCase().includes(q) || skelNameToTopo[sk.toLowerCase()]?.topo_sha256?.includes(q) || skelNameToTopo[sk.toLowerCase()]?.sk_code?.toLowerCase().includes(q))) return true;
       return m.skins.some(
         (s) =>
           s.code.toLowerCase().includes(q) ||
@@ -161,23 +182,25 @@ export default function CodexPage() {
           s.occ.toLowerCase().includes(q)
       );
     });
-  }, [meshes, query, modFilter, cat, weaponSub]);
+  }, [meshes, query, modFilter, cat, weaponSub, topoFilter, skelNameToTopo]);
 
   const filteredAnims = useMemo(() => {
     const q = query.trim().toLowerCase();
     return animSets.filter((a) => {
-      if (a.rig !== rig) return false;
+      if (topoFilter && a.topo_sha256 !== topoFilter) return false;
       if (animStyle && a.weapon_style !== animStyle) return false;
       if (!q) return true;
       return (
         a.name.toLowerCase().includes(q) ||
+        (a.topo_sha256 || '').toLowerCase().includes(q) ||
+        (a.sk_code || '').toLowerCase().includes(q) ||
         (a.rep_unit || '').toLowerCase().includes(q) ||
         (a.weapon_skeletons || []).some((w) => w.toLowerCase().includes(q)) ||
         a.slots_preview.some((s) => s.toLowerCase().includes(q)) ||
         a.mods.some((m) => m.toLowerCase().includes(q))
       );
     });
-  }, [animSets, rig, animStyle, query]);
+  }, [animSets, topoFilter, animStyle, query]);
 
   const activeList = mode === 'model' ? filteredMeshes : filteredAnims;
   const totalPages = Math.max(1, Math.ceil(activeList.length / PAGE_SIZE));
@@ -237,7 +260,7 @@ export default function CodexPage() {
                 setPage(1);
               }}
             >
-              Animation Codex / 動作圖鑑 ({animSets.filter((a) => a.rig === rig).length})
+              Animation Codex / 動作圖鑑 ({animSets.length})
             </button>
           </div>
         )}
@@ -281,7 +304,7 @@ export default function CodexPage() {
           </div>
         )}
 
-        {mode === 'anim' && rig === 'humanoid' && (
+        {mode === 'anim' && (
           <div className="codex-tabs">
             {[
               { id: '', label: 'All Actions / 全部動作' },
@@ -292,6 +315,9 @@ export default function CodexPage() {
               { id: 'crossbow', label: 'Crossbow / 弩' },
               { id: 'gunpowder', label: 'Gunpowder / 火器' },
               { id: 'knife_dagger', label: 'Knife / 短刀' },
+              { id: 'mount', label: 'Mount / 坐騎' },
+              { id: 'siege', label: 'Siege / 攻城' },
+              { id: 'nonhuman', label: 'Non-Human / 奇幻' },
               { id: 'other', label: 'Other / 其他' },
             ].map((r) => (
               <button
@@ -315,8 +341,8 @@ export default function CodexPage() {
             className="codex-search"
             placeholder={
               mode === 'model'
-                ? 'Search Short Code (M2-00001), SHA256, Mesh, Faction, Skeleton, Unit...'
-                : 'Search Animation Set (MTW2_Swordsman, MTW2_Spear, fs_horse...) or Slot...'
+                ? 'Search Short Code (M2-00001), SK-01, SHA256, Mesh, Faction, Skeleton...'
+                : 'Search Animation Set (MTW2_Swordsman...), SK-01, topo_sha256, Unit...'
             }
             value={query}
             onChange={(e) => {
@@ -324,6 +350,23 @@ export default function CodexPage() {
               setPage(1);
             }}
           />
+          <select
+            className="codex-select"
+            value={topoFilter}
+            onChange={(e) => {
+              setTopoFilter(e.target.value);
+              setPage(1);
+            }}
+          >
+            <option value="">All Skeleton Topologies ({topologies.length})</option>
+            {topologies
+              .filter((t) => t.anim_count > 0 || t.skel_names_count > 0)
+              .map((t) => (
+                <option key={t.topo_sha256} value={t.topo_sha256}>
+                  {t.sk_code} · {t.topo_sha256} ({t.bone_count} bones · {t.anim_count} sets)
+                </option>
+              ))}
+          </select>
           {mode === 'model' && (
             <select
               className="codex-select"
@@ -359,6 +402,7 @@ export default function CodexPage() {
                 const rep = m.skins[0];
                 const codeRange =
                   m.skins.length === 1 ? rep.code : `${rep.code} ~ ${m.skins[m.skins.length - 1].code}`;
+                const topo = m.skels.length ? skelNameToTopo[m.skels[0].toLowerCase()] : null;
                 return (
                   <div key={m.msha + m.key} className="codex-card" onClick={() => openMesh(m)}>
                     <div className="codex-card-img">
@@ -369,7 +413,10 @@ export default function CodexPage() {
                       <div className="codex-card-title" title={m.key}>
                         {m.key}
                       </div>
-                      <div className="codex-card-code">{codeRange}</div>
+                      <div className="codex-card-code">
+                        {codeRange}
+                        {topo ? ` · ${topo.sk_code} (${topo.topo_sha256.slice(0, 8)})` : ''}
+                      </div>
                       <div className="codex-card-skel" title={m.skels.join(', ')}>
                         {m.skels.length ? m.skels.join(', ') : 'No skeleton'}
                       </div>
@@ -386,20 +433,28 @@ export default function CodexPage() {
                 <div className="codex-skin-head">
                   <div>
                     <strong>{a.name}</strong>{' '}
+                    {a.sk_code && (
+                      <span className="codex-badge" title={`Skeleton Topology SHA256: ${a.topo_sha256}`}>
+                        {a.sk_code} · {a.topo_sha256 || 'unparsed'} ({a.bone_count}b)
+                      </span>
+                    )}{' '}
                     <span className="codex-badge">{a.weapon_style}</span>{' '}
                     <span className="codex-badge">{a.slot_count} slots</span>
                   </div>
-                  <button
-                    type="button"
-                    className="codex-copy-btn"
-                    onClick={() => {
-                      setQuery(a.name);
-                      setMode('model');
-                      setPage(1);
-                    }}
-                  >
-                    Filter Models Using {a.name} →
-                  </button>
+                  <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+                    {a.topo_sha256 && <CopyBtn label="TopoSHA" value={a.topo_sha256} />}
+                    <button
+                      type="button"
+                      className="codex-copy-btn"
+                      onClick={() => {
+                        setQuery(a.name);
+                        setMode('model');
+                        setPage(1);
+                      }}
+                    >
+                      Filter Models Using {a.name} →
+                    </button>
+                  </div>
                 </div>
                 {a.img ? (
                   <div className="codex-heads">

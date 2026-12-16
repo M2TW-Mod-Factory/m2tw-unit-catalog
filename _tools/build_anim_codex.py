@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw
 
 sys.path.insert(0, "/home/kiwi/M2TW_Dev/M2EX-Mod-Factory/packages/m2tw-mesh")
 from m2tw_mesh.cas_anim import parse_pack_anim_bytes, parse_skeleton_hierarchy_bytes
+from m2tw_mesh.cas_idx import iter_skeleton_dat_entries
 from m2tw_mesh.mesh import extract_mesh_geometry_bytes
 
 DB_PATH = "/home/kiwi/M2TW_Dev/m2ex-data-vault/db/factory.db"
@@ -69,10 +70,56 @@ def main():
 
     # Build global rel_path -> sha for _skeletons/*.cas and animations/*.cas
     global_cas = {}
-    for rel_path, sha in cur.execute("SELECT rel_path, sha256 FROM files WHERE lower(rel_path) LIKE '%.cas'"):
+    for rel_path, sha in cur.execute("SELECT rel_path, sha256 FROM files WHERE lower(rel_path) LIKE '%.cas'").fetchall():
         norm = rel_path.replace("\\", "/").lower()
         global_cas[norm] = sha
         global_cas[Path(norm).name] = sha
+
+    # Extract true skeleton bone hierarchies & deterministic topo_sha256 from _skeletons/*.cas and skeletons.idx/.dat
+    skel_to_topo = {}
+    topo_to_hier = {}
+    topo_meta = {}
+
+    def register_hier(sname_low: str, raw_bytes: bytes):
+        h = parse_skeleton_hierarchy_bytes(raw_bytes)
+        if not h.get("valid"):
+            return
+        topo = tuple((b["name"], b["parent"]) for b in h["bones"])
+        tsha = hashlib.sha256(json.dumps(topo).encode()).hexdigest()[:12]
+        skel_to_topo[sname_low] = tsha
+        if tsha not in topo_to_hier:
+            topo_to_hier[tsha] = h
+            topo_meta[tsha] = {
+                "topo_sha256": tsha,
+                "bone_count": len(topo),
+                "bones": [b["name"] for b in h["bones"]],
+                "names": set(),
+            }
+        topo_meta[tsha]["names"].add(sname_low)
+
+    for rp, sha in cur.execute("SELECT DISTINCT rel_path, sha256 FROM files WHERE lower(replace(rel_path, '\\', '/')) LIKE '%/_skeletons/%.cas'").fetchall():
+        register_hier(Path(rp.replace("\\", "/")).stem.lower(), read_blob(sha))
+
+    for mod_id, rp, isha in cur.execute("SELECT mod_id, rel_path, sha256 FROM files WHERE lower(replace(rel_path, '\\', '/')) LIKE '%skeletons.idx'").fetchall():
+        dat_rp = rp[:-4] + ".dat"
+        drow = cur.execute("SELECT sha256 FROM files WHERE mod_id=? AND lower(rel_path)=?", (mod_id, dat_rp.lower())).fetchone()
+        if not drow:
+            continue
+        for sname, raw in iter_skeleton_dat_entries(read_blob(isha), read_blob(drow[0])):
+            register_hier(Path(sname.replace("\\", "/")).stem.lower(), raw)
+
+    def resolve_topo(sl: str):
+        if sl in skel_to_topo:
+            return skel_to_topo[sl]
+        # Strip common speed/scale suffixes (e.g. _1.2, 1.6, _fast, _slow)
+        cand = re.sub(r"(_?\d+\.\d+|_fast|_slow|_dup\d+)$", "", sl)
+        cand = re.sub(r"^(fast_|slow_|mtw2_fast_|mtw2_slow_)", lambda m: "mtw2_" if m.group(1).startswith("mtw2_") else "", cand)
+        if cand in skel_to_topo:
+            return skel_to_topo[cand]
+        for k in sorted(skel_to_topo.keys(), key=len, reverse=True):
+            if len(k) >= 6 and (sl.startswith(k + "_") or sl.startswith(k)):
+                return skel_to_topo[k]
+        return ""
 
     # Build anim_name -> matching modeldb units (to render each animation with a matching unit + weapon!)
     anim_to_units = {}
@@ -305,6 +352,7 @@ def main():
 
     anim_codex = []
     rendered_strips = 0
+    topo_anim_counts = {}
     for sl, info in sorted(skel_records.items()):
         rig, weapon_style = classify_anim(sl)
         if rig == "weapons":
@@ -312,53 +360,54 @@ def main():
         slots = info["slots"]
         key_slots = pick_key_slots(slots)
 
-        # Find skeleton .cas hierarchy
-        sk_sha = global_cas.get(f"data/animations/_skeletons/{sl}.cas")
-        if not sk_sha and rig == "humanoid":
-            sk_sha = global_cas.get("data/animations/_skeletons/mtw2_swordsman.cas")
-        elif not sk_sha and rig == "mount":
-            sk_sha = global_cas.get("data/animations/_skeletons/fs_horse.cas")
+        tsha = resolve_topo(sl)
+        hier = topo_to_hier.get(tsha)
+        if not hier:
+            sk_sha = global_cas.get(f"data/animations/_skeletons/{sl}.cas")
+            if not sk_sha and rig == "humanoid":
+                sk_sha = global_cas.get("data/animations/_skeletons/mtw2_swordsman.cas")
+            elif not sk_sha and rig == "mount":
+                sk_sha = global_cas.get("data/animations/_skeletons/fs_horse.cas")
+            if sk_sha:
+                hier = parse_skeleton_hierarchy_bytes(read_blob(sk_sha))
 
         rep, rep_unit, weapon_skeletons = pick_rep_for_anim(sl, rig, weapon_style)
         strip_img_name = ""
-        if sk_sha and key_slots:
-            hier = parse_skeleton_hierarchy_bytes(read_blob(sk_sha))
-            if hier.get("valid"):
-                tiles = []
-                for lbl, sname, cas_p in key_slots:
-                    an_sha = global_cas.get(cas_p) or global_cas.get(Path(cas_p).name)
-                    if not an_sha:
-                        continue
-                    anim = parse_pack_anim_bytes(read_blob(an_sha))
-                    if not anim.get("valid"):
-                        continue
-                    try:
-                        tile = render_posed_tile(rep, hier, anim, yaw=42.0 if rig == "mount" else 26.0)
-                        draw = ImageDraw.Draw(tile)
-                        draw.rectangle([2, 142, 158, 158], fill=(20, 24, 30, 200))
-                        draw.text((5, 144), f"{lbl}: {sname[:16]}", fill=(230, 235, 240, 255))
-                        tiles.append(tile)
-                    except Exception:
-                        pass
-                if tiles:
-                    strip = Image.new("RGBA", (160 * len(tiles), 160), (30, 34, 42, 255))
-                    for i_t, t_im in enumerate(tiles):
-                        strip.paste(t_im, (i_t * 160, 0))
-                    out_name = f"anim_{hashlib.sha256(sl.encode()).hexdigest()[:12]}.webp"
-                    strip.save(IMG_DIR / out_name, "WEBP", quality=82, method=4)
-                    strip_img_name = out_name
-                    rendered_strips += 1
+        if hier and hier.get("valid") and key_slots:
+            is_mount_skel = tsha in ("2dc55ee33136", "005203d9bf9e", "b680dc30a438", "0c74f46d5923")
+            tiles = []
+            for lbl, sname, cas_p in key_slots:
+                an_sha = global_cas.get(cas_p) or global_cas.get(Path(cas_p).name)
+                if not an_sha:
+                    continue
+                anim = parse_pack_anim_bytes(read_blob(an_sha))
+                if not anim.get("valid"):
+                    continue
+                try:
+                    tile = render_posed_tile(rep, hier, anim, yaw=42.0 if is_mount_skel else 26.0)
+                    draw = ImageDraw.Draw(tile)
+                    draw.rectangle([2, 142, 158, 158], fill=(20, 24, 30, 200))
+                    draw.text((5, 144), f"{lbl}: {sname[:16]}", fill=(230, 235, 240, 255))
+                    tiles.append(tile)
+                except Exception:
+                    pass
+            if tiles:
+                strip = Image.new("RGBA", (160 * len(tiles), 160), (30, 34, 42, 255))
+                for i_t, t_im in enumerate(tiles):
+                    strip.paste(t_im, (i_t * 160, 0))
+                out_name = f"anim_{hashlib.sha256(sl.encode()).hexdigest()[:12]}.webp"
+                strip.save(IMG_DIR / out_name, "WEBP", quality=82, method=4)
+                strip_img_name = out_name
+                rendered_strips += 1
 
-        RIG_CODES = {
-            "humanoid": "SK-HUM",
-            "mount": "SK-MNT",
-            "fantasy_nonhuman": "SK-NON",
-            "siege": "SK-SGE",
-        }
+        if tsha:
+            topo_anim_counts[tsha] = topo_anim_counts.get(tsha, 0) + 1
+
         anim_codex.append({
             "name": info["name"],
             "rig": rig,
-            "rig_code": RIG_CODES.get(rig, "SK-HUM"),
+            "topo_sha256": tsha,
+            "bone_count": topo_meta[tsha]["bone_count"] if tsha in topo_meta else 0,
             "weapon_style": weapon_style,
             "rep_unit": rep_unit,
             "weapon_skeletons": weapon_skeletons,
@@ -368,11 +417,36 @@ def main():
             "img": strip_img_name,
         })
 
+    # Assign deterministic short codes SK-01, SK-02... to unique skeleton topologies sorted by usage
+    sorted_topos = sorted(topo_meta.values(), key=lambda x: (-topo_anim_counts.get(x["topo_sha256"], 0), -len(x["names"]), x["topo_sha256"]))
+    tsha_to_code = {}
+    topo_list = []
+    for idx_t, tm in enumerate(sorted_topos, 1):
+        code = f"SK-{idx_t:02d}"
+        tsha = tm["topo_sha256"]
+        tsha_to_code[tsha] = code
+        topo_list.append({
+            "sk_code": code,
+            "topo_sha256": tsha,
+            "bone_count": tm["bone_count"],
+            "bones_preview": tm["bones"][:12],
+            "anim_count": topo_anim_counts.get(tsha, 0),
+            "skel_names_count": len(tm["names"]),
+            "sample_anims": sorted(tm["names"])[:8],
+        })
+
+    for a in anim_codex:
+        a["sk_code"] = tsha_to_code.get(a["topo_sha256"], "SK-UNRESOLVED")
+
+    (DATA_DIR / "skeleton_topologies.json").write_text(
+        json.dumps(topo_list, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
     (DATA_DIR / "animations_codex.json").write_text(
         json.dumps(anim_codex, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
-    print(f"Animation Codex done! {len(anim_codex)} sets, {rendered_strips} keyframe preview strips rendered!")
+    print(f"Animation Codex done! {len(topo_list)} unique skeleton topologies, {len(anim_codex)} sets, {rendered_strips} keyframe preview strips rendered!")
 
 
 if __name__ == "__main__":
