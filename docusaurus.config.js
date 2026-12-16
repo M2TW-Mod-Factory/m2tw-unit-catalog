@@ -28,7 +28,7 @@ const config = {
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
         docs: {
-          routeBasePath: '/',
+          routeBasePath: '/guide',
           sidebarPath: './sidebars.js',
         },
         blog: false,
@@ -50,15 +50,14 @@ const config = {
         title: 'M2TW Visual Codex',
         items: [
           {
-            to: '/codex',
-            label: 'Codex / 圖鑑瀏覽',
+            to: '/',
+            label: 'Codex / 圖鑑',
             position: 'left',
           },
           {
-            type: 'docSidebar',
-            sidebarId: 'catalogSidebar',
+            to: '/guide',
+            label: 'Guide & Credits / 說明與版權',
             position: 'left',
-            label: 'Guide / 說明',
           },
           {
             href: 'https://github.com/M2TW-Mod-Factory/m2tw-unit-catalog',

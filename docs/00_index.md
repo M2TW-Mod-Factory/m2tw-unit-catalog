@@ -23,16 +23,17 @@ sidebar_position: 0
 
 | 分類 | Wiki 目錄 | 獨立 Mesh 數 | 皮膚組合數 |
 |:---|:---|---:|---:|
-| 女性獨立（所有模組女性角色與兵模） | [Open Codex / 開啟圖鑑](/codex?cat=01_female) | 79 | 110 |
-| 戰馬與坐騎（戰馬、駱駝、戰象與奇幻坐騎） | [Open Codex / 開啟圖鑑](/codex?cat=02_mounts) | 323 | 1,295 |
-| 北歐與西歐文化圈 | [Open Codex / 開啟圖鑑](/codex?cat=03_northern_western_europe) | 1,896 | 5,151 |
-| 南歐與地中海文化圈 | [Open Codex / 開啟圖鑑](/codex?cat=04_southern_mediterranean) | 2,080 | 6,717 |
-| 東歐與斯拉夫文化圈 | [Open Codex / 開啟圖鑑](/codex?cat=05_eastern_slavic) | 1,540 | 3,138 |
-| 中東、北非與伊斯蘭文化圈 | [Open Codex / 開啟圖鑑](/codex?cat=06_middle_eastern_islamic) | 754 | 1,941 |
-| 東亞與中華文化圈 | [Open Codex / 開啟圖鑑](/codex?cat=07_east_asian) | 909 | 1,142 |
-| 美洲與原住民文化圈 | [Open Codex / 開啟圖鑑](/codex?cat=08_mesoamerican) | 211 | 231 |
-| 奇幻與異世界模組（Hyrule / TES / Beleriand / Thera） | [Open Codex / 開啟圖鑑](/codex?cat=09_fantasy) | 1,732 | 2,645 |
-| 其他與共用模型 | [Open Codex / 開啟圖鑑](/codex?cat=10_other_shared) | 1,180 | 2,172 |
+| 女性獨立（所有模組女性角色與兵模） | [Open Codex / 開啟圖鑑](/?cat=01_female) | 79 | 112 |
+| 戰馬與坐騎（純動物／載具骨架） | [Open Codex / 開啟圖鑑](/?cat=02_mounts) | 224 | 1,092 |
+| 奇幻非人／怪物（非人形骨架） | [Open Codex / 開啟圖鑑](/?cat=03_fantasy_nonhuman) | 1,045 | 1,741 |
+| 奇幻人形（奇幻模組人形骨架） | [Open Codex / 開啟圖鑑](/?cat=04_fantasy_humanoid) | 684 | 1,373 |
+| 北歐與西歐文化圈 | [Open Codex / 開啟圖鑑](/?cat=05_northern_western_europe) | 2,035 | 12,988 |
+| 南歐與地中海文化圈 | [Open Codex / 開啟圖鑑](/?cat=06_southern_mediterranean) | 1,054 | 2,376 |
+| 東歐與斯拉夫文化圈 | [Open Codex / 開啟圖鑑](/?cat=07_eastern_slavic) | 719 | 1,563 |
+| 中東、北非與伊斯蘭文化圈 | [Open Codex / 開啟圖鑑](/?cat=08_middle_eastern_islamic) | 487 | 1,350 |
+| 東亞與中華文化圈 | [Open Codex / 開啟圖鑑](/?cat=09_east_asian) | 912 | 1,206 |
+| 美洲與原住民文化圈 | [Open Codex / 開啟圖鑑](/?cat=10_mesoamerican) | 38 | 55 |
+| 其他與共用模型 | [Open Codex / 開啟圖鑑](/?cat=11_other_shared) | 516 | 686 |
 
 
 ---
