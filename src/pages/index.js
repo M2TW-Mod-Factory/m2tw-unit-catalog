@@ -266,7 +266,13 @@ export default function CodexPage() {
         if (!hasTopo) return false;
       }
       if (!q) return true;
-      if (m.key.toLowerCase().includes(q) || m.msha.toLowerCase().includes(q) || (m.bsha || '').toLowerCase().includes(q)) return true;
+      if (
+        m.key.toLowerCase().includes(q) ||
+        m.msha.toLowerCase().includes(q) ||
+        (m.bsha || '').toLowerCase().includes(q) ||
+        (m.tsha || '').toLowerCase().includes(q)
+      )
+        return true;
       if ((m.variants_msha || []).some((v) => v.key.toLowerCase().includes(q) || v.msha.toLowerCase().includes(q))) return true;
       if (m.edu.toLowerCase().includes(q)) return true;
       if (m.skels.some((sk) => sk.toLowerCase().includes(q) || skelNameToTopo[sk.toLowerCase()]?.topo_sha256?.includes(q) || skelNameToTopo[sk.toLowerCase()]?.sk_code?.toLowerCase().includes(q))) return true;
@@ -275,6 +281,9 @@ export default function CodexPage() {
           s.code.toLowerCase().includes(q) ||
           s.csha.toLowerCase().includes(q) ||
           s.dsha.toLowerCase().includes(q) ||
+          (s.msha || '').toLowerCase().includes(q) ||
+          (s.mkey || '').toLowerCase().includes(q) ||
+          (s.head_spec || '').toLowerCase().includes(q) ||
           s.fac.toLowerCase().includes(q) ||
           s.mod.toLowerCase().includes(q) ||
           s.occ.toLowerCase().includes(q)
@@ -697,6 +706,12 @@ export default function CodexPage() {
                   <h2 style={{ margin: 0 }}>{selectedMesh.key}</h2>
                   <div className="codex-modal-sub">
                     Mesh SHA256: <code>{selectedMesh.msha}</code> · Path: <code>{selectedMesh.mp}</code>
+                    {selectedMesh.tsha && (
+                      <>
+                        {' '}
+                        · Torso SHA256: <code>{selectedMesh.tsha.slice(0, 12)}</code>
+                      </>
+                    )}
                     {selectedMesh.bsha && (
                       <>
                         {' '}
@@ -706,7 +721,7 @@ export default function CodexPage() {
                   </div>
                   {selectedMesh.variants_msha && selectedMesh.variants_msha.length > 1 && (
                     <div className="codex-modal-sub">
-                      Merged Weapon-Mesh Variants ({selectedMesh.variants_msha.length}):{' '}
+                      Merged Variants ({selectedMesh.variants_msha.length}):{' '}
                       {selectedMesh.variants_msha.map((v) => v.key).join(', ')}
                     </div>
                   )}
@@ -758,11 +773,12 @@ export default function CodexPage() {
                     <div className="codex-skin-head">
                       <strong>
                         {s.code} · {s.fac} ({s.mod})
+                        {s.mkey && s.mkey !== selectedMesh.key ? ` · Mesh: ${s.mkey}` : ''}
                       </strong>
                       <div className="codex-copy-row">
                         <CopyBtn label="Code" value={s.code} />
                         <CopyBtn label="Combo" value={s.csha} />
-                        <CopyBtn label="Mesh" value={selectedMesh.msha} />
+                        <CopyBtn label="Mesh" value={s.msha || selectedMesh.msha} />
                         <CopyBtn label="Diffuse" value={s.dsha} />
                         <CopyBtn label="Att" value={s.asha} />
                       </div>
@@ -781,10 +797,15 @@ export default function CodexPage() {
                       )}
                     </div>
 
-                    {s.heads && (
+                    {(s.heads || s.head_spec) && (
                       <div className="codex-heads">
-                        <div className="codex-heads-label">Head / Helmet Variants:</div>
-                        <img src={`${imgPrefix}${s.cid}__heads.webp`} alt={`${s.code} heads`} loading="lazy" />
+                        <div className="codex-heads-label">
+                          Supported Heads / Helmets:{' '}
+                          {s.head_spec ? <code>{s.head_spec}</code> : null}
+                        </div>
+                        {s.heads && (
+                          <img src={`${imgPrefix}${s.cid}__heads.webp`} alt={`${s.code} heads`} loading="lazy" />
+                        )}
                       </div>
                     )}
 
