@@ -233,9 +233,11 @@ def main():
             return "weapons", "attachment"
         if sk_low.startswith("strat_") or sk_low in ("princess", "witch", "inquisitor", "heretic"):
             return "stratmap", "stratmap"
+        if "elephant" in sk_low:
+            return "mount", "elephant_crew"
         if sk_low.startswith("fs_") and not any(k in sk_low for k in ("warwagon", "dragon", "ganon", "dekutree", "dodongo", "vaati", "sulkaris")):
             return "mount", "mount"
-        if any(k in sk_low for k in ("catapult", "trebuchet", "ballista", "bombard", "mortar", "serpentine", "basilisk", "cannon", "warwagon", "steamtank", "ram", "tower", "ladder")):
+        if any(k in sk_low for k in ("catapult", "trebuchet", "ballista", "bombard", "mortar", "serpentine", "basilisk", "cannon", "culverin", "mangonel", "ribault", "warwagon", "steamtank", "ram", "tower", "ladder")):
             return "siege", "siege"
         is_human = any(k in sk_low for k in ("mtw2_", "swordsman", "spear", "pike", "mace", "axe", "halberd", "knifeman", "2h_", "two_handed", "bowman", "crossbow", "musket", "javelin", "arquebus", "handgun", "sling", "crew", "peasant", "princess", "witch", "dagger", "archer", "rifle"))
         if is_human:
@@ -372,7 +374,14 @@ def main():
                 for i in set(idxs):
                     if i not in scaled: uv[i*2] *= 2.0; scaled.add(i)
             indices.extend(idxs); tslots.extend([slot]*(len(idxs)//3))
-        return g["vertex_count"], pos, uv, nrm, indices, tslots, im0, im1
+        saddle_idx = -1
+        for i, b in enumerate(bones[:nb]):
+            if "saddle" in b["name"].lower():
+                saddle_idx = i
+                break
+        si = saddle_idx if saddle_idx >= 0 else 0
+        saddle_pos = (wm[si][12], wm[si][13], wm[si][14]) if nb > 0 else (0.0, 0.0, 0.0)
+        return g["vertex_count"], pos, uv, nrm, indices, tslots, im0, im1, saddle_pos
 
     def build_idle_mount(model_key, skel_key):
         rm = load_rep_model("vanilla@m2tw", model_key)
@@ -392,26 +401,60 @@ def main():
                         return pose_rep(rm, mh, an)
         return None
 
-    horse_posed = build_idle_mount("mount_barded_horse", "fs_horse")
+    horse_posed = build_idle_mount("mount_armoured_horse", "fs_horse") or build_idle_mount("mount_barded_horse", "fs_horse")
     camel_posed = build_idle_mount("mount_camel", "fs_camel")
 
+    def build_static_siege(mesh_name, tex_name):
+        mrow = cur.execute("SELECT sha256 FROM files WHERE lower(replace(rel_path, '\\', '/')) LIKE ? LIMIT 1", (f"%siege_engines/{mesh_name}",)).fetchone()
+        trow = cur.execute("SELECT sha256 FROM files WHERE lower(replace(rel_path, '\\', '/')) LIKE ? LIMIT 1", (f"%siege_engines/textures/{tex_name}",)).fetchone()
+        if not mrow or not trow:
+            return None
+        g = extract_mesh_geometry_bytes(read_blob(mrow[0]))
+        im0 = decode_tex(read_blob(trow[0]))
+        pos = list(g["positions"])
+        # Offset siege engine slightly to +X/+Z so crewman stands beside it clearly
+        for v in range(g["vertex_count"]):
+            pos[v * 3] += 0.95
+            pos[v * 3 + 2] -= 0.25
+        uv = list(g["uvs"])
+        nrm = list(g["normals"])
+        indices = []
+        for grp, items in g["groups"].items():
+            if items:
+                indices.extend(items[0]["indices"])
+        tslots = [0] * (len(indices) // 3)
+        return g["vertex_count"], pos, uv, nrm, indices, tslots, im0, None, (0.0, 0.0, 0.0)
+
+    siege_props = {
+        "culverin": build_static_siege("culverin.mesh", "cannon.texture"),
+        "cannon": build_static_siege("culverin.mesh", "cannon.texture"),
+        "bombard": build_static_siege("bombard.mesh", "cannon.texture"),
+        "huge_bombard": build_static_siege("grand_bombard_rig.mesh", "cannon.texture"),
+        "basilisk": build_static_siege("basilisk_idle.mesh", "cannon.texture"),
+        "serpentine": build_static_siege("1648_siege_serpentine.mesh", "cannon.texture"),
+        "mortar": build_static_siege("siege_mortar_1648.mesh", "empire_mortar.texture"),
+        "ribault": build_static_siege("1648_ribault.mesh", "1648_ribault.texture"),
+        "catapult": build_static_siege("catapult.mesh", "mangonel.texture"),
+        "mangonel": build_static_siege("catapult.mesh", "mangonel.texture"),
+    }
+
     def render_posed_tile(rep_model, hier, anim, yaw=26.0, pitch=10.0, w=160, h=160, mount_posed=None):
-        vcount, pos, uv, nrm, indices, tslots, im0, im1 = pose_rep(rep_model, hier, anim)
+        vcount, pos, uv, nrm, indices, tslots, im0, im1, _ = pose_rep(rep_model, hier, anim)
         if mount_posed is not None:
-            mv, mpos, muv, mnrm, mind, mtslots, mim0, _ = mount_posed
+            mv, mpos, muv, mnrm, mind, mtslots, mim0, _, saddle_pos = mount_posed
+            sx, sy, sz = saddle_pos
+            if abs(sx) > 1e-4 or abs(sy) > 1e-4 or abs(sz) > 1e-4:
+                for vi in range(vcount):
+                    pos[vi * 3] += sx
+                    pos[vi * 3 + 1] += sy
+                    pos[vi * 3 + 2] += sz
             # Pack rider im0 (top half) + mount mim0 (bottom half) into one atlas for slot 0
-            aw = max(im0.width, mim0.width)
-            ah = im0.height + mim0.height
-            # Actually keep equal halves so v*0.5 and v*0.5+0.5 map cleanly
             hw = max(im0.width, mim0.width)
             hh = max(im0.height, mim0.height)
             atlas = Image.new("RGBA", (hw, hh * 2))
             atlas.paste(im0.resize((hw, hh), Image.Resampling.BILINEAR), (0, 0))
             atlas.paste(mim0.resize((hw, hh), Image.Resampling.BILINEAR), (0, hh))
             im0 = atlas
-            for i in range(vcount):
-                if any(tslots[t] == 0 for t in ()) or True:
-                    pass
             # Remap slot 0 vertices of rider to top half, mount to bottom half
             slot0_verts = set()
             for ti, sl_id in enumerate(tslots):
@@ -505,6 +548,11 @@ def main():
             is_mount_skel = tsha in ("2dc55ee33136", "005203d9bf9e", "b680dc30a438", "0c74f46d5923")
             is_rider_anim = (not is_mount_skel) and len(hier["bones"]) >= 19 and any(k in sl for k in ("_hr_", "_cr_", "hr_", "cr_", "rider", "cavalry"))
             mp = (camel_posed if ("_cr_" in sl or "camel" in sl) else horse_posed) if is_rider_anim else None
+            if mp is None and rig == "siege":
+                for sk_k, sp_val in siege_props.items():
+                    if sk_k in sl and sp_val is not None:
+                        mp = sp_val
+                        break
             tiles = []
             for lbl, sname, cas_p in key_slots:
                 an_sha = global_cas.get(cas_p) or global_cas.get(Path(cas_p).name)
@@ -525,7 +573,7 @@ def main():
                 strip = Image.new("RGBA", (160 * len(tiles), 160), (30, 34, 42, 255))
                 for i_t, t_im in enumerate(tiles):
                     strip.paste(t_im, (i_t * 160, 0))
-                out_name = f"anim_{hashlib.sha256(sl.encode()).hexdigest()[:12]}.webp"
+                out_name = f"anim_{hashlib.sha256((sl + '|' + rep_unit + '|v4').encode()).hexdigest()[:12]}.webp"
                 strip.save(IMG_DIR / out_name, "WEBP", quality=82, method=4)
                 strip_img_name = out_name
                 rendered_strips += 1

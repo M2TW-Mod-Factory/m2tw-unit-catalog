@@ -453,6 +453,7 @@ export default function CodexPage() {
               { id: 'crossbow', label: 'Crossbow / 弩' },
               { id: 'gunpowder', label: 'Gunpowder / 火器' },
               { id: 'mount', label: 'Mount / 坐騎' },
+              { id: 'elephant_crew', label: 'Elephant Crew / 象背乘員' },
               { id: 'siege', label: 'Siege / 攻城' },
               { id: 'nonhuman', label: 'Non-Human / 奇幻' },
               { id: 'other', label: 'Other / 其他' },
