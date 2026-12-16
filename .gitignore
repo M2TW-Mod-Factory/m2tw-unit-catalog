@@ -1,0 +1,6 @@
+node_modules/
+.docusaurus/
+build/
+build.log
+images_sample/
+_tools/*.o

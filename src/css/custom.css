@@ -1,0 +1,16 @@
+:root {
+  --ifm-color-primary: #6ea8fe;
+  --ifm-color-primary-dark: #4b91fd;
+  --ifm-color-primary-darker: #3986fd;
+  --ifm-color-primary-darkest: #0867fb;
+  --ifm-color-primary-light: #91bffe;
+  --ifm-color-primary-lighter: #a3caff;
+  --ifm-color-primary-lightest: #d7e8ff;
+  --ifm-code-font-size: 90%;
+}
+
+table img {
+  display: block;
+  margin: 0 auto;
+  border-radius: 6px;
+}
