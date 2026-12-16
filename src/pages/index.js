@@ -73,6 +73,7 @@ export default function CodexPage() {
   const manifestUrl = useBaseUrl('/data/manifest.json');
   const animUrl = useBaseUrl('/data/animations_codex.json');
   const topoUrl = useBaseUrl('/data/skeleton_topologies.json');
+  const catTopoUrl = useBaseUrl('/data/codex_topo_index.json');
   const dataPrefix = useBaseUrl('/data/');
   const imgPrefix = useBaseUrl('/images/');
 
@@ -87,6 +88,7 @@ export default function CodexPage() {
   const [meshes, setMeshes] = useState([]);
   const [animSets, setAnimSets] = useState([]);
   const [topologies, setTopologies] = useState([]);
+  const [catTopoIndex, setCatTopoIndex] = useState({});
   const [loading, setLoading] = useState(true);
   const [query, setQuery] = useState('');
   const [modFilter, setModFilter] = useState('');
@@ -118,7 +120,11 @@ export default function CodexPage() {
       .then((r) => r.json())
       .then(setTopologies)
       .catch(() => {});
-  }, [manifestUrl, animUrl, topoUrl]);
+    fetch(catTopoUrl)
+      .then((r) => r.json())
+      .then(setCatTopoIndex)
+      .catch(() => {});
+  }, [manifestUrl, animUrl, topoUrl, catTopoUrl]);
 
   useEffect(() => {
     if (mode !== 'model') return;
@@ -145,10 +151,57 @@ export default function CodexPage() {
   }, [cat, mode, dataPrefix]);
 
   const activeRigObj = RIG_TABS.find((rt) => rt.id === rig) || RIG_TABS[0];
+
+  const rigAvailableTopos = useMemo(() => {
+    const counts = {};
+    if (mode === 'model') {
+      activeRigObj.cats.forEach((cid) => {
+        const cmap = catTopoIndex[cid] || {};
+        Object.entries(cmap).forEach(([tsha, cnt]) => {
+          counts[tsha] = (counts[tsha] || 0) + cnt;
+        });
+      });
+    } else {
+      const rigTopos = new Set(activeRigObj.topos || []);
+      animSets.forEach((a) => {
+        if (!a.topo_sha256) return;
+        if (rigTopos.has(a.topo_sha256) || a.rig === rig) {
+          counts[a.topo_sha256] = (counts[a.topo_sha256] || 0) + 1;
+        }
+      });
+    }
+    return Object.entries(counts)
+      .sort((a, b) => b[1] - a[1])
+      .map(([tsha, count]) => {
+        const t = topologies.find((x) => x.topo_sha256 === tsha);
+        return { tsha, count, t };
+      });
+  }, [mode, activeRigObj, rig, catTopoIndex, animSets, topologies]);
+
   const rigManifestCats = useMemo(() => {
     const map = Object.fromEntries(manifest.map((x) => [x.id, x]));
-    return activeRigObj.cats.map((cid) => map[cid]).filter(Boolean);
-  }, [manifest, activeRigObj]);
+    return activeRigObj.cats
+      .map((cid) => {
+        const base = map[cid];
+        if (!base) return null;
+        if (!topoFilter) return base;
+        const cnt = (catTopoIndex[cid] && catTopoIndex[cid][topoFilter]) || 0;
+        return cnt > 0 ? { ...base, meshes: cnt } : null;
+      })
+      .filter(Boolean);
+  }, [manifest, activeRigObj, topoFilter, catTopoIndex]);
+
+  const selectTopo = (tsha) => {
+    setTopoFilter(tsha);
+    setPage(1);
+    if (mode === 'model' && tsha) {
+      const curCnt = (catTopoIndex[cat] && catTopoIndex[cat][tsha]) || 0;
+      if (curCnt === 0) {
+        const firstNonEmpty = activeRigObj.cats.find((cid) => ((catTopoIndex[cid] && catTopoIndex[cid][tsha]) || 0) > 0);
+        if (firstNonEmpty) setCat(firstNonEmpty);
+      }
+    }
+  };
 
   const selectRig = (rigId) => {
     setRig(rigId);
@@ -265,42 +318,30 @@ export default function CodexPage() {
         </div>
 
         {/* Tier 1B: Exact Skeleton Topology Tabs (topo_sha256) under selected SK-* */}
-        {activeRigObj.topos && activeRigObj.topos.length > 0 && (
+        {rigAvailableTopos.length > 0 && (
           <div className="codex-tabs" style={{ marginBottom: 8 }}>
             <button
               type="button"
               className={`codex-tab ${topoFilter === '' ? 'active' : ''}`}
-              onClick={() => {
-                setTopoFilter('');
-                setPage(1);
-              }}
+              onClick={() => selectTopo('')}
             >
               <span>All {activeRigObj.code} Topos / 全部拓樸</span>
             </button>
-            {activeRigObj.topos.map((tsha) => {
-              const t = topologies.find((x) => x.topo_sha256 === tsha);
-              return (
-                <button
-                  key={tsha}
-                  type="button"
-                  className={`codex-tab ${topoFilter === tsha ? 'active' : ''}`}
-                  onClick={() => {
-                    setTopoFilter(tsha);
-                    setPage(1);
-                  }}
-                  title={t ? `Bones: ${t.bones_preview.join(', ')}` : tsha}
-                >
-                  <span>
-                    {t ? `${t.sk_code} · ${t.topo_sha256}` : tsha}
-                  </span>
-                  {t && (
-                    <span className="codex-badge">
-                      {t.bone_count}b · {t.anim_count}
-                    </span>
-                  )}
-                </button>
-              );
-            })}
+            {rigAvailableTopos.map(({ tsha, count, t }) => (
+              <button
+                key={tsha}
+                type="button"
+                className={`codex-tab ${topoFilter === tsha ? 'active' : ''}`}
+                onClick={() => selectTopo(tsha)}
+                title={t ? `Bones: ${t.bones_preview.join(', ')}` : tsha}
+              >
+                <span>{t ? `${t.sk_code} · ${tsha}` : tsha}</span>
+                <span className="codex-badge">
+                  {t ? `${t.bone_count}b · ` : ''}
+                  {count}
+                </span>
+              </button>
+            ))}
           </div>
         )}
 

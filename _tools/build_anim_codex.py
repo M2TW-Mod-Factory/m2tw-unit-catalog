@@ -108,9 +108,31 @@ def main():
         for sname, raw in iter_skeleton_dat_entries(read_blob(isha), read_blob(drow[0])):
             register_hier(Path(sname.replace("\\", "/")).stem.lower(), raw)
 
+    # Parse parent inheritance declarations from all descr_skeleton.txt files in factory.db
+    skel_parents = {}
+    for mod_id, rp, sha in cur.execute("SELECT mod_id, rel_path, sha256 FROM files WHERE lower(rel_path) LIKE '%descr_skeleton.txt%'").fetchall():
+        txt = read_blob(sha).decode("utf-8", errors="ignore")
+        cur_t = None
+        for line in txt.splitlines():
+            s = line.strip()
+            if not s or s.startswith(";"):
+                continue
+            mt = re.match(r"^type\s+(\S+)", s, re.I)
+            if mt:
+                cur_t = mt.group(1).lower()
+                continue
+            mp = re.match(r"^parent\s+(\S+)", s, re.I)
+            if mp and cur_t:
+                skel_parents[cur_t] = mp.group(1).lower()
+
     def resolve_topo(sl: str):
-        if sl in skel_to_topo:
-            return skel_to_topo[sl]
+        cur_s = sl
+        seen = set()
+        while cur_s and cur_s not in seen:
+            seen.add(cur_s)
+            if cur_s in skel_to_topo:
+                return skel_to_topo[cur_s]
+            cur_s = skel_parents.get(cur_s, "")
         # Strip common speed/scale suffixes (e.g. _1.2, 1.6, _fast, _slow)
         cand = re.sub(r"(_?\d+\.\d+|_fast|_slow|_dup\d+)$", "", sl)
         cand = re.sub(r"^(fast_|slow_|mtw2_fast_|mtw2_slow_)", lambda m: "mtw2_" if m.group(1).startswith("mtw2_") else "", cand)
@@ -183,6 +205,28 @@ def main():
         if len(sd.get("slots", {})) > len(skel_records[kl]["slots"]):
             skel_records[kl]["slots"] = sd.get("slots", {})
 
+    # Merge parent -> child slots so supplemental overrides become complete animation sets!
+    merged_slots_cache = {}
+
+    def get_merged_slots(sl: str, visiting=None):
+        if sl in merged_slots_cache:
+            return merged_slots_cache[sl]
+        if visiting is None:
+            visiting = set()
+        if sl in visiting or sl not in skel_records:
+            return {}
+        visiting.add(sl)
+        par = skel_parents.get(sl, "")
+        base = dict(get_merged_slots(par, visiting)) if par else {}
+        base.update(skel_records[sl]["slots"])
+        merged_slots_cache[sl] = base
+        return base
+
+    for kl in list(skel_records.keys()):
+        skel_records[kl]["raw_slot_count"] = len(skel_records[kl]["slots"])
+        skel_records[kl]["slots"] = get_merged_slots(kl)
+        skel_records[kl]["parent"] = skel_parents.get(kl, "")
+
     # Classify each animation set into Rig Family & Weapon Style (animations are independent; no primary/secondary role!)
     def classify_anim(sk_low: str):
         if "primary" in sk_low or "shield" in sk_low:
@@ -212,6 +256,13 @@ def main():
 
     def pick_rep_for_anim(sl: str, rig: str, wstyle: str, tsha: str = ""):
         hits = anim_to_units.get(sl, [])
+        if not hits:
+            cur_s = skel_parents.get(sl, "")
+            seen = {sl}
+            while cur_s and cur_s not in seen and not hits:
+                seen.add(cur_s)
+                hits = anim_to_units.get(cur_s, [])
+                cur_s = skel_parents.get(cur_s, "")
         if not hits:
             cand = re.sub(r"(_?\d+\.\d+|_fast|_slow|_charger|_brawler|_lancer_and_ha|_dup\d+)$", "", sl)
             cand = re.sub(r"^(fast_|slow_|mtw2_fast_|mtw2_slow_)", lambda m: "mtw2_" if m.group(1).startswith("mtw2_") else "", cand)
@@ -479,6 +530,7 @@ def main():
 
         anim_codex.append({
             "name": info["name"],
+            "parent": info.get("parent", ""),
             "rig": rig,
             "topo_sha256": tsha,
             "bone_count": topo_meta[tsha]["bone_count"] if tsha in topo_meta else 0,
@@ -486,6 +538,7 @@ def main():
             "rep_unit": rep_unit,
             "weapon_skeletons": weapon_skeletons,
             "slot_count": len(slots),
+            "raw_slot_count": info.get("raw_slot_count", len(slots)),
             "slots_preview": list(slots.keys())[:16],
             "mods": sorted(info["mods"])[:6],
             "img": strip_img_name,
@@ -512,6 +565,28 @@ def main():
     for a in anim_codex:
         a["sk_code"] = tsha_to_code.get(a["topo_sha256"], "SK-UNRESOLVED")
 
+    # Build codex_topo_index.json by scanning actual Model Codex JSONs (so UI never shows empty topo/category tabs!)
+    name_to_tsha = {a["name"].lower(): a["topo_sha256"] for a in anim_codex if a.get("topo_sha256")}
+    name_to_tsha.update(skel_to_topo)
+    cat_topo_counts = {}
+    for cat_file in sorted(DATA_DIR.glob("[0-9][0-9]_*.json")):
+        cid = cat_file.stem
+        meshes = json.loads(cat_file.read_text(encoding="utf-8"))
+        counts = {}
+        for m in meshes:
+            ts = ""
+            for sk in m.get("skels", []):
+                ts = name_to_tsha.get(sk.lower(), "")
+                if ts:
+                    break
+            if ts:
+                counts[ts] = counts.get(ts, 0) + 1
+        cat_topo_counts[cid] = counts
+
+    (DATA_DIR / "codex_topo_index.json").write_text(
+        json.dumps(cat_topo_counts, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
     (DATA_DIR / "skeleton_topologies.json").write_text(
         json.dumps(topo_list, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
