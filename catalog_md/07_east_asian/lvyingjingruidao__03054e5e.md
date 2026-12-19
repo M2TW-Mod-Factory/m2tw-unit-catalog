@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `03054e5e8455889ec05e493e2c25703a8ea608eca06693a9668edb91335ba725`<br>Diffuse: `6aca7164dddc4786085fa77fa7e1bb9b0fe00cd9db9f0274939ef4ba773ee7a4`<br>Attachment: `6aca7164dddc4786085fa77fa7e1bb9b0fe00cd9db9f0274939ef4ba773ee7a4`<br>Normal: `5a014e9646f5d2140c8ad8c0fd133b91e15a1f124622556078174d7bd59f2473` |
 | **出處** | `hansoul_totalwar@1.0`/lvyingjingruidao(`byzantium`), `hansoul_totalwar@1.0`/lvyingjingruidao(`egypt`), `hansoul_totalwar@1.0`/lvyingjingruidao(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/lvyingjingrui.texture` |
-| **素體子網格** | `dun`: dun, `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3), `attachments5`: nozhni_01 |
+| **素體子網格** | `dun`: dun, `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `03054e5e8455889ec05e493e2c25703a8ea608eca06693a9668edb91335ba725`<br>Diffuse: `edc345994872412567f5b9112c6125099a87533d1577d644bbac086167af776a`<br>Attachment: `6aca7164dddc4786085fa77fa7e1bb9b0fe00cd9db9f0274939ef4ba773ee7a4`<br>Normal: `5a014e9646f5d2140c8ad8c0fd133b91e15a1f124622556078174d7bd59f2473` |
 | **出處** | `hansoul_totalwar@1.0`/lvyingjingruidao(`france`), `hansoul_totalwar@1.0`/lvyingjingruidao(`hanhuna`) |
 | **皮膚路徑** | `unit_models/qing/textures/lvyingjingruihong.texture` |
-| **素體子網格** | `dun`: dun, `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3), `attachments5`: nozhni_01 |
+| **素體子網格** | `dun`: dun, `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
 
 ---
 
@@ -56,8 +56,8 @@
 | **精準資產 SHA256** | Mesh: `03054e5e8455889ec05e493e2c25703a8ea608eca06693a9668edb91335ba725`<br>Diffuse: `8a6d2fdf2b3127940a266877682fd64cb3cbad91b24c6477b8a23995ed59bedd`<br>Attachment: `6aca7164dddc4786085fa77fa7e1bb9b0fe00cd9db9f0274939ef4ba773ee7a4`<br>Normal: `5a014e9646f5d2140c8ad8c0fd133b91e15a1f124622556078174d7bd59f2473` |
 | **出處** | `hansoul_totalwar@1.0`/lvyingjingruidao(`portugal`) |
 | **皮膚路徑** | `unit_models/qing/textures/lvyingjingruihei.texture` |
-| **素體子網格** | `dun`: dun, `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3), `attachments5`: nozhni_01 |
+| **素體子網格** | `dun`: dun, `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
 
 ---

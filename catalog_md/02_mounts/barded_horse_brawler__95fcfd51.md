@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `3dcd06e95c4ba11bebd01867c3cc0ae9e1e22f0baf05850e21a1c634ecddd62b`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`merc`), `fall_of_constantinople@2.0.13`/frank_barded_horse(`bohemia`), `fall_of_constantinople@2.0.13`/frank_barded_horse(`hungary`), `roc_lma_ix@1.0`/barded_horse_brawler(`merc`), `roc_lma_ix@1.0`/barded_horse_charger(`poland`), `rocss_m2ex@1.00`/barded_horse_charger(`poland`) ...（共 7 處） |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/croatia_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `0cb1f09bf5212a156de8747446b16118dcb1e9f5d04aff6db483e2cd96da128e`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`moldova`), `fall_of_constantinople@2.0.13`/barded_horse_brawler(`poland`), `roc_lma_ix@1.0`/barded_horse_brawler(`moldova`), `roc_lma_ix@1.0`/barded_horse_brawler(`poland`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/poland_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `3a3b3c53329dec0d73350edbc4eeaa8377a55000fc22bdf9e5e8ae0871c28aec`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`austria`), `fall_of_constantinople@2.0.13`/barded_horse_brawler(`croatia`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`austria`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`croatia`), `roc_lma_ix@1.0`/barded_horse_brawler(`croatia`), `roc_lma_ix@1.0`/barded_horse_brawler(`hre`) ...（共 9 處） |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/austria_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `7f88647f45d2e4250ef430615c5b2020c312dd479ce1462e0d8dfb01d77fdb29`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_charger(`bavaria`), `roc_lma_ix@1.0`/barded_horse_charger(`norway`), `roc_lma_ix@1.0`/barded_horse_charger(`scotland`), `rocss_m2ex@1.00`/barded_horse_charger(`bavaria`), `rocss_uno@1.0`/barded_horse_charger(`bavaria`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/bavaria_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -92,9 +92,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `1625b8a26859bd280454c22efb2b62c41435f413e755f5fda531a38a56242345`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`bosnia`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`bosnia`), `roc_lma_ix@1.0`/barded_horse_brawler(`bosnia`), `roc_lma_ix@1.0`/barded_horse_charger(`lithuania`), `rocss_m2ex@1.00`/barded_horse_charger(`lithuania`), `rocss_uno@1.0`/barded_horse_charger(`lithuania`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/bosnia_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -110,9 +110,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `ff1d137b696849f702670b968e5c66ad0fa56a99635743a6e03d660141947302`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`ferrara`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`ferrara`), `roc_lma_ix@1.0`/barded_horse_brawler(`france`), `roc_lma_ix@1.0`/barded_horse_charger(`france`), `rocss_m2ex@1.00`/barded_horse_charger(`naples`), `rocss_uno@1.0`/barded_horse_charger(`naples`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/naples_nobles_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `1272c0a674c9ead0c0fbfc9c5abd3a41659dba904ec7873d6ecb64ebb3c3ad69`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`florence`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`florence`), `roc_lma_ix@1.0`/barded_horse_brawler(`florence`), `roc_lma_ix@1.0`/barded_horse_charger(`florence`), `rocss_m2ex@1.00`/barded_horse_charger(`florence`), `rocss_m2ex@1.00`/barded_horse_charger(`france`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/florence_nobles_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -146,9 +146,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `bd11c8f00133a00b28214a8bdaa532e2db79fb919671ee49bd5c012206d2fe81`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`genoa`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`genoa`), `roc_lma_ix@1.0`/barded_horse_brawler(`milan`), `roc_lma_ix@1.0`/barded_horse_charger(`milan`), `rocss_m2ex@1.00`/barded_horse_charger(`milan`), `rocss_uno@1.0`/barded_horse_charger(`milan`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/genoa_nobles_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -164,9 +164,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `9a9090c4c287cfee55302bd055d086bda5b15b6424acb6b647290541116cabd7`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`milan`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`milan`), `roc_lma_ix@1.0`/barded_horse_brawler(`portugal`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/milan_nobles_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -182,9 +182,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `086c272916837395e29dce6a35ddba12288f94456590faeb9cbb0571bda2cd0f`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`papal_states`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`papal_states`), `roc_lma_ix@1.0`/barded_horse_brawler(`papal_states`), `roc_lma_ix@1.0`/barded_horse_charger(`papal_states`), `rocss_m2ex@1.00`/barded_horse_charger(`papal_states`), `rocss_uno@1.0`/barded_horse_charger(`papal_states`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/rome_nobles_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -200,9 +200,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `88fdf3363e37a496fc3f9436149b2ad3aa4ced7a55ee4544bca6c9b9f29f90e4`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`ragusa`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`ragusa`), `roc_lma_ix@1.0`/barded_horse_brawler(`ragusa`), `roc_lma_ix@1.0`/barded_horse_charger(`ragusa`), `rocss_m2ex@1.00`/barded_horse_charger(`ragusa`), `rocss_uno@1.0`/barded_horse_charger(`ragusa`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/ragusa_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -218,9 +218,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `205477b85289e61c3de52621fe7b9a4cc3939eba4086f28a8e5fa2bec5eee0f0`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`serbia`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`serbia`), `roc_lma_ix@1.0`/barded_horse_brawler(`serbia`), `roc_lma_ix@1.0`/barded_horse_charger(`cumans`), `roc_lma_ix@1.0`/barded_horse_charger(`shadow_serbia`), `rocss_m2ex@1.00`/barded_horse_charger(`cumans`) ...（共 9 處） |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/serbia_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -236,9 +236,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `89da4b4535e30a49c07880dd85548cbde21dd261f95b317200d130203d49a693`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`venice`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`venice`), `roc_lma_ix@1.0`/barded_horse_brawler(`venice`), `roc_lma_ix@1.0`/barded_horse_charger(`venice`), `rocss_m2ex@1.00`/barded_horse_charger(`venice`), `rocss_uno@1.0`/barded_horse_charger(`venice`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/venice_nobles_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -254,9 +254,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `54d0a3f947170299af58c4d98e162db02e875fe42bccb0b341bde2c04ab71b78`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`wurttemberg`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`wurttemberg`), `fall_of_constantinople@2.0.13`/frank_barded_horse(`merc`), `fall_of_constantinople@2.0.13`/frank_barded_horse(`rhodes`), `fall_of_constantinople@2.0.13`/frank_barded_horse(`slave`), `roc_lma_ix@1.0`/barded_horse_brawler(`wurttemberg`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/frankish_barded.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -272,9 +272,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `c76ed5774f801cf5e41922efbcf1256fa9fb75b3e8b3690014c72bc8a35b9ab5`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`bohemia`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`bohemia`), `fall_of_constantinople@2.0.13`/barded_horse_lancer(`bohemia`), `roc_lma_ix@1.0`/barded_horse_brawler(`bohemia`), `roc_lma_ix@1.0`/barded_horse_charger(`denmark`), `roc_lma_ix@1.0`/barded_horse_charger(`england`) ...（共 9 處） |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/bohemia_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -290,9 +290,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `4389eb7b9a650090e789221f50f024ed075e18c19503c006ce9def835c539f96`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_lancer(`croatia`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/croatia_royal_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -308,9 +308,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `17bc014e0f43feff157765418b1d05e844a667b721209737e59b1791197390b7`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`hungary`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`hungary`), `fall_of_constantinople@2.0.13`/barded_horse_lancer(`hungary`), `roc_lma_ix@1.0`/barded_horse_brawler(`hungary`), `roc_lma_ix@1.0`/barded_horse_charger(`hungary`), `rocss_m2ex@1.00`/barded_horse_charger(`hungary`) ...（共 7 處） |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/hungary_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -326,9 +326,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `daa8fa5ed0ae35cd386975dce882356e39415b0e25bf5747ff1878975e30a631`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/hospitaller_barded_horse(`merc`), `fall_of_constantinople@2.0.13`/hospitaller_barded_horse(`slave`), `fall_of_constantinople@2.0.13`/hospitaller_royal_barded_horse(`rhodes`), `fall_of_constantinople@2.0.13`/hospitaller_royal_barded_horse(`slave`), `roc_lma_ix@1.0`/mount_alt_barded_horse(`jerusalem`), `roc_lma_ix@1.0`/mount_alt_barded_horse(`slave`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/hospitaller_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -344,9 +344,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `f0af433d2e9fc3f8a902b0b51902cab4d4e558c7cb1a9385ecd61e5e023b031a`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_royal_barded_horse(`athens`), `fall_of_constantinople@2.0.13`/mount_royal_barded_horse_charger(`athens`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/athens_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -362,9 +362,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `13c4d3cb54df5622cb2093c4f306303b0f3a67d76eface8b17f2483458bd825b`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_royal_barded_horse(`austria`), `fall_of_constantinople@2.0.13`/mount_royal_barded_horse_charger(`austria`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/austria_royal_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -380,9 +380,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `b9524f89c6011d4f56814eff2af4d1446ec124ebc23d6d81a58c45fb102dd338`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_royal_barded_horse(`bavaria`), `fall_of_constantinople@2.0.13`/mount_royal_barded_horse_charger(`bavaria`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/bavaria_royal_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -398,9 +398,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `2cad0470b85a695b1e6bc38cece151b9eb2ff48cec524f26b660d446482a7346`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_royal_barded_horse(`bohemia`), `fall_of_constantinople@2.0.13`/mount_royal_barded_horse(`poland`), `fall_of_constantinople@2.0.13`/mount_royal_barded_horse_charger(`bohemia`), `fall_of_constantinople@2.0.13`/mount_royal_barded_horse_charger(`poland`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/bohemia_royal_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -416,9 +416,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `a49bf223e6f4aa8e92c110993f3d09eb727e637ef4bbe2a5892f7a33eced08f1`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_royal_barded_horse(`bosnia`), `fall_of_constantinople@2.0.13`/mount_royal_barded_horse_charger(`bosnia`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/bosnia_royal_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -434,9 +434,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `858932458b0355f517583be710c8d7a7967ea9df24dc0e0e5c1d1f5e9d383634`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_royal_barded_horse(`ferrara`), `fall_of_constantinople@2.0.13`/mount_royal_barded_horse_charger(`ferrara`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/naples_royal_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -452,9 +452,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `0b30093068703d81374e4bdfdc553e315fbfb3d4edd8ec6e9146284f2d543711`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_royal_barded_horse(`florence`), `fall_of_constantinople@2.0.13`/mount_royal_barded_horse_charger(`florence`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/florence_royal_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -470,9 +470,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `567a0ec478dcca527313310200003e73d0d84fcb140c59352b062746ef858b94`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_royal_barded_horse(`milan`), `fall_of_constantinople@2.0.13`/mount_royal_barded_horse_charger(`milan`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/milan_royal_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -488,9 +488,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `6b91fe8239221573c19d389999b33bc0dc966936cb53dba88b11c45b6fc9c7bb`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_royal_barded_horse(`papal_states`), `fall_of_constantinople@2.0.13`/mount_royal_barded_horse_charger(`papal_states`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/papacy_royal_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -506,9 +506,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `44e9fe43e39ecdf813d48396d3971f95fb832e37a1b110c8f6240801810f4026`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_royal_barded_horse(`serbia`), `fall_of_constantinople@2.0.13`/mount_royal_barded_horse_charger(`serbia`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/serbian_royal_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -524,9 +524,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `308efb4b2bbe917be3913d594997391ef052c9cd84f717d4772077d925870232`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_brawler(`athens`), `fall_of_constantinople@2.0.13`/barded_horse_brawler(`slave`), `fall_of_constantinople@2.0.13`/barded_horse_brawler(`trinacria`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`slave`), `fall_of_constantinople@2.0.13`/barded_horse_charger(`trinacria`), `fall_of_constantinople@2.0.13`/barded_horse_lancer(`slave`) ...（共 17 處） |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/sicily_nobles_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -542,9 +542,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `28efc2fe124485133db976dd766438564ed5e535a18cb1df16902892873f4cd6`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_royal_barded_horse(`trinacria`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/sicily_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -560,9 +560,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `4efcbf39c4d02957b76efb61fd0ab3bcab51c385a28361549ee81e59fda3aa89`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_royal_barded_horse(`wurttemberg`), `fall_of_constantinople@2.0.13`/mount_royal_barded_horse_charger(`wurttemberg`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/shadow_serbian_royal_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -578,9 +578,9 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `341cc6a7dc9fc5615043a5423855560e5a68fb5cf7b1da277e50a4b4e0f35493`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_royal_barded_horse_charger(`ragusa`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/ragusa_royal_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---
 
@@ -596,8 +596,8 @@
 | **精準資產 SHA256** | Mesh: `95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd`<br>Diffuse: `62811971c83cd612bcf25d4c79cc15ad1127cb376ad9ac01b2c50c578d32c781`<br>Normal: `7eecbeea1e9e58ee2a3f03b480edf0dc313b1858997af25a38f07193dec24bb4` |
 | **出處** | `fall_of_constantinople@2.0.13`/sforza_barded_horse(`merc`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/sforza_barded_horse.texture` |
-| **素體子網格** | `attachments`: barded1 (+5), `attachments3`: svertok_03 (+1), `attachments4`: meshok_01, `body`: light_horce_02 (+5) |
+| **素體子網格** | `body`: light_horce_02 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (barded1, barded2, barded3, barded4, barded5, barded6), `attachments3` (svertok_03, svertok_02), `attachments4` (meshok_01)<br>配件貼圖：無 |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `fa08f59954cde9bc755c89f907ee8f1eff51093a796e2b363e7b5791bb61a13b`<br>Diffuse: `3e9005e0f79b18a30951646efbba12b23415cae54089f1cda5b4cb4f4ff763ce`<br>Attachment: `3e9005e0f79b18a30951646efbba12b23415cae54089f1cda5b4cb4f4ff763ce`<br>Normal: `7fd76c7082c21c331ae93000b388f0ffdd01e84e043bb7073f557f35c17d7ed0` |
 | **出處** | `sigh_of_empire@1.0`/saxon_king(`merc`), `sigh_of_empire@1.0`/saxon_king(`scotland`), `sigh_of_empire@1.0`/saxon_king(`slave`) |
 | **皮膚路徑** | `unit_models/_units/nian/textures/nian_axe.texture` |
-| **素體子網格** | `attachments1`: shoulder, `attachments7`: leg_armor, `helmet`: helmet, `body`: Body1, `attachments212`: weijin01 |
+| **素體子網格** | `helmet`: helmet, `body`: Body1 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (fuzi)<br>配件貼圖：`unit_models/_Units/Nian/textures/nian_axe.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder), `attachments7` (leg_armor), `attachments212` (weijin01), `primaryactive0` (fuzi)<br>配件貼圖：`unit_models/_Units/Nian/textures/nian_axe.texture` |
 
 ---

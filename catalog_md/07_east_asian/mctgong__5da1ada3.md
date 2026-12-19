@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `5da1ada3cff0762bb62e31a958f7a85bd785f5b230ae5c0feba23072529d336d`<br>Diffuse: `488af6172b6d737717500ab8c529f23eb927e8cfede462282b55acc627edbd9a`<br>Attachment: `46acac51b8de89329f81b7f4bacd67f0922cee6579fea2d48b0d43280e7b764a`<br>Normal: `6960714438328c7689b751df200109950e5fd80ac5785353f5347294c80a1cdc` |
 | **出處** | `hansoul_totalwar@1.0`/mctgong(`slave`), `hansoul_totalwar@1.0`/mctgong(`turks`) |
 | **皮膚路徑** | `unit_models/qing/textures/damingxiudao.texture` |
-| **素體子網格** | `zhaobu`: zhaobu_01, `helmet`: helmet, `kuzi`: kuzi, `xiezi`: xiezi, `attachments3`: belt1 (+1), `body`: body4, `head`: head_01 (+1), `attachments7`: flaga_05 (+1), `dao`: dao02, `huxinjing`: huxinjing, `attachments4`: kolchan_D_O_light_03, `attachments2`: saadak_1 |
+| **素體子網格** | `zhaobu`: zhaobu_01, `helmet`: helmet, `kuzi`: kuzi, `xiezi`: xiezi, `body`: body4, `head`: head_01 (+1), `huxinjing`: huxinjing |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldpassive0` (dun01, dun02, dun03), `primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01), `shieldactive0` (beidun01, beidun02, beidun03)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (belt1, belt2), `attachments7` (flaga_05, flaga_02), `dao` (dao02), `shieldpassive0` (dun01, dun02, dun03), `primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01), `attachments4` (kolchan_D_O_light_03), `attachments2` (saadak_1), `shieldactive0` (beidun01, beidun02, beidun03)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
 
 ---

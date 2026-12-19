@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `ea4d62d581e7174fa0567c24130665f7a3891df843e6617aea1a8457e86ad1b6`<br>Diffuse: `49cd2f28f6d697a415780cd16d985df5cb33d9f9eb828819c7cab55c274c717c`<br>Attachment: `653f715863ced904bbeb7e19d468f3572d0cd32f2c81af76d412ee4588b11485`<br>Normal: `0537d933aadefcd873575edc1e47d5ad732cf545cbe1e741c7383f5457f5716a` |
 | **出處** | `dlv_ext@6.2`/abid_al_javelinmenn(`hedjaz`) |
 | **皮膚路徑** | `unit_models/_units/me_nubian_padded/textures/me_nubian_hedjaz.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01, `head`: head_01 (+4), `hands`: hands_01, `legs`: legs_01, `attachments1`: accessories_01 (+1) |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01, `head`: head_01 (+4), `hands`: hands_01, `legs`: legs_01 |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword secondary_2), `secondaryactive1` (sword secondary_6, sword secondary_7, sword secondary_8), `primaryactive0` (javelin_37), `primaryactive1` (javelin_39), `shield0` (arab round simple_70, arab round simple_71, arab round simple_72, arab round simple_73, arab round simple_74)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_hedjaz_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_01, accessories_02), `secondaryactive0` (sword secondary_2), `secondaryactive1` (sword secondary_6, sword secondary_7, sword secondary_8), `primaryactive0` (javelin_37), `primaryactive1` (javelin_39), `shield0` (arab round simple_70, arab round simple_71, arab round simple_72, arab round simple_73, arab round simple_74)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_hedjaz_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `ea4d62d581e7174fa0567c24130665f7a3891df843e6617aea1a8457e86ad1b6`<br>Diffuse: `b87195aae6d7f73bab52a93fd02e5fb98d926779e6cc7641d0ab60ab8dc8822e`<br>Attachment: `2dfb3db4ab99d21591530803611dafa12784e720020e28ba922ead817c28fa17`<br>Normal: `0537d933aadefcd873575edc1e47d5ad732cf545cbe1e741c7383f5457f5716a` |
 | **出處** | `dlv_ext@6.2`/abid_al_javelinmenn(`slave`) |
 | **皮膚路徑** | `unit_models/_units/me_nubian_padded/textures/me_nubian_rebels.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01, `head`: head_01 (+4), `hands`: hands_01, `legs`: legs_01, `attachments1`: accessories_01 (+1) |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01, `head`: head_01 (+4), `hands`: hands_01, `legs`: legs_01 |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword secondary_2), `secondaryactive1` (sword secondary_6, sword secondary_7, sword secondary_8), `primaryactive0` (javelin_37), `primaryactive1` (javelin_39), `shield0` (arab round simple_70, arab round simple_71, arab round simple_72, arab round simple_73, arab round simple_74)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_hedjaz_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_01, accessories_02), `secondaryactive0` (sword secondary_2), `secondaryactive1` (sword secondary_6, sword secondary_7, sword secondary_8), `primaryactive0` (javelin_37), `primaryactive1` (javelin_39), `shield0` (arab round simple_70, arab round simple_71, arab round simple_72, arab round simple_73, arab round simple_74)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_hedjaz_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture` |
 
 ---

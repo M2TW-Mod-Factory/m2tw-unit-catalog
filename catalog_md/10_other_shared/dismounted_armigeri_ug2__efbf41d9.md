@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `efbf41d9c66bdfa9f372569fe98b63033067c896729c5fcca5144229f484677a`<br>Diffuse: `94602dcd5d83b9b73791dcc70dc064f4cdd3d281a53af087fb89b1f11fabf8ba`<br>Attachment: `675e2e957a3c600db6cfe1502957f7a35855458391624658b2a45c1ccb14cb56`<br>Normal: `70854fdb24ad5cf2f5be5b65926706df31aea2f62fda58cc48879de978dbd65b` |
 | **出處** | `fall_of_constantinople@2.0.13`/dismounted_armigeri_ug2(`merc`), `fall_of_constantinople@2.0.13`/dismounted_armigeri_ug2(`slave`), `roc_lma_ix@1.0`/dismounted_armigeri_ug2(`sicily`), `roc_lma_ix@1.0`/dismounted_armigeri_ug2(`slave`), `rocss_m2ex@1.00`/dismounted_armigeri_ug2(`hungary`), `rocss_m2ex@1.00`/dismounted_armigeri_ug2(`sicily`) ...（共 27 處） |
 | **皮膚路徑** | `unit_models/_units/italians/textures/dismounted_armigeri_ug2.texture` |
-| **素體子網格** | `hands`: hands1, `body`: Body1 (+2), `head`: Head_01, `equipement`: fabric_belt, `legs`: legs1, `attachments`: Attachments1, `helmet`: Corinthian_barbuta1 (+5) |
+| **素體子網格** | `hands`: hands1, `body`: Body1 (+2), `head`: Head_01, `equipement`: fabric_belt, `legs`: legs1, `helmet`: Corinthian_barbuta1 (+5) |
 | **動作清單** | `MTW2_Slow_2H_Poleaxe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (glaive, Poleaxe, Poleaxe2, Poleaxe3, Longsword)<br>配件貼圖：`unit_models/_Units/italians/attachments/dismounted_armigeri_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Attachments1), `primaryactive0` (glaive, Poleaxe, Poleaxe2, Poleaxe3, Longsword)<br>配件貼圖：`unit_models/_Units/italians/attachments/dismounted_armigeri_att.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ee6275ed0cc4d5008769b88ea93d1e4d4898c5d1955e3fe2acd0f603218dd32c`<br>Diffuse: `bca714e59cfeb28a370f20e14b4ecb1ca4183e4ea5ea960071b1859c48c343de`<br>Normal: `d1d5967a524b05434c5a17ee1dbbccd6a65f433dcbcf511aa4fd4dbb041d1e62` |
 | **出處** | `1648_thirty_years_of_war@2.0`/kijowskie(`poland`), `1648_thirty_years_of_war@2.0`/kijowskie(`slave`) |
 | **皮膚路徑** | `unit_models/_units/speziale/kijowskie/textures/kjowski_tartaren.texture` |
-| **素體子網格** | `body`: as_light_body_01 (+2), `arms`: as_light_arms_01 (+1), `legs`: as_light_legs_01 (+2), `attachments`: accessories_01, `head`: as_light_head_01 (+3), `buegel`: buegel |
+| **素體子網格** | `body`: as_light_body_01 (+2), `arms`: as_light_arms_01 (+1), `legs`: as_light_legs_01 (+2), `head`: as_light_head_01 (+3), `buegel`: buegel |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sabre secondary_2), `secondaryactive1` (sabre secondary_4), `primaryactive0` (cav composite bow_10), `equipment0` (quiver_33, quiver_35)<br>配件貼圖：`unit_models/AttachmentSets/Final Asian_mongols_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sabre secondary_2), `secondaryactive1` (sabre secondary_4), `primaryactive0` (cav composite bow_10), `equipment0` (quiver_33, quiver_35), `attachments` (accessories_01)<br>配件貼圖：`unit_models/AttachmentSets/Final Asian_mongols_diff.texture` |
 
 ---

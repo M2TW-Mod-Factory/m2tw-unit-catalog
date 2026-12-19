@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `718b45fc192142301ec8bb1cd223aa7c9d14194ff80a02b5917a568b3ede2970`<br>Diffuse: `28456e2f96d150de27a1bd9e099321a34b313252ccd22a4157b1339644e39fdf`<br>Attachment: `ccd63b59b5a27a084e9cd73c6af8520c0679319ba48dd198e68315ab95990c13`<br>Normal: `15b2793004a5b590563ac79d5f74d398ff34433e8b9694a0088243504ff90ee5` |
 | **出處** | `sship@0.99b3`/syrian_auxilliaries(`abbasid`) |
 | **皮膚路徑** | `unit_models/_units/khwarezm/textures/syrian_aux_noir.texture` |
-| **素體子網格** | `hands`: hands_01, `body`: body_01 (+5), `head`: head_01 (+7), `legs`: legs_01 (+3), `sash`: Sash_01 (+1), `attachments1`: accessories_01 |
+| **素體子網格** | `hands`: hands_01, `body`: body_01 (+5), `head`: head_01 (+7), `legs`: legs_01 (+3), `sash`: Sash_01 (+1) |
 | **動作清單** | `MTW2_Fast_Axe_New` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 187 項)<br>`MTW2_Axe_New_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round regular_01, arab round regular_02, arab round regular_03, arab round regular_04, arab round regular_05), `primaryactive0` (club_01, sword_02, 1h axe primary_45), `primaryactive1` (1h axe primary_46, 1h axe primary_47, 1h axe primary_48)<br>配件貼圖：`unit_models/_units/turkopole/textures/final_turkopole_round_diff.texture`, `unit_models/_units/turkopole/textures/final_syrian_mu_round_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round regular_01, arab round regular_02, arab round regular_03, arab round regular_04, arab round regular_05), `attachments1` (accessories_01), `primaryactive0` (club_01, sword_02, 1h axe primary_45), `primaryactive1` (1h axe primary_46, 1h axe primary_47, 1h axe primary_48)<br>配件貼圖：`unit_models/_units/turkopole/textures/final_turkopole_round_diff.texture`, `unit_models/_units/turkopole/textures/final_syrian_mu_round_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `718b45fc192142301ec8bb1cd223aa7c9d14194ff80a02b5917a568b3ede2970`<br>Diffuse: `7cbe18570f2879b243881e5a738d109837730d24705b25f461b84785097ff879`<br>Attachment: `ccd63b59b5a27a084e9cd73c6af8520c0679319ba48dd198e68315ab95990c13`<br>Normal: `15b2793004a5b590563ac79d5f74d398ff34433e8b9694a0088243504ff90ee5` |
 | **出處** | `sship@0.99b3`/syrian_auxilliaries(`rum`) |
 | **皮膚路徑** | `unit_models/_units/khwarezm/textures/syrian_aux_rum_.texture` |
-| **素體子網格** | `hands`: hands_01, `body`: body_01 (+5), `head`: head_01 (+7), `legs`: legs_01 (+3), `sash`: Sash_01 (+1), `attachments1`: accessories_01 |
+| **素體子網格** | `hands`: hands_01, `body`: body_01 (+5), `head`: head_01 (+7), `legs`: legs_01 (+3), `sash`: Sash_01 (+1) |
 | **動作清單** | `MTW2_Fast_Axe_New` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 187 項)<br>`MTW2_Axe_New_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round regular_01, arab round regular_02, arab round regular_03, arab round regular_04, arab round regular_05), `primaryactive0` (club_01, sword_02, 1h axe primary_45), `primaryactive1` (1h axe primary_46, 1h axe primary_47, 1h axe primary_48)<br>配件貼圖：`unit_models/_units/turkopole/textures/final_turkopole_round_diff.texture`, `unit_models/_units/turkopole/textures/final_syrian_mu_round_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round regular_01, arab round regular_02, arab round regular_03, arab round regular_04, arab round regular_05), `attachments1` (accessories_01), `primaryactive0` (club_01, sword_02, 1h axe primary_45), `primaryactive1` (1h axe primary_46, 1h axe primary_47, 1h axe primary_48)<br>配件貼圖：`unit_models/_units/turkopole/textures/final_turkopole_round_diff.texture`, `unit_models/_units/turkopole/textures/final_syrian_mu_round_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `718b45fc192142301ec8bb1cd223aa7c9d14194ff80a02b5917a568b3ede2970`<br>Diffuse: `c7b01e5ad202a8fb01d16a6e2437ad5092747f5e486bcb90568c7c55d37e15b7`<br>Attachment: `9aa5d53d13dfbb6940e583a401e6554e516b32bba53e13bc70131b3923999963`<br>Normal: `15b2793004a5b590563ac79d5f74d398ff34433e8b9694a0088243504ff90ee5` |
 | **出處** | `sship@0.99b3`/syrian_auxilliaries(`merc`), `sship@0.99b3`/syrian_auxilliaries(`slave`) |
 | **皮膚路徑** | `unit_models/_units/khwarezm/textures/syrian_aux_slav.texture` |
-| **素體子網格** | `hands`: hands_01, `body`: body_01 (+5), `head`: head_01 (+7), `legs`: legs_01 (+3), `sash`: Sash_01 (+1), `attachments1`: accessories_01 |
+| **素體子網格** | `hands`: hands_01, `body`: body_01 (+5), `head`: head_01 (+7), `legs`: legs_01 (+3), `sash`: Sash_01 (+1) |
 | **動作清單** | `MTW2_Fast_Axe_New` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 187 項)<br>`MTW2_Axe_New_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round regular_01, arab round regular_02, arab round regular_03, arab round regular_04, arab round regular_05), `primaryactive0` (club_01, sword_02, 1h axe primary_45), `primaryactive1` (1h axe primary_46, 1h axe primary_47, 1h axe primary_48)<br>配件貼圖：`unit_models/_units/turkopole/textures/final_turkopole_round_diff.texture`, `unit_models/_units/turkopole/textures/final_syrian_mu_round_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round regular_01, arab round regular_02, arab round regular_03, arab round regular_04, arab round regular_05), `attachments1` (accessories_01), `primaryactive0` (club_01, sword_02, 1h axe primary_45), `primaryactive1` (1h axe primary_46, 1h axe primary_47, 1h axe primary_48)<br>配件貼圖：`unit_models/_units/turkopole/textures/final_turkopole_round_diff.texture`, `unit_models/_units/turkopole/textures/final_syrian_mu_round_diff.texture` |
 
 ---
 
@@ -86,8 +86,8 @@
 | **精準資產 SHA256** | Mesh: `718b45fc192142301ec8bb1cd223aa7c9d14194ff80a02b5917a568b3ede2970`<br>Diffuse: `eba176eaf1f8266a648850272f4b040e5280bd083b79b7e2563eedb120bf7a66`<br>Attachment: `ccd63b59b5a27a084e9cd73c6af8520c0679319ba48dd198e68315ab95990c13`<br>Normal: `15b2793004a5b590563ac79d5f74d398ff34433e8b9694a0088243504ff90ee5` |
 | **出處** | `sship@0.99b3`/syrian_auxilliaries(`zengid`) |
 | **皮膚路徑** | `unit_models/_units/khwarezm/textures/syrian_aux_roug.texture` |
-| **素體子網格** | `hands`: hands_01, `body`: body_01 (+5), `head`: head_01 (+7), `legs`: legs_01 (+3), `sash`: Sash_01 (+1), `attachments1`: accessories_01 |
+| **素體子網格** | `hands`: hands_01, `body`: body_01 (+5), `head`: head_01 (+7), `legs`: legs_01 (+3), `sash`: Sash_01 (+1) |
 | **動作清單** | `MTW2_Fast_Axe_New` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 187 項)<br>`MTW2_Axe_New_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round regular_01, arab round regular_02, arab round regular_03, arab round regular_04, arab round regular_05), `primaryactive0` (club_01, sword_02, 1h axe primary_45), `primaryactive1` (1h axe primary_46, 1h axe primary_47, 1h axe primary_48)<br>配件貼圖：`unit_models/_units/turkopole/textures/final_turkopole_round_diff.texture`, `unit_models/_units/turkopole/textures/final_syrian_mu_round_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round regular_01, arab round regular_02, arab round regular_03, arab round regular_04, arab round regular_05), `attachments1` (accessories_01), `primaryactive0` (club_01, sword_02, 1h axe primary_45), `primaryactive1` (1h axe primary_46, 1h axe primary_47, 1h axe primary_48)<br>配件貼圖：`unit_models/_units/turkopole/textures/final_turkopole_round_diff.texture`, `unit_models/_units/turkopole/textures/final_syrian_mu_round_diff.texture` |
 
 ---

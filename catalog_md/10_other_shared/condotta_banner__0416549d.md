@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `e0aec6a247937ec3c2c58e97eca599715ec41ad5f9f0ef531489795ae62648cb`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/condotta_banner(`florence`), `fall_of_constantinople@2.0.13`/condotta_banner_factional(`florence`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_mercenaries_papal_states.texture`, `unit_models/_units/italians/attachments/banner_mercenaries_florence.texture`, `unit_models/_units/italians/attachments/banner_sforza_cavalry_merc.texture`, `unit_models/_units/italians/attachments/banner_mercenaries_malatesta.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_mercenaries_papal_states.texture`, `unit_models/_units/italians/attachments/banner_mercenaries_florence.texture`, `unit_models/_units/italians/attachments/banner_sforza_cavalry_merc.texture`, `unit_models/_units/italians/attachments/banner_mercenaries_malatesta.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `4fc757f00e0907cdbc9158500ee040eb2a4bf16f9c2310190329315104a6e1e8`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/condotta_banner(`merc`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_mercenaries_papal_states.texture`, `unit_models/_units/italians/attachments/banner_mercenaries_florence.texture`, `unit_models/_units/italians/attachments/banner_sforza_cavalry_merc.texture`, `unit_models/_units/italians/attachments/banner_mercenaries_malatesta.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_mercenaries_papal_states.texture`, `unit_models/_units/italians/attachments/banner_mercenaries_florence.texture`, `unit_models/_units/italians/attachments/banner_sforza_cavalry_merc.texture`, `unit_models/_units/italians/attachments/banner_mercenaries_malatesta.texture` |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `0bcd238d4058b5ec0e01a5e6a196035d8bc24a871b5d609dbbb49300ab85543f`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/condotta_banner(`slave`), `fall_of_constantinople@2.0.13`/condotta_banner_factional(`athens`), `fall_of_constantinople@2.0.13`/condotta_banner_factional(`austria`), `fall_of_constantinople@2.0.13`/condotta_banner_factional(`bosnia`), `fall_of_constantinople@2.0.13`/condotta_banner_factional(`byzantium`), `fall_of_constantinople@2.0.13`/condotta_banner_factional(`ferrara`) ...（共 17 處） |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_mercenaries_papal_states.texture`, `unit_models/_units/italians/attachments/banner_mercenaries_florence.texture`, `unit_models/_units/italians/attachments/banner_sforza_cavalry_merc.texture`, `unit_models/_units/italians/attachments/banner_mercenaries_malatesta.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_mercenaries_papal_states.texture`, `unit_models/_units/italians/attachments/banner_mercenaries_florence.texture`, `unit_models/_units/italians/attachments/banner_sforza_cavalry_merc.texture`, `unit_models/_units/italians/attachments/banner_mercenaries_malatesta.texture` |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `7a30b7dc17467460e8a86a8fcef4e3f1b57189ab218a18ba48fe17614cbda46f`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/florence_banner_bargello(`florence`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_bargello.texture`, `unit_models/_units/italians/attachments/banner_milan.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_bargello.texture`, `unit_models/_units/italians/attachments/banner_milan.texture` |
 
 ---
 
@@ -92,9 +92,9 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `2d5d820f6fb6f8e03c9dfef3ed59da2e15174596fc3f750e515564e59a2d342f`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/florence_banner_bargello(`slave`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_bargello.texture`, `unit_models/_units/italians/attachments/banner_milan.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_bargello.texture`, `unit_models/_units/italians/attachments/banner_milan.texture` |
 
 ---
 
@@ -110,9 +110,9 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `5696aa710617ee194aad53558006b9f9cd87af9073e6616025347fd69ba6255f`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/genoese_crossbowmen_banner(`athens`), `fall_of_constantinople@2.0.13`/genoese_crossbowmen_banner(`genoa`), `fall_of_constantinople@2.0.13`/genoese_crossbowmen_banner(`merc`), `fall_of_constantinople@2.0.13`/genoese_crossbowmen_banner(`rhodes`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/genoese_banner_doria_spinola.texture`, `unit_models/_units/italians/attachments/genoese_banner_grimaldi.texture`, `unit_models/_units/italians/attachments/genoese_banner_giustinini_doria.texture`, `unit_models/_units/italians/attachments/genoese_banner_rebels.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/genoese_banner_doria_spinola.texture`, `unit_models/_units/italians/attachments/genoese_banner_grimaldi.texture`, `unit_models/_units/italians/attachments/genoese_banner_giustinini_doria.texture`, `unit_models/_units/italians/attachments/genoese_banner_rebels.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `e0a108918df70ec6f3b6c476a15a938e3da5afe4d6ea0e9592bfdbfff538a90a`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/genoese_crossbowmen_banner(`slave`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/genoese_banner_doria_spinola.texture`, `unit_models/_units/italians/attachments/genoese_banner_grimaldi.texture`, `unit_models/_units/italians/attachments/genoese_banner_giustinini_doria.texture`, `unit_models/_units/italians/attachments/genoese_banner_rebels.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/genoese_banner_doria_spinola.texture`, `unit_models/_units/italians/attachments/genoese_banner_grimaldi.texture`, `unit_models/_units/italians/attachments/genoese_banner_giustinini_doria.texture`, `unit_models/_units/italians/attachments/genoese_banner_rebels.texture` |
 
 ---
 
@@ -146,9 +146,9 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `f3c3b40be0f76ef2276cfea5e68330c347df83d7dd08c676fca64e496c789de3`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/milan_banner3(`athens`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_cavalry_epirus_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_napolitan_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_lombard_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_ferrara.texture`, `unit_models/_units/italians/attachments/banner_cavalry_genoese_barons.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_cavalry_epirus_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_napolitan_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_lombard_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_ferrara.texture`, `unit_models/_units/italians/attachments/banner_cavalry_genoese_barons.texture` |
 
 ---
 
@@ -164,9 +164,9 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `4394d79590fd3180074774bf62d01c4c54f53f8a481c27543dd6d4d94e2da6e1`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/milan_banner3(`ferrara`), `fall_of_constantinople@2.0.13`/milan_banner3(`hungary`), `fall_of_constantinople@2.0.13`/milan_banner3(`slave`), `fall_of_constantinople@2.0.13`/milan_banner3(`switzerland`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_cavalry_epirus_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_napolitan_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_lombard_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_ferrara.texture`, `unit_models/_units/italians/attachments/banner_cavalry_genoese_barons.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_cavalry_epirus_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_napolitan_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_lombard_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_ferrara.texture`, `unit_models/_units/italians/attachments/banner_cavalry_genoese_barons.texture` |
 
 ---
 
@@ -182,9 +182,9 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `80ccc495ded6e0456a963ed9e732b12e31c8f63c9020406e9728a61c166f89c6`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/milan_banner3(`florence`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_cavalry_epirus_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_napolitan_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_lombard_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_ferrara.texture`, `unit_models/_units/italians/attachments/banner_cavalry_genoese_barons.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_cavalry_epirus_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_napolitan_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_lombard_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_ferrara.texture`, `unit_models/_units/italians/attachments/banner_cavalry_genoese_barons.texture` |
 
 ---
 
@@ -200,9 +200,9 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `b4d2a63766427f6dc50245d01e262f4c52d485cecba2245e3cfb982699aba048`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/milan_banner3(`genoa`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_cavalry_epirus_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_napolitan_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_lombard_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_ferrara.texture`, `unit_models/_units/italians/attachments/banner_cavalry_genoese_barons.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_cavalry_epirus_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_napolitan_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_lombard_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_ferrara.texture`, `unit_models/_units/italians/attachments/banner_cavalry_genoese_barons.texture` |
 
 ---
 
@@ -218,9 +218,9 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `0cd17194ac74f0b9468ce0dbad09ad24b354b5d8ac05d3a4c59c35cc39f8e4c9`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/milan_banner3(`trinacria`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_cavalry_epirus_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_napolitan_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_lombard_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_ferrara.texture`, `unit_models/_units/italians/attachments/banner_cavalry_genoese_barons.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_cavalry_epirus_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_napolitan_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_lombard_barons.texture`, `unit_models/_units/italians/attachments/banner_cavalry_ferrara.texture`, `unit_models/_units/italians/attachments/banner_cavalry_genoese_barons.texture` |
 
 ---
 
@@ -236,9 +236,9 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `789fe8ed2102afae4a5dfe4b9602a3172da8abb1979281fc12cd82fde5405599`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/pisan_banner(`merc`), `fall_of_constantinople@2.0.13`/pisan_banner(`slave`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_mercenaries_pisa.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_mercenaries_pisa.texture` |
 
 ---
 
@@ -254,9 +254,9 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `a8843b6de17d87fe095d0129d5dbea34f559215e56515ea266d452670e574fde`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/sicilian_banner_lords(`albania`), `fall_of_constantinople@2.0.13`/sicilian_banner_lords(`athens`), `fall_of_constantinople@2.0.13`/sicilian_banner_lords(`byzantium`), `fall_of_constantinople@2.0.13`/sicilian_banner_lords(`merc`), `fall_of_constantinople@2.0.13`/sicilian_banner_lords(`serbia`), `fall_of_constantinople@2.0.13`/sicilian_banner_lords(`slave`) ...（共 7 處） |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/sicilian_banner_lords.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/sicilian_banner_lords.texture` |
 
 ---
 
@@ -272,8 +272,8 @@
 | **精準資產 SHA256** | Mesh: `0416549dd7d612e60ef19afc74ad47efef11061ae2c17734143a85925df1e74c`<br>Diffuse: `84d78f913f6efbd998ae7a1a8148f62c94aa3d56131938827a048f3f19f4a6cb`<br>Attachment: `34aef3680465170462e3b6b4bf1b53ee7c7f9584292aaaf961dcb9169444decd`<br>Normal: `f9abaca81a702c5c06044741d786de762da58876e039cf47afa3c4d617da6515` |
 | **出處** | `fall_of_constantinople@2.0.13`/siena_banner(`merc`), `fall_of_constantinople@2.0.13`/siena_banner(`slave`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/condottieri.texture` |
-| **素體子網格** | `body`: Black_harness_01, `pole`: Pole_01 (+3) |
+| **素體子網格** | `body`: Black_harness_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_mercenaries_siena.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Hammer), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_units/italians/attachments/banner_mercenaries_siena.texture` |
 
 ---

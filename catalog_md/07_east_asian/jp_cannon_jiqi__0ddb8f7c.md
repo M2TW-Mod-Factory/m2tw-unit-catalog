@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0ddb8f7c7fdda9e1a89be2ca5c7312785252bd7a7b0b4ea4027e565d5eacf892`<br>Diffuse: `8cae89caabff7d92d96c6c58d881023ad9eee067b9b0939425377ab7c58751a6`<br>Attachment: `7ad320f775033eb4bcd2ac003aeee1155af21ef8c34f5342d26b89d2d0e03b81`<br>Normal: `3ad1ffb5340e3b1caff5d431661774a4799fe1f7cbbd8824aada1f403bec2587` |
 | **出處** | `sigh_of_empire@1.0`/jp_cannon_jiqi(`aztecs`), `sigh_of_empire@1.0`/jp_cannon_jiqi(`papal_states`), `sigh_of_empire@1.0`/jp_cannon_jiqi(`slave`), `sigh_of_empire@1.0`/ne_cannon_crew(`aztecs`), `sigh_of_empire@1.0`/ne_cannon_crew(`papal_states`), `sigh_of_empire@1.0`/ne_cannon_crew(`slave`) |
 | **皮膚路徑** | `unit_models/_units/jp/textures/jap_paos.texture` |
-| **素體子網格** | `bangtui`: bangtui, `head`: head_01 (+4), `jianzhang`: jianzhang, `kuzi`: kuzi, `zhifu`: zhifu, `kouzi`: kouzi, `limbs`: limbs1, `attachments55`: zhuangshi_02 (+2), `zidanhe`: zidanhe, `maozi`: maozi, `daoqiao`: daoqiao |
+| **素體子網格** | `bangtui`: bangtui, `head`: head_01 (+4), `jianzhang`: jianzhang, `kuzi`: kuzi, `zhifu`: zhifu, `kouzi`: kouzi, `limbs`: limbs1, `zidanhe`: zidanhe, `maozi`: maozi |
 | **動作清單** | `MTW2_Crew_Ribault` (`crew_left`, `crew_rear`, `crew_rear_to_crew_stand`, `crew_stand_to_push`, `default`, `push`, `push_to_crew_stand`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (madao1), `ramrod0` (ramrod), `cannon ball0` (m_cannon_ball_78)<br>配件貼圖：`unit_models/_Units/jp/textures/jap_navewuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_02, zhuangshi_04, zhuangshi_03), `daoqiao` (daoqiao), `primaryactive0` (madao1), `ramrod0` (ramrod), `cannon ball0` (m_cannon_ball_78)<br>配件貼圖：`unit_models/_Units/jp/textures/jap_navewuqi.texture` |
 
 ---

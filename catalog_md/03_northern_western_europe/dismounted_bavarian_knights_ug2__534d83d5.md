@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `534d83d506bf40da12318a182437dc0b5b666198f2a7617ddf34237e82cb4118`<br>Diffuse: `65fd0a15040234da5560329bc7036487e2d82a56b9f71ad5eae35b3da7c4647a`<br>Attachment: `b7ea32fe5ac50a8025d6a8e5ed36d8e76f29aabde100ed472a68ad245a43e101`<br>Normal: `ca08afcd03ac66e3384422d397353c9aa9688de01b44108cd09263174184ed54` |
 | **出處** | `roc_lma_ix@1.0`/dismounted_bavarian_knights_ug2(`hre`), `roc_lma_ix@1.0`/dismounted_bavarian_knights_ug2(`merc`), `rocss_m2ex@1.00`/dismounted_bavarian_knights_ug2(`hre`), `rocss_m2ex@1.00`/dismounted_bavarian_knights_ug2(`merc`), `rocss_m2ex@1.00`/dismounted_bavarian_knights_ug2(`slave`), `rocss_uno@1.0`/dismounted_bavarian_knights_ug2(`hre`) ...（共 13 處） |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/bavarian_gothic_noble.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `face`: face1 (+3), `neck`: Neck_01 (+1), `helm`: Helm_03, `coif`: coif1, `visor`: Visor_01 (+1), `straps`: straps1, `legs`: Legs_01, `body`: Body_01 (+4), `attachments1`: Scabbard_01, `attachments3`: Holster_01 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `face`: face1 (+3), `neck`: Neck_01 (+1), `helm`: Helm_03, `coif`: coif1, `visor`: Visor_01 (+1), `straps`: straps1, `legs`: Legs_01, `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_Slow_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1, pavese-2, pavese-3, pavese-4, pavese-5, pavese-7), `passivesword` (Sword_01, Sword_02), `primaryactive0` (Mace_01, Mace_02, Warhammer_01, Warhammer_03)<br>配件貼圖：`unit_models/_Units/bavaria/attachments/bavarian_knights_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1, pavese-2, pavese-3, pavese-4, pavese-5, pavese-7), `attachments1` (Scabbard_01), `attachments3` (Holster_01), `passivesword` (Sword_01, Sword_02), `primaryactive0` (Mace_01, Mace_02, Warhammer_01, Warhammer_03)<br>配件貼圖：`unit_models/_Units/bavaria/attachments/bavarian_knights_ug2_att.texture` |
 
 ---

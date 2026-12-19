@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `f7877cd59c9a888844802264bc9b966552c1f71e91c41d8c7defb44688a8dbe6`<br>Diffuse: `b0e5f8f25be0741bee5850cbc7b3a9222731031c6d6066c2b299c81df2975980`<br>Attachment: `342664a20819245e2ce192c7d5048964596b0432b67b3cfe83a8f35ae3ffc4aa`<br>Normal: `b96ff57d148eeef4b81562b8c8d8247d917e1d99120a5609c8cce0b5bd87b4f7` |
 | **出處** | `crpfr@1.0`/french_mounted_archers(`france`) |
 | **皮膚路徑** | `unit_models/_units/ln_brigandine_heavy/textures/ln_ brigandine_france.texture` |
-| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `attachments1`: accesories, `legs`: legs_03 (+1), `hands`: hands_02 |
+| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `legs`: legs_03 (+1), `hands`: hands_02 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (quiver), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav self bow_45), `primaryactive1` (cav self bow_46)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_branderburg_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (quiver), `attachments1` (accesories), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav self bow_45), `primaryactive1` (cav self bow_46)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_branderburg_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `f7877cd59c9a888844802264bc9b966552c1f71e91c41d8c7defb44688a8dbe6`<br>Diffuse: `4c51e17924afd6f0863a2a0e6181dee902de96887c627ac9aec4222f12d43335`<br>Attachment: `8a5e4fd6f12bde06973757833ce96d50d406dea7f5aa16058b43970a9214efbb`<br>Normal: `b96ff57d148eeef4b81562b8c8d8247d917e1d99120a5609c8cce0b5bd87b4f7` |
 | **出處** | `crpfr@1.0`/masovian_mounted_archers(`scotland`) |
 | **皮膚路徑** | `unit_models/_units/ln_brigandine_heavy/textures/ln_ brigandine_czersk.texture` |
-| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `attachments1`: accesories, `legs`: legs_03 (+1), `hands`: hands_02 |
+| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `legs`: legs_03 (+1), `hands`: hands_02 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (quiver), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav self bow_45), `primaryactive1` (cav self bow_46)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_masovia_diff.texture`, `unit_models/AttachmentSets/Final European Archer_czersk_diff.texture`, `unit_models/AttachmentSets/Final European Archer_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (quiver), `attachments1` (accesories), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav self bow_45), `primaryactive1` (cav self bow_46)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_masovia_diff.texture`, `unit_models/AttachmentSets/Final European Archer_czersk_diff.texture`, `unit_models/AttachmentSets/Final European Archer_slave_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `f7877cd59c9a888844802264bc9b966552c1f71e91c41d8c7defb44688a8dbe6`<br>Diffuse: `b7b68d5572b0942abd7edd3249780f51bf833031e71f129402dc960201c7c1e7`<br>Attachment: `34f7987f187c3ca4f04318a70cf0f4cfac102aaa831852426c38bfe11a49d7b8`<br>Normal: `461e97d2902a0583a285f0b1e28f499016ca6d269ecede9b28b1bc68677a9ff7` |
 | **出處** | `rocss_uno@1.0`/french_mounted_archers(`france`) |
 | **皮膚路徑** | `unit_models/_units/ln_brigandine_heavy/textures/ln_ brigandine_france.texture` |
-| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `attachments1`: accesories, `legs`: legs_03 (+1), `hands`: hands_02 |
+| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `legs`: legs_03 (+1), `hands`: hands_02 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_falling_cycle` 等 55 項)<br>`MTW2_HR_Non_Shield`<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (quiver), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav self bow_45), `primaryactive1` (cav self bow_46)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_france_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (quiver), `attachments1` (accesories), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav self bow_45), `primaryactive1` (cav self bow_46)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_france_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `f7877cd59c9a888844802264bc9b966552c1f71e91c41d8c7defb44688a8dbe6`<br>Diffuse: `7b46ded3484a2d3a9c8ad2d25674f8b687c6f5e65cb2750dba6271dd88e5924c`<br>Attachment: `ac1a076ffb29f0d4879c3b78197bb48459bf2d7e5b2b2c1ba425962436649b9f`<br>Normal: `461e97d2902a0583a285f0b1e28f499016ca6d269ecede9b28b1bc68677a9ff7` |
 | **出處** | `rocss_uno@1.0`/mounted_longbowmen_ug1(`england`) |
 | **皮膚路徑** | `unit_models/_units/ln_brigandine_heavy/textures/ln_ brigandine_england.texture` |
-| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `attachments1`: accesories, `legs`: legs_03 (+1), `hands`: hands_02 |
+| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `legs`: legs_03 (+1), `hands`: hands_02 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_falling_cycle` 等 55 項)<br>`MTW2_HR_Non_Shield`<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (quiver), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav self bow_45), `primaryactive1` (cav self bow_46)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_england_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (quiver), `attachments1` (accesories), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav self bow_45), `primaryactive1` (cav self bow_46)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_england_diff.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `f7877cd59c9a888844802264bc9b966552c1f71e91c41d8c7defb44688a8dbe6`<br>Diffuse: `33e2dfb39b5f6e8a403299f3dbbd5fbe113aa5b8b6755b8cd8f2edfae1357e24`<br>Attachment: `34f7987f187c3ca4f04318a70cf0f4cfac102aaa831852426c38bfe11a49d7b8`<br>Normal: `85bb001d34b39ce8ec81c43c58bc6e88a95140654b1a9cc18bad3bee941e5ebe` |
 | **出處** | `vanilla@m2tw`/french_mounted_archers(`france`) |
 | **皮膚路徑** | `unit_models/_units/ln_brigandine_heavy/textures/ln_ brigandine_france.texture` |
-| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `attachments1`: accesories, `legs`: legs_03 (+1), `hands`: hands_02 |
+| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `legs`: legs_03 (+1), `hands`: hands_02 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (quiver), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav self bow_45), `primaryactive1` (cav self bow_46)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_france_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (quiver), `attachments1` (accesories), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav self bow_45), `primaryactive1` (cav self bow_46)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_france_diff.texture` |
 
 ---
 
@@ -128,8 +128,8 @@
 | **精準資產 SHA256** | Mesh: `f7877cd59c9a888844802264bc9b966552c1f71e91c41d8c7defb44688a8dbe6`<br>Diffuse: `a434a38132e24fe01aaa7617945d59f92a62bb63950a76ed74d2d9050fac6d3a`<br>Attachment: `6d1f469b2a4572beaf63983bac589ce1ee5e53ce27d6ff2f2df4347a2fdfcbb3`<br>Normal: `85bb001d34b39ce8ec81c43c58bc6e88a95140654b1a9cc18bad3bee941e5ebe` |
 | **出處** | `vanilla@m2tw`/mounted_longbowmen_ug1(`england`) |
 | **皮膚路徑** | `unit_models/_units/ln_brigandine_heavy/textures/ln_ brigandine_england.texture` |
-| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `attachments1`: accesories, `legs`: legs_03 (+1), `hands`: hands_02 |
+| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `legs`: legs_03 (+1), `hands`: hands_02 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (quiver), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav self bow_45), `primaryactive1` (cav self bow_46)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_england_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (quiver), `attachments1` (accesories), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav self bow_45), `primaryactive1` (cav self bow_46)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_england_diff.texture` |
 
 ---

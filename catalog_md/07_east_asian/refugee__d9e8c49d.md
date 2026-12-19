@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `d9e8c49d4e78b6a2849f9f73718e6ea9394350cb9ea8dd941ff67fad2bcd56ae`<br>Diffuse: `70a4d43eba8158fe067988a8b0278e960ae97952f2738780232e46afe74f260c`<br>Attachment: `70a4d43eba8158fe067988a8b0278e960ae97952f2738780232e46afe74f260c`<br>Normal: `8b34d4bd0926d0d7cfda1cec98d8b5391592f01e71addf00c2afb76d5c364146` |
 | **出處** | `hansoul_totalwar@1.0`/refugee(`moors`), `hansoul_totalwar@1.0`/refugee(`slave`), `hansoul_totalwar@1.0`/refugee(`turks`) |
 | **皮膚路徑** | `unit_models/_units/chuang/textures/hungury_peasents.texture` |
-| **素體子網格** | `limbs`: limbs (+2), `yaodai`: yaodai_02 (+1), `hnd`: hnd, `jiao`: jiao, `body`: Body2 (+3), `attachments411`: wristHolder, `helmet`: Helmet_01 (+4), `skin`: skin001 (+3) |
+| **素體子網格** | `limbs`: limbs (+2), `yaodai`: yaodai_02 (+1), `hnd`: hnd, `jiao`: jiao, `body`: Body2 (+3), `helmet`: Helmet_01 (+4), `skin`: skin001 (+3) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 153 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (piccone, forcone, scure)<br>配件貼圖：`unit_models/_Units/chuang/textures/hungury_peasents.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments411` (wristHolder), `primaryactive0` (piccone, forcone, scure)<br>配件貼圖：`unit_models/_Units/chuang/textures/hungury_peasents.texture` |
 
 ---

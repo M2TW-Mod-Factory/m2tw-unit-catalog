@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `05eec4faf31270300df6b5d1fbb23727ea6f3a136d20447ec25753cc2d15db97`<br>Diffuse: `6a73af5aa6863d9258e284df99df48483211e35a299976c1f57050767c368c1a`<br>Attachment: `63402de4b9124814e3ca0e690286b03aa087a9f16421e42a012838893dbb9f92`<br>Normal: `5e218b8505e77f94c288829a03c969a04899c0e31a0837a9dd2d68a9febd587a` |
 | **出處** | `thera@4.0`/ee_cannon_crew(`portugal`), `thera@4.0`/ee_cannon_crew(`slave`) |
 | **皮膚路徑** | `unit_models/_units/es_mail/textures/mtw2_az_light_padded_klingons.texture` |
-| **素體子網格** | `helmet`: Helmet 2, `body`: Body1, `head`: Head (+3), `arms`: Arm4 (+1), `attachments`: Feet, `legs`: Leg2, `orc`: Regroup02 |
+| **素體子網格** | `helmet`: Helmet 2, `body`: Body1, `head`: Head (+3), `arms`: Arm4 (+1), `legs`: Leg2, `orc`: Regroup02 |
 | **動作清單** | `MTW2_Crew_Serpentine` (`crew_left`, `crew_left_cover`, `crew_left_stoke_1`, `crew_left_stoke_2`, `crew_left_stoke_3cycle`, `crew_left_stoke_4`, `crew_left_to_crew_stand`, `crew_rear` 等 22 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`ballista arrow0` (ballista arrow_86), `primaryactive0` (sword staff primary_33)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_denmark_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Feet), `ballista arrow0` (ballista arrow_86), `primaryactive0` (sword staff primary_33)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_denmark_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `05eec4faf31270300df6b5d1fbb23727ea6f3a136d20447ec25753cc2d15db97`<br>Diffuse: `6a73af5aa6863d9258e284df99df48483211e35a299976c1f57050767c368c1a`<br>Attachment: `ba2220642c9b0f7e50619c331511d5ba05920445446baf1c15dfba815c83d0b7`<br>Normal: `5e218b8505e77f94c288829a03c969a04899c0e31a0837a9dd2d68a9febd587a` |
 | **出處** | `thera@4.0`/elephant_rocketeer_sumari(`portugal`), `thera@4.0`/elephant_rocketeer_sumari(`slave`) |
 | **皮膚路徑** | `unit_models/_units/es_mail/textures/mtw2_az_light_padded_klingons.texture` |
-| **素體子網格** | `helmet`: Helmet 2, `body`: Body1, `head`: Head (+3), `arms`: Arm4 (+1), `attachments`: Feet, `legs`: Leg2, `orc`: Regroup02 |
+| **素體子網格** | `helmet`: Helmet 2, `body`: Body1, `head`: Head (+3), `arms`: Arm4 (+1), `legs`: Leg2, `orc`: Regroup02 |
 | **動作清單** | `MTW2_Elephant_Rockett_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `die_to_back_right_1`, `elephant_crew_fire`, `elephant_crew_idle`, `elephant_crew_reload` 等 19 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`ballista arrow0` (ballista arrow_86), `primaryactive0` (sword staff primary_33)<br>配件貼圖：`unit_models/_Units/mongols/attachments/mongol_equipment_base_slave.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Feet), `ballista arrow0` (ballista arrow_86), `primaryactive0` (sword staff primary_33)<br>配件貼圖：`unit_models/_Units/mongols/attachments/mongol_equipment_base_slave.texture` |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `252f421651297ea005d6c9f560414022e948497396602c865118ce5f6d1f46d7`<br>Diffuse: `8bce2b7eba96b14905c5b61ca2b2c50226d4c0b13f070da81f92fabfbec0a7fc`<br>Attachment: `f54d2c76fb0bbd9cbaf062bd1a85ad8fcce4e6a64260186110d020a4052f04ed`<br>Normal: `2d7a395fedb469112a95475d6a1b2940d3f91c179975b51334ee4bc69c971120` |
 | **出處** | `rise_of_tang@1.0`/gaogliqishi(`poland`), `rise_of_tang@1.0`/gaogliqishi(`slave`), `rise_of_tang@1.0`/gaogliwushi(`poland`), `rise_of_tang@1.0`/gaogliwushi(`slave`) |
 | **皮膚路徑** | `unit_models/qinfengst/textures/gaogliwushi.texture` |
-| **素體子網格** | `limbs`: limbs_01, `xiezi`: xiezi, `bumao`: bumao, `to`: to2 (+2), `dao`: dao, `dapan`: dapan, `yifu`: yifu, `maozi`: maozi |
+| **素體子網格** | `limbs`: limbs_01, `xiezi`: xiezi, `bumao`: bumao, `to`: to2 (+2), `dapan`: dapan, `yifu`: yifu, `maozi`: maozi |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qinfengST/textures/chuwuqix.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao)<br>配件貼圖：`unit_models/qinfengST/textures/chuwuqix.texture` |
 
 ---

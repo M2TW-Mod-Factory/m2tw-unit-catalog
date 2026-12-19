@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a6169db652fa3641383b5083644772e94509012e0d6f1625d350ea53a4428532`<br>Diffuse: `613ed2dd5d14f07c8692297ebcecd225aefde1efa42d485a60d5d2eafded1d7c`<br>Attachment: `613ed2dd5d14f07c8692297ebcecd225aefde1efa42d485a60d5d2eafded1d7c`<br>Normal: `111c61935a89dfd87a753bd4f9cc1cf312bfe4c8fbefa3e0127446a8ec79b20c` |
 | **出處** | `testw@2.02.2`/dismounted_high_rock_halberds(`mongols`), `testw@2.02.2`/dismounted_high_rock_halberds(`slave`), `testw@2.02.2`/dismounted_high_rock_halberds(`venice`) |
 | **皮膚路徑** | `unit_models/_units/breton/textures/le_tx.texture` |
-| **素體子網格** | `legs`: foot_01, `body`: body_01 (+2), `attachments`: belt_01 (+1), `helmethr`: Helm05 (+4), `head`: Tri B_N_Breton_M_Head_01 (+2), `hals`: attach01 (+3) |
+| **素體子網格** | `legs`: foot_01, `body`: body_01 (+2), `helmethr`: Helm05 (+4), `head`: Tri B_N_Breton_M_Head_01 (+2), `hals`: attach01 (+3) |
 | **動作清單** | `MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment3` (nojni_01, nojni_02), `primaryactive0` (Halberd)<br>配件貼圖：`unit_models/_Units/breton/textures/le_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (belt_01, belt_02), `equipment3` (nojni_01, nojni_02), `primaryactive0` (Halberd)<br>配件貼圖：`unit_models/_Units/breton/textures/le_tx.texture` |
 
 ---

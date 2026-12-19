@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `8b0c013897a0fbcce063ec03c55638b0a8582d0dc41033b1eb7b83f99dec62a8`<br>Diffuse: `aeadc34650a8af04e77bc88b5aa4d24b8a5ab51b135a136148f3df3c4e92f1ee`<br>Normal: `9e49f4500e5d3d1f4dfc658bc0e79a3e519621d42b72bce11fa655280a41882c` |
 | **出處** | `thera@4.0`/merc_cuirassiers(`hre`) |
 | **皮膚路徑** | `unit_models/_units/mercenary/textures/merc_cuirassiers_sweden.texture` |
-| **素體子網格** | `attachments`: strap_01 (+1), `legs`: Legs_chainmail_01, `arms`: rn_plate_arms_01, `head`: helmet_face_01 (+8), `body`: rn_plate_body_02, `helmet`: hat_02 (+2) |
+| **素體子網格** | `legs`: Legs_chainmail_01, `arms`: rn_plate_arms_01, `head`: helmet_face_01 (+8), `body`: rn_plate_body_02, `helmet`: hat_02 (+2) |
 | **動作清單** | `MTW2_HR_Pistol` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Pistol_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pistol_36), `primaryactive1` (pistol_37), `secondaryactive0` (ren sword secondary_12)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (strap_01, strap_02), `primaryactive0` (pistol_36), `primaryactive1` (pistol_37), `secondaryactive0` (ren sword secondary_12)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_hre_diff.texture` |
 
 ---

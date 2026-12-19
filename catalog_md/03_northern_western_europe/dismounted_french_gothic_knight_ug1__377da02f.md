@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `377da02f33c96b07d7fcee3f480b92c995900a842b6592d24f875186a53d4a48`<br>Diffuse: `1ebbc8246864612eb67c1ce8c8d459a93b490104af1d6bac6e3ccb183eb70dd0`<br>Attachment: `91c1ea56e6d862e34aaee54cbc95bd0eee54f0a1009069c3ca2761d30dd9dde8`<br>Normal: `aef5a34d36ac9f865c50a2737f10f3de5a3d5e7004d5b6e98c9663425af43278` |
 | **出處** | `roc_lma_ix@1.0`/dismounted_french_gothic_knight_ug1(`england`), `roc_lma_ix@1.0`/dismounted_french_gothic_knight_ug1(`france`), `roc_lma_ix@1.0`/dismounted_french_gothic_knight_ug1(`slave`), `rocss_m2ex@1.00`/dismounted_french_gothic_knight_ug1(`england`), `rocss_m2ex@1.00`/dismounted_french_gothic_knight_ug1(`france`), `rocss_m2ex@1.00`/dismounted_french_gothic_knight_ug1(`slave`) ...（共 9 處） |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/french_gothic_cloth.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `face`: face1 (+3), `helm`: Helm_03 (+5), `legs`: Legs_01, `body`: Body_01 (+6), `attachments3`: Holster_01, `attachments1`: Scabbard_01 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `face`: face1 (+3), `helm`: Helm_03 (+5), `legs`: Legs_01, `body`: Body_01 (+6) |
 | **動作清單** | `MTW2_Slow_2H_Poleaxe` (`default`, `run`)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (poleaxe_04, poleaxe_03, poleaxe_02, poleaxe_01)<br>配件貼圖：`unit_models/_Units/rocm/textures/dis_french_knight_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (Holster_01), `attachments1` (Scabbard_01), `primaryactive0` (poleaxe_04, poleaxe_03, poleaxe_02, poleaxe_01)<br>配件貼圖：`unit_models/_Units/rocm/textures/dis_french_knight_ug2_att.texture` |
 
 ---

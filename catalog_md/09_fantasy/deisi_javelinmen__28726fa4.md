@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `28726fa445c56fac787933bd6975b60f94718f856b567fbbd17e930a2b10988c`<br>Diffuse: `aaa278b8e2f74bf42d63da1bb0c7a40feaaed56a233a847603c1cab17a36e0ae`<br>Attachment: `aaa278b8e2f74bf42d63da1bb0c7a40feaaed56a233a847603c1cab17a36e0ae`<br>Normal: `19343a8e17a766bf4ccabfca3a301e1e7ba6881d25d2f800070a1d46215006e5` |
 | **出處** | `thera@4.0`/deisi_javelinmen(`merc`), `thera@4.0`/deisi_javelinmen(`slave`) |
 | **皮膚路徑** | `unit_models/wotw/levies/textures/gaisgeach.texture` |
-| **素體子網格** | `body`: body_01 (+7), `legs`: leg_01 (+3), `hands`: hand_01, `attachments1`: cloak_01 (+1), `head`: head_01 (+6) |
+| **素體子網格** | `body`: body_01 (+7), `legs`: leg_01 (+3), `hands`: hand_01, `head`: head_01 (+6) |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (shield_01, shield_02, shield_03, shield_04, shield_05, shield_06), `primaryactive0` (axe_01, axe_01)<br>配件貼圖：`unit_models/WOTW/levies/textures/gaisgeach.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (cloak_01, cloak_02), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05, shield_06), `primaryactive0` (axe_01, axe_01)<br>配件貼圖：`unit_models/WOTW/levies/textures/gaisgeach.texture` |
 
 ---

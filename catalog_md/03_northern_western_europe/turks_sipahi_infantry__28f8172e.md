@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `28f8172eccba3243a1ef1e43f949cd4dd4632def0d677c1f589927243ee45ada`<br>Diffuse: `77dc9b98d7f2bc89f7272a652eb18b48eca38796ffeb4016ba75c17775350016`<br>Attachment: `18f99e4f379915d02baf8f85f14aa66c1d1daeda5a270c1fc97cabc3b456f016`<br>Normal: `f47ee63e5a7c90401303e309549e96a18b006a6973e8f521dd7e119d1a9d6201` |
 | **出處** | `broken_crescent_kingdoms@2.4`/turks_sipahi_infantry(`aztecs`), `broken_crescent_kingdoms@2.4`/turks_sipahi_infantry(`byzantium`), `broken_crescent_kingdoms@2.4`/turks_sipahi_infantry(`denmark`), `broken_crescent_kingdoms@2.4`/turks_sipahi_infantry(`egypt`), `broken_crescent_kingdoms@2.4`/turks_sipahi_infantry(`england`), `broken_crescent_kingdoms@2.4`/turks_sipahi_infantry(`france`) ...（共 96 處） |
 | **皮膚路徑** | `unit_models/_units/turks/textures/turks_sipahi_2.texture` |
-| **素體子網格** | `body`: body_01 (+3), `helmet`: heavy_helmet_01 (+2), `attachments3`: fluffy_bit_01 (+3) |
+| **素體子網格** | `body`: body_01 (+3), `helmet`: heavy_helmet_01 (+2) |
 | **動作清單** | `MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 137 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (afghan_round_01 , afghan_round_02, afghan_round_03, afghan_round_04), `primaryactive0` (mace_1, mace_2, mace_3), `primaryactive1` (mace_4, mace_5)<br>配件貼圖：`unit_models/_Units/turks/textures/turks_heavy_shield_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (afghan_round_01 , afghan_round_02, afghan_round_03, afghan_round_04), `primaryactive0` (mace_1, mace_2, mace_3), `primaryactive1` (mace_4, mace_5), `attachments3` (fluffy_bit_01, fluffy_bit_02, fluffy_bit_03, fluffy_bit_04)<br>配件貼圖：`unit_models/_Units/turks/textures/turks_heavy_shield_diff.texture` |
 
 ---

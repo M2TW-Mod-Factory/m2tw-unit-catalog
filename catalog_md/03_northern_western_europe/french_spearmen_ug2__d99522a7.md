@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `d99522a7060936efa29658533281024879584bb16c1d77aa0a7faea59d3dc73f`<br>Diffuse: `b85117d505fe35ffeeecf0254ec65753e746c3b293068398d0581d40b7c4a31a`<br>Attachment: `5c286be3bcb8921ff307866b8e7b0a74601f3db27cd01d84f143e0cdba4fbbb7`<br>Normal: `7e3e38cbb6853546699b3fd47de55ee99f367c98900c49745c31c150e9647b42` |
 | **出處** | `roc_lma_ix@1.0`/french_spearmen_ug2(`england`), `roc_lma_ix@1.0`/french_spearmen_ug2(`france`), `roc_lma_ix@1.0`/french_spearmen_ug2(`jerusalem`), `roc_lma_ix@1.0`/french_spearmen_ug2(`slave`), `rocss_m2ex@1.00`/french_spearmen_ug2(`england`), `rocss_m2ex@1.00`/french_spearmen_ug2(`france`) ...（共 24 處） |
 | **皮膚路徑** | `unit_models/_units/france/textures/french_spearmen_ug2.texture` |
-| **素體子網格** | `attachments`: flask_01 (+5), `attachments2`: bag_01 (+3), `hands`: hands_01, `leg`: leg_01 (+1), `shoes`: Shoes_01, `body`: Body_01 (+3), `head`: head1 (+2), `helmet`: Helmet_01 (+5) |
+| **素體子網格** | `hands`: hands_01, `leg`: leg_01 (+1), `shoes`: Shoes_01, `body`: Body_01 (+3), `head`: head1 (+2), `helmet`: Helmet_01 (+5) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02, spear_03, spear_04), `shieldstrap` (shieldstrap_01), `shield0` (Pavise_01, Pavise_02, Pavise_03, Pavise_04, Pavise_05, Pavise_06, Pavise_07)<br>配件貼圖：`unit_models/_Units/france/attachments/french_spearmen_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `attachments2` (bag_01, bag_02, bag_03, bag_04), `primaryactive0` (spear_01, spear_02, spear_03, spear_04), `shieldstrap` (shieldstrap_01), `shield0` (Pavise_01, Pavise_02, Pavise_03, Pavise_04, Pavise_05, Pavise_06, Pavise_07)<br>配件貼圖：`unit_models/_Units/france/attachments/french_spearmen_ug2_att.texture` |
 
 ---

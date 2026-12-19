@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a4ce6c09fa69c8dd1879d0eb42fa143477de1a6984eff48173ba1717a00d0726`<br>Diffuse: `8bd03f231b2602cc4e8ec82ed82ef53c6c5eb63f2a0b2cd76779504eb8cb416f`<br>Attachment: `8bd03f231b2602cc4e8ec82ed82ef53c6c5eb63f2a0b2cd76779504eb8cb416f`<br>Normal: `1628f8e06d9f7154a7a7c7cf24d9a6d0c4fa0d2c1050c61e547bac9ea17cbdc5` |
 | **出處** | `bellum_crucis@7.0`/nubian_spearmen(`merc`) |
 | **皮膚路徑** | `unit_models/muslims/textures/nubian_spearmen_diff.texture` |
-| **素體子網格** | `helmet`: Helmet_01 (+1), `body`: body_01 (+2), `arms`: arms_01, `hands`: hands_01, `legs`: legs_01, `attachments1`: accessories_01 (+1), `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01 |
+| **素體子網格** | `helmet`: Helmet_01 (+1), `body`: body_01 (+2), `arms`: arms_01, `hands`: hands_01, `legs`: legs_01, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_41), `shield0` (arab round fancy_01)<br>配件貼圖：`unit_models/muslims/textures/nubian_spearmen_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_01, accessories_02), `primaryactive0` (long spear_41), `shield0` (arab round fancy_01)<br>配件貼圖：`unit_models/muslims/textures/nubian_spearmen_diff.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `be9f0ab437e36e8d2f05d6284a4f131a3392886a92d96e76da081d2cffaa86ef`<br>Diffuse: `a66eaa27521fbf314080a4dc5a7026b1a7c9d345401fd5709fe5a2d3283290c4`<br>Attachment: `76559be094bcccf5d1e792f778304d43acbb95c242527d15db5e46649b030515`<br>Normal: `e38490f9b8d7af356ec950cac493f3bfe46835698464dafaa486ffd199f6d612` |
 | **出處** | `fall_of_constantinople@2.0.13`/carrohus_crew1(`merc`), `fall_of_constantinople@2.0.13`/carrohus_crew1(`slave`), `roc_lma_ix@1.0`/carrohus_crew1(`hungary`), `roc_lma_ix@1.0`/carrohus_crew1(`poland`), `roc_lma_ix@1.0`/carrohus_crew1(`slave`), `rocss_m2ex@1.00`/carrohus_crew1(`hungary`) ...（共 21 處） |
 | **皮膚路徑** | `unit_models/_units/mercs/textures/hussite_flailmen.texture` |
-| **素體子網格** | `head`: head 1 (+2), `b`: B_01 (+3), `legs`: legs2 (+2), `attachments`: bag_01 (+2), `attachmnets97`: powderbag_43, `hand`: hands, `helmet`: helmet_01 (+4), `body`: Body_01 (+4) |
+| **素體子網格** | `head`: head 1 (+2), `b`: B_01 (+3), `legs`: legs2 (+2), `attachmnets97`: powderbag_43, `hand`: hands, `helmet`: helmet_01 (+4), `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_Elephant_Crew` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 199 項)<br>`MTW2_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (scabbard_01), `primaryactive0` (hookedgun1, hookedgun2), `secondaryactive0` (falchion)<br>配件貼圖：`unit_models/_Units/mercs/attachments/hussite_handgunners_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (bag_01, bag_02, bag_03), `scabbard` (scabbard_01), `primaryactive0` (hookedgun1, hookedgun2), `secondaryactive0` (falchion)<br>配件貼圖：`unit_models/_Units/mercs/attachments/hussite_handgunners_att.texture` |
 
 ---

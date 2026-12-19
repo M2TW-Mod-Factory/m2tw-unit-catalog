@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `7891b5cacd07b870d0f0ce0fc9150617a27a6d570c31bf7def74fa5e3da1771c`<br>Diffuse: `b7ca61df6c762ffc82f3b6c02f1087f1161f54c64896068ce21f5e5fc5a16a2d`<br>Attachment: `8f2a70b87d951e3527b2d1fddf605ae1c72b7891103c9e8ceaa028086cab7416`<br>Normal: `25e458a18b627a432a87ab954ebd948eb092166dc73f5440c069c17925d75a24` |
 | **出處** | `broken_crescent_kingdoms@2.4`/punjab_javelin_cavalry(`aztecs`), `broken_crescent_kingdoms@2.4`/punjab_javelin_cavalry(`byzantium`), `broken_crescent_kingdoms@2.4`/punjab_javelin_cavalry(`denmark`), `broken_crescent_kingdoms@2.4`/punjab_javelin_cavalry(`egypt`), `broken_crescent_kingdoms@2.4`/punjab_javelin_cavalry(`england`), `broken_crescent_kingdoms@2.4`/punjab_javelin_cavalry(`france`) ...（共 144 處） |
 | **皮膚路徑** | `unit_models/_units/ghazni/textures/punjab_light_1.texture` |
-| **素體子網格** | `attachments2`: shorts_01 (+3), `legs`: legs 07 (+1), `helmet`: turbin_01 (+4), `head`: head_01 (+4), `body`: body_03 (+4), `arms`: arms_01, `attachments1`: static_javs |
+| **素體子網格** | `legs`: legs 07 (+1), `helmet`: turbin_01 (+4), `head`: head_01 (+4), `body`: body_03 (+4), `arms`: arms_01 |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 156 項)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (teardrop_01, teardrop_02, teardrop_03, teardrop_04, teardrop_05, teardrop_06), `primaryactive0` (javelin_29), `primaryactive1` (javelin_30), `secondaryactive0` (spear_01), `secondaryactive1` (spear_02)<br>配件貼圖：`unit_models/_Units/daylami/textures/daylami_shield_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (shorts_01, shorts_02, shorts_03, shorts_04), `shield0` (teardrop_01, teardrop_02, teardrop_03, teardrop_04, teardrop_05, teardrop_06), `primaryactive0` (javelin_29), `attachments1` (static_javs), `primaryactive1` (javelin_30), `secondaryactive0` (spear_01), `secondaryactive1` (spear_02)<br>配件貼圖：`unit_models/_Units/daylami/textures/daylami_shield_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `7891b5cacd07b870d0f0ce0fc9150617a27a6d570c31bf7def74fa5e3da1771c`<br>Diffuse: `b7ca61df6c762ffc82f3b6c02f1087f1161f54c64896068ce21f5e5fc5a16a2d`<br>Attachment: `bb3bff53f9d8a6ba2087f49587f237224571e88d3289565228b0168c99d682fe`<br>Normal: `25e458a18b627a432a87ab954ebd948eb092166dc73f5440c069c17925d75a24` |
 | **出處** | `broken_crescent_remastered@1.05`/punjab_javelin_cavalry(`aztecs`), `broken_crescent_remastered@1.05`/punjab_javelin_cavalry(`byzantium`), `broken_crescent_remastered@1.05`/punjab_javelin_cavalry(`denmark`), `broken_crescent_remastered@1.05`/punjab_javelin_cavalry(`egypt`), `broken_crescent_remastered@1.05`/punjab_javelin_cavalry(`england`), `broken_crescent_remastered@1.05`/punjab_javelin_cavalry(`france`) ...（共 48 處） |
 | **皮膚路徑** | `unit_models/_units/ghazni/textures/punjab_light_1.texture` |
-| **素體子網格** | `attachments2`: shorts_01 (+3), `legs`: legs 07 (+1), `helmet`: turbin_01 (+4), `head`: head_01 (+4), `body`: body_03 (+4), `arms`: arms_01, `attachments1`: static_javs |
+| **素體子網格** | `legs`: legs 07 (+1), `helmet`: turbin_01 (+4), `head`: head_01 (+4), `body`: body_03 (+4), `arms`: arms_01 |
 | **動作清單** | `MTW2_Fast_Javelin`<br>`MTW2_Spear`<br>`MTW2_Javelin_primary`<br>`fs_test_shield`<br>`MTW2_Spear_primary` |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (teardrop_01, teardrop_02, teardrop_03, teardrop_04, teardrop_05, teardrop_06), `primaryactive0` (javelin_29), `primaryactive1` (javelin_30), `secondaryactive0` (spear_01), `secondaryactive1` (spear_02)<br>配件貼圖：`unit_models/_Units/daylami/textures/daylami_shield_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (shorts_01, shorts_02, shorts_03, shorts_04), `shield0` (teardrop_01, teardrop_02, teardrop_03, teardrop_04, teardrop_05, teardrop_06), `primaryactive0` (javelin_29), `attachments1` (static_javs), `primaryactive1` (javelin_30), `secondaryactive0` (spear_01), `secondaryactive1` (spear_02)<br>配件貼圖：`unit_models/_Units/daylami/textures/daylami_shield_diff.texture` |
 
 ---

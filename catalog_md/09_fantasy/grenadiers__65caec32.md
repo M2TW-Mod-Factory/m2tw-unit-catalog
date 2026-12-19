@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `65caec32259281905ed79a06b34a163d19a33de48cbe590a46b94baf26b35e20`<br>Diffuse: `fc122a64d636ef8bc279320ea46bea16c3c0c11b7de0224c7f0b31e639f11246`<br>Normal: `6bbebc6774d6d3b89a1d6bd85d54600516461f43da64d6af7a23311e0e1dd1e9` |
 | **出處** | `thera@4.0`/grenadiers(`hre`) |
 | **皮膚路徑** | `unit_models/_units/rn_light_lmail/textures/rn_light_lmail_faust_gren.texture` |
-| **素體子網格** | `body`: RN_Mail_Body_01 (+2), `head`: head_01 (+5), `arms`: arms_mail_01 (+1), `helmet`: helmet01 (+2), `attachments1`: strap_01, `legs`: Legs_Mail_01 (+5) |
+| **素體子網格** | `body`: RN_Mail_Body_01 (+2), `head`: head_01 (+5), `arms`: arms_mail_01 (+1), `helmet`: helmet01 (+2), `legs`: Legs_Mail_01 (+5) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `secondaryactive1` (ren sword secondary_13), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (strap_01), `secondaryactive0` (ren sword secondary_12), `secondaryactive1` (ren sword secondary_13), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_hre_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `65caec32259281905ed79a06b34a163d19a33de48cbe590a46b94baf26b35e20`<br>Diffuse: `0954fad52a0f69a5c6610864f0ed388d7731ac526a388b5d10744691c4f62521`<br>Normal: `40cd81600278e08307f61f61df006ec1c988765c79782ff55b24905ec339b02a` |
 | **出處** | `thera@4.0`/grenadiers(`slave`) |
 | **皮膚路徑** | `unit_models/_units/rn_light_lmail/textures/rn_light_lmail_faust_slave.texture` |
-| **素體子網格** | `body`: RN_Mail_Body_01 (+2), `head`: head_01 (+5), `arms`: arms_mail_01 (+1), `helmet`: helmet01 (+2), `attachments1`: strap_01, `legs`: Legs_Mail_01 (+5) |
+| **素體子網格** | `body`: RN_Mail_Body_01 (+2), `head`: head_01 (+5), `arms`: arms_mail_01 (+1), `helmet`: helmet01 (+2), `legs`: Legs_Mail_01 (+5) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `secondaryactive1` (ren sword secondary_13), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (strap_01), `secondaryactive0` (ren sword secondary_12), `secondaryactive1` (ren sword secondary_13), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_hre_diff.texture` |
 
 ---

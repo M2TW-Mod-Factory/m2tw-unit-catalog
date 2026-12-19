@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `db6b71fc86d28adbad76276f21157a39923f15b6bd334d0c47782f990f5c547d`<br>Diffuse: `11a815f79a5dfd97eeaeec22049fc4ca4dae745db98d1d8a149de71e50c1ae84`<br>Attachment: `be9c37a54382f7d40a6434df148ffeb30e559adcc22f5c8754f08fc7b7824f5c`<br>Normal: `46b6707339d36658841d75eee7bc73007792719a34e5bd4259e497d76668d0de` |
 | **出處** | `thera@4.0`/valhal_swordsmen_ug1(`denmark`), `thera@4.0`/valhal_swordsmen_ug1(`merc`) |
 | **皮膚路徑** | `unit_models/_units/valhal/textures/valhal_swordsmen_ug.texture` |
-| **素體子網格** | `head`: Head_long_hair_01 (+9), `helmet`: Helmet1 (+4), `legs`: Legs1 (+2), `hands`: hands_02, `body`: Body_01 (+2), `attachments0`: scabbard |
+| **素體子網格** | `head`: Head_long_hair_01 (+9), `helmet`: Helmet1 (+4), `legs`: Legs1 (+2), `hands`: hands_02, `body`: Body_01 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (round_shield2, round_shield3, round_shield4, round_shield5, round_shield6, round_shield7), `primaryactive0` (sword_primary_03), `equipment0` (cape_01, cape_02)<br>配件貼圖：`unit_models/_Units/Valhal/attachments/round_shields.texture`, `unit_models/_Units/Valhal/attachments/round_shields_rebel.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (round_shield2, round_shield3, round_shield4, round_shield5, round_shield6, round_shield7), `primaryactive0` (sword_primary_03), `attachments0` (scabbard), `equipment0` (cape_01, cape_02)<br>配件貼圖：`unit_models/_Units/Valhal/attachments/round_shields.texture`, `unit_models/_Units/Valhal/attachments/round_shields_rebel.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `db6b71fc86d28adbad76276f21157a39923f15b6bd334d0c47782f990f5c547d`<br>Diffuse: `11a815f79a5dfd97eeaeec22049fc4ca4dae745db98d1d8a149de71e50c1ae84`<br>Attachment: `b89b3d28d2268de0f440ebc93196fcd54fa42403d8d6978e0f97a380036d226f`<br>Normal: `46b6707339d36658841d75eee7bc73007792719a34e5bd4259e497d76668d0de` |
 | **出處** | `thera@4.0`/valhal_swordsmen_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/valhal/textures/valhal_swordsmen_ug.texture` |
-| **素體子網格** | `head`: Head_long_hair_01 (+9), `helmet`: Helmet1 (+4), `legs`: Legs1 (+2), `hands`: hands_02, `body`: Body_01 (+2), `attachments0`: scabbard |
+| **素體子網格** | `head`: Head_long_hair_01 (+9), `helmet`: Helmet1 (+4), `legs`: Legs1 (+2), `hands`: hands_02, `body`: Body_01 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (round_shield2, round_shield3, round_shield4, round_shield5, round_shield6, round_shield7), `primaryactive0` (sword_primary_03), `equipment0` (cape_01, cape_02)<br>配件貼圖：`unit_models/_Units/Valhal/attachments/round_shields.texture`, `unit_models/_Units/Valhal/attachments/round_shields_rebel.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (round_shield2, round_shield3, round_shield4, round_shield5, round_shield6, round_shield7), `primaryactive0` (sword_primary_03), `attachments0` (scabbard), `equipment0` (cape_01, cape_02)<br>配件貼圖：`unit_models/_Units/Valhal/attachments/round_shields.texture`, `unit_models/_Units/Valhal/attachments/round_shields_rebel.texture` |
 
 ---

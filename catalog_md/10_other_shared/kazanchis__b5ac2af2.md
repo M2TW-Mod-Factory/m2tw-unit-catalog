@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `b5ac2af2bedee116e6455dc93e99c84c83f150fc61ca3611668385f59250d75a`<br>Diffuse: `e2c54b8d97c0d87cff84701c2a917cd09c4d1e4ce699f677e2e77327d2bdfe4c`<br>Attachment: `0f18678f228de42a7f3a9cea04acfa886259536d90841d89640effe630a8ceaa`<br>Normal: `4920165db8fc7f6d86951b839226d82661baabf94c564fa754c9411401e73cb5` |
 | **出處** | `bellum_crucis@7.0`/kazanchis(`merc`) |
 | **皮膚路徑** | `unit_models/russ/textures/mtw2_ee_peasant_bulgar.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `hands`: hands_01, `helmet`: russian_helmet_light_01 (+2), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `collo`: collo, `barba`: barba_01 (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `hands`: hands_01, `helmet`: russian_helmet_light_01 (+2), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `collo`: collo, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (long spear_59), `primaryactive1` (long spear_60), `shield0` (teardrop heraldic_65, teardrop heraldic_66, teardrop heraldic_67, teardrop heraldic_68)<br>配件貼圖：`unit_models/AttachmentSets/final teardrop_bulgar_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (long spear_59), `primaryactive1` (long spear_60), `shield0` (teardrop heraldic_65, teardrop heraldic_66, teardrop heraldic_67, teardrop heraldic_68)<br>配件貼圖：`unit_models/AttachmentSets/final teardrop_bulgar_diff.texture` |
 
 ---

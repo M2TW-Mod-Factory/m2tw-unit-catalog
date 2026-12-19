@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `5a7f149ecbee5871a4906d0342b1056c6c195c469d61a6b2bf14fdfdf8ba3a4b`<br>Diffuse: `d9ca007fb908e2f789046794b21fa2c8ba31bb11c704562dd2394eb44a903fe5`<br>Attachment: `d9ca007fb908e2f789046794b21fa2c8ba31bb11c704562dd2394eb44a903fe5`<br>Normal: `65b56682f5b8fe7204304de416990460d450afc5083d7f8b956e21ae5be8ab39` |
 | **出處** | `bellum_crucis@7.0`/galloglaich(`merc`), `bellum_crucis@7.0`/galloglaich(`slave`) |
 | **皮膚路徑** | `unit_models/_units/en_highlander/textures/galloglaich.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+3), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+1), `barba`: barba_01 (+5), `hands`: hands_01, `body`: L_mail_body_01 (+3), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `helmet`: Helmet 1 (+3), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+1), `barba`: barba_01 (+5), `hands`: hands_01, `body`: L_mail_body_01 (+3), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05, kitenew06), `primaryactive0` (2h axe primary_31)<br>配件貼圖：`unit_models/_Units/EN_Highlander/textures/galloglaich.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05, kitenew06), `primaryactive0` (2h axe primary_31), `attachments3` (accessories_01)<br>配件貼圖：`unit_models/_Units/EN_Highlander/textures/galloglaich.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `5a7f149ecbee5871a4906d0342b1056c6c195c469d61a6b2bf14fdfdf8ba3a4b`<br>Diffuse: `ed809b1d7f98a7a4518acd5113a2aff9ccca4834a8f51e08ad67e1b5261ded8a`<br>Normal: `c02cefd037da59bbb678c8e84848a95a2c686d6297139cc3d7540f9713ab5eba` |
 | **出處** | `bellum_crucis@7.0`/galloglaich(`merc`), `bellum_crucis@7.0`/galloglaich(`slave`) |
 | **皮膚路徑** | `unit_models/_units/en_highlander/textures/en_galloglaich_rebels.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+3), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+1), `barba`: barba_01 (+5), `hands`: hands_01, `body`: L_mail_body_01 (+3), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `helmet`: Helmet 1 (+3), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+1), `barba`: barba_01 (+5), `hands`: hands_01, `body`: L_mail_body_01 (+3), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05, kitenew06), `primaryactive0` (2h axe primary_31)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_slave_diff.texture`, `unit_models/AttachmentSets/Final European Light_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05, kitenew06), `primaryactive0` (2h axe primary_31), `attachments3` (accessories_01)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_slave_diff.texture`, `unit_models/AttachmentSets/Final European Light_merc_diff.texture` |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `345b756ad5522091e129fa5c728de852daa899587a47f4555eb3e530ce57f127`<br>Diffuse: `a05d259dc670105e10fdc9baa55d8b40390f9dce1b52c47956d6f5dbb0b6f428` |
 | **出處** | `thera@4.0`/heavy_bill_militia(`england`), `thera@4.0`/heavy_billmen(`merc`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_avalons.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Fast_2H_Axe` (`default`, `run`)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bill_62)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_england_diff.texture`, `unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bill_62), `attachments` (Satchle)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_england_diff.texture`, `unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `345b756ad5522091e129fa5c728de852daa899587a47f4555eb3e530ce57f127`<br>Diffuse: `8c712421b79e73347eba4aec3909ecd855db23a6e621c88ff65f0593f2ae5eca`<br>Attachment: `687bda7d07349196b706ca30929f0dec4ae4dc3ce74bc791549dadb4fd714a3f` |
 | **出處** | `thera@4.0`/heavy_bill_militia(`slave`), `thera@4.0`/heavy_billmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_mordred.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Fast_2H_Axe` (`default`, `run`)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bill_62)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_england_diff.texture`, `unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bill_62), `attachments` (Satchle)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_england_diff.texture`, `unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
 
 ---

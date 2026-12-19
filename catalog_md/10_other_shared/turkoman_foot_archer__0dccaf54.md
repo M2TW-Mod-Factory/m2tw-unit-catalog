@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0dccaf54aed50db8a5ccf835e1ec1596475bd1dbe181b8ebcd8c00a03c8f786e`<br>Diffuse: `8815500a0ed51887fe9b1fefa93ea6d166c208d6468a16f6059816675f6f9233`<br>Normal: `c310812a8595b3db5a34fddbeefeb43b1bf95cf2ada6234e08ca87f9b450dfed` |
 | **出處** | `bellum_crucis@7.0`/turkoman_foot_archer(`merc`) |
 | **皮膚路徑** | `unit_models/atabeg/textures/turkomans.texture` |
-| **素體子網格** | `helmet`: Helmet_06 (+2), `head`: Head_01 (+5), `body`: padded_body_04 (+2), `arms`: arms_01 (+2), `hand`: hands_01, `hands`: hands_02, `legs`: legs_01, `attachments3`: accessories_01, `attachments1`: attatchment02 (+1) |
+| **素體子網格** | `helmet`: Helmet_06 (+2), `head`: Head_01 (+5), `body`: padded_body_04 (+2), `arms`: arms_01 (+2), `hand`: hands_01, `hands`: hands_02, `legs`: legs_01 |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (quiver), `primaryactive0` (cav composite bow_20, cav composite bow_21, cav composite bow_22), `secondaryactive0` (sword secondary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `attachments1` (attatchment02, attatchment03), `attachments2` (quiver), `primaryactive0` (cav composite bow_20, cav composite bow_21, cav composite bow_22), `secondaryactive0` (sword secondary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_sicily_diff.texture` |
 
 ---

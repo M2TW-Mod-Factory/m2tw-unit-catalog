@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `75561816ac4ce46ea6ba2d640ccf624bcff8d37424575e055e00ef9c7e45f4bd`<br>Diffuse: `dc536489955e14ca88a3179e0a663765f233b398e9a6c380a5dcebcddd2e4325`<br>Normal: `62128392082ccb03b1f33f65429f939c546a55b682e85becb024f59cd9327377` |
 | **出處** | `1648_thirty_years_of_war@2.0`/highland_muskets(`england`), `1648_thirty_years_of_war@2.0`/highland_muskets(`slave`) |
 | **皮膚路徑** | `unit_models/new_units/_sweden/highland_muskets/textures/highland_muskets.texture` |
-| **素體子網格** | `head`: head_01 (+5), `body`: Body 5 (+1), `legs`: Legs_Mail_01 (+1), `attachments2`: strap_01, `arms`: arms_mail_01 (+1), `attachments3`: field_sign01 (+1), `helmet`: hat_1 (+1) |
+| **素體子網格** | `head`: head_01 (+5), `body`: Body 5 (+1), `legs`: Legs_Mail_01 (+1), `arms`: arms_mail_01 (+1), `helmet`: hat_1 (+1) |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `ramrod0` (hand ramrod_42), `equipment20` (powderbag_43, powderbag_44, powderbag_45), `primaryactive0` (musket_30)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `ramrod0` (hand ramrod_42), `attachments2` (strap_01), `equipment20` (powderbag_43, powderbag_44, powderbag_45), `primaryactive0` (musket_30), `attachments3` (field_sign01, Field_sign03)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
 
 ---

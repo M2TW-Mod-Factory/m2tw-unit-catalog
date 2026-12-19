@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `df0ebd71667279f911f0073fd3c6a48f6623e31e8a2f30c4b52f12d917f732d9`<br>Diffuse: `c5df850115a40896e36e60728ee26596c1b1afe4044172a2e8e8fc6ebe6b8d4d`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `07f667c3f963f7c789bd265bc09d1e970377ca7167093f27397873ebc95c0053` |
 | **出處** | `hansoul_totalwar@1.0`/nanjingweiyulinqiang(`merc`), `hansoul_totalwar@1.0`/nanjingweiyulinqiang(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/nanjingwei.texture` |
-| **素體子網格** | `boy`: boy, `dun`: dun, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `huxing`: huxing, `toukui`: toukui, `touying`: touying, `attachments5`: nozhni_01 |
+| **素體子網格** | `boy`: boy, `dun`: dun, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `huxing`: huxing, `toukui`: toukui, `touying`: touying |
 | **動作清單** | `MTW2_Spear2`<br>`MTW2_mao`<br>`MTW2_Spear2_primary`<br>`MTW2_mao_primary` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (changqiang_01, changqiang_02, changqiang_03)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (changqiang_01, changqiang_02, changqiang_03)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
 
 ---

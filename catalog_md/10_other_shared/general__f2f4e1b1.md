@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `f2f4e1b1e21ca63177cdad4e80aa96b2a19a82c90a2e9217c9165e5a5c2772cb`<br>Diffuse: `6cf097e73433f60a00a47681e7680663cccadfb4e9b5cd5ec63f35b900a30c07`<br>Normal: `3ca919c8a9e6fb5dfac4b627b40209edd19a739a1b8cc14fef7c128ebbec9fdc` |
 | **出處** | `dlv_ext@6.2`/general(`teutons`) |
 | **皮膚路徑** | `unit_models/kiwi/textures/heitaizi.texture` |
-| **素體子網格** | `head`: head_01, `body`: body_01, `arms`: arms_01, `attachments1`: plate_shoulder_armor, `attachments2`: Cape_Short, `legs`: legs_01 |
+| **素體子網格** | `head`: head_01, `body`: body_01, `arms`: arms_01, `legs`: legs_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword_01, sword_02), `primaryactive1` (sword_11, sword_12)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_black_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (plate_shoulder_armor), `attachments2` (Cape_Short), `primaryactive0` (sword_01, sword_02), `primaryactive1` (sword_11, sword_12)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_black_diff.texture` |
 
 ---

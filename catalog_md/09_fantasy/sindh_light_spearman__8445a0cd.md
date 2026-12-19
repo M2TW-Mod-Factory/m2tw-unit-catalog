@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `8445a0cdb865bcee5f5a786ac73730538377afcd603dfee740e93490f0dd3f74`<br>Diffuse: `495593e53989a957bf295d058920809038d2c14b16cf64e28b2bfbe154f7923c`<br>Attachment: `0329d5b8b06d0f9a1e12c81183efdf695009d4419625115e3f338d79b19bf509`<br>Normal: `3c2051fca58c77b0057a5baf439402c850e1f69fccc951d9e58ea7ab852a58a2` |
 | **出處** | `thera@4.0`/sindh_light_spearman(`egypt`), `thera@4.0`/sindh_light_spearman(`merc`), `thera@4.0`/sindh_light_spearman(`moors`), `thera@4.0`/sindh_light_spearman(`pisa`), `thera@4.0`/sindh_light_spearman(`slave`), `thera@4.0`/sindh_light_spearman(`turks`) |
 | **皮膚路徑** | `unit_models/_units/sindh/textures/sindh_light_1.texture` |
-| **素體子網格** | `head`: head_01 (+4), `legs`: legs_01, `attachments1`: shorts_01, `body`: Body_01 (+3), `helmet`: turbin_01 (+6) |
+| **素體子網格** | `head`: head_01 (+4), `legs`: legs_01, `body`: Body_01 (+3), `helmet`: turbin_01 (+6) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_04, spear_08), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05), `primaryactive1` (spear_09)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shiel6_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shorts_01), `primaryactive0` (spear_04, spear_08), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05), `primaryactive1` (spear_09)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shiel6_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `8445a0cdb865bcee5f5a786ac73730538377afcd603dfee740e93490f0dd3f74`<br>Diffuse: `05b0e8cd5dc8f5b1dc68c2701ad772f8fb5a9d966edb9e63e21e9b432270d2ff`<br>Attachment: `0329d5b8b06d0f9a1e12c81183efdf695009d4419625115e3f338d79b19bf509`<br>Normal: `3c2051fca58c77b0057a5baf439402c850e1f69fccc951d9e58ea7ab852a58a2` |
 | **出處** | `thera@4.0`/sindh_light_spearman_upg(`egypt`), `thera@4.0`/sindh_light_spearman_upg(`merc`), `thera@4.0`/sindh_light_spearman_upg(`moors`), `thera@4.0`/sindh_light_spearman_upg(`pisa`), `thera@4.0`/sindh_light_spearman_upg(`slave`), `thera@4.0`/sindh_light_spearman_upg(`turks`) |
 | **皮膚路徑** | `unit_models/_units/sindh/textures/sindh_light_1a.texture` |
-| **素體子網格** | `head`: head_01 (+4), `legs`: legs_01, `attachments1`: shorts_01, `body`: Body_01 (+3), `helmet`: turbin_01 (+6) |
+| **素體子網格** | `head`: head_01 (+4), `legs`: legs_01, `body`: Body_01 (+3), `helmet`: turbin_01 (+6) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_04, spear_08), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05), `primaryactive1` (spear_09)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shiel6_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shorts_01), `primaryactive0` (spear_04, spear_08), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05), `primaryactive1` (spear_09)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shiel6_diff.texture` |
 
 ---

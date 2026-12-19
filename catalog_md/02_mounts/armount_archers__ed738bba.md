@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `ed738bba058d2e484bf0e66c569f82f1fe34c08337c555ba4cafafd004468c66`<br>Diffuse: `6a659602f9f89339f331c950a957fd46c89194aabfaab482f97e0d62a0631615`<br>Attachment: `e843c91b971e2459316eff72226dc1580fb5e3918836666599bb58d1bd81d170`<br>Normal: `8bfb23e128132fda53f8210b1d1dc12c7b98a7e1a1707f9f74b05f60f500b5a5` |
 | **出處** | `dlv_ext@6.2`/armount_archers(`armenia`) |
 | **皮膚路徑** | `unit_models/_units/es_peasant_padded/textures/es_peasant_armenia.texture` |
-| **素體子網格** | `body`: body_01 (+2), `attachments1`: accessories_01 (+1), `head`: head_01 (+7), `helmet`: hat_01 (+2), `hands`: hands_02 (+1), `arms`: arms_01 (+2), `legs`: legs_01 (+2) |
+| **素體子網格** | `body`: body_01 (+2), `head`: head_01 (+7), `helmet`: hat_01 (+2), `hands`: hands_02 (+1), `arms`: arms_01 (+2), `legs`: legs_01 (+2) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Knifeman` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (knife secondary_36, knife secondary_37, knife secondary_38), `secondaryactive1` (knife secondary_39), `primaryactive0` (self bow_43), `primaryactive1` (self bow_44), `equipment0` (quiver_67, quiver_68, quiver_69)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_armenia_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_01, accessories_02), `secondaryactive0` (knife secondary_36, knife secondary_37, knife secondary_38), `secondaryactive1` (knife secondary_39), `primaryactive0` (self bow_43), `primaryactive1` (self bow_44), `equipment0` (quiver_67, quiver_68, quiver_69)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_armenia_diff.texture` |
 
 ---

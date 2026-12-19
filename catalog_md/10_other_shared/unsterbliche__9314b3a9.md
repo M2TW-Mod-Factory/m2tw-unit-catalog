@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `9314b3a9e81b9c9cef9522713cd9c7e615578619fa5c1541125e2b1556f4ef59`<br>Diffuse: `872671cdef6dd62f73fbdbae29aad0c4822e88976392d14a2950c0a7d46156dc`<br>Attachment: `ba97d81872279c03fb450e4941a8b5022929e42f5ff78a65549306dc494aa498` |
 | **出處** | `1648_thirty_years_of_war@2.0`/unsterbliche(`merc`) |
 | **皮膚路徑** | `unit_models/_units/unsterbliche/textures/unsterbliche.texture` |
-| **素體子網格** | `body`: rn_plate_body_01 (+2), `helmet`: rn_plate_shoulder_armor, `legs`: rn_plate_legs_01 (+2), `arms`: rn_plate_arms_01 (+2), `head`: RN_Helmet_01 (+2), `attachments`: armor_pieces, `attachments1`: Helmet_accent_01 (+2) |
+| **素體子網格** | `body`: rn_plate_body_01 (+2), `helmet`: rn_plate_shoulder_armor, `legs`: rn_plate_legs_01 (+2), `arms`: rn_plate_arms_01 (+2), `head`: RN_Helmet_01 (+2) |
 | **動作清單** | `MTW2_Slow_2HSwordsman` (`default`, `run`)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (2h sword_46)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_portugal_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (armor_pieces), `attachments1` (Helmet_accent_01, Helmet_accent_02, Helmet_accent_03), `primaryactive0` (2h sword_46)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_portugal_diff.texture` |
 
 ---

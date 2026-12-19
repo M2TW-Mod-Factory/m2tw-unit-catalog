@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ac3b86fff408daefcc751dbec7c47de7dfec1deb7b406392243877151cdd555a`<br>Diffuse: `6d414fd0e242bee946f4dba979850acf6458aa46633269a9e6736c0f04592193`<br>Attachment: `d65776c6e25ef50fd0a6433d89a0ed9f1af75991873f0ce92170fb13b5974828`<br>Normal: `8197cc028c4005ead1b3fe4cb04ee73685b0d134d01939480c0731d0c05806b7` |
 | **出處** | `fall_of_constantinople@2.0.13`/dismounted_boieri_ug2(`moldova`), `roc_lma_ix@1.0`/dismounted_boieri_ug2(`lithuania`), `rocss_m2ex@1.00`/dismounted_boieri_ug2(`lithuania`), `rocss_uno@1.0`/dismounted_boieri_ug2(`lithuania`), `tsardoms@3.0.15`/dismounted_boieri_ug2(`moldova`) |
 | **皮膚路徑** | `unit_models/_units/serbia/textures/milanese_plate.texture` |
-| **素體子網格** | `hands`: Hands_01, `legs`: Legs_01 (+1), `helmet`: Helmet_01 (+6), `body`: Body_01 (+3), `attachments`: Scabbard_01 (+1), `attachments3`: Holster_01 |
+| **素體子網格** | `hands`: Hands_01, `legs`: Legs_01 (+1), `helmet`: Helmet_01 (+6), `body`: Body_01 (+3) |
 | **動作清單** | `MTW2_Slow_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 198 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Shield_01, Shield_02, Shield_03, Shield_04), `shieldstrap` (Shieldstrap_03), `primaryactive0` (Mace_02, Mace_03, Mace_05, Axe_01, Axe_02, Axe_03, Axe_04), `weapons` (Sword_passive_01, Sword_passive_02)<br>配件貼圖：`unit_models/_Units/Wallachia/textures/boieri_ug2.texture`, `unit_models/_Units/moldova/textures/boieri_ug2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Shield_01, Shield_02, Shield_03, Shield_04), `shieldstrap` (Shieldstrap_03), `attachments` (Scabbard_01, Scabbard_02), `attachments3` (Holster_01), `primaryactive0` (Mace_02, Mace_03, Mace_05, Axe_01, Axe_02, Axe_03, Axe_04), `weapons` (Sword_passive_01, Sword_passive_02)<br>配件貼圖：`unit_models/_Units/Wallachia/textures/boieri_ug2.texture`, `unit_models/_Units/moldova/textures/boieri_ug2.texture` |
 
 ---

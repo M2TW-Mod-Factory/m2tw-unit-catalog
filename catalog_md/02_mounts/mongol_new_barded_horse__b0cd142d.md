@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `b0cd142d1faeff2c323f91b23e5e9c9eab5951ad6866cf362553c080f68aacc6`<br>Diffuse: `0e0963c319b8c32bd10eb616f21052fbf29ae5f228f53b43baf70dd691d94502`<br>Normal: `991fd7d24816b22e0006897ca62fa55bebbedc27be06f7dd20cc34ee8715fbcc` |
 | **出處** | `rocss_m2ex@1.00`/mongol_new_barded_horse(`kwarezm`), `rocss_m2ex@1.00`/mongol_new_barded_horse(`merc`), `rocss_m2ex@1.00`/mongol_new_barded_horse(`mongols`), `rocss_m2ex@1.00`/mongol_new_barded_horse(`moors`), `rocss_m2ex@1.00`/mongol_new_barded_horse(`slave`), `rocss_m2ex@1.00`/mongol_new_barded_horse(`timurids`) ...（共 12 處） |
 | **皮膚路徑** | `unit_models/_units/rocm/mount/textures/mongol_elite_horse.texture` |
-| **素體子網格** | `attachments3`: bag01 (+1), `body`: heavy_horce_08 (+4), `faceplate`: faceplate01 (+3), `headress`: horns01 (+3), `saddle`: saddle01 (+1), `bottomstrap`: bottomstrap01, `straps`: backstraps01 (+1), `crest`: crest01 (+3), `sadlecloth`: sadleCloth01 (+2), `bcloth`: barding_cloth01 (+2), `barding`: barding01 (+2), `reinsstraps`: reinstraps01 |
+| **素體子網格** | `body`: heavy_horce_08 (+4), `faceplate`: faceplate01 (+3), `headress`: horns01 (+3), `bottomstrap`: bottomstrap01, `straps`: backstraps01 (+1), `crest`: crest01 (+3), `sadlecloth`: sadleCloth01 (+2), `bcloth`: barding_cloth01 (+2), `barding`: barding01 (+2), `reinsstraps`: reinstraps01 |
 | **動作清單** | `fs_horse_marka_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (reins01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (bag01, bag02), `saddle` (saddle01, saddle02), `primaryactive0` (reins01)<br>配件貼圖：無 |
 
 ---

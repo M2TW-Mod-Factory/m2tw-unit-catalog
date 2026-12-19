@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `af626ef5b62e734adb3f788b7c61dda613a323876d8018ce2752c560a2e09ccf`<br>Diffuse: `5dcd270a6701fe0580b2b9bed0393a60475046b4a7ed14bb1c1bec1cb61cc225`<br>Attachment: `f836ef2c6cb076414a91ccfe330c0728adb60dd21242b0c2251f55668b914d38`<br>Normal: `fa68ad6bcfed341dae35247f88a390ff45c3e392d373403267bc608e39dc9f2f` |
 | **出處** | `hansoul_totalwar@1.0`/lvyingqi(`byzantium`), `hansoul_totalwar@1.0`/lvyingqi(`hre`), `hansoul_totalwar@1.0`/lvyingqi(`milan`), `hansoul_totalwar@1.0`/lvyingqi(`poland`), `hansoul_totalwar@1.0`/lvyingqi(`slave`), `hansoul_totalwar@1.0`/lvyingqiang(`byzantium`) |
 | **皮膚路徑** | `unit_models/qing/textures/lvying.texture` |
-| **素體子網格** | `attachments58`: cuirass, `head`: face_03 (+5), `foot`: foot_01, `attachments22`: daizi_02 (+1), `body`: body3, `belt`: belt_02 (+1), `plane`: Plane_01, `attachments5`: nozhni_01, `ling`: ling_01, `helmet`: Helmet_02 |
+| **素體子網格** | `head`: face_03 (+5), `foot`: foot_01, `body`: body3, `belt`: belt_02 (+1), `plane`: Plane_01, `ling`: ling_01, `helmet`: Helmet_02 |
 | **動作清單** | `MTW2_mao`<br>`MTW2_mao_primary` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_02)<br>配件貼圖：`unit_models/qing/textures/AZAQ_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments58` (cuirass), `attachments22` (daizi_02, daizi_01), `attachments5` (nozhni_01), `primaryactive0` (sablia_02)<br>配件貼圖：`unit_models/qing/textures/AZAQ_Archers.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `af626ef5b62e734adb3f788b7c61dda613a323876d8018ce2752c560a2e09ccf`<br>Diffuse: `1c61b62d1dc7569706b3b33181f86537a5a998d85b6e68f3440d2553524991ca`<br>Attachment: `f836ef2c6cb076414a91ccfe330c0728adb60dd21242b0c2251f55668b914d38`<br>Normal: `fa68ad6bcfed341dae35247f88a390ff45c3e392d373403267bc608e39dc9f2f` |
 | **出處** | `hansoul_totalwar@1.0`/lvyingqiang(`hre`), `hansoul_totalwar@1.0`/lvyingqiang(`milan`), `hansoul_totalwar@1.0`/lvyingqiang(`poland`), `hansoul_totalwar@1.0`/lvyingqiang(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/lvyingg.texture` |
-| **素體子網格** | `attachments58`: cuirass, `head`: face_03 (+5), `foot`: foot_01, `attachments22`: daizi_02 (+1), `body`: body3, `belt`: belt_02 (+1), `plane`: Plane_01, `attachments5`: nozhni_01, `ling`: ling_01, `helmet`: Helmet_02 |
+| **素體子網格** | `head`: face_03 (+5), `foot`: foot_01, `body`: body3, `belt`: belt_02 (+1), `plane`: Plane_01, `ling`: ling_01, `helmet`: Helmet_02 |
 | **動作清單** | `MTW2_mao`<br>`MTW2_mao_primary` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_02)<br>配件貼圖：`unit_models/qing/textures/AZAQ_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments58` (cuirass), `attachments22` (daizi_02, daizi_01), `attachments5` (nozhni_01), `primaryactive0` (sablia_02)<br>配件貼圖：`unit_models/qing/textures/AZAQ_Archers.texture` |
 
 ---

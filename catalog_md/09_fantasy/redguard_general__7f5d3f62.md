@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `7f5d3f626cccaf830d96f85dbb4bdae9abf2de1b61d9df08f1acf6a71165eceb`<br>Diffuse: `01538465022d153b43881f215f7a42ab4022bada37360c656d156119523b321a`<br>Attachment: `01538465022d153b43881f215f7a42ab4022bada37360c656d156119523b321a`<br>Normal: `32f0dcd93d31e592ed9d102ea25abefd9e473064da0ec65faf10103ad3fda3c7` |
 | **出處** | `testw@2.02.2`/redguard_general(`merc`), `testw@2.02.2`/redguard_general(`moors`), `testw@2.02.2`/redguard_general(`slave`), `testw@2.02.2`/redguard_general(`spain`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/redguard_general/textures/redguard_general_tx.texture` |
-| **素體子網格** | `legs`: Legs_03, `head`: B_N_Redguard_M_Neck, `helmet`: scarf_01, `mech`: scimitar primary_38, `body`: Body_2_Trim_plain01, `attachments`: Sash01, `arms`: Arms01, `conyhelmet`: Helmet01, `wings`: Accesuars |
+| **素體子網格** | `legs`: Legs_03, `head`: B_N_Redguard_M_Neck, `helmet`: scarf_01, `mech`: scimitar primary_38, `body`: Body_2_Trim_plain01, `arms`: Arms01, `conyhelmet`: Helmet01, `wings`: Accesuars |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldactive0` (shield_1), `maskhead` (Mask01), `maskheadtoo` (Mask02)<br>配件貼圖：`unit_models/_Generals_and_Captains/redguard_general/textures/redguard_general_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Sash01), `shieldactive0` (shield_1), `maskhead` (Mask01), `maskheadtoo` (Mask02)<br>配件貼圖：`unit_models/_Generals_and_Captains/redguard_general/textures/redguard_general_tx.texture` |
 
 ---

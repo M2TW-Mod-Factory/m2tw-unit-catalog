@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `ddfc9f66ebde9fb398d5d3ca30975606b3c3d8eb443005989b986c8f72a2e477`<br>Diffuse: `1b1ed3cf8dbf333892749206252bf415099bfe241866f679db858736d4ad6ef9`<br>Attachment: `ec8a3ec0d74f73b6477fed69e588914e310e86fece26567d524314a75bb8e65c`<br>Normal: `7f676a9d328ba81e786a62babfa5800bfaba372f5a22bd9a658735c06e54ea49` |
 | **出處** | `thera@4.0`/wybraniecka(`antioch`) |
 | **皮膚路徑** | `unit_models/_units/poland/textures/wybraniecka.texture` |
-| **素體子網格** | `body`: as_light_fancy_body_02, `head`: head_14 (+6), `arms`: Arms09, `helmet`: Hat_1 (+2), `hands`: hands_06, `legs`: Legs 1, `attachments3`: field_sign01, `attachments2`: strap_01 |
+| **素體子網格** | `body`: as_light_fancy_body_02, `head`: head_14 (+6), `arms`: Arms09, `helmet`: Hat_1 (+2), `hands`: hands_06, `legs`: Legs 1 |
 | **動作清單** | `MTW2_Fast_Arquebus` (`default`, `run`, `stand_a_idle`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`ramrod0` (hand ramrod_1), `secondaryactive0` (siekierka), `primaryactive0` (arquebus_32)<br>配件貼圖：`unit_models/_Units/Weapons/h_weapons.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (field_sign01), `ramrod0` (hand ramrod_1), `secondaryactive0` (siekierka), `attachments2` (strap_01), `primaryactive0` (arquebus_32)<br>配件貼圖：`unit_models/_Units/Weapons/h_weapons.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `ddfc9f66ebde9fb398d5d3ca30975606b3c3d8eb443005989b986c8f72a2e477`<br>Diffuse: `dbe1a1afdd261dbfdb9ffbd699799f26e191312e5dd9684dabd77e330cdc28de`<br>Attachment: `ec8a3ec0d74f73b6477fed69e588914e310e86fece26567d524314a75bb8e65c`<br>Normal: `7f676a9d328ba81e786a62babfa5800bfaba372f5a22bd9a658735c06e54ea49` |
 | **出處** | `thera@4.0`/wybraniecka(`slave`) |
 | **皮膚路徑** | `unit_models/_units/poland/textures/wybraniecka_slave.texture` |
-| **素體子網格** | `body`: as_light_fancy_body_02, `head`: head_14 (+6), `arms`: Arms09, `helmet`: Hat_1 (+2), `hands`: hands_06, `legs`: Legs 1, `attachments3`: field_sign01, `attachments2`: strap_01 |
+| **素體子網格** | `body`: as_light_fancy_body_02, `head`: head_14 (+6), `arms`: Arms09, `helmet`: Hat_1 (+2), `hands`: hands_06, `legs`: Legs 1 |
 | **動作清單** | `MTW2_Fast_Arquebus` (`default`, `run`, `stand_a_idle`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`ramrod0` (hand ramrod_1), `secondaryactive0` (siekierka), `primaryactive0` (arquebus_32)<br>配件貼圖：`unit_models/_Units/Weapons/h_weapons.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (field_sign01), `ramrod0` (hand ramrod_1), `secondaryactive0` (siekierka), `attachments2` (strap_01), `primaryactive0` (arquebus_32)<br>配件貼圖：`unit_models/_Units/Weapons/h_weapons.texture` |
 
 ---

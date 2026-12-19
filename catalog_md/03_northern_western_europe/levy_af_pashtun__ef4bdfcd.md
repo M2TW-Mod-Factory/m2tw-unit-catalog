@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ef4bdfcdd1786d29c9e62ab8094fdce0f44bbc8ff71826a45beb4d86df885d85`<br>Diffuse: `a12de5b106ab8dc9739380cdbeb9f7bc67ff4f2e85354dc9cc8a622175cf7cb8`<br>Attachment: `d48416beea051e3267fbb9d200b80664b6674d8cb3e144bdee456b9c8274ca79`<br>Normal: `665c734041338681e5cff0de6c1f90fa6121bf6bc2494fd4fbce3b276b17b434` |
 | **出處** | `broken_crescent_kingdoms@2.4`/levy_af_pashtun(`aztecs`), `broken_crescent_kingdoms@2.4`/levy_af_pashtun(`byzantium`), `broken_crescent_kingdoms@2.4`/levy_af_pashtun(`denmark`), `broken_crescent_kingdoms@2.4`/levy_af_pashtun(`egypt`), `broken_crescent_kingdoms@2.4`/levy_af_pashtun(`england`), `broken_crescent_kingdoms@2.4`/levy_af_pashtun(`france`) ...（共 123 處） |
 | **皮膚路徑** | `unit_models/_units/levy/textures/levy_af_medium_1.texture` |
-| **素體子網格** | `legs`: legs 07, `head`: head_08 (+3), `hands`: hands_01, `body`: Body 06 (+2), `attachments`: Sash_01 (+2), `helmet`: hat_01 (+5) |
+| **素體子網格** | `legs`: legs 07, `head`: head_08 (+3), `hands`: hands_01, `body`: Body 06 (+2), `helmet`: hat_01 (+5) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (khyber_knife_01), `primaryactive1` (khyber_knife_02), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/_Units/ghazi/textures/ghazi_shields_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Sash_01, Sash_02, Sash_03), `primaryactive0` (khyber_knife_01), `primaryactive1` (khyber_knife_02), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/_Units/ghazi/textures/ghazi_shields_diff.texture` |
 
 ---

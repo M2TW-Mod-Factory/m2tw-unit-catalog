@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `d5f4b21586796cfbe24809b2e684ca3f03a67fd5170a5e4b3f59911ae0211c49`<br>Diffuse: `42dfece34538976c43df59cc001f605fd074b02e851cf1e2098ae79c93ee3f18`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `dd4797898db5b80400d0913241e06cb35ea0de3a74f1bf9b475ff734605ae3ae` |
 | **出處** | `1648_thirty_years_of_war@2.0`/wilderer(`merc`) |
 | **皮膚路徑** | `unit_models/_units/wilderer/textures/wilderer.texture` |
-| **素體子網格** | `body`: as_light_body_02 (+2), `body_part`: inside, `feather`: feather, `stiefel`: Stiefel_01, `legs`: as_light_legs_01 (+2), `head`: head_long _hair_01 (+3), `hat`: hat_01 (+2), `attachments`: strap_01, `collier`: collier |
+| **素體子網格** | `body`: as_light_body_02 (+2), `body_part`: inside, `feather`: feather, `stiefel`: Stiefel_01, `legs`: as_light_legs_01 (+2), `head`: head_long _hair_01 (+3), `hat`: hat_01 (+2), `collier`: collier |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 140 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (musket_01), `secondaryactive0` (musket secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (strap_01), `primaryactive0` (musket_01), `secondaryactive0` (musket secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---

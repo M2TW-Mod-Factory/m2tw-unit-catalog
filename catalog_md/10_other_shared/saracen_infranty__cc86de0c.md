@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `cc86de0cb4926324558b7a25e34ef5373604e85f0d7a6359d653038b9be7665f`<br>Diffuse: `2f62e619d5d9ea05ca0cf8d288e188d01e4298f252f9d08b3552d610ae6a1c65`<br>Attachment: `f065d0dc737cd1b61917a89818076e01f7ac9bb0c0b4defea265319c0814b2ce` |
 | **出處** | `bellum_crucis@7.0`/saracen_infranty(`merc`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_light_padded_cumans.texture` |
-| **素體子網格** | `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+3), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments1`: accessories_01, `body`: padded_body_04 (+2), `attachments2`: attatchment01 (+2) |
+| **素體子網格** | `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+3), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `body`: padded_body_04 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round simple_70, arab round simple_71, arab round simple_72, arab round simple_73, arab round simple_74), `primaryactive0` (sword secondary_2, sword secondary_3)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_01), `attachments2` (attatchment01, attatchment02, attatchment03), `shield0` (arab round simple_70, arab round simple_71, arab round simple_72, arab round simple_73, arab round simple_74), `primaryactive0` (sword secondary_2, sword secondary_3)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture` |
 
 ---

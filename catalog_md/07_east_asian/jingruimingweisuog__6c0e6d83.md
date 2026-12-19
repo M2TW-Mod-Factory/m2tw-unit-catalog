@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `6c0e6d83f6e17a09a646b60a715645fbde0544e6cb12da1cd53eafbe24516dcb`<br>Diffuse: `674bcd5206f2a9a8938d725606cac53b965d33bcd52779da4c67bbbc5194c9e6`<br>Attachment: `6aca7164dddc4786085fa77fa7e1bb9b0fe00cd9db9f0274939ef4ba773ee7a4`<br>Normal: `0fdb87d9d402bbe912890ca941125d61e475f4dac0b291bc78864906a5fc4948` |
 | **出處** | `hansoul_totalwar@1.0`/jingruimingweisuog(`hanhune`), `hansoul_totalwar@1.0`/jingruimingweisuog(`hre`), `hansoul_totalwar@1.0`/jingruimingweisuog(`merc`), `hansoul_totalwar@1.0`/jingruimingweisuog(`papal_states`), `hansoul_totalwar@1.0`/jingruimingweisuog(`sicily`), `hansoul_totalwar@1.0`/jingruimingweisuog(`slave`) ...（共 7 處） |
 | **皮膚路徑** | `unit_models/qing/textures/xinmingzhongjia.texture` |
-| **素體子網格** | `hongying`: hongying, `huxin`: huxin, `xiezi`: xiezi (+1), `lian`: lian1 (+3), `yanjing`: yanjing, `shou`: shou, `toukui`: toukui, `kuijia`: kuijia, `attachments5`: nozhni_01 |
+| **素體子網格** | `hongying`: hongying, `huxin`: huxin, `xiezi`: xiezi (+1), `lian`: lian1 (+3), `yanjing`: yanjing, `shou`: shou, `toukui`: toukui, `kuijia`: kuijia |
 | **動作清單** | `MTW2_Fast_Longbowman_String` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_33), `bow_case` (bow_case), `secondaryactive0` (sablia_01), `primaryactive0` (hornbow1)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `equipment0` (quiver_33), `bow_case` (bow_case), `secondaryactive0` (sablia_01), `primaryactive0` (hornbow1)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
 
 ---

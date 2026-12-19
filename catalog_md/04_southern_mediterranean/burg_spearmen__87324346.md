@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `87324346a80ff871cf4517f331752d80f7216096e0e2a776e690b1863875e26d`<br>Diffuse: `975bb6c41c7fb5d2b0109729595dc6b8fabd48454310b0d999ce75909283e7f6`<br>Attachment: `7c85003caecbfaf50065013c411a9a3cb89877046a848a71769ae95d89118767`<br>Normal: `8ebd673981515632486887aa4ed4353791dd70919e102060d7e2c9c14d563879` |
 | **出處** | `roc_lma_ix@1.0`/burg_spearmen(`bohemia`), `rocss_m2ex@1.00`/burg_spearmen(`bohemia`), `rocss_uno@1.0`/burg_spearmen(`bohemia`), `tsardoms@3.0.15`/burg_spearmen(`bohemia`) |
 | **皮膚路徑** | `unit_models/_units/bohemia/textures/burg_militia_ug0.texture` |
-| **素體子網格** | `helmet`: helmet1 (+8), `legs`: legs-1 (+2), `head`: head_02 (+6), `body`: body_2 (+2), `shoes`: shoes1, `neck`: neck1, `straps`: straps1, `attachments`: flask_01 (+5), `bag`: bag1 (+1), `hands`: hands1 |
+| **素體子網格** | `helmet`: helmet1 (+8), `legs`: legs-1 (+2), `head`: head_02 (+6), `body`: body_2 (+2), `shoes`: shoes1, `neck`: neck1, `straps`: straps1, `bag`: bag1 (+1), `hands`: hands1 |
 | **動作清單** | `MTW2_Fast_Spear` (`default`, `run`)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `shield` (krugliy_shit_01, krugliy_shit_02, krugliy_shit_03, krugliy_shit_04)<br>配件貼圖：`unit_models/_Units/austria/attachments/burg_militia_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `shield` (krugliy_shit_01, krugliy_shit_02, krugliy_shit_03, krugliy_shit_04)<br>配件貼圖：`unit_models/_Units/austria/attachments/burg_militia_att.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `87324346a80ff871cf4517f331752d80f7216096e0e2a776e690b1863875e26d`<br>Diffuse: `d484a8cff4dd85206bfc396180e16f5580c48441b896835b84f314182feed92a`<br>Attachment: `7c85003caecbfaf50065013c411a9a3cb89877046a848a71769ae95d89118767`<br>Normal: `8ebd673981515632486887aa4ed4353791dd70919e102060d7e2c9c14d563879` |
 | **出處** | `roc_lma_ix@1.0`/burg_spearmen(`jerusalem`), `roc_lma_ix@1.0`/burg_spearmen(`slave`), `rocss_m2ex@1.00`/burg_spearmen(`jerusalem`), `rocss_m2ex@1.00`/burg_spearmen(`slave`), `rocss_uno@1.0`/burg_spearmen(`jerusalem`), `rocss_uno@1.0`/burg_spearmen(`slave`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/burg_militia_ug0.texture` |
-| **素體子網格** | `helmet`: helmet1 (+8), `legs`: legs-1 (+2), `head`: head_02 (+6), `body`: body_2 (+2), `shoes`: shoes1, `neck`: neck1, `straps`: straps1, `attachments`: flask_01 (+5), `bag`: bag1 (+1), `hands`: hands1 |
+| **素體子網格** | `helmet`: helmet1 (+8), `legs`: legs-1 (+2), `head`: head_02 (+6), `body`: body_2 (+2), `shoes`: shoes1, `neck`: neck1, `straps`: straps1, `bag`: bag1 (+1), `hands`: hands1 |
 | **動作清單** | `MTW2_Fast_Spear` (`default`, `run`)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `shield` (krugliy_shit_01, krugliy_shit_02, krugliy_shit_03, krugliy_shit_04)<br>配件貼圖：`unit_models/_Units/austria/attachments/burg_militia_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `shield` (krugliy_shit_01, krugliy_shit_02, krugliy_shit_03, krugliy_shit_04)<br>配件貼圖：`unit_models/_Units/austria/attachments/burg_militia_att.texture` |
 
 ---

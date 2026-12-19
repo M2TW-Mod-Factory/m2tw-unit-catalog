@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `44f6fed0b129251f62dd9d606db75bd8cac0983cb3b260ed7ff285bc395b1031`<br>Diffuse: `a5ca74615feb9dccc4ce528769b6a9b07fc36c9e05a77e4af4aba77188b9b427`<br>Attachment: `4c38adc2f28e097c3b55bed590c67379046e86df26d68690cffef4b4fe77618d`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/kuerassiere(`denmark`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_denmark.texture` |
-| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `head`: helmet_face_03 (+8), `buegel`: buegel, `attachments`: strap_01, `body`: Body_03 (+2) |
+| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `head`: helmet_face_03 (+8), `buegel`: buegel, `body`: Body_03 (+2) |
 | **動作清單** | `MTW2_HR_Pistol` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Pistol_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/kuerassiere/textures/attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `attachments` (strap_01), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/kuerassiere/textures/attachments.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `44f6fed0b129251f62dd9d606db75bd8cac0983cb3b260ed7ff285bc395b1031`<br>Diffuse: `6a39a02c0fc9526501ed80fdcf3a22dca37ad18223d8bf8234cf2bc0a1a78ca8`<br>Attachment: `4c38adc2f28e097c3b55bed590c67379046e86df26d68690cffef4b4fe77618d`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/kuerassiere(`england`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_england.texture` |
-| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `head`: helmet_face_03 (+8), `buegel`: buegel, `attachments`: strap_01, `body`: Body_03 (+2) |
+| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `head`: helmet_face_03 (+8), `buegel`: buegel, `body`: Body_03 (+2) |
 | **動作清單** | `MTW2_HR_Pistol` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Pistol_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/kuerassiere/textures/attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `attachments` (strap_01), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/kuerassiere/textures/attachments.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `44f6fed0b129251f62dd9d606db75bd8cac0983cb3b260ed7ff285bc395b1031`<br>Diffuse: `3a43d0847019196d67ab2a0c42a4fc7de5db06ba8050d76aecb1e0e07332e81e`<br>Attachment: `4c38adc2f28e097c3b55bed590c67379046e86df26d68690cffef4b4fe77618d`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/kuerassiere(`france`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_france.texture` |
-| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `head`: helmet_face_03 (+8), `buegel`: buegel, `attachments`: strap_01, `body`: Body_03 (+2) |
+| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `head`: helmet_face_03 (+8), `buegel`: buegel, `body`: Body_03 (+2) |
 | **動作清單** | `MTW2_HR_Pistol` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Pistol_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/kuerassiere/textures/attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `attachments` (strap_01), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/kuerassiere/textures/attachments.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `44f6fed0b129251f62dd9d606db75bd8cac0983cb3b260ed7ff285bc395b1031`<br>Diffuse: `7f42b6f8ab72d40c3d809ea7fd91a4e755133627a66c7545a0fe4fb0d70610ef`<br>Attachment: `4c38adc2f28e097c3b55bed590c67379046e86df26d68690cffef4b4fe77618d`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/kuerassiere(`hre`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_hre.texture` |
-| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `head`: helmet_face_03 (+8), `buegel`: buegel, `attachments`: strap_01, `body`: Body_03 (+2) |
+| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `head`: helmet_face_03 (+8), `buegel`: buegel, `body`: Body_03 (+2) |
 | **動作清單** | `MTW2_HR_Pistol` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Pistol_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/kuerassiere/textures/attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `attachments` (strap_01), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/kuerassiere/textures/attachments.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `44f6fed0b129251f62dd9d606db75bd8cac0983cb3b260ed7ff285bc395b1031`<br>Diffuse: `e0ff35d37495b755dfb21c954cf20e8724607cfa99eaea398fbea9f9cb2c7708`<br>Attachment: `4c38adc2f28e097c3b55bed590c67379046e86df26d68690cffef4b4fe77618d`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/kuerassiere(`normans`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_normans.texture` |
-| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `head`: helmet_face_03 (+8), `buegel`: buegel, `attachments`: strap_01, `body`: Body_03 (+2) |
+| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `head`: helmet_face_03 (+8), `buegel`: buegel, `body`: Body_03 (+2) |
 | **動作清單** | `MTW2_HR_Pistol` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Pistol_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/kuerassiere/textures/attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `attachments` (strap_01), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/kuerassiere/textures/attachments.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `44f6fed0b129251f62dd9d606db75bd8cac0983cb3b260ed7ff285bc395b1031`<br>Diffuse: `1df1e56404200785e6256aa4bdb07c43f444f203f29ae880312fec663a1703af`<br>Attachment: `4c38adc2f28e097c3b55bed590c67379046e86df26d68690cffef4b4fe77618d`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/kuerassiere(`saxons`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_saxons.texture` |
-| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `head`: helmet_face_03 (+8), `buegel`: buegel, `attachments`: strap_01, `body`: Body_03 (+2) |
+| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `head`: helmet_face_03 (+8), `buegel`: buegel, `body`: Body_03 (+2) |
 | **動作清單** | `MTW2_HR_Pistol` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Pistol_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/kuerassiere/textures/attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `attachments` (strap_01), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/kuerassiere/textures/attachments.texture` |
 
 ---
 
@@ -149,8 +149,8 @@
 | **精準資產 SHA256** | Mesh: `44f6fed0b129251f62dd9d606db75bd8cac0983cb3b260ed7ff285bc395b1031`<br>Diffuse: `6eea55ace0a9faee422a5bece72927c714f71e1e1ef95c556f63c31057928d0d`<br>Attachment: `4c38adc2f28e097c3b55bed590c67379046e86df26d68690cffef4b4fe77618d`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/kuerassiere(`scotland`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_scotland.texture` |
-| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `head`: helmet_face_03 (+8), `buegel`: buegel, `attachments`: strap_01, `body`: Body_03 (+2) |
+| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `head`: helmet_face_03 (+8), `buegel`: buegel, `body`: Body_03 (+2) |
 | **動作清單** | `MTW2_HR_Pistol` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Pistol_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/kuerassiere/textures/attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `attachments` (strap_01), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/kuerassiere/textures/attachments.texture` |
 
 ---

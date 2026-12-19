@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `d09c5df8466032606904f82412c0304ba026f83d5adbc9404fd10ff57f42c774`<br>Diffuse: `bec3855a5f2ae4f0d9cc3338b316f1c68f8f47cb8bd27df8859d6776b3838bc4`<br>Attachment: `46acac51b8de89329f81b7f4bacd67f0922cee6579fea2d48b0d43280e7b764a`<br>Normal: `3d9ec6936ec8fd2dec4b473f8dbef025c7f47a0834d837ba0b309deb41fa8176` |
 | **出處** | `hansoul_totalwar@1.0`/mingbubing(`sicily`), `hansoul_totalwar@1.0`/mingbubing(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/chaotingbu.texture` |
-| **素體子網格** | `attachments7`: flaga_05 (+1), `dao`: dao02, `attachments3`: belt1 (+1), `head`: head_01 (+1), `body`: body1, `tou`: tou |
+| **素體子網格** | `head`: head_01 (+1), `body`: body1, `tou`: tou |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldactive0` (dun01, dun02, dun03), `primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments7` (flaga_05, flaga_02), `dao` (dao02), `shieldactive0` (dun01, dun02, dun03), `primaryactive0` (sablia_01), `attachments3` (belt1, belt2)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
 
 ---

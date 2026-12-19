@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `098fc3adc762613c6281565459555903be954d07ddcdc9045f777ac91faeba89`<br>Diffuse: `ca3b65bf147a22146a44ec926c384c3e58a49a084a855c276cff9231d4138b06`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `e96fd05b0c57e956e1374fc39519724f444d35f57c88ad92ef78ca5544ea6e6c` |
 | **出處** | `1648_thirty_years_of_war@2.0`/dithmarscher(`merc`) |
 | **皮膚路徑** | `unit_models/_units/dithmarscher/textures/dithmarscher.texture` |
-| **素體子網格** | `body`: Body_01 (+2), `arm`: arm, `collier`: collier, `legs`: Legs_light_01 (+1), `attachments`: Satchle, `arms`: Arms_bare_01, `head`: head (+3), `hat`: Helmet_01 (+1) |
+| **素體子網格** | `body`: Body_01 (+2), `arm`: arm, `collier`: collier, `legs`: Legs_light_01 (+1), `arms`: Arms_bare_01, `head`: head (+3), `hat`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Slow_2HSwordsman` (`default`, `run`)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sturmsense)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (sturmsense)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---

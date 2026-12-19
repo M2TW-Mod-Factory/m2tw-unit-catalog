@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `92e200235f303e6b0dd9141fc826f855a37ef44c3988844ee4636978a82523aa`<br>Diffuse: `4fe35375c627698ea9950896a15f929f1ef06fbd277afa40034e587f8cb4bead`<br>Attachment: `4fe35375c627698ea9950896a15f929f1ef06fbd277afa40034e587f8cb4bead`<br>Normal: `8ef3003fe28b2b1c0b01a3ed06eab77d58a129826b96f1c183d96270b7fe908f` |
 | **出處** | `fall_of_constantinople@2.0.13`/armoured_halberdiers(`austria`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/austrian_armoured_halberdiers.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `attachments`: flask_01 (+5), `attachments2`: bag_02 (+2), `body`: Body_01 (+4) |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_Slow_Halberd_Primary_Aggressive` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 239 項)<br>`MTW2_Slow_Halberd_Secondary` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/swiss/textures/swiss_armoured_halberdiers.texture`, `unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03), `attachments2` (bag_02, bag_03, bag_04)<br>配件貼圖：`unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/swiss/textures/swiss_armoured_halberdiers.texture`, `unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `92e200235f303e6b0dd9141fc826f855a37ef44c3988844ee4636978a82523aa`<br>Diffuse: `3a63a1438a74884dfbe561d4c55119a0b2612701be3b69da67ff5e86d62cb403`<br>Attachment: `3a63a1438a74884dfbe561d4c55119a0b2612701be3b69da67ff5e86d62cb403`<br>Normal: `8ef3003fe28b2b1c0b01a3ed06eab77d58a129826b96f1c183d96270b7fe908f` |
 | **出處** | `fall_of_constantinople@2.0.13`/armoured_halberdiers(`bavaria`), `fall_of_constantinople@2.0.13`/armoured_halberdiers(`slave`) |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/bavarian_armoured_halberdiers.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `attachments`: flask_01 (+5), `attachments2`: bag_02 (+2), `body`: Body_01 (+4) |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_Slow_Halberd_Primary_Aggressive` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 239 項)<br>`MTW2_Slow_Halberd_Secondary` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/swiss/textures/swiss_armoured_halberdiers.texture`, `unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03), `attachments2` (bag_02, bag_03, bag_04)<br>配件貼圖：`unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/swiss/textures/swiss_armoured_halberdiers.texture`, `unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `92e200235f303e6b0dd9141fc826f855a37ef44c3988844ee4636978a82523aa`<br>Diffuse: `fc202a4eea55e220ba2f655b73eed539c5c9d003e7d1ee8468fd92adb2925f4d`<br>Attachment: `fc202a4eea55e220ba2f655b73eed539c5c9d003e7d1ee8468fd92adb2925f4d`<br>Normal: `8ef3003fe28b2b1c0b01a3ed06eab77d58a129826b96f1c183d96270b7fe908f` |
 | **出處** | `fall_of_constantinople@2.0.13`/armoured_halberdiers(`bohemia`) |
 | **皮膚路徑** | `unit_models/_units/bohemia/textures/bohemian_armoured_halberdiers.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `attachments`: flask_01 (+5), `attachments2`: bag_02 (+2), `body`: Body_01 (+4) |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_Slow_Halberd_Primary_Aggressive` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 239 項)<br>`MTW2_Slow_Halberd_Secondary` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/swiss/textures/swiss_armoured_halberdiers.texture`, `unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03), `attachments2` (bag_02, bag_03, bag_04)<br>配件貼圖：`unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/swiss/textures/swiss_armoured_halberdiers.texture`, `unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `92e200235f303e6b0dd9141fc826f855a37ef44c3988844ee4636978a82523aa`<br>Diffuse: `931066e2cd8ca0a525d3d7e94c9cf964ead2d4df14417fe2cc82785b67121589`<br>Attachment: `3a63a1438a74884dfbe561d4c55119a0b2612701be3b69da67ff5e86d62cb403`<br>Normal: `8ef3003fe28b2b1c0b01a3ed06eab77d58a129826b96f1c183d96270b7fe908f` |
 | **出處** | `fall_of_constantinople@2.0.13`/armoured_halberdiers(`croatia`), `fall_of_constantinople@2.0.13`/armoured_halberdiers(`poland`) |
 | **皮膚路徑** | `unit_models/_units/poland/textures/polish_armoured_halberdiers.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `attachments`: flask_01 (+5), `attachments2`: bag_02 (+2), `body`: Body_01 (+4) |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_Slow_Halberd_Primary_Aggressive` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 239 項)<br>`MTW2_Slow_Halberd_Secondary` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/swiss/textures/swiss_armoured_halberdiers.texture`, `unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03), `attachments2` (bag_02, bag_03, bag_04)<br>配件貼圖：`unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/swiss/textures/swiss_armoured_halberdiers.texture`, `unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `92e200235f303e6b0dd9141fc826f855a37ef44c3988844ee4636978a82523aa`<br>Diffuse: `61d7879c57518acf9449264a20c46444c5b0b8837705a6cc5ec43961555f76f9`<br>Attachment: `61d7879c57518acf9449264a20c46444c5b0b8837705a6cc5ec43961555f76f9`<br>Normal: `8ef3003fe28b2b1c0b01a3ed06eab77d58a129826b96f1c183d96270b7fe908f` |
 | **出處** | `fall_of_constantinople@2.0.13`/armoured_halberdiers(`switzerland`) |
 | **皮膚路徑** | `unit_models/_units/swiss/textures/swiss_armoured_halberdiers.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `attachments`: flask_01 (+5), `attachments2`: bag_02 (+2), `body`: Body_01 (+4) |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_Slow_Halberd_Primary_Aggressive` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 239 項)<br>`MTW2_Slow_Halberd_Secondary` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/swiss/textures/swiss_armoured_halberdiers.texture`, `unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03), `attachments2` (bag_02, bag_03, bag_04)<br>配件貼圖：`unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/swiss/textures/swiss_armoured_halberdiers.texture`, `unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture` |
 
 ---
 
@@ -128,8 +128,8 @@
 | **精準資產 SHA256** | Mesh: `92e200235f303e6b0dd9141fc826f855a37ef44c3988844ee4636978a82523aa`<br>Diffuse: `e7c053ef5aaca54d704cfb8860ab06032eb57f7c86b0b70d34cd4b6c06a0c3e2`<br>Attachment: `3a63a1438a74884dfbe561d4c55119a0b2612701be3b69da67ff5e86d62cb403`<br>Normal: `8ef3003fe28b2b1c0b01a3ed06eab77d58a129826b96f1c183d96270b7fe908f` |
 | **出處** | `fall_of_constantinople@2.0.13`/armoured_halberdiers(`wurttemberg`) |
 | **皮膚路徑** | `unit_models/_units/wurttemberg/textures/wurtt_armoured_halberdiers.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `attachments`: flask_01 (+5), `attachments2`: bag_02 (+2), `body`: Body_01 (+4) |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_Slow_Halberd_Primary_Aggressive` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 239 項)<br>`MTW2_Slow_Halberd_Secondary` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/swiss/textures/swiss_armoured_halberdiers.texture`, `unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03), `attachments2` (bag_02, bag_03, bag_04)<br>配件貼圖：`unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/swiss/textures/swiss_armoured_halberdiers.texture`, `unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture` |
 
 ---

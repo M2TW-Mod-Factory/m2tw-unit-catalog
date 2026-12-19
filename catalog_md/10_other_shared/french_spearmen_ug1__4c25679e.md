@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `4c25679e8878c038b72eff492ba5278ef56e06f25e59c714149ee18867d45a7e`<br>Diffuse: `79e3b487b690ff2797dafe0674369284d2899b58e16b8f486052625da9747b3b`<br>Attachment: `8d368719739d8834a3ac2632c0c089b924f49a2cd5c1e27a85eb5fd10b5cf4f5`<br>Normal: `1495ff3a4557a1f6cb8cda2913ad25f972c252e4727685f728430e3f626e5b75` |
 | **出處** | `fall_of_constantinople@2.0.13`/french_spearmen_ug1(`merc`), `fall_of_constantinople@2.0.13`/french_spearmen_ug1(`slave`), `roc_lma_ix@1.0`/french_spearmen_ug1(`england`), `roc_lma_ix@1.0`/french_spearmen_ug1(`france`), `roc_lma_ix@1.0`/french_spearmen_ug1(`jerusalem`), `roc_lma_ix@1.0`/french_spearmen_ug1(`slave`) ...（共 26 處） |
 | **皮膚路徑** | `unit_models/_units/france/textures/french_spearmen_ug1.texture` |
-| **素體子網格** | `attachments`: flask_01 (+5), `attachments2`: bag_01 (+3), `head`: head 1 (+3), `coif`: coif_02, `helmet`: Helmet_01 (+5), `hands`: hands_01 (+1), `leg`: leg_01 (+1), `shoes`: Shoes_01, `body`: Body_01 (+3) |
+| **素體子網格** | `head`: head 1 (+3), `coif`: coif_02, `helmet`: Helmet_01 (+5), `hands`: hands_01 (+1), `leg`: leg_01 (+1), `shoes`: Shoes_01, `body`: Body_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02, spear_03, spear_04), `shieldstrap` (shieldstrap_01), `shield0` (Shield_01, Shield_03, Shield_04, Shield_05, Shield_06, Pavise_01, Pavise_02)<br>配件貼圖：`unit_models/_Units/france/attachments/french_spearmen_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `attachments2` (bag_01, bag_02, bag_03, bag_04), `primaryactive0` (spear_01, spear_02, spear_03, spear_04), `shieldstrap` (shieldstrap_01), `shield0` (Shield_01, Shield_03, Shield_04, Shield_05, Shield_06, Pavise_01, Pavise_02)<br>配件貼圖：`unit_models/_Units/france/attachments/french_spearmen_att.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `4c25679e8878c038b72eff492ba5278ef56e06f25e59c714149ee18867d45a7e`<br>Diffuse: `6f2d020cd5ac3098a99af07e26e5b7e98c35f431a07499df142897a18d56eb7b`<br>Attachment: `394ac6d3084ca5738e07eaa233cf6df18a01253018f34a0d46cdbd7ac46b7b4f`<br>Normal: `1495ff3a4557a1f6cb8cda2913ad25f972c252e4727685f728430e3f626e5b75` |
 | **出處** | `tsardoms@3.0.15`/frankish_spearmen_ug1(`achaia`), `tsardoms@3.0.15`/frankish_spearmen_ug1(`merc`), `tsardoms@3.0.15`/frankish_spearmen_ug1(`rhodes`), `tsardoms@3.0.15`/frankish_spearmen_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/achaia/textures/frankish_spearmen_ug1.texture` |
-| **素體子網格** | `attachments`: flask_01 (+5), `attachments2`: bag_01 (+3), `head`: head 1 (+3), `coif`: coif_02, `helmet`: Helmet_01 (+5), `hands`: hands_01 (+1), `leg`: leg_01 (+1), `shoes`: Shoes_01, `body`: Body_01 (+3) |
+| **素體子網格** | `head`: head 1 (+3), `coif`: coif_02, `helmet`: Helmet_01 (+5), `hands`: hands_01 (+1), `leg`: leg_01 (+1), `shoes`: Shoes_01, `body`: Body_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02, spear_03, spear_04), `shieldstrap` (shieldstrap_01), `shield0` (Shield_01, Shield_03, Shield_04, Shield_05, Shield_06, Pavise_01, Pavise_02)<br>配件貼圖：`unit_models/_Units/achaia/attachments/frankish_spearmen_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `attachments2` (bag_01, bag_02, bag_03, bag_04), `primaryactive0` (spear_01, spear_02, spear_03, spear_04), `shieldstrap` (shieldstrap_01), `shield0` (Shield_01, Shield_03, Shield_04, Shield_05, Shield_06, Pavise_01, Pavise_02)<br>配件貼圖：`unit_models/_Units/achaia/attachments/frankish_spearmen_att.texture` |
 
 ---

@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `31415f271f4bc482e6f0935547d464ad328cdc9534737454da6fddb5b206625e`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`austria`), `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`ragusa`), `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`wallachia`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`hre`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`ragusa`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`wallachia`) ...（共 9 處） |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/austria_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `dc7829be1c10ab8e159af5d1051d3a0ad6791fb305475bde271bda95fa05af40`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`bavaria`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`bavaria`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`bavaria`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/bavaria_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `71da52901da5bce6e882175dd8a3197a7524fc9fab45e288c67cc3838e8851f6`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`bohemia`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`bohemia`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`bohemia`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/bohemia_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `f71281ee547918217284042ff6a5818fcd04fb6b4aa416614cf7492a17d14f9c`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`croatia`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`croatia`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`croatia`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/croatia_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -92,9 +92,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `a437441541e110e56d821bbe2d007443305ed7ccfd2178eea90f17f8f0b0e6a0`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`ferrara`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`portugal`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`portugal`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/ferrara_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -110,9 +110,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `84744bb0d172896cefbd697f725e31f50a9596fb1b1b9c528814909c31f6465e`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`france`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`france`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`france`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/france_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `765a1757761d1ef4fe49efa6ef5fb3353e7d1e26f55e6c9cdf0b88b1e169b8f6`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`florence`), `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`genoa`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`florence`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`genoa`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`florence`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`genoa`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/florence_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -146,9 +146,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `caeb9eabc09fe06fb3758ac0670b5b207a983eab8239cdf3987af6f5ef904c74`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`hungary`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`hungary`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`hungary`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/hungary_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -164,9 +164,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `8ae132e1e1decc87af2c09af914a527dbc7df647e5cc8e10cefb4d0d3f549c9f`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`athens`), `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`merc`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`aragon`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`merc`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`slave`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`spain`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/slave_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -182,9 +182,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `8d62af7fc1b4ff8b5bb264a77a1f0e93115e80b439bca1c97f54734a73495710`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`milan`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`milan`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`milan`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/milan_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -200,9 +200,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `13ea5ba1f46cad8aa427216c15ee3282c29d431c3c496161ce7ec743acc79e5a`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`papal_states`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`papal_states`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`papal_states`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/papal_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -218,9 +218,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `967821957821d3c7afa92f35575c2e423386af40b1115db82823caf82fcda020`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`poland`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`lithuania`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`poland`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`lithuania`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`poland`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/poland_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -236,9 +236,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `bd491643d3877b78c52910f182406a299cd8c405ea5a3a7f009abd9bbc133df8`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`rhodes`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`norway`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`norway`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/rhodes_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -254,9 +254,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `be5dd3750d10ad7e4f3233c881c807cb4c7be64e2290947e08cd72b7dbf0a642`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`slave`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/slave2_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -272,9 +272,9 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `53fd6cf76e3814b064bda7aaa23fb1803c973f43388d50dc668beeaadd2251d4`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`trinacria`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`sicily`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`sicily`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/trinacria_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---
 
@@ -290,8 +290,8 @@
 | **精準資產 SHA256** | Mesh: `1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d`<br>Diffuse: `aa31f3e48f2386dfda6e8d0788882304babcd0a76aa6e381dd50f34425b17503`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_charger(`wurttemberg`), `rocss_m2ex@1.00`/mount_gothic_armoured_horse_charger(`denmark`), `rocss_uno@1.0`/mount_gothic_armoured_horse_charger(`denmark`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/wurttemberg_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5)<br>配件貼圖：無 |
 
 ---

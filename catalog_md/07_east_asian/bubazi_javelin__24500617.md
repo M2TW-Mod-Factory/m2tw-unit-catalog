@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `24500617acb55f9c59ae63e6980f897c1fd1d7c4b72a87053efc7243d31df086`<br>Diffuse: `6474886cb7f6050273a476f81147fa653a77792fc77e25c194364bc316919985`<br>Attachment: `1cb6a0d04a1945f57b16f4e19a2e8b29a3dd255a507d517b015facfb56329d29`<br>Normal: `510d2d055e9e5924d740979be6bb050565e12f1740b45f14c45772b1f0074705` |
 | **出處** | `rise_of_tang@1.0`/bubazi_javelin(`XiXia`), `rise_of_tang@1.0`/bubazi_javelin(`slave`) |
 | **皮膚路徑** | `unit_models/units/xixia/textures/xixia_reguxin.texture` |
-| **素體子網格** | `body`: body, `hnd`: hnd, `face`: face_01 (+3), `yanjing`: yanjing, `xiezi`: xiezi, `maozi`: maozi, `hujing`: hujing, `huxing`: huxing, `attachments5`: nozhni_01, `jiandai`: jiandai_01 |
+| **素體子網格** | `body`: body, `hnd`: hnd, `face`: face_01 (+3), `yanjing`: yanjing, `xiezi`: xiezi, `maozi`: maozi, `hujing`: hujing, `huxing`: huxing, `jiandai`: jiandai_01 |
 | **動作清單** | `MTW2_Fast_Longbowman_String` (`default`, `run`)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/tuanxin_infantry_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/tuanxin_infantry_equip.texture` |
 
 ---

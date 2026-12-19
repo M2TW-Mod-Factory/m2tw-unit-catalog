@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `9dffde7549667fc1c49175521bcb0f3e001a57ebfc64aac69e323a410e7c0c00`<br>Diffuse: `1846baaf401ee2930c0ef6d4892dd2375e80c3207fa724869aa2bb1bf4becb8f`<br>Normal: `39da7699c64c1a1f8bfb830ab8805e677681273283e1db60b3118f48577334ed` |
 | **出處** | `thera@4.0`/janissary_archers_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/janissaries/textures/merc_janissaries.texture` |
-| **素體子網格** | `body`: Body, `attachments`: Cylinder01 (+1), `attachments1`: Plane02, `attachments2`: Plane03, `legs`: Foot, `arms`: Arm01, `helmet`: Hat01, `head`: Head 1 (+3), `hands`: hand01 |
+| **素體子網格** | `body`: Body, `legs`: Foot, `arms`: Arm01, `helmet`: Hat01, `head`: Head 1 (+3), `hands`: hand01 |
 | **動作清單** | `MTW2_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 147 項)<br>`MTW2_Knifeman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 180 項)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_17, composite bow_18), `primaryactive1` (composite bow_19), `secondaryactive0` (knife secondary_54, knife secondary_55, knife secondary_56), `secondaryactive1` (knife secondary_58), `equipment0` (quiver_65, quiver_66, quiver_67)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_vasht_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_turks_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder01, Sleeves), `attachments1` (Plane02), `attachments2` (Plane03), `primaryactive0` (composite bow_17, composite bow_18), `primaryactive1` (composite bow_19), `secondaryactive0` (knife secondary_54, knife secondary_55, knife secondary_56), `secondaryactive1` (knife secondary_58), `equipment0` (quiver_65, quiver_66, quiver_67)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_vasht_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_turks_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `9dffde7549667fc1c49175521bcb0f3e001a57ebfc64aac69e323a410e7c0c00`<br>Diffuse: `bd968f5c02c35ab3d565cf09c4404d724d7fc3ea4ccd82952501f4d6553095c5`<br>Attachment: `c4c408ea975165d9ab4be2d081bf6a718305b0a64daeca700be73e4b1c456683`<br>Normal: `39da7699c64c1a1f8bfb830ab8805e677681273283e1db60b3118f48577334ed` |
 | **出處** | `thera@4.0`/janissary_archers_ug1(`turks`), `thera@4.0`/janissary_h_archers_ug1(`turks`) |
 | **皮膚路徑** | `unit_models/_units/janissaries/textures/vash_janissaries.texture` |
-| **素體子網格** | `body`: Body, `attachments`: Cylinder01 (+1), `attachments1`: Plane02, `attachments2`: Plane03, `legs`: Foot, `arms`: Arm01, `helmet`: Hat01, `head`: Head 1 (+3), `hands`: hand01 |
+| **素體子網格** | `body`: Body, `legs`: Foot, `arms`: Arm01, `helmet`: Hat01, `head`: Head 1 (+3), `hands`: hand01 |
 | **動作清單** | `MTW2_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 147 項)<br>`MTW2_Knifeman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 180 項)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_17, composite bow_18), `primaryactive1` (composite bow_19), `secondaryactive0` (knife secondary_54, knife secondary_55, knife secondary_56), `secondaryactive1` (knife secondary_58), `equipment0` (quiver_65, quiver_66, quiver_67)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_vasht_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_turks_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder01, Sleeves), `attachments1` (Plane02), `attachments2` (Plane03), `primaryactive0` (composite bow_17, composite bow_18), `primaryactive1` (composite bow_19), `secondaryactive0` (knife secondary_54, knife secondary_55, knife secondary_56), `secondaryactive1` (knife secondary_58), `equipment0` (quiver_65, quiver_66, quiver_67)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_vasht_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_turks_diff.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `9dffde7549667fc1c49175521bcb0f3e001a57ebfc64aac69e323a410e7c0c00`<br>Diffuse: `bd968f5c02c35ab3d565cf09c4404d724d7fc3ea4ccd82952501f4d6553095c5`<br>Normal: `39da7699c64c1a1f8bfb830ab8805e677681273283e1db60b3118f48577334ed` |
 | **出處** | `thera@4.0`/janissary_h_archers_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/janissaries/textures/vash_janissaries.texture` |
-| **素體子網格** | `body`: Body, `attachments`: Cylinder01 (+1), `attachments1`: Plane02, `attachments2`: Plane03, `legs`: Foot, `arms`: Arm01, `helmet`: Hat01, `head`: Head 1 (+3), `hands`: hand01 |
+| **素體子網格** | `body`: Body, `legs`: Foot, `arms`: Arm01, `helmet`: Hat01, `head`: Head 1 (+3), `hands`: hand01 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_17, composite bow_18), `primaryactive1` (composite bow_19), `secondaryactive0` (knife secondary_54, knife secondary_55, knife secondary_56), `secondaryactive1` (knife secondary_58), `equipment0` (quiver_65, quiver_66, quiver_67)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_vasht_diff.texture`, `unit_models/AttachmentSets/final middle eastern_turks_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder01, Sleeves), `attachments1` (Plane02), `attachments2` (Plane03), `primaryactive0` (composite bow_17, composite bow_18), `primaryactive1` (composite bow_19), `secondaryactive0` (knife secondary_54, knife secondary_55, knife secondary_56), `secondaryactive1` (knife secondary_58), `equipment0` (quiver_65, quiver_66, quiver_67)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_vasht_diff.texture`, `unit_models/AttachmentSets/final middle eastern_turks_diff.texture` |
 
 ---

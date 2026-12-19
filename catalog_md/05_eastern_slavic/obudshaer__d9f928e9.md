@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `d9f928e9aa0f4f88c879e3b367898f35c7ba0fdd1d2d9c096400deb2e5f08f75`<br>Diffuse: `e8a7eee1a96501d2c3a98b53654168ec90ffe861175655f1413919ac065e7324`<br>Attachment: `5f6edf26e3191c60c2ea4c900bbd69e75b164e41df43338129452a52cee392b7`<br>Normal: `64e7e08613beb814b37632cc2627c93f028f9751224563a7692742c82fa7b752` |
 | **出處** | `roc_lma_ix@1.0`/halberd_maa(`hungary`), `roc_lma_ix@1.0`/obudshaer(`hungary`), `roc_lma_ix@1.0`/obudshaer(`lithuania`), `rocss_m2ex@1.00`/halberd_maa(`hungary`), `rocss_uno@1.0`/halberd_maa(`hungary`), `rocss_uno@1.0`/obudshaer(`hungary`) ...（共 9 處） |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_hungary.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `attachments`: Satchle, `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
 | **動作清單** | `MTW2_Halberd_Primary_Aggressive` (`default`, `shuffle_backward`, `shuffle_forward`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_27), `secondaryactive0` (halberd secondary_28), `primaryactive1` (halberd primary_29), `secondaryactive1` (halberd secondary_30)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_denmark_diff.texture`, `unit_models/AttachmentSets/Final Danish_norway_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (halberd primary_27), `secondaryactive0` (halberd secondary_28), `primaryactive1` (halberd primary_29), `secondaryactive1` (halberd secondary_30)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_denmark_diff.texture`, `unit_models/AttachmentSets/Final Danish_norway_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `d9f928e9aa0f4f88c879e3b367898f35c7ba0fdd1d2d9c096400deb2e5f08f75`<br>Diffuse: `bd3b3633469164c578ac1c42b0b5f6ba3a71ed4a02e77182d4a94bfcd62e950a`<br>Attachment: `5f6edf26e3191c60c2ea4c900bbd69e75b164e41df43338129452a52cee392b7`<br>Normal: `64e7e08613beb814b37632cc2627c93f028f9751224563a7692742c82fa7b752` |
 | **出處** | `roc_lma_ix@1.0`/halberd_maa(`poland`), `roc_lma_ix@1.0`/obudshaer(`poland`), `rocss_m2ex@1.00`/halberd_maa(`poland`), `rocss_uno@1.0`/halberd_maa(`poland`), `rocss_uno@1.0`/obudshaer(`poland`), `sship@0.99b3`/halberd_maa(`poland`) ...（共 7 處） |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_poland.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `attachments`: Satchle, `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
 | **動作清單** | `MTW2_Halberd_Primary_Aggressive` (`default`, `shuffle_backward`, `shuffle_forward`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_27), `secondaryactive0` (halberd secondary_28), `primaryactive1` (halberd primary_29), `secondaryactive1` (halberd secondary_30)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_denmark_diff.texture`, `unit_models/AttachmentSets/Final Danish_norway_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (halberd primary_27), `secondaryactive0` (halberd secondary_28), `primaryactive1` (halberd primary_29), `secondaryactive1` (halberd secondary_30)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_denmark_diff.texture`, `unit_models/AttachmentSets/Final Danish_norway_diff.texture` |
 
 ---

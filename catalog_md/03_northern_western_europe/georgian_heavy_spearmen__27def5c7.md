@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `27def5c786b46c8908b479dd3614555715223c935c88103cccffb15653a1226a`<br>Diffuse: `54ccbe9fe289db81bac05dc35304fc3be8f846acab0357d805f9904ca849e2f9`<br>Attachment: `c5fc1040474051385be3f3475c818dae5e703278090bf643c4e298d4c7a10026`<br>Normal: `10d6e96ee626f070e162e7f61fbcc0051c59a92d360f437ba5f0f1fe8e9967a0` |
 | **出處** | `broken_crescent_kingdoms@2.4`/georgian_heavy_spearmen(`aztecs`), `broken_crescent_kingdoms@2.4`/georgian_heavy_spearmen(`byzantium`), `broken_crescent_kingdoms@2.4`/georgian_heavy_spearmen(`denmark`), `broken_crescent_kingdoms@2.4`/georgian_heavy_spearmen(`egypt`), `broken_crescent_kingdoms@2.4`/georgian_heavy_spearmen(`england`), `broken_crescent_kingdoms@2.4`/georgian_heavy_spearmen(`france`) ...（共 100 處） |
 | **皮膚路徑** | `unit_models/_units/georgia/new_textures/georgia_mets_1.texture` |
-| **素體子網格** | `legs`: legs_mail_01 (+2), `helmet`: helmet_01 (+2), `body`: body_02 (+2), `attachments1`: wrist_guards_01 |
+| **素體子網格** | `legs`: legs_mail_01 (+2), `helmet`: helmet_01 (+2), `body`: body_02 (+2) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 156 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (conical_georgia_1, conical_georgia_2, conical_georgia_3), `primaryactive0` (spear_02), `primaryactive1` (spear_01)<br>配件貼圖：`unit_models/_Units/georgia/new_textures/georgia_round_shield_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (wrist_guards_01), `shield0` (conical_georgia_1, conical_georgia_2, conical_georgia_3), `primaryactive0` (spear_02), `primaryactive1` (spear_01)<br>配件貼圖：`unit_models/_Units/georgia/new_textures/georgia_round_shield_diff.texture` |
 
 ---

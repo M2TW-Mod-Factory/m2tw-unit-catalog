@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `da3406b39c46c5dfaf56899b97bbb6bfaac7219908f81d527a7eb334b2704554`<br>Diffuse: `8bd03f231b2602cc4e8ec82ed82ef53c6c5eb63f2a0b2cd76779504eb8cb416f`<br>Attachment: `bcff3de60b7918a0627a834fdabce22777faf8967c0118b847e3439d5fc09e9f`<br>Normal: `1628f8e06d9f7154a7a7c7cf24d9a6d0c4fa0d2c1050c61e547bac9ea17cbdc5` |
 | **出處** | `bellum_crucis@7.0`/nubian_archers(`merc`) |
 | **皮膚路徑** | `unit_models/muslims/textures/nubian_spearmen_diff.texture` |
-| **素體子網格** | `helmet`: Helmet_01 (+1), `body`: body_01 (+2), `arms`: arms_01, `hands`: hands_01, `legs`: legs_01, `attachments1`: accessories_02, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01 |
+| **素體子網格** | `helmet`: Helmet_01 (+1), `body`: body_01 (+2), `arms`: arms_01, `hands`: hands_01, `legs`: legs_01, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01 |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_17, composite bow_18), `primaryactive1` (composite bow_19), `secondaryactive0` (mace secondary_33, mace secondary_34), `secondaryactive1` (mace secondary_35, mace secondary_36), `equipment0` (quiver_61, quiver_62, quiver_63)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_02), `primaryactive0` (composite bow_17, composite bow_18), `primaryactive1` (composite bow_19), `secondaryactive0` (mace secondary_33, mace secondary_34), `secondaryactive1` (mace secondary_35, mace secondary_36), `equipment0` (quiver_61, quiver_62, quiver_63)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `da3406b39c46c5dfaf56899b97bbb6bfaac7219908f81d527a7eb334b2704554`<br>Diffuse: `8bd03f231b2602cc4e8ec82ed82ef53c6c5eb63f2a0b2cd76779504eb8cb416f`<br>Attachment: `f065d0dc737cd1b61917a89818076e01f7ac9bb0c0b4defea265319c0814b2ce`<br>Normal: `1628f8e06d9f7154a7a7c7cf24d9a6d0c4fa0d2c1050c61e547bac9ea17cbdc5` |
 | **出處** | `bellum_crucis@7.0`/nubian_archers(`slave`) |
 | **皮膚路徑** | `unit_models/muslims/textures/nubian_spearmen_diff.texture` |
-| **素體子網格** | `helmet`: Helmet_01 (+1), `body`: body_01 (+2), `arms`: arms_01, `hands`: hands_01, `legs`: legs_01, `attachments1`: accessories_02, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01 |
+| **素體子網格** | `helmet`: Helmet_01 (+1), `body`: body_01 (+2), `arms`: arms_01, `hands`: hands_01, `legs`: legs_01, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01 |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_17, composite bow_18), `primaryactive1` (composite bow_19), `secondaryactive0` (mace secondary_33, mace secondary_34), `secondaryactive1` (mace secondary_35, mace secondary_36), `equipment0` (quiver_61, quiver_62, quiver_63)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_02), `primaryactive0` (composite bow_17, composite bow_18), `primaryactive1` (composite bow_19), `secondaryactive0` (mace secondary_33, mace secondary_34), `secondaryactive1` (mace secondary_35, mace secondary_36), `equipment0` (quiver_61, quiver_62, quiver_63)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture` |
 
 ---

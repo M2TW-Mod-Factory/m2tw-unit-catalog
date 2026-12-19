@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `663e9b35a8f9abe64e9b7e95c2fe8f16884fcc2240990da49687cbf12169e66f`<br>Diffuse: `d47597aaa14bfcc8fb430f3da9ad0e250e747aefeea5d559ad555705b9ab4bf7`<br>Attachment: `41cd2ad5f79620980eb12eb8926b653f50307465d2d561c6da5e23310f9d96a3`<br>Normal: `6378ee71d7ae22276a0464493d6b92d61bdd06ed9e4524c4e58f7651485c8fe2` |
 | **出處** | `broken_crescent_kingdoms@2.4`/turkmen_ciritcisi(`hre`), `broken_crescent_kingdoms@2.4`/turkmen_ciritcisi(`merc`), `broken_crescent_kingdoms@2.4`/turkmen_ciritcisi(`milan`), `broken_crescent_kingdoms@2.4`/turkmen_ciritcisi(`russia`), `broken_crescent_kingdoms@2.4`/turkmen_ciritcisi(`slave`), `broken_crescent_kingdoms@2.4`/turkmen_ciritcisi(`spain`) ...（共 11 處） |
 | **皮膚路徑** | `unit_models/_units/erol/textures/turkmen_ciritcisi_diff.texture` |
-| **素體子網格** | `hair`: hair_05 (+2), `head`: head_01 (+3), `body`: tors2 (+3), `hand`: hand_01, `leg`: legs_01 (+2), `beard0`: beard_01 (+4), `attachments0`: kosi_01 (+4) |
+| **素體子網格** | `hair`: hair_05 (+2), `head`: head_01 (+3), `body`: tors2 (+3), `hand`: hand_01, `leg`: legs_01 (+2), `beard0`: beard_01 (+4) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_01, sword_02, sword_03), `shield0` (shield_05, shield_04, shield_03, shield_02, shield_01), `primaryactive0` (javelin_01), `javelin` (javelin_02, javelin_04)<br>配件貼圖：`unit_models/_Units/erol/textures/karaislam_attach_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_01, sword_02, sword_03), `shield0` (shield_05, shield_04, shield_03, shield_02, shield_01), `primaryactive0` (javelin_01), `javelin` (javelin_02, javelin_04), `attachments0` (kosi_01, kosi_02, kosi_03, kosi_04, kosi_05)<br>配件貼圖：`unit_models/_Units/erol/textures/karaislam_attach_diff.texture` |
 
 ---

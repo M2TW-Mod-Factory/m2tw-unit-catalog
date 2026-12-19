@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ad86101b8797352da01e759115864ec2a20c8c115ee006fb0e45434129a5364a`<br>Diffuse: `4913d004e66fa52f9a9398ac8fc04aff661e3f8cfe998c95f4d1b166b7b594af`<br>Attachment: `dd6e8a1d7b70a05af559841da2c7364e8dea0ff3f2de516c457874463d9a90a0`<br>Normal: `aeabe008e01511b3ab367ced9f3032df79d95a688bc7ab9bba1877cef105c30e` |
 | **出處** | `roc_lma_ix@1.0`/timurid_halberdier(`kwarezm`), `roc_lma_ix@1.0`/timurid_halberdier(`slave`), `roc_lma_ix@1.0`/timurid_halberdier(`timurids`), `rocss_m2ex@1.00`/timurid_halberdier(`kwarezm`), `rocss_m2ex@1.00`/timurid_halberdier(`slave`), `rocss_m2ex@1.00`/timurid_halberdier(`timurids`) ...（共 9 處） |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/timurid_guardsmen.texture` |
-| **素體子網格** | `stirrup`: stirrup1, `attachments5`: nozhni_01 (+1), `helmet`: helmet_01 (+9), `body`: body_03 (+5), `plated`: plated1, `head`: face_02 (+3), `shoulder_armor`: shoulder_armor_1 (+1), `guantlets`: guantlets_1 |
+| **素體子網格** | `helmet`: helmet_01 (+9), `body`: body_03 (+5), `plated`: plated1, `head`: face_02 (+3), `shoulder_armor`: shoulder_armor_1 (+1), `guantlets`: guantlets_1 |
 | **動作清單** | `MTW2_Slow_Halberd_Primary_Aggressive` (`default`, `run`, `shuffle_backward`, `shuffle_forward`)<br>`MTW2_Slow_Halberd_Secondary` (`default`, `run`)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd_1, halberd_2)<br>配件貼圖：`unit_models/_Units/rocm/textures/timurid_guardsmen_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`stirrup` (stirrup1), `attachments5` (nozhni_01, nozhni_02), `primaryactive0` (halberd_1, halberd_2)<br>配件貼圖：`unit_models/_Units/rocm/textures/timurid_guardsmen_att.texture` |
 
 ---

@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `940ff8cb87961c58cf9e7df0399885825198b763423ece1ebdd6b71ed927e342`<br>Diffuse: `0fd6c90c5f4491cb51f3905a928849de13c4d19c34604b0d4ab02680e0be5470`<br>Normal: `26c458b9cc11973ede64fe38ded81811d86e80a579bcaf1d93ff81f9bc781651` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_catalon(`merc`), `fall_of_constantinople@2.0.13`/barded_horse_catalon(`slave`), `roc_lma_ix@1.0`/barded_horse_catalon(`aragon`), `roc_lma_ix@1.0`/barded_horse_catalon(`sicily`), `roc_lma_ix@1.0`/barded_horse_catalon(`slave`), `roc_lma_ix@1.0`/barded_horse_catalon(`spain`) ...（共 15 處） |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/barded_horse_catalon.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+1), `arms`: obves_03 (+3) |
+| **素體子網格** | `body`: heavy_horce_08 (+1), `arms`: obves_03 (+3) |
 | **動作清單** | `fs_horse_marka_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -38,8 +38,8 @@
 | **精準資產 SHA256** | Mesh: `940ff8cb87961c58cf9e7df0399885825198b763423ece1ebdd6b71ed927e342`<br>Diffuse: `db2c5a0237e7d031666b48e5d24e4450a3d7bfba5eef5e89d8c6ded5abd92fda`<br>Normal: `26c458b9cc11973ede64fe38ded81811d86e80a579bcaf1d93ff81f9bc781651` |
 | **出處** | `fall_of_constantinople@2.0.13`/barded_horse_french(`merc`), `fall_of_constantinople@2.0.13`/barded_horse_french(`slave`), `roc_lma_ix@1.0`/barded_horse_catalon(`france`), `roc_lma_ix@1.0`/barded_horse_catalon(`merc`), `roc_lma_ix@1.0`/barded_horse_catalon(`portugal`), `rocss_m2ex@1.00`/barded_horse_catalon(`france`) ...（共 11 處） |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/barded_horse_french.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+1), `arms`: obves_03 (+3) |
+| **素體子網格** | `body`: heavy_horce_08 (+1), `arms`: obves_03 (+3) |
 | **動作清單** | `fs_horse_marka_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---

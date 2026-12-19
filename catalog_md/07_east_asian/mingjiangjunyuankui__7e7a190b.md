@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `7e7a190b37bb87942e21d2aa72bc9546183df1bb13362076ad3272fdd6db42f0`<br>Diffuse: `d4736bc208fed3d7a4e55d72371c92a73c7d96968c8422c244f0f7cf45c34b99`<br>Attachment: `d4736bc208fed3d7a4e55d72371c92a73c7d96968c8422c244f0f7cf45c34b99`<br>Normal: `e51e803784bfd12dcf7e4cceb050196907d435fa907190a199d2b937b37dd234` |
 | **出處** | `hansoul_totalwar@1.0`/mingjiangjunyuankui(`merc`), `hansoul_totalwar@1.0`/mingjiangjunyuankui(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/ming_generas.texture` |
-| **素體子網格** | `helmet`: Helmet_02, `leg`: leg, `mb`: mb, `hand`: hand, `dc`: dc, `coat`: coat, `arm`: arm, `dao`: dao, `head`: head |
+| **素體子網格** | `helmet`: Helmet_02, `leg`: leg, `mb`: mb, `hand`: hand, `dc`: dc, `coat`: coat, `arm`: arm, `head`: head |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/ming_generas.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `dao` (dao)<br>配件貼圖：`unit_models/qing/textures/ming_generas.texture` |
 
 ---

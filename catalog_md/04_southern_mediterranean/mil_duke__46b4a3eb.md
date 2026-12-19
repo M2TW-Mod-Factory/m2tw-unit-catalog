@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `46b4a3ebbcc44d544783400a219e4b3c49b97a25c9a3da67e172279ebbf03c83`<br>Diffuse: `5b9f1cd8c410a955941448cdf2e9893ab5daafe97edabd9cfde5a906b104e16a`<br>Attachment: `5b9f1cd8c410a955941448cdf2e9893ab5daafe97edabd9cfde5a906b104e16a`<br>Normal: `76a157f654fea9d4766faebc4a101171ba89bc58d22935807a0c02c66cd7bbc1` |
 | **出處** | `fall_of_constantinople@2.0.13`/mil_duke(`milan`) |
 | **皮膚路徑** | `unit_models/_units/milan/textures/mil_duke.texture` |
-| **素體子網格** | `pennacchio`: pennacchio_03, `helmet`: Armet, `attachments4`: stirrup_01, `head`: faccia_05, `body`: Tabbard, `armour`: milanese_armour, `cloak`: Cloak_01 |
+| **素體子網格** | `pennacchio`: pennacchio_03, `helmet`: Armet, `head`: faccia_05, `body`: Tabbard, `armour`: milanese_armour, `cloak`: Cloak_01 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_Elephant_Crew` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 199 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`sword` (Sword_02), `primaryactive0` (Mace)<br>配件貼圖：`unit_models/_units/milan/textures/mil_duke.texture`, `unit_models/_units/ferrara/textures/fer_duke.texture`, `unit_models/_units/florence/textures/flo_duke.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (stirrup_01), `sword` (Sword_02), `primaryactive0` (Mace)<br>配件貼圖：`unit_models/_units/milan/textures/mil_duke.texture`, `unit_models/_units/ferrara/textures/fer_duke.texture`, `unit_models/_units/florence/textures/flo_duke.texture` |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `7ef4a56726d2571ea68f1c76afa0150100b1c941efed896152bfe69130e5cf27`<br>Diffuse: `c166b1d191a4ce3ba1cf1889ab44d5a765e397e70fc88862a6fc5458e1481738`<br>Attachment: `2e581221a08db4b6b2f1a38cbf72ae1b5a6648d7277c890ed3bdd8135e278fe1`<br>Normal: `76f8fcb4a376e08e343d134568fe1a575a0b1e9fbe39136ba0b657f4648aea5f` |
 | **出處** | `bellum_crucis@7.0`/spear_militia(`barons`) |
 | **皮膚路徑** | `unit_models/_units/miliziecittadine/textures/lancieri_europei_nord.texture` |
-| **素體子網格** | `hands`: hands_01, `cappuccio`: cappuccio, `body`: Padded_body_01 (+3), `arms`: Arms_01 (+3), `helmet`: elmo1 (+6), `lacci`: Lacci, `attachments1`: accessories_01 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `hands`: hands_01, `cappuccio`: cappuccio, `body`: Padded_body_01 (+3), `arms`: Arms_01 (+3), `helmet`: elmo1 (+6), `lacci`: Lacci, `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_39, long spear_40, long spear_41), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04, small round plain_88, small round plain_89)<br>配件貼圖：`unit_models/AttachmentSets/armi_engl.texture`, `unit_models/AttachmentSets/armi_scot.texture`, `unit_models/AttachmentSets/armi_fran.texture`, `unit_models/AttachmentSets/armi_impe.texture`, `unit_models/AttachmentSets/armi_dani.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_39, long spear_40, long spear_41), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04, small round plain_88, small round plain_89), `attachments1` (accessories_01, accessories_02, accessories_03)<br>配件貼圖：`unit_models/AttachmentSets/armi_engl.texture`, `unit_models/AttachmentSets/armi_scot.texture`, `unit_models/AttachmentSets/armi_fran.texture`, `unit_models/AttachmentSets/armi_impe.texture`, `unit_models/AttachmentSets/armi_dani.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `7ef4a56726d2571ea68f1c76afa0150100b1c941efed896152bfe69130e5cf27`<br>Diffuse: `b3768f42fb956c6dd5c47e41488488adcf8ca4ff1107e0871568ffdb8f7278a2`<br>Attachment: `2e581221a08db4b6b2f1a38cbf72ae1b5a6648d7277c890ed3bdd8135e278fe1`<br>Normal: `76f8fcb4a376e08e343d134568fe1a575a0b1e9fbe39136ba0b657f4648aea5f` |
 | **出處** | `bellum_crucis@7.0`/spear_militia(`sicily`) |
 | **皮膚路徑** | `unit_models/_units/miliziecittadine/textures/lancieri_europei_ita.texture` |
-| **素體子網格** | `hands`: hands_01, `cappuccio`: cappuccio, `body`: Padded_body_01 (+3), `arms`: Arms_01 (+3), `helmet`: elmo1 (+6), `lacci`: Lacci, `attachments1`: accessories_01 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `hands`: hands_01, `cappuccio`: cappuccio, `body`: Padded_body_01 (+3), `arms`: Arms_01 (+3), `helmet`: elmo1 (+6), `lacci`: Lacci, `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_39, long spear_40, long spear_41), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04, small round plain_88, small round plain_89)<br>配件貼圖：`unit_models/AttachmentSets/armi_engl.texture`, `unit_models/AttachmentSets/armi_scot.texture`, `unit_models/AttachmentSets/armi_fran.texture`, `unit_models/AttachmentSets/armi_impe.texture`, `unit_models/AttachmentSets/armi_dani.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_39, long spear_40, long spear_41), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04, small round plain_88, small round plain_89), `attachments1` (accessories_01, accessories_02, accessories_03)<br>配件貼圖：`unit_models/AttachmentSets/armi_engl.texture`, `unit_models/AttachmentSets/armi_scot.texture`, `unit_models/AttachmentSets/armi_fran.texture`, `unit_models/AttachmentSets/armi_impe.texture`, `unit_models/AttachmentSets/armi_dani.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `7ef4a56726d2571ea68f1c76afa0150100b1c941efed896152bfe69130e5cf27`<br>Diffuse: `6ea4be7526d2d45d41b6a46990d16e21ce54f01a29899bd8df4a392f6675e229`<br>Attachment: `2926fb72ce8efaeab5189f3e6e22b3c7a0f5ddb6ed4af2636fd1208f132a68a2`<br>Normal: `76f8fcb4a376e08e343d134568fe1a575a0b1e9fbe39136ba0b657f4648aea5f` |
 | **出處** | `bellum_crucis@7.0`/spear_militia(`slave`) |
 | **皮膚路徑** | `unit_models/_units/miliziecittadine/textures/lancieri_europei_engl.texture` |
-| **素體子網格** | `hands`: hands_01, `cappuccio`: cappuccio, `body`: Padded_body_01 (+3), `arms`: Arms_01 (+3), `helmet`: elmo1 (+6), `lacci`: Lacci, `attachments1`: accessories_01 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `hands`: hands_01, `cappuccio`: cappuccio, `body`: Padded_body_01 (+3), `arms`: Arms_01 (+3), `helmet`: elmo1 (+6), `lacci`: Lacci, `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_39, long spear_40, long spear_41), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04, small round plain_88, small round plain_89)<br>配件貼圖：`unit_models/AttachmentSets/armi_engl.texture`, `unit_models/AttachmentSets/armi_scot.texture`, `unit_models/AttachmentSets/armi_fran.texture`, `unit_models/AttachmentSets/armi_impe.texture`, `unit_models/AttachmentSets/armi_dani.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_39, long spear_40, long spear_41), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04, small round plain_88, small round plain_89), `attachments1` (accessories_01, accessories_02, accessories_03)<br>配件貼圖：`unit_models/AttachmentSets/armi_engl.texture`, `unit_models/AttachmentSets/armi_scot.texture`, `unit_models/AttachmentSets/armi_fran.texture`, `unit_models/AttachmentSets/armi_impe.texture`, `unit_models/AttachmentSets/armi_dani.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `7ef4a56726d2571ea68f1c76afa0150100b1c941efed896152bfe69130e5cf27`<br>Diffuse: `b3768f42fb956c6dd5c47e41488488adcf8ca4ff1107e0871568ffdb8f7278a2`<br>Attachment: `20b4f72046326451fba325ee5b7fbb1740a35dbdc5a49924924fb58b0c360504`<br>Normal: `76f8fcb4a376e08e343d134568fe1a575a0b1e9fbe39136ba0b657f4648aea5f` |
 | **出處** | `bellum_crucis@7.0`/spear_militia(`aragon`), `bellum_crucis@7.0`/spear_militia(`normans`), `bellum_crucis@7.0`/spear_militia(`portugal`), `bellum_crucis@7.0`/spear_militia(`sicily`), `bellum_crucis@7.0`/spear_militia(`spain`) |
 | **皮膚路徑** | `unit_models/_units/miliziecittadine/textures/lancieri_europei_ita.texture` |
-| **素體子網格** | `hands`: hands_01, `cappuccio`: cappuccio, `body`: Padded_body_01 (+3), `arms`: Arms_01 (+3), `helmet`: elmo1 (+6), `lacci`: Lacci, `attachments1`: accessories_01 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `hands`: hands_01, `cappuccio`: cappuccio, `body`: Padded_body_01 (+3), `arms`: Arms_01 (+3), `helmet`: elmo1 (+6), `lacci`: Lacci, `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_39, long spear_40, long spear_41), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04, small round plain_88, small round plain_89)<br>配件貼圖：`unit_models/AttachmentSets/armi_engl.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_39, long spear_40, long spear_41), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04, small round plain_88, small round plain_89), `attachments1` (accessories_01, accessories_02, accessories_03)<br>配件貼圖：`unit_models/AttachmentSets/armi_engl.texture` |
 
 ---
 
@@ -107,8 +107,8 @@
 | **精準資產 SHA256** | Mesh: `7ef4a56726d2571ea68f1c76afa0150100b1c941efed896152bfe69130e5cf27`<br>Diffuse: `b3768f42fb956c6dd5c47e41488488adcf8ca4ff1107e0871568ffdb8f7278a2`<br>Attachment: `2926fb72ce8efaeab5189f3e6e22b3c7a0f5ddb6ed4af2636fd1208f132a68a2`<br>Normal: `76f8fcb4a376e08e343d134568fe1a575a0b1e9fbe39136ba0b657f4648aea5f` |
 | **出處** | `bellum_crucis@7.0`/spear_militia(`aragon`), `bellum_crucis@7.0`/spear_militia(`portugal`), `bellum_crucis@7.0`/spear_militia(`spain`) |
 | **皮膚路徑** | `unit_models/_units/miliziecittadine/textures/lancieri_europei_ita.texture` |
-| **素體子網格** | `hands`: hands_01, `cappuccio`: cappuccio, `body`: Padded_body_01 (+3), `arms`: Arms_01 (+3), `helmet`: elmo1 (+6), `lacci`: Lacci, `attachments1`: accessories_01 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `hands`: hands_01, `cappuccio`: cappuccio, `body`: Padded_body_01 (+3), `arms`: Arms_01 (+3), `helmet`: elmo1 (+6), `lacci`: Lacci, `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_39, long spear_40, long spear_41), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04, small round plain_88, small round plain_89)<br>配件貼圖：`unit_models/AttachmentSets/armi_engl.texture`, `unit_models/AttachmentSets/armi_scot.texture`, `unit_models/AttachmentSets/armi_fran.texture`, `unit_models/AttachmentSets/armi_impe.texture`, `unit_models/AttachmentSets/armi_dani.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_39, long spear_40, long spear_41), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04, small round plain_88, small round plain_89), `attachments1` (accessories_01, accessories_02, accessories_03)<br>配件貼圖：`unit_models/AttachmentSets/armi_engl.texture`, `unit_models/AttachmentSets/armi_scot.texture`, `unit_models/AttachmentSets/armi_fran.texture`, `unit_models/AttachmentSets/armi_impe.texture`, `unit_models/AttachmentSets/armi_dani.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `83e5e82de753e96c869c12f8d73a313cd312eb7ae9390034573f5cf6e787b88b`<br>Diffuse: `87ed9a2426511c3432d2586c34cf14703e92bef46e30844ccbc4eb6b5c708ab7`<br>Attachment: `fde27d6dac62fe35502ccaf28c9a30855376b0971bc43eb93bc0c522528e7495`<br>Normal: `f26da2e64e4a125d5b4ca6fd54b0dcaf767e522be1fbf3b6e40b18f86c286fe4` |
 | **出處** | `sigh_of_empire@1.0`/norse_archers_jun(`aztecs`), `sigh_of_empire@1.0`/norse_archers_jun(`merc`), `sigh_of_empire@1.0`/norse_archers_jun(`slave`) |
 | **皮膚路徑** | `unit_models/_units/jp/textures/jap_juncaos.texture` |
-| **素體子網格** | `pibeixin`: pibeixin, `head`: head_01 (+4), `kuzi`: kuzi, `zhifu`: zhifu, `limbs`: limbs1, `maozi`: maozi, `attachments55`: zhuangshi_02, `junxue`: junxue, `jianqiao`: jianqiao |
+| **素體子網格** | `pibeixin`: pibeixin, `head`: head_01 (+4), `kuzi`: kuzi, `zhifu`: zhifu, `limbs`: limbs1, `maozi`: maozi, `junxue`: junxue, `jianqiao`: jianqiao |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (zhihuijian1)<br>配件貼圖：`unit_models/_Units/jp/textures/jap_juncaoswuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_02), `primaryactive0` (zhihuijian1)<br>配件貼圖：`unit_models/_Units/jp/textures/jap_juncaoswuqi.texture` |
 
 ---

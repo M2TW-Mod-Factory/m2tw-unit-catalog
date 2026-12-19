@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `7c5a36c576ff46ba268b7983ea445de468f3bbe354bf04349edca5e449dfcf93`<br>Diffuse: `5a3ee0bcb769f1f9273a1f3de7784700128ca5d0c03c0390b7a37b71eed03847`<br>Attachment: `5a3ee0bcb769f1f9273a1f3de7784700128ca5d0c03c0390b7a37b71eed03847`<br>Normal: `8a91296ac55d8dc4010702f6ca2d57a99c160f639c38cb03f827bdd2d1770fa4` |
 | **出處** | `thera@4.0`/dismounted_warlord(`merc`) |
 | **皮膚路徑** | `unit_models/_units/kkhitai/textures/warlord.texture` |
-| **素體子網格** | `body`: body mail2 (+1), `hands`: hands02, `legs`: legs brown, `arms`: skirt blue, `head`: head_03 (+1), `hair`: hair 01, `mustache`: mustache, `attachments1`: Plate_shoulders, `attachments`: Leg_Plating, `helmet`: Helmet 01 (+1) |
+| **素體子網格** | `body`: body mail2 (+1), `hands`: hands02, `legs`: legs brown, `arms`: skirt blue, `head`: head_03 (+1), `hair`: hair 01, `mustache`: mustache, `helmet`: Helmet 01 (+1) |
 | **動作清單** | `MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 191 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (mace secondary_40), `shield0` (conical fancy_71, conical fancy_72)<br>配件貼圖：`unit_models/_Units/kkhitai/textures/warlord.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (mace secondary_40), `attachments1` (Plate_shoulders), `attachments` (Leg_Plating), `shield0` (conical fancy_71, conical fancy_72)<br>配件貼圖：`unit_models/_Units/kkhitai/textures/warlord.texture` |
 
 ---

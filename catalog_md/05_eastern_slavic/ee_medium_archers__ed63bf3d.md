@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `ed63bf3d954520a86a77ec118107fe94845a5f7de97e2cca517e87bba12307a3`<br>Diffuse: `c7ca91e9029c2f7f9463ca6b96eddcf77601cb1972971243a840867e7ac95326`<br>Attachment: `457f0d2180f223af68d4f09dc94cfbe6f75a53f55755b6d6e9ad6d9f71500c72`<br>Normal: `f6d0f90b6f556d66e8157f331540efcdf03850cd7d1550086a823edda5430127` |
 | **出處** | `bellum_crucis@7.0`/ee_medium_archers(`hungary`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_hungary.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `hands`: hands_01, `helmet`: russian_helmet_light_02 (+2), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `hands`: hands_01, `helmet`: russian_helmet_light_02 (+2), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52), `secondaryactive0` (1h axe primary_01, 1h axe primary_02, 1h axe primary_03), `primaryactive0` (composite bow_40, composite bow_41), `primaryactive1` (composite bow_42)<br>配件貼圖：`unit_models/AttachmentSets/final_eastern_base_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52), `secondaryactive0` (1h axe primary_01, 1h axe primary_02, 1h axe primary_03), `primaryactive0` (composite bow_40, composite bow_41), `primaryactive1` (composite bow_42)<br>配件貼圖：`unit_models/AttachmentSets/final_eastern_base_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `ed63bf3d954520a86a77ec118107fe94845a5f7de97e2cca517e87bba12307a3`<br>Diffuse: `9849d38e09faa6a21afb738cc44d1c69ae12a426c725cb77943e066084c28941`<br>Attachment: `457f0d2180f223af68d4f09dc94cfbe6f75a53f55755b6d6e9ad6d9f71500c72`<br>Normal: `f6d0f90b6f556d66e8157f331540efcdf03850cd7d1550086a823edda5430127` |
 | **出處** | `bellum_crucis@7.0`/ee_medium_archers(`novgorod`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_novgor.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `hands`: hands_01, `helmet`: russian_helmet_light_02 (+2), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `hands`: hands_01, `helmet`: russian_helmet_light_02 (+2), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52), `secondaryactive0` (1h axe primary_01, 1h axe primary_02, 1h axe primary_03), `primaryactive0` (composite bow_40, composite bow_41), `primaryactive1` (composite bow_42)<br>配件貼圖：`unit_models/AttachmentSets/final_eastern_base_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52), `secondaryactive0` (1h axe primary_01, 1h axe primary_02, 1h axe primary_03), `primaryactive0` (composite bow_40, composite bow_41), `primaryactive1` (composite bow_42)<br>配件貼圖：`unit_models/AttachmentSets/final_eastern_base_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `ed63bf3d954520a86a77ec118107fe94845a5f7de97e2cca517e87bba12307a3`<br>Diffuse: `51659c29a9c119c8d734f55f950e24974abe769e9f7fd6950c235fa1ad2d9cef`<br>Attachment: `457f0d2180f223af68d4f09dc94cfbe6f75a53f55755b6d6e9ad6d9f71500c72`<br>Normal: `f6d0f90b6f556d66e8157f331540efcdf03850cd7d1550086a823edda5430127` |
 | **出處** | `bellum_crucis@7.0`/ee_medium_archers(`poland`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_poland.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `hands`: hands_01, `helmet`: russian_helmet_light_02 (+2), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `hands`: hands_01, `helmet`: russian_helmet_light_02 (+2), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52), `secondaryactive0` (1h axe primary_01, 1h axe primary_02, 1h axe primary_03), `primaryactive0` (composite bow_40, composite bow_41), `primaryactive1` (composite bow_42)<br>配件貼圖：`unit_models/AttachmentSets/final_eastern_base_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52), `secondaryactive0` (1h axe primary_01, 1h axe primary_02, 1h axe primary_03), `primaryactive0` (composite bow_40, composite bow_41), `primaryactive1` (composite bow_42)<br>配件貼圖：`unit_models/AttachmentSets/final_eastern_base_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `ed63bf3d954520a86a77ec118107fe94845a5f7de97e2cca517e87bba12307a3`<br>Diffuse: `83b41c79e51511d7646d05fca406f9736914f9449a9c9067e4738b3051961e1e`<br>Attachment: `457f0d2180f223af68d4f09dc94cfbe6f75a53f55755b6d6e9ad6d9f71500c72`<br>Normal: `f6d0f90b6f556d66e8157f331540efcdf03850cd7d1550086a823edda5430127` |
 | **出處** | `bellum_crucis@7.0`/ee_medium_archers(`russia`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_russia.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `hands`: hands_01, `helmet`: russian_helmet_light_02 (+2), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `hands`: hands_01, `helmet`: russian_helmet_light_02 (+2), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52), `secondaryactive0` (1h axe primary_01, 1h axe primary_02, 1h axe primary_03), `primaryactive0` (composite bow_40, composite bow_41), `primaryactive1` (composite bow_42)<br>配件貼圖：`unit_models/AttachmentSets/final_eastern_base_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52), `secondaryactive0` (1h axe primary_01, 1h axe primary_02, 1h axe primary_03), `primaryactive0` (composite bow_40, composite bow_41), `primaryactive1` (composite bow_42)<br>配件貼圖：`unit_models/AttachmentSets/final_eastern_base_diff.texture` |
 
 ---
 
@@ -107,8 +107,8 @@
 | **精準資產 SHA256** | Mesh: `ed63bf3d954520a86a77ec118107fe94845a5f7de97e2cca517e87bba12307a3`<br>Diffuse: `7210b62b8265ae6cf476191c7d89ac36fd7c9588c3610e6f1394e5de117eddb8`<br>Attachment: `457f0d2180f223af68d4f09dc94cfbe6f75a53f55755b6d6e9ad6d9f71500c72`<br>Normal: `f6d0f90b6f556d66e8157f331540efcdf03850cd7d1550086a823edda5430127` |
 | **出處** | `bellum_crucis@7.0`/ee_medium_archers(`slave`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_rebels.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `hands`: hands_01, `helmet`: russian_helmet_light_02 (+2), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `hands`: hands_01, `helmet`: russian_helmet_light_02 (+2), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52), `secondaryactive0` (1h axe primary_01, 1h axe primary_02, 1h axe primary_03), `primaryactive0` (composite bow_40, composite bow_41), `primaryactive1` (composite bow_42)<br>配件貼圖：`unit_models/AttachmentSets/final_eastern_base_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52), `secondaryactive0` (1h axe primary_01, 1h axe primary_02, 1h axe primary_03), `primaryactive0` (composite bow_40, composite bow_41), `primaryactive1` (composite bow_42)<br>配件貼圖：`unit_models/AttachmentSets/final_eastern_base_diff.texture` |
 
 ---

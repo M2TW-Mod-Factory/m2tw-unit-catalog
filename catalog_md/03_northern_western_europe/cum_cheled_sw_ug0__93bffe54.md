@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `93bffe543fb2674f80a55551c32565400238276e41648a4ce0657147dd30a413`<br>Diffuse: `6433181a430009a45dbd0b89bd5e7b51f4cea33d1896f5a4bf83ae49fc6c1013`<br>Attachment: `3d05fe6b209c11a05dad886fee28e669c10470064e460ddcaf0ce264572b814b`<br>Normal: `c1df0c57003a6bd6b9bea70709ff4a18353f3a26981368f64f96e4a18f9bda47` |
 | **出處** | `broken_crescent_kingdoms@2.4`/cum_cheled_sw_ug0(`milan`), `broken_crescent_kingdoms@2.4`/cum_cheled_sw_ug0(`mongols`), `broken_crescent_kingdoms@2.4`/cum_cheled_sw_ug0(`moors`), `broken_crescent_kingdoms@2.4`/cum_cheled_sw_ug0(`normans`), `broken_crescent_kingdoms@2.4`/cum_cheled_sw_ug0(`slave`), `broken_crescent_kingdoms@2.4`/cum_cheled_sw_ug0(`timurids`) |
 | **皮膚路徑** | `unit_models/cumans/textures/cum_chelad.texture` |
-| **素體子網格** | `head`: head_05 (+4), `legs`: nogi_01 (+2), `body`: telo_01 (+3), `helmet`: hat_01 (+7), `attachments0`: kosi_01 (+4), `attachments2`: flaga_02 (+3), `attachments3`: sumka_01 (+3) |
+| **素體子網格** | `head`: head_05 (+4), `legs`: nogi_01 (+2), `body`: telo_01 (+3), `helmet`: hat_01 (+7) |
 | **動作清單** | `MTW2_Knifeman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 146 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (nozh_01, nozh_02), `shieldpassive0` (low_shield_01, low_shield_02, low_shield_03, low_shield_04, low_shield_05, low_shield_06, low_shield_07, low_shield_08, low_shield_09, low_shield_10, low_shield_11, low_shield_12, low_shield_13)<br>配件貼圖：`unit_models/cumans/attachments/cum_equipment_base.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments0` (kosi_01, kosi_02, kosi_03, kosi_04, kosi_05), `primaryactive0` (nozh_01, nozh_02), `shieldpassive0` (low_shield_01, low_shield_02, low_shield_03, low_shield_04, low_shield_05, low_shield_06, low_shield_07, low_shield_08, low_shield_09, low_shield_10, low_shield_11, low_shield_12, low_shield_13), `attachments2` (flaga_02, flaga_05, flaga_06, flaga_01), `attachments3` (sumka_01, sumka_02, sumka_04, sumka_05)<br>配件貼圖：`unit_models/cumans/attachments/cum_equipment_base.texture` |
 
 ---

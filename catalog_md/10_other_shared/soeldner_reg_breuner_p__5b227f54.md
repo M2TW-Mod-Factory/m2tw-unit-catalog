@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `5b227f54a2ef37e1b40416dda3dddb44e973e11e38c436267b5d17c8ebb95f3c`<br>Diffuse: `d335b12223c5a3cdbd8a5b83df2578ab81e839a703405bea74959b286a1840f1`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `d9ba52fc82252c033dc5bbed0e408b71012163c592ef75cbc75600c0f6618db5` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_breuner_p(`merc`), `hansoul_totalwar@1.0`/ouzhouchangqiang(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_breuner_p.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `attachments`: accessories_01 (+3), `legs`: Legs_light_01 (+2) |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `legs`: Legs_light_01 (+2) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0), `attachments` (accessories_01, strap_01, strap_02, strap_03)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `5b227f54a2ef37e1b40416dda3dddb44e973e11e38c436267b5d17c8ebb95f3c`<br>Diffuse: `e157d913c874c98f32bf9f1ba7171f05aa5272dd2ca3c08e356b712de2d0ebc4`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `d9ba52fc82252c033dc5bbed0e408b71012163c592ef75cbc75600c0f6618db5` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_comargo_p(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_comargo_p.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `attachments`: accessories_01 (+3), `legs`: Legs_light_01 (+2) |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `legs`: Legs_light_01 (+2) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0), `attachments` (accessories_01, strap_01, strap_02, strap_03)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `5b227f54a2ef37e1b40416dda3dddb44e973e11e38c436267b5d17c8ebb95f3c`<br>Diffuse: `ad6b3fba9fc64799c45b382d169913af04cd640dd9ecd9216ec94af7c8814436`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `d9ba52fc82252c033dc5bbed0e408b71012163c592ef75cbc75600c0f6618db5` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_fuerstenberg_p(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_fuerstenberg_p.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `attachments`: accessories_01 (+3), `legs`: Legs_light_01 (+2) |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `legs`: Legs_light_01 (+2) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0), `attachments` (accessories_01, strap_01, strap_02, strap_03)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `5b227f54a2ef37e1b40416dda3dddb44e973e11e38c436267b5d17c8ebb95f3c`<br>Diffuse: `b8346812d7b8d00513911edca0c7a588c1e1faee9cceee4ba33a6319f0b42df6`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `d9ba52fc82252c033dc5bbed0e408b71012163c592ef75cbc75600c0f6618db5` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_grana_p(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_grana_p.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `attachments`: accessories_01 (+3), `legs`: Legs_light_01 (+2) |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `legs`: Legs_light_01 (+2) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0), `attachments` (accessories_01, strap_01, strap_02, strap_03)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `5b227f54a2ef37e1b40416dda3dddb44e973e11e38c436267b5d17c8ebb95f3c`<br>Diffuse: `fbe1dc7c6e5d01848a2102bd40a0144fc30ab625bcd9c10ee870a515595565ad`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `d9ba52fc82252c033dc5bbed0e408b71012163c592ef75cbc75600c0f6618db5` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_lippe_p(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_lippe_p.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `attachments`: accessories_01 (+3), `legs`: Legs_light_01 (+2) |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `legs`: Legs_light_01 (+2) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0), `attachments` (accessories_01, strap_01, strap_02, strap_03)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `5b227f54a2ef37e1b40416dda3dddb44e973e11e38c436267b5d17c8ebb95f3c`<br>Diffuse: `a05af57960097b655ccb3849955b05d1d714dab8f7fee931cb2a1d30f066887a`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `d9ba52fc82252c033dc5bbed0e408b71012163c592ef75cbc75600c0f6618db5` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_ostpreussen_p(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_ostpreussen_p.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `attachments`: accessories_01 (+3), `legs`: Legs_light_01 (+2) |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `legs`: Legs_light_01 (+2) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0), `attachments` (accessories_01, strap_01, strap_02, strap_03)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -149,9 +149,9 @@
 | **精準資產 SHA256** | Mesh: `5b227f54a2ef37e1b40416dda3dddb44e973e11e38c436267b5d17c8ebb95f3c`<br>Diffuse: `db1f96bc39c7e96576f01e4d1dd04eadb31c08783fe40b5ad519cdf5b87e09b4`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `d9ba52fc82252c033dc5bbed0e408b71012163c592ef75cbc75600c0f6618db5` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_verdugo_p(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_verdugo_p.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `attachments`: accessories_01 (+3), `legs`: Legs_light_01 (+2) |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `legs`: Legs_light_01 (+2) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0), `attachments` (accessories_01, strap_01, strap_02, strap_03)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -170,9 +170,9 @@
 | **精準資產 SHA256** | Mesh: `5b227f54a2ef37e1b40416dda3dddb44e973e11e38c436267b5d17c8ebb95f3c`<br>Diffuse: `afaf17063dc635d11afdda1d5308d94dee79558805fdafe70a9168e5e007a1a6`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `d9ba52fc82252c033dc5bbed0e408b71012163c592ef75cbc75600c0f6618db5` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_vohenstein_p(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_vohenstein_p.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `attachments`: accessories_01 (+3), `legs`: Legs_light_01 (+2) |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `legs`: Legs_light_01 (+2) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0), `attachments` (accessories_01, strap_01, strap_02, strap_03)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -191,9 +191,9 @@
 | **精準資產 SHA256** | Mesh: `5b227f54a2ef37e1b40416dda3dddb44e973e11e38c436267b5d17c8ebb95f3c`<br>Diffuse: `0726f60fbe63b0b0ea2b088d063b0d2c475f2a0786748c2b855997ad412e3da4`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `d9ba52fc82252c033dc5bbed0e408b71012163c592ef75cbc75600c0f6618db5` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_weimar_p(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_weimar_p.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `attachments`: accessories_01 (+3), `legs`: Legs_light_01 (+2) |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `legs`: Legs_light_01 (+2) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0), `attachments` (accessories_01, strap_01, strap_02, strap_03)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -212,8 +212,8 @@
 | **精準資產 SHA256** | Mesh: `5b227f54a2ef37e1b40416dda3dddb44e973e11e38c436267b5d17c8ebb95f3c`<br>Diffuse: `b91ff959cad05321d60b92a6fcc4fcbb48ad49af10c859dfabc3500711fc99f6`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `d9ba52fc82252c033dc5bbed0e408b71012163c592ef75cbc75600c0f6618db5` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_wolkenstein_p(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_wolkenstein_p.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `attachments`: accessories_01 (+3), `legs`: Legs_light_01 (+2) |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `hands`: gloves_01, `helmet`: Helmet_02, `legs`: Legs_light_01 (+2) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0), `attachments` (accessories_01, strap_01, strap_02, strap_03)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---

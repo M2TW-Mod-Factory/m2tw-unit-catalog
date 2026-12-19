@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `e20c5a7432f56c8aadafd479943d4c427d06792f974ca1dc6c3004c1714fb6aa`<br>Diffuse: `e49af94f4afa5009d47a23e4bc9dfaccdf2fd147592dd8d9595f508b891df654`<br>Attachment: `bfd3cef65ce460c0747fba96a265366bd91cb5423a9652df0d4ab2b841dff0ac`<br>Normal: `dc8f8426b0dc56b19c4f2ba2e2b61f03d4532aba3abb3a06210fc4f055b02ed1` |
 | **出處** | `broken_crescent_kingdoms@2.4`/al_rumat(`merc`), `broken_crescent_kingdoms@2.4`/al_rumat(`normans`), `broken_crescent_kingdoms@2.4`/al_rumat(`slave`) |
 | **皮膚路徑** | `unit_models/_units/bahrain/textures/al_rumat_bahrain.texture` |
-| **素體子網格** | `body`: body_02  (+1), `hands`: hands_01 , `strap_scbrd`: strap, `attachments`: Sash1 (+2), `head`: islamic_head1 (+4), `helmet`: helmet_01  (+7) |
+| **素體子網格** | `body`: body_02  (+1), `hands`: hands_01 , `strap_scbrd`: strap, `head`: islamic_head1 (+4), `helmet`: helmet_01  (+7) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Knifeman` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbards` (scabb2 ), `knife` (Knife_01 , Knife_02 ), `primaryactive0` (bow_PRI_01 , bow_PRI_02  ), `secondaryactive0` (kltr_arab_sword_01, kltr_arab_sword_02 )<br>配件貼圖：`unit_models/_Units/bahrain/textures/Final bahrain_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`scabbards` (scabb2 ), `attachments` (Sash1, Sash2, Sash3), `knife` (Knife_01 , Knife_02 ), `primaryactive0` (bow_PRI_01 , bow_PRI_02  ), `secondaryactive0` (kltr_arab_sword_01, kltr_arab_sword_02 )<br>配件貼圖：`unit_models/_Units/bahrain/textures/Final bahrain_diff.texture` |
 
 ---

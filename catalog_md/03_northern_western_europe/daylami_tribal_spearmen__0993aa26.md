@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `0993aa26445cc7b9f1903693bc35f89ddc859ef21e09641f656ca967b6a3705e`<br>Diffuse: `66e413c62237b0e756541677395c94592cda2b78b1fbc93c94e377a5d3421dc7`<br>Attachment: `8f2a70b87d951e3527b2d1fddf605ae1c72b7891103c9e8ceaa028086cab7416`<br>Normal: `0dfc7be0dfd135fb143163a3985fe0474a866b5df8802d434501a84014c4578f` |
 | **出處** | `broken_crescent_kingdoms@2.4`/daylami_tribal_spearmen(`aztecs`), `broken_crescent_kingdoms@2.4`/daylami_tribal_spearmen(`byzantium`), `broken_crescent_kingdoms@2.4`/daylami_tribal_spearmen(`denmark`), `broken_crescent_kingdoms@2.4`/daylami_tribal_spearmen(`egypt`), `broken_crescent_kingdoms@2.4`/daylami_tribal_spearmen(`england`), `broken_crescent_kingdoms@2.4`/daylami_tribal_spearmen(`france`) ...（共 102 處） |
 | **皮膚路徑** | `unit_models/_units/daylami/textures/daylami_light_1.texture` |
-| **素體子網格** | `legs`: legs 07, `hands`: hands_01, `body`: Body 06 (+5), `head`: head_08 (+3), `attachments`: Sash_01 (+5), `helmet`: helmet_04 |
+| **素體子網格** | `legs`: legs 07, `hands`: hands_01, `body`: Body 06 (+5), `head`: head_08 (+3), `helmet`: helmet_04 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 156 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02), `primaryactive1` (spear_03, spear_04), `shield0` (teardrop_01, teardrop_02, teardrop_03, teardrop_04, teardrop_05, teardrop_06)<br>配件貼圖：`unit_models/_Units/daylami/textures/daylami_shield_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Sash_01, Sash_02, Sash_03, Sash_04, Sash_05, Sash_06), `primaryactive0` (spear_01, spear_02), `primaryactive1` (spear_03, spear_04), `shield0` (teardrop_01, teardrop_02, teardrop_03, teardrop_04, teardrop_05, teardrop_06)<br>配件貼圖：`unit_models/_Units/daylami/textures/daylami_shield_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `0993aa26445cc7b9f1903693bc35f89ddc859ef21e09641f656ca967b6a3705e`<br>Diffuse: `66e413c62237b0e756541677395c94592cda2b78b1fbc93c94e377a5d3421dc7`<br>Attachment: `bb3bff53f9d8a6ba2087f49587f237224571e88d3289565228b0168c99d682fe`<br>Normal: `0dfc7be0dfd135fb143163a3985fe0474a866b5df8802d434501a84014c4578f` |
 | **出處** | `broken_crescent_remastered@1.05`/daylami_tribal_spearmen(`aztecs`), `broken_crescent_remastered@1.05`/daylami_tribal_spearmen(`byzantium`), `broken_crescent_remastered@1.05`/daylami_tribal_spearmen(`denmark`), `broken_crescent_remastered@1.05`/daylami_tribal_spearmen(`egypt`), `broken_crescent_remastered@1.05`/daylami_tribal_spearmen(`england`), `broken_crescent_remastered@1.05`/daylami_tribal_spearmen(`france`) ...（共 24 處） |
 | **皮膚路徑** | `unit_models/_units/daylami/textures/daylami_light_1.texture` |
-| **素體子網格** | `legs`: legs 07, `hands`: hands_01, `body`: Body 06 (+5), `head`: head_08 (+3), `attachments`: Sash_01 (+5), `helmet`: helmet_04 |
+| **素體子網格** | `legs`: legs 07, `hands`: hands_01, `body`: Body 06 (+5), `head`: head_08 (+3), `helmet`: helmet_04 |
 | **動作清單** | `MTW2_Spear`<br>`MTW2_Spear_primary`<br>`fs_test_shield` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02), `primaryactive1` (spear_03, spear_04), `shield0` (teardrop_01, teardrop_02, teardrop_03, teardrop_04, teardrop_05, teardrop_06)<br>配件貼圖：`unit_models/_Units/daylami/textures/daylami_shield_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Sash_01, Sash_02, Sash_03, Sash_04, Sash_05, Sash_06), `primaryactive0` (spear_01, spear_02), `primaryactive1` (spear_03, spear_04), `shield0` (teardrop_01, teardrop_02, teardrop_03, teardrop_04, teardrop_05, teardrop_06)<br>配件貼圖：`unit_models/_Units/daylami/textures/daylami_shield_diff.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `15e4da66957bbc96cf49070a7f45305f39a4391fd2ac671877aec6b373726097`<br>Diffuse: `22d7905058f46d63db13a905f548150d52b3076165d1ce45f9b83b51ae8fc3e7`<br>Attachment: `79395b0269fb01a5416aa7c90c1707eae31bebc492c9d377ac8cf6d21ac47041`<br>Normal: `be5b66033166cb06cf40971568dcc8edf0bd2b7d7e707624ead4fc3da02e608e` |
 | **出處** | `broken_crescent_kingdoms@2.4`/tihami_warriors(`slave`), `broken_crescent_kingdoms@2.4`/tihami_warriors(`yemen`) |
 | **皮膚路徑** | `unit_models/_units/yemen/textures/tihami_warriors_yemen.texture` |
-| **素體子網格** | `attachments1`: scabard (+1), `legcloth`: legcloth_01 (+2), `legs`: legs01 (+1), `arms`: arms01 (+1), `teeth`: teeth01, `head`: head01 (+3), `facialhair`: facialhair02, `body`: body_01 (+2) |
+| **素體子網格** | `legcloth`: legcloth_01 (+2), `legs`: legs01 (+1), `arms`: arms01 (+1), `teeth`: teeth01, `head`: head01 (+3), `facialhair`: facialhair02, `body`: body_01 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality`, `eager_attack_centre_mid_c_slashlr_v0_success`, `eager_attack_centre_mid_c_slashlr_v0_victim` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword_1), `primaryactive1` (sword_2)<br>配件貼圖：`unit_models/_Units/yemen/textures/Final tihami_warriors_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword_1), `primaryactive1` (sword_2), `attachments1` (scabard, scabard_2)<br>配件貼圖：`unit_models/_Units/yemen/textures/Final tihami_warriors_diff.texture` |
 
 ---

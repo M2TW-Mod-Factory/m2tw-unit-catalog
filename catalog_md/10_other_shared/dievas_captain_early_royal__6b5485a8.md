@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `6b5485a8743989040d8d1ff174c98b1a4bf1c123cbadd9965c0bb5bbabdc511d`<br>Diffuse: `9bf14283c0fe9b5869da170723b5e88e56efa56752f6d61bc63a84f1f7b2cd59`<br>Attachment: `9bf14283c0fe9b5869da170723b5e88e56efa56752f6d61bc63a84f1f7b2cd59`<br>Normal: `2066bd91c4aba5a0eb3026ac3b1f3fd01d08c0294f22d022754d2fb5f2f0e9d0` |
 | **出處** | `bellum_crucis@7.0`/dievas_captain_early_royal(`barons`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_lituani_dievas.texture` |
-| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `attachments3`: naruch_01, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
+| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_dievas.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_lituani_piorus.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (naruch_01), `shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_dievas.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_lituani_piorus.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `6b5485a8743989040d8d1ff174c98b1a4bf1c123cbadd9965c0bb5bbabdc511d`<br>Diffuse: `632eef6713b8fda9ff03e2f84879a507df689305fb4bc6c76a778b466067bf93`<br>Attachment: `632eef6713b8fda9ff03e2f84879a507df689305fb4bc6c76a778b466067bf93`<br>Normal: `08b79f7c3f0e50739e53e2d0a643bf3d33129348904de14ed9f972d653b2bb77` |
 | **出處** | `bellum_crucis@7.0`/dievas_captain_early_royal(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_lituani_piorus.texture` |
-| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `attachments3`: naruch_01, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
+| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_dievas.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_lituani_piorus.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (naruch_01), `shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_dievas.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_lituani_piorus.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `6b5485a8743989040d8d1ff174c98b1a4bf1c123cbadd9965c0bb5bbabdc511d`<br>Diffuse: `d1384ee197e832647c23284960e438f0e386cf8550ab32f75b13f8336ba81099`<br>Attachment: `d1384ee197e832647c23284960e438f0e386cf8550ab32f75b13f8336ba81099`<br>Normal: `a24bd91092ec946ba26663e312959829d936adc439aeafe726eec5e0abcded0c` |
 | **出處** | `bellum_crucis@7.0`/lithuania_captain_early_royal(`barons`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_lituani_lithuania.texture` |
-| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `attachments3`: naruch_01, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
+| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_lithuania.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_lituani_polonia.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_lituani_freccia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (naruch_01), `shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_lithuania.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_lituani_polonia.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_lituani_freccia.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `6b5485a8743989040d8d1ff174c98b1a4bf1c123cbadd9965c0bb5bbabdc511d`<br>Diffuse: `2f33d2bebbcc813a7a395a3a4f3073b831597f32a0c2c130bfacb9b2648cd072`<br>Attachment: `2f33d2bebbcc813a7a395a3a4f3073b831597f32a0c2c130bfacb9b2648cd072`<br>Normal: `6d0a10d3437af143693b1b5394a1f90b5513517090d3a4ad6eaed484dfe9f413` |
 | **出處** | `bellum_crucis@7.0`/lithuania_captain_early_royal(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_lituani_freccia.texture` |
-| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `attachments3`: naruch_01, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
+| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_lithuania.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_lituani_polonia.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_lituani_freccia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (naruch_01), `shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_lithuania.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_lituani_polonia.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_lituani_freccia.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `6b5485a8743989040d8d1ff174c98b1a4bf1c123cbadd9965c0bb5bbabdc511d`<br>Diffuse: `19df081ce8e96111621ae725e1c319a61e09d44bea3d01f3ad7655fb924ec199`<br>Attachment: `19df081ce8e96111621ae725e1c319a61e09d44bea3d01f3ad7655fb924ec199`<br>Normal: `0ad32080c35b85905633eb76aa1bc63040d49ec6e39f1957e7981c548a02319a` |
 | **出處** | `bellum_crucis@7.0`/masovia_captain_early_royal(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_lituani_masovia.texture` |
-| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `attachments3`: naruch_01, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
+| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_masovia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (naruch_01), `shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_masovia.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `6b5485a8743989040d8d1ff174c98b1a4bf1c123cbadd9965c0bb5bbabdc511d`<br>Diffuse: `407d0d3aa2f68fb7d049abc3b550d0932d5cf2fb821547e5db7c09a0f2ec8f2a`<br>Attachment: `407d0d3aa2f68fb7d049abc3b550d0932d5cf2fb821547e5db7c09a0f2ec8f2a`<br>Normal: `0926bceeadca0b18c252e91a2f16f77a183e9ba238cebfe0b1f9b7df797e1675` |
 | **出處** | `bellum_crucis@7.0`/prussia_captain_early_royal(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_lituani_prussia.texture` |
-| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `attachments3`: naruch_01, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
+| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_prussia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (naruch_01), `shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_prussia.texture` |
 
 ---
 
@@ -149,9 +149,9 @@
 | **精準資產 SHA256** | Mesh: `6b5485a8743989040d8d1ff174c98b1a4bf1c123cbadd9965c0bb5bbabdc511d`<br>Diffuse: `df88e0f2eaba7f43bddc3e9b8d5eeca80c3989550efbaf333eedd08df96d323c`<br>Attachment: `df88e0f2eaba7f43bddc3e9b8d5eeca80c3989550efbaf333eedd08df96d323c`<br>Normal: `e8ddf5ca5182b407780557793b55f6ad085c36be0631358805cb0133100fdb2e` |
 | **出處** | `bellum_crucis@7.0`/rasiene_captain_early_royal(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_lituani_rasiene.texture` |
-| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `attachments3`: naruch_01, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
+| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_rasiene.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (naruch_01), `shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_rasiene.texture` |
 
 ---
 
@@ -170,9 +170,9 @@
 | **精準資產 SHA256** | Mesh: `6b5485a8743989040d8d1ff174c98b1a4bf1c123cbadd9965c0bb5bbabdc511d`<br>Diffuse: `19a0ddba2711408c8aa3a346742ec0cdef5093674ead297e779fd84db1457bc1`<br>Attachment: `19a0ddba2711408c8aa3a346742ec0cdef5093674ead297e779fd84db1457bc1`<br>Normal: `1ec8833ba16e3e3140fab1fcc39b100dcc3165b1a5e7d13582aa7582c0e6b912` |
 | **出處** | `bellum_crucis@7.0`/semigallia_captain_early_royal(`barons`), `bellum_crucis@7.0`/semigallia_captain_early_royal(`slave`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_lituani_semigallia.texture` |
-| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `attachments3`: naruch_01, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
+| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_semigallia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (naruch_01), `shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_semigallia.texture` |
 
 ---
 
@@ -191,9 +191,9 @@
 | **精準資產 SHA256** | Mesh: `6b5485a8743989040d8d1ff174c98b1a4bf1c123cbadd9965c0bb5bbabdc511d`<br>Diffuse: `678c2d4731a2ebf6de1875f48a41c74efcbe62f661bdacc1cb9f1d05e98b6095`<br>Attachment: `678c2d4731a2ebf6de1875f48a41c74efcbe62f661bdacc1cb9f1d05e98b6095`<br>Normal: `cc21ec518b278e1f7aeb940aa4ab6f1807f69d6d580c313909d1341e66ede979` |
 | **出處** | `bellum_crucis@7.0`/sudovia_captain_early_royal(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_lituani_sudovia.texture` |
-| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `attachments3`: naruch_01, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
+| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_sudovia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (naruch_01), `shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_sudovia.texture` |
 
 ---
 
@@ -212,9 +212,9 @@
 | **精準資產 SHA256** | Mesh: `6b5485a8743989040d8d1ff174c98b1a4bf1c123cbadd9965c0bb5bbabdc511d`<br>Diffuse: `b177854993c7a6ed24f5ff0f2d7905e1d2f177f42bcdef2add08fb3cb528f3bf`<br>Attachment: `b177854993c7a6ed24f5ff0f2d7905e1d2f177f42bcdef2add08fb3cb528f3bf`<br>Normal: `628596a4c662c29b26e85746ef74477aa65951b2eff33795a8cd7a7c0f384507` |
 | **出處** | `bellum_crucis@7.0`/taurage_captain_early_royal(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_lituani_taurage.texture` |
-| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `attachments3`: naruch_01, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
+| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_taurage.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (naruch_01), `shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_taurage.texture` |
 
 ---
 
@@ -233,8 +233,8 @@
 | **精準資產 SHA256** | Mesh: `6b5485a8743989040d8d1ff174c98b1a4bf1c123cbadd9965c0bb5bbabdc511d`<br>Diffuse: `0d856ef06b214061dbb5665de5ae8192f65259cc1531cbc14270d7cb11fa9932`<br>Attachment: `0d856ef06b214061dbb5665de5ae8192f65259cc1531cbc14270d7cb11fa9932`<br>Normal: `4fa9ceaa458c41c3f8cda955369e8e85a37b0eecfae25af9ed74942d36266572` |
 | **出處** | `bellum_crucis@7.0`/volinia_captain_early_royal(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_lituani_volinia.texture` |
-| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `attachments3`: naruch_01, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
+| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: russian_helmet_light_02 (+1), `barba`: barba_01 (+1), `scudoschiena`: scudoschiena |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_volinia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (naruch_01), `shield0` (pole01), `primaryactive0` (scure)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_lituani_volinia.texture` |
 
 ---

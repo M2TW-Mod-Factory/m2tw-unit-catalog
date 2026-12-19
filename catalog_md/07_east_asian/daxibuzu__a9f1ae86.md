@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a9f1ae86f40bfc1ad30483f4839b341786228eaeb9475ce604e5674e29ff4140`<br>Diffuse: `b900f310e3fad89b16f068aed1d3aa54537d604bdc4485c36d8d862047ad4719`<br>Attachment: `d72cb9aec886b9681d90a21355fa1f5191eb4ef624a6db8ab516758a7a78d76a`<br>Normal: `dc3ef20ca070ae7bc3b195078850a8bf04a9cda32d47649c2c79aac15a8abeb8` |
 | **出處** | `hansoul_totalwar@1.0`/daxibuzu(`normans`), `hansoul_totalwar@1.0`/daxibuzu(`slave`), `hansoul_totalwar@1.0`/daxibuzu(`spain`) |
 | **皮膚路徑** | `unit_models/qing/textures/liuqi_militia.texture` |
-| **素體子網格** | `body1`: Body1 (+1), `head`: head_04 (+4), `limbs`: limbs, `attachments7`: flaga_02 (+1), `attachments5`: nozhni_01 |
+| **素體子網格** | `body1`: Body1 (+1), `head`: head_04 (+4), `limbs`: limbs |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round simple_70), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/qing/textures/nuwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments7` (flaga_02, flaga_05), `shield0` (arab round simple_70), `attachments5` (nozhni_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/qing/textures/nuwuqi.texture` |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `54a4a13c1596bd3bfe3f6b56843ce692d7f118c4a6e08b0bdfe3896fd2bb86bc`<br>Diffuse: `28747bb1638fc0938bd196e6112c5647944f55ba96ca815aa762682800d4b66e`<br>Normal: `f8f083398042f288de30f92f2275912320338a6c6305e9d7cd6aa86b810e7d27` |
 | **出處** | `hansoul_totalwar@1.0`/yakant_mailed_cav(`slave`), `hansoul_totalwar@1.0`/yakant_mailed_cav(`venice`) |
 | **皮膚路徑** | `unit_models/mounts/me_armoured_horse/textures/suojiazhanma.texture` |
-| **素體子網格** | `body`: Horse_big_03, `arms`: armors_01 (+1), `attachments55`: zhuangshi_02 |
+| **素體子網格** | `body`: Horse_big_03, `arms`: armors_01 (+1) |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_02)<br>配件貼圖：無 |
 
 ---

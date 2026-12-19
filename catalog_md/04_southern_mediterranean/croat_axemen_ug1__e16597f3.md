@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `e16597f3c1a9284a0f982987115cb655785524f982a05916d6bd41daa9cb1a74`<br>Diffuse: `bd71eae92da9445c6216474dfc43a9d41cb8e79178bde72c3b877678a5a888d9`<br>Attachment: `94018b3164c0083a434a74948b09e583a502e2718afb82c5cc691e948ec89ef9`<br>Normal: `3a2151fc3435496b526860d586d9507dd3c931231093e550795170a2d3d0f7b0` |
 | **出處** | `rocss_m2ex@1.00`/croat_axemen_ug1(`slave`), `rocss_uno@1.0`/croat_axemen_ug1(`slave`), `vanilla@m2tw`/croat_axemen_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/lb_plain_fancy/textures/lb_plain_fancy_rebels.texture` |
-| **素體子網格** | `arms`: arms_01 (+1), `legs`: legs_01 (+1), `body`: body_01 (+2), `head`: head_01 (+4), `attachments1`: hat_02 (+1), `hands`: hands_01 |
+| **素體子網格** | `arms`: arms_01 (+1), `legs`: legs_01 (+1), `body`: body_01 (+2), `head`: head_01 (+4), `hands`: hands_01 |
 | **動作清單** | `MTW2_Fast_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 187 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (2h axe primary_40, 2h axe primary_41), `primaryactive1` (2h axe primary_42, 2h axe primary_43)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hungary_diff.texture`, `unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (hat_02, hat_03), `primaryactive0` (2h axe primary_40, 2h axe primary_41), `primaryactive1` (2h axe primary_42, 2h axe primary_43)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hungary_diff.texture`, `unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
 
 ---

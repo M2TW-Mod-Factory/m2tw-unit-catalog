@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `a5e11f4255af390368a608d39f7fd49aad0bd17975cdff5c6abca47eba91ea46`<br>Diffuse: `533f43668792f9b97950d574338b5ee41246ba0347a65925bb7624503bfdb629`<br>Attachment: `ae31905ccab39c161d1d051c3d2afd711d14bb38280874be22f2f2c4bb4a3efe`<br>Normal: `c18a31013397040fea9dcc4f4ec45a84e10bc65f93dc0bd7f73874ec374f680b` |
 | **出處** | `bellum_crucis@7.0`/armored_swordsmen(`england`) |
 | **皮膚路徑** | `unit_models/inglesi/textures/mtw2_bc_transl_england.texture` |
-| **素體子網格** | `body`: Body 01 (+3), `arms`: Arms 01 (+2), `hands`: Hands_01 (+1), `legs`: Legs 01 (+3), `attachments1`: Object01 (+3), `attachments2`: cintura_01 (+1), `head`: head_01 (+3), `teeth`: teeth, `helmet`: Helm_01 (+1), `lacci`: Lacci |
+| **素體子網格** | `body`: Body 01 (+3), `arms`: Arms 01 (+2), `hands`: Hands_01 (+1), `legs`: Legs 01 (+3), `head`: head_01 (+3), `teeth`: teeth, `helmet`: Helm_01 (+1), `lacci`: Lacci |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_34, sword primary_35, sword primary_36), `primaryactive1` (sword primary_37, sword primary_38, sword primary_39), `shield0` (heater pattern_01, heater pattern_02, heater pattern_03, heater pattern_04, heater pattern_05, heater pattern_06, heater pattern_07, heater pattern_08)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_inghilterra_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_england_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_spagna_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Object01, Object02, Object03, Object04), `attachments2` (cintura_01, cintura_02 ), `primaryactive0` (sword primary_34, sword primary_35, sword primary_36), `primaryactive1` (sword primary_37, sword primary_38, sword primary_39), `shield0` (heater pattern_01, heater pattern_02, heater pattern_03, heater pattern_04, heater pattern_05, heater pattern_06, heater pattern_07, heater pattern_08)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_inghilterra_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_england_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_spagna_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `a5e11f4255af390368a608d39f7fd49aad0bd17975cdff5c6abca47eba91ea46`<br>Diffuse: `533f43668792f9b97950d574338b5ee41246ba0347a65925bb7624503bfdb629`<br>Attachment: `aed5ea91eb801a0348924fd0bd6b1eef1154ed906621eb694b1b62c1742f3a86`<br>Normal: `c18a31013397040fea9dcc4f4ec45a84e10bc65f93dc0bd7f73874ec374f680b` |
 | **出處** | `bellum_crucis@7.0`/armored_swordsmen(`england`), `bellum_crucis@7.0`/armored_swordsmen(`slave`) |
 | **皮膚路徑** | `unit_models/inglesi/textures/mtw2_bc_transl_england.texture` |
-| **素體子網格** | `body`: Body 01 (+3), `arms`: Arms 01 (+2), `hands`: Hands_01 (+1), `legs`: Legs 01 (+3), `attachments1`: Object01 (+3), `attachments2`: cintura_01 (+1), `head`: head_01 (+3), `teeth`: teeth, `helmet`: Helm_01 (+1), `lacci`: Lacci |
+| **素體子網格** | `body`: Body 01 (+3), `arms`: Arms 01 (+2), `hands`: Hands_01 (+1), `legs`: Legs 01 (+3), `head`: head_01 (+3), `teeth`: teeth, `helmet`: Helm_01 (+1), `lacci`: Lacci |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_34, sword primary_35, sword primary_36), `primaryactive1` (sword primary_37, sword primary_38, sword primary_39), `shield0` (heater pattern_01, heater pattern_02, heater pattern_03, heater pattern_04, heater pattern_05, heater pattern_06, heater pattern_07, heater pattern_08)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_england_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Object01, Object02, Object03, Object04), `attachments2` (cintura_01, cintura_02 ), `primaryactive0` (sword primary_34, sword primary_35, sword primary_36), `primaryactive1` (sword primary_37, sword primary_38, sword primary_39), `shield0` (heater pattern_01, heater pattern_02, heater pattern_03, heater pattern_04, heater pattern_05, heater pattern_06, heater pattern_07, heater pattern_08)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_england_diff.texture` |
 
 ---

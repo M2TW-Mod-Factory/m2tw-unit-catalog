@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `de8addba225b7a66ed3c09d15def2ae3717a2d86fce291e7a01dfbffebc7e6e9`<br>Diffuse: `e7e82869f04cdb377ababd5a593e3c8b1e8671b17c2c283570946153906c6269`<br>Attachment: `a43b56c8162dd38d1777b3ce6d633a8a2945131e5e04ba8f09716a45f18dfa8e`<br>Normal: `75573abc3e131910ba0f7bd1d0301b9dcae57c65cedf8780492a9443622df94b` |
 | **出處** | `hansoul_totalwar@1.0`/baqijiangjunbai(`byzantium`), `hansoul_totalwar@1.0`/baqijiangjunbai(`merc`), `hansoul_totalwar@1.0`/baqijiangjunbai(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/manzuzhengbaijiangjun.texture` |
-| **素體子網格** | `attachments5`: nozhni_01, `sablia_01`: sablia_01, `hnd`: hnd, `head`: head_01 (+3), `shenti`: shenti, `xiezi`: xiezi, `huxing`: huxing, `tou`: tou |
+| **素體子網格** | `sablia_01`: sablia_01, `hnd`: hnd, `head`: head_01 (+3), `shenti`: shenti, `xiezi`: xiezi, `huxing`: huxing, `tou`: tou |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/manchu/textures/bayala2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01)<br>配件貼圖：`unit_models/manchu/textures/bayala2.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `de8addba225b7a66ed3c09d15def2ae3717a2d86fce291e7a01dfbffebc7e6e9`<br>Diffuse: `cd86da7a4947d102d075e72744b4170ab96f7405e8278e717841abd29552e0eb`<br>Attachment: `a43b56c8162dd38d1777b3ce6d633a8a2945131e5e04ba8f09716a45f18dfa8e`<br>Normal: `9d59bbefc99a6befb73876d5cd1e0af6043c663652b7627ab7f3019dfa3db485` |
 | **出處** | `hansoul_totalwar@1.0`/baqijiangjunhei(`byzantium`), `hansoul_totalwar@1.0`/baqijiangjunhei(`egypt`), `hansoul_totalwar@1.0`/baqijiangjunhei(`france`), `hansoul_totalwar@1.0`/baqijiangjunhei(`hanhuna`), `hansoul_totalwar@1.0`/baqijiangjunhei(`merc`), `hansoul_totalwar@1.0`/baqijiangjunhei(`portugal`) ...（共 7 處） |
 | **皮膚路徑** | `unit_models/qing/textures/manzuzhengheigjiangjun.texture` |
-| **素體子網格** | `attachments5`: nozhni_01, `sablia_01`: sablia_01, `hnd`: hnd, `head`: head_01 (+3), `shenti`: shenti, `xiezi`: xiezi, `huxing`: huxing, `tou`: tou |
+| **素體子網格** | `sablia_01`: sablia_01, `hnd`: hnd, `head`: head_01 (+3), `shenti`: shenti, `xiezi`: xiezi, `huxing`: huxing, `tou`: tou |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/manchu/textures/bayala2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01)<br>配件貼圖：`unit_models/manchu/textures/bayala2.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `de8addba225b7a66ed3c09d15def2ae3717a2d86fce291e7a01dfbffebc7e6e9`<br>Diffuse: `546c1a4383df6c41863fb6246317e7a6854f20deefd0aa0b84c4fd119b5cd327`<br>Attachment: `a43b56c8162dd38d1777b3ce6d633a8a2945131e5e04ba8f09716a45f18dfa8e`<br>Normal: `9d59bbefc99a6befb73876d5cd1e0af6043c663652b7627ab7f3019dfa3db485` |
 | **出處** | `hansoul_totalwar@1.0`/baqijiangjunhong(`byzantium`), `hansoul_totalwar@1.0`/baqijiangjunhong(`merc`), `hansoul_totalwar@1.0`/baqijiangjunhong(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/manzuzhenghonggjiangjun.texture` |
-| **素體子網格** | `attachments5`: nozhni_01, `sablia_01`: sablia_01, `hnd`: hnd, `head`: head_01 (+3), `shenti`: shenti, `xiezi`: xiezi, `huxing`: huxing, `tou`: tou |
+| **素體子網格** | `sablia_01`: sablia_01, `hnd`: hnd, `head`: head_01 (+3), `shenti`: shenti, `xiezi`: xiezi, `huxing`: huxing, `tou`: tou |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/manchu/textures/bayala2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01)<br>配件貼圖：`unit_models/manchu/textures/bayala2.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `de8addba225b7a66ed3c09d15def2ae3717a2d86fce291e7a01dfbffebc7e6e9`<br>Diffuse: `66c0f652b07342763d740e1a4bb8ea8977b704abcb3a424a7a6058c57dd544de`<br>Attachment: `a43b56c8162dd38d1777b3ce6d633a8a2945131e5e04ba8f09716a45f18dfa8e`<br>Normal: `9d59bbefc99a6befb73876d5cd1e0af6043c663652b7627ab7f3019dfa3db485` |
 | **出處** | `hansoul_totalwar@1.0`/baqijiangjunhuang(`byzantium`), `hansoul_totalwar@1.0`/baqijiangjunhuang(`merc`), `hansoul_totalwar@1.0`/baqijiangjunhuang(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/manzuzhenghuangjiangjun.texture` |
-| **素體子網格** | `attachments5`: nozhni_01, `sablia_01`: sablia_01, `hnd`: hnd, `head`: head_01 (+3), `shenti`: shenti, `xiezi`: xiezi, `huxing`: huxing, `tou`: tou |
+| **素體子網格** | `sablia_01`: sablia_01, `hnd`: hnd, `head`: head_01 (+3), `shenti`: shenti, `xiezi`: xiezi, `huxing`: huxing, `tou`: tou |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/manchu/textures/bayala2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01)<br>配件貼圖：`unit_models/manchu/textures/bayala2.texture` |
 
 ---
 
@@ -107,8 +107,8 @@
 | **精準資產 SHA256** | Mesh: `de8addba225b7a66ed3c09d15def2ae3717a2d86fce291e7a01dfbffebc7e6e9`<br>Diffuse: `d18af6f023ce9947375b91a66cb58560ec0e8b91da3b7e8f0b687212f954e982`<br>Attachment: `a43b56c8162dd38d1777b3ce6d633a8a2945131e5e04ba8f09716a45f18dfa8e`<br>Normal: `9d59bbefc99a6befb73876d5cd1e0af6043c663652b7627ab7f3019dfa3db485` |
 | **出處** | `hansoul_totalwar@1.0`/baqijiangjunlan(`byzantium`), `hansoul_totalwar@1.0`/baqijiangjunlan(`merc`), `hansoul_totalwar@1.0`/baqijiangjunlan(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/manzuzhenglanjiangjun.texture` |
-| **素體子網格** | `attachments5`: nozhni_01, `sablia_01`: sablia_01, `hnd`: hnd, `head`: head_01 (+3), `shenti`: shenti, `xiezi`: xiezi, `huxing`: huxing, `tou`: tou |
+| **素體子網格** | `sablia_01`: sablia_01, `hnd`: hnd, `head`: head_01 (+3), `shenti`: shenti, `xiezi`: xiezi, `huxing`: huxing, `tou`: tou |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/manchu/textures/bayala2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01)<br>配件貼圖：`unit_models/manchu/textures/bayala2.texture` |
 
 ---

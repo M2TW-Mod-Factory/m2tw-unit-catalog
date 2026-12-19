@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `0170b93d3f24cc5bc17fa4b312962ab3ac44b15d835973d90fa272b2df30c750`<br>Diffuse: `2154e57430dc74fd92f13287243b9db76dc6d1f26e420e91f40e2915f8ae3fb7`<br>Attachment: `2154e57430dc74fd92f13287243b9db76dc6d1f26e420e91f40e2915f8ae3fb7`<br>Normal: `c16b493db6739027d882f5f64b34fca3fecef4f05fd8d5bc7e560fee93b9689c` |
 | **出處** | `bellum_crucis@7.0`/greek_royal_captain(`aztecs`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_reali_greci_georgia.texture` |
-| **素體子網格** | `protezione`: protezione, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01, `lacci`: Lacci, `mantello`: mantello_01, `braccialer`: braccialeR, `braccialel`: braccialeL, `helmet`: helm_02 (+1), `fodero`: fodero |
+| **素體子網格** | `protezione`: protezione, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01, `lacci`: Lacci, `mantello`: mantello_01, `braccialer`: braccialeR, `braccialel`: braccialeL, `helmet`: helm_02 (+1) |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kiteByzR_01), `primaryactive0` (GRG_Sword1, GRG_Sword2)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_reali_greci_bisanzio.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_reali_greci_georgia.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_reali_greci_armenia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kiteByzR_01), `fodero` (fodero), `primaryactive0` (GRG_Sword1, GRG_Sword2)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_reali_greci_bisanzio.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_reali_greci_georgia.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_reali_greci_armenia.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `0170b93d3f24cc5bc17fa4b312962ab3ac44b15d835973d90fa272b2df30c750`<br>Diffuse: `4a36eebc642f1be2056cf31e47abaa208170f4ee4485f751b3ac8e3f3cbe1a24`<br>Attachment: `4a36eebc642f1be2056cf31e47abaa208170f4ee4485f751b3ac8e3f3cbe1a24`<br>Normal: `31a1e8e1be4f375047a49acf048786302fe263bd87315947e91b732b76094254` |
 | **出處** | `bellum_crucis@7.0`/greek_royal_captain_tadzreuli(`aztecs`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_reali_greci_tadzreuli.texture` |
-| **素體子網格** | `protezione`: protezione, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01, `lacci`: Lacci, `mantello`: mantello_01, `braccialer`: braccialeR, `braccialel`: braccialeL, `helmet`: helm_02 (+1), `fodero`: fodero |
+| **素體子網格** | `protezione`: protezione, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01, `lacci`: Lacci, `mantello`: mantello_01, `braccialer`: braccialeR, `braccialel`: braccialeL, `helmet`: helm_02 (+1) |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kiteByzR_01), `primaryactive0` (GRG_Sword1, GRG_Sword2)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_reali_greci_tadzreuli.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kiteByzR_01), `fodero` (fodero), `primaryactive0` (GRG_Sword1, GRG_Sword2)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_reali_greci_tadzreuli.texture` |
 
 ---

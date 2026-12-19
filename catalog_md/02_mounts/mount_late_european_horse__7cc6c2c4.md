@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `7cc6c2c4ebf9051c7bc863c109fe660f410d2d685fbb291267710ac158f192a0`<br>Diffuse: `f6db00e73510a535d9b8a7940894df9e9fba71255b22fb4196fe5630f337ec54`<br>Normal: `4939aa583d0702c85d096136dba2e5d2c7750fa65b317c70db172836296c4f17` |
 | **出處** | `rocss_m2ex@1.00`/mount_late_european_horse(`byzantium`), `rocss_uno@1.0`/mount_late_european_horse(`byzantium`) |
 | **皮膚路徑** | `unit_models/_units/rocm/mount/textures/warhorse_byz.texture` |
-| **素體子網格** | `harmour`: armour1, `body`: horse1, `barding`: barding1 (+5), `saddle`: saddle1 |
+| **素體子網格** | `harmour`: armour1, `body`: horse1, `barding`: barding1 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`saddle` (saddle1)<br>配件貼圖：無 |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `7cc6c2c4ebf9051c7bc863c109fe660f410d2d685fbb291267710ac158f192a0`<br>Diffuse: `05cfdb8888f9686a565c8c9d29135585e15b7fc97687d83a5dbaec31e12b8d94`<br>Normal: `4939aa583d0702c85d096136dba2e5d2c7750fa65b317c70db172836296c4f17` |
 | **出處** | `rocss_m2ex@1.00`/mount_late_european_horse(`england`), `rocss_uno@1.0`/mount_late_european_horse(`england`) |
 | **皮膚路徑** | `unit_models/_units/rocm/mount/textures/warhorse_england.texture` |
-| **素體子網格** | `harmour`: armour1, `body`: horse1, `barding`: barding1 (+5), `saddle`: saddle1 |
+| **素體子網格** | `harmour`: armour1, `body`: horse1, `barding`: barding1 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`saddle` (saddle1)<br>配件貼圖：無 |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `7cc6c2c4ebf9051c7bc863c109fe660f410d2d685fbb291267710ac158f192a0`<br>Diffuse: `3ec2ca0964d0e9e2198045e935cfcf180750be26cb0252ab4d255f680ddca0a7`<br>Normal: `4939aa583d0702c85d096136dba2e5d2c7750fa65b317c70db172836296c4f17` |
 | **出處** | `rocss_m2ex@1.00`/mount_late_european_horse(`hre`), `rocss_uno@1.0`/mount_late_european_horse(`hre`) |
 | **皮膚路徑** | `unit_models/_units/rocm/mount/textures/warhorse_hre.texture` |
-| **素體子網格** | `harmour`: armour1, `body`: horse1, `barding`: barding1 (+5), `saddle`: saddle1 |
+| **素體子網格** | `harmour`: armour1, `body`: horse1, `barding`: barding1 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`saddle` (saddle1)<br>配件貼圖：無 |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `7cc6c2c4ebf9051c7bc863c109fe660f410d2d685fbb291267710ac158f192a0`<br>Diffuse: `5c82358468d646b8e614d6f13f905115002621328d65f9ccb8e39287a6b2f005`<br>Normal: `4939aa583d0702c85d096136dba2e5d2c7750fa65b317c70db172836296c4f17` |
 | **出處** | `rocss_m2ex@1.00`/mount_late_european_horse(`aragon`), `rocss_m2ex@1.00`/mount_late_european_horse(`bohemia`), `rocss_m2ex@1.00`/mount_late_european_horse(`croatia`), `rocss_m2ex@1.00`/mount_late_european_horse(`denmark`), `rocss_m2ex@1.00`/mount_late_european_horse(`france`), `rocss_m2ex@1.00`/mount_late_european_horse(`genoa`) ...（共 34 處） |
 | **皮膚路徑** | `unit_models/_units/rocm/mount/textures/warhorse_france.texture` |
-| **素體子網格** | `harmour`: armour1, `body`: horse1, `barding`: barding1 (+5), `saddle`: saddle1 |
+| **素體子網格** | `harmour`: armour1, `body`: horse1, `barding`: barding1 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`saddle` (saddle1)<br>配件貼圖：無 |
 
 ---
 
@@ -92,8 +92,8 @@
 | **精準資產 SHA256** | Mesh: `7cc6c2c4ebf9051c7bc863c109fe660f410d2d685fbb291267710ac158f192a0`<br>Diffuse: `804dec9d5756e2e275b4149943ff38d9d87505c661ea27dcc84dad54e78e44b7`<br>Normal: `4939aa583d0702c85d096136dba2e5d2c7750fa65b317c70db172836296c4f17` |
 | **出處** | `rocss_m2ex@1.00`/mount_late_european_horse(`poland`), `rocss_uno@1.0`/mount_late_european_horse(`poland`) |
 | **皮膚路徑** | `unit_models/_units/rocm/mount/textures/warhorse_pol.texture` |
-| **素體子網格** | `harmour`: armour1, `body`: horse1, `barding`: barding1 (+5), `saddle`: saddle1 |
+| **素體子網格** | `harmour`: armour1, `body`: horse1, `barding`: barding1 (+5) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`saddle` (saddle1)<br>配件貼圖：無 |
 
 ---

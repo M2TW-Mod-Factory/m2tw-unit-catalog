@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `df3c177c9527d39c5d11b5986e25e78d2af18036e031097e37469f34da163405`<br>Diffuse: `36d1d2427a0f8431f0207f06f287dcd7c6cbab9cb6777d5229f6d6028393cad6`<br>Normal: `71cbbd23d228aa499e4ae7bcf3d11588402c881ee4d1b50b7a5793bd21b51910` |
 | **出處** | `sship@0.99b3`/mount_roman_horse(`byzantium`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse_marka/textures/rus_horse_heavy_byz.texture` |
-| **素體子網格** | `arms`: obves_01 (+1), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_01 (+1), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_heavy_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `df3c177c9527d39c5d11b5986e25e78d2af18036e031097e37469f34da163405`<br>Diffuse: `5c3380804db78fb26dab470a1138737faa183379ff1166dd5be58e65ee3a05e0`<br>Normal: `71cbbd23d228aa499e4ae7bcf3d11588402c881ee4d1b50b7a5793bd21b51910` |
 | **出處** | `sship@0.99b3`/mount_roman_horse(`serbia`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse_marka/textures/rus_horse_heavy_serbia.texture` |
-| **素體子網格** | `arms`: obves_01 (+1), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_01 (+1), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_heavy_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -56,8 +56,8 @@
 | **精準資產 SHA256** | Mesh: `df3c177c9527d39c5d11b5986e25e78d2af18036e031097e37469f34da163405`<br>Diffuse: `5436e9b5ba5237bed59f64245a32ca38257573115f778c1e3d59eca065ed1836`<br>Normal: `71cbbd23d228aa499e4ae7bcf3d11588402c881ee4d1b50b7a5793bd21b51910` |
 | **出處** | `sship@0.99b3`/mount_roman_horse(`slave`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse_marka/textures/rus_horse_heavy_kie.texture` |
-| **素體子網格** | `arms`: obves_01 (+1), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_01 (+1), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_heavy_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---

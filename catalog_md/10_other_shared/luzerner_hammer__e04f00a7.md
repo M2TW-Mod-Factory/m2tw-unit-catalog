@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `e04f00a7ab179d3dcd903e1478d3154c931594d696c549e042a0bb9b949f504a`<br>Diffuse: `daaed266ee95eff059c56ee0f956daefb96d2f283e6d164bbca5ae846ea3e2b0`<br>Attachment: `61a16c6d4881d571d6481b132a43147a7ac76ab72cd896d9a655e8b311e60c46`<br>Normal: `54fad8a79376f92578ddb7f0f499da03560509f68cf5488eca60b5f9aec1b3c9` |
 | **出處** | `1648_thirty_years_of_war@2.0`/luzerner_hammer(`merc`) |
 | **皮膚路徑** | `unit_models/_units/luzerner_hammer/textures/luzerner_hammer.texture` |
-| **素體子網格** | `head`: head_02 (+3), `hands`: hands_01, `body`: RN_Light_Body_01, `attachments`: accessories_01, `helmet`: hat_01 (+1), `arms`: arms_light_01 (+2), `legs`: Legs_light_01 (+2) |
+| **素體子網格** | `head`: head_02 (+3), `hands`: hands_01, `body`: RN_Light_Body_01, `helmet`: hat_01 (+1), `arms`: arms_light_01 (+2), `legs`: Legs_light_01 (+2) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 140 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Mordaxt_01, Mordaxt_02)<br>配件貼圖：`unit_models/_Units/luzerner_hammer/textures/luzerner_hammer_attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (accessories_01), `primaryactive0` (Mordaxt_01, Mordaxt_02)<br>配件貼圖：`unit_models/_Units/luzerner_hammer/textures/luzerner_hammer_attachments.texture` |
 
 ---

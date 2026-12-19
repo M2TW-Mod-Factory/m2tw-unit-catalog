@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `6234e8bec83a555fc75db1dbbc0f5cf5185e7db84ad1dfdaec81cf2d0613c994`<br>Diffuse: `1cd5d324852abfe9867994a781d4d7b5f6984dbaed866904c8922adcae654686`<br>Attachment: `1cd5d324852abfe9867994a781d4d7b5f6984dbaed866904c8922adcae654686`<br>Normal: `7d222cb70796daed3c18e583553440b09bf3c16759fef1c1754da3a704e58cda` |
 | **出處** | `testw@2.02.2`/bridwell(`merc`), `testw@2.02.2`/bridwell(`slave`), `testw@2.02.2`/bridwell(`venice`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/heroes/textures/bw_tx.texture` |
-| **素體子網格** | `hands`: hands_01, `arms`: arms_Lmail_02, `legs`: legs_01 (+1), `attachments`: ln_gothic_plate_shoulder_02 (+1), `helmethauberk`: helmet_04, `body`: L_mail_body_01, `armsplates`: shoulder_armor, `kingcloack`: heater teutonic knight_01 |
+| **素體子網格** | `hands`: hands_01, `arms`: arms_Lmail_02, `legs`: legs_01 (+1), `helmethauberk`: helmet_04, `body`: L_mail_body_01, `armsplates`: shoulder_armor, `kingcloack`: heater teutonic knight_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_8)<br>配件貼圖：`unit_models/_Generals_and_Captains/heroes/textures/bw_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_8), `attachments` (ln_gothic_plate_shoulder_02, ln_gothic_plate_shoulder_01)<br>配件貼圖：`unit_models/_Generals_and_Captains/heroes/textures/bw_tx.texture` |
 
 ---

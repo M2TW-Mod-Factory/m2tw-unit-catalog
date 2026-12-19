@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `1e0e1f080ffd9903ee937bdde27b0949ea1b6e53bd32f5a935527717849a2833`<br>Diffuse: `30f92d7b433172656e89b662e02da3c6995436f391aadb74cb0fa19c92c92251`<br>Attachment: `9146274269c943522fbc36ca7a900912e71d1860efd2f45485f2d8331fc5e0c7`<br>Normal: `382bb03e348599db47532ba7e0f455d835295305df02123fd286a06157b58fb5` |
 | **出處** | `dlv_ext@6.2`/heavy_bill_militia_ug1(`flanders`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_fland.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `attachments`: Satchle, `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
 | **動作清單** | `MTW2_Halberd_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_b_slashlr_fail`, `eager_attack_centre_mid_b_slashlr_fatality`, `eager_attack_centre_mid_b_slashlr_success`, `eager_attack_centre_mid_b_slashlr_victim`, `eager_attack_centre_mid_b_stab_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bill_62)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_england_diff.texture`, `unit_models/AttachmentSets/Final European Light_fland_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (bill_62)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_england_diff.texture`, `unit_models/AttachmentSets/Final European Light_fland_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `1e0e1f080ffd9903ee937bdde27b0949ea1b6e53bd32f5a935527717849a2833`<br>Diffuse: `5b0304d7cc088c3fdbc83b46cc74faeb831c4a9c1e6f8f4692562f834f5dfe38`<br>Attachment: `d1f892f781dd80a130f4e38c9cc26b5b1ae27ebecda0fd4cbdbdd4f5d70d249f`<br>Normal: `382bb03e348599db47532ba7e0f455d835295305df02123fd286a06157b58fb5` |
 | **出處** | `dlv_ext@6.2`/heavy_bill_militia_ug1(`england`), `dlv_ext@6.2`/heavy_billmen_ug1(`Ireland`), `dlv_ext@6.2`/heavy_billmen_ug1(`armenia`), `dlv_ext@6.2`/heavy_billmen_ug1(`aztecs`), `dlv_ext@6.2`/heavy_billmen_ug1(`byzantium`), `dlv_ext@6.2`/heavy_billmen_ug1(`denmark`) ...（共 31 處） |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_england.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `attachments`: Satchle, `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
 | **動作清單** | `MTW2_Halberd_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_b_slashlr_fail`, `eager_attack_centre_mid_b_slashlr_fatality`, `eager_attack_centre_mid_b_slashlr_success`, `eager_attack_centre_mid_b_slashlr_victim`, `eager_attack_centre_mid_b_stab_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bill_62)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_england_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (bill_62)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_england_diff.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `01b5132c4363b7e3f3806cb1d40838f67a880c15bd09e35aab744d46583043a3`<br>Diffuse: `96b76ee2086cd5cfbee73c2c53e9464258a7ff0d9937b7b74331ccd2c300f31b`<br>Attachment: `cd66e1eddb8a8023390415d72122958f4272e745c7f637c5eba578452fd8abf1`<br>Normal: `4590bda7709a5c85b2b8fc339dcdc5e7adf9ce3034efc377430efc285dfdfb32` |
 | **出處** | `hansoul_totalwar@1.0`/korea_yijun_pikemen(`merc`), `hansoul_totalwar@1.0`/korea_yijun_pikemen(`russia`), `hansoul_totalwar@1.0`/korea_yijun_pikemen(`slave`) |
 | **皮膚路徑** | `unit_models/korea/textures/korea_shouchengbing.texture` |
-| **素體子網格** | `legs`: leg_01 (+1), `yaodai`: yaodai_02 (+1), `toujing`: toujing_01, `attachments1`: shoulder, `body`: body_02 (+2), `helmet`: Helmet_01, `foot`: foot_01, `shiying`: shiying_02 (+1), `daobing`: daobing, `attachments5`: nozhni_01, `bangshou`: bangshou_01, `head`: head_01 (+3), `toufa`: toufa |
+| **素體子網格** | `legs`: leg_01 (+1), `yaodai`: yaodai_02 (+1), `toujing`: toujing_01, `body`: body_02 (+2), `helmet`: Helmet_01, `foot`: foot_01, `shiying`: shiying_02 (+1), `bangshou`: bangshou_01, `head`: head_01 (+3), `toufa`: toufa |
 | **動作清單** | `MTW2_Fast_2H_Axe` (`default`, `run`)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (meijiandao_01), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder), `primaryactive0` (meijiandao_01), `secondaryactive0` (sablia_01), `daobing` (daobing), `attachments5` (nozhni_01)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
 
 ---

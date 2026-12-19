@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `866dff7c3f3cbab60c7852cf35750063d2ef282125bf73958d85dc9b1fa06164`<br>Diffuse: `84492c3a4adc6c23c7e7db4600ef9dec495daac1aaa9084a15c96715869819b4`<br>Attachment: `84492c3a4adc6c23c7e7db4600ef9dec495daac1aaa9084a15c96715869819b4`<br>Normal: `cd85eb0ab8ecd52f01714a89c84894a5c07cf035b09541df80689cfefa9ccfae` |
 | **出處** | `testw@2.02.2`/rg_spearmen(`moors`), `testw@2.02.2`/rg_spearmen(`slave`), `testw@2.02.2`/rg_spearmen(`spain`) |
 | **皮膚路徑** | `unit_models/_units/redguard/textures/rgwr_tx.texture` |
-| **素體子網格** | `hands`: hands_06, `body`: Body_2_Trim_plain (+1), `attachments`: Sash (+1), `arms`: Arms_3 (+1), `legs`: Legs_03, `head`: B_N_Redguard_M_Neck (+3), `helmet`: scarf_01 (+1), `plash`: Box01 (+1), `conyhelmet`: Helmet01 (+1) |
+| **素體子網格** | `hands`: hands_06, `body`: Body_2_Trim_plain (+1), `arms`: Arms_3 (+1), `legs`: Legs_03, `head`: B_N_Redguard_M_Neck (+3), `helmet`: scarf_01 (+1), `plash`: Box01 (+1), `conyhelmet`: Helmet01 (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 167 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldactive0` (shield_1), `primaryactive0` (Tri w_spear_iron 2, Tri W_spear 0)<br>配件貼圖：`unit_models/_Units/redguard/textures/rgwr_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Sash, Sash01), `shieldactive0` (shield_1), `primaryactive0` (Tri w_spear_iron 2, Tri W_spear 0)<br>配件貼圖：`unit_models/_Units/redguard/textures/rgwr_tx.texture` |
 
 ---

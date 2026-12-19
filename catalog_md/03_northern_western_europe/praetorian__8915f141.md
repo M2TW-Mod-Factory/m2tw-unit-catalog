@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `8915f14197d6cccb466305298c4b0849c52d0903ae6d041e5583b85e0818b42a`<br>Diffuse: `4658b0dedc82b143df613a18c1dba35fafd48655bec3cf162ed9b13a5d396be9`<br>Attachment: `a1dbfbafe8697431e6359e7c8823588ebd2df0e891a44fa80f2d7e53c68f4c49`<br>Normal: `b2a3d9ee1b95d21466e3877cd80c615448ae799ee31568d750e696a5f3f68f5d` |
 | **出處** | `rocss_m2ex@1.00`/praetorian(`france`), `rocss_m2ex@1.00`/praetorian(`hre`), `rocss_m2ex@1.00`/praetorian(`hungary`), `rocss_m2ex@1.00`/praetorian(`slave`), `rocss_uno@1.0`/praetorian(`france`), `rocss_uno@1.0`/praetorian(`hre`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/praetorian_upg.texture` |
-| **素體子網格** | `body`: Heavy_body_1 (+6), `attachments4`: greaves_2 (+2), `head`: head_02 (+4), `attachments0`: boroda_01 (+4), `helm`: Helm_1, `coif`: coif1, `iaieaiee`: iaieaiee_01 (+2), `aeyoa`: aeyoa.001, `iiae`: iiae, `ieau`: ieau1 (+2), `attachments2`: wings_02 (+3), `eenoe_eao`: eenoe_eao |
+| **素體子網格** | `body`: Heavy_body_1 (+6), `head`: head_02 (+4), `helm`: Helm_1, `coif`: coif1, `iaieaiee`: iaieaiee_01 (+2), `aeyoa`: aeyoa.001, `iiae`: iiae, `ieau`: ieau1 (+2), `eenoe_eao`: eenoe_eao |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (scabbard_4), `shield0` (shield3, shield2, shield1), `primaryactive0` (Lance1), `attachments3` (Sideshield_01)<br>配件貼圖：`unit_models/_Units/rocm/textures/praetorian_upg_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (greaves_2, greaves_3, greaves_1), `equipment0` (scabbard_4), `attachments0` (boroda_01, boroda_02, boroda_03, boroda_04, boroda_05), `shield0` (shield3, shield2, shield1), `primaryactive0` (Lance1), `attachments3` (Sideshield_01), `attachments2` (wings_02, wings_01, wings_04, wings_03)<br>配件貼圖：`unit_models/_Units/rocm/textures/praetorian_upg_att.texture` |
 
 ---

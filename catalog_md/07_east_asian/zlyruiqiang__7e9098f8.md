@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `7e9098f8c8119c92f45c63042f1785749d29d6a3b572067db766527a45fffcbf`<br>Diffuse: `432aff4294f7f3c5e6d9f924bd32fd1dd835806843070c892a547994134377ac`<br>Attachment: `92d850eb9f8e9e3b27065d0f5b2d6c8734c11d06d2288e6a31eed10ead3b85ab`<br>Normal: `53c732ccfe1afcd38c428a8af368406c02e71bf3dfbc75a4d68416234e1c1d80` |
 | **出處** | `hansoul_totalwar@1.0`/zlyruiqiang(`saxons`), `hansoul_totalwar@1.0`/zlyruiqiang(`slave`), `hansoul_totalwar@1.0`/zlyruiqiangqi(`normans`), `hansoul_totalwar@1.0`/zlyruiqiangqi(`saxons`), `hansoul_totalwar@1.0`/zlyruiqiangqi(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/zlygong.texture` |
-| **素體子網格** | `attachments2`: flaga_02 (+6), `legs`: leg_01 (+1), `body`: Body_01, `maozi`: maozi_01, `head`: h_01 (+2), `sheild`: sheild |
+| **素體子網格** | `legs`: leg_01 (+1), `body`: Body_01, `maozi`: maozi_01, `head`: h_01 (+2), `sheild`: sheild |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`spear` (spear)<br>配件貼圖：`unit_models/qing/textures/jinghu_spear_infan_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (flaga_02, flaga_03, flaga_02, flaga_03, flaga_02, flaga_01, flaga_03), `spear` (spear)<br>配件貼圖：`unit_models/qing/textures/jinghu_spear_infan_equip.texture` |
 
 ---

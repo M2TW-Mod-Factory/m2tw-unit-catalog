@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `0746efc89a37d1f67af59741ad75751799eda73f25ea62cc573300b7d94107b9`<br>Diffuse: `d3b2d171530edebd80e87fadc0bedb8900a8bf047f09f00e965d6fab3ef788ba`<br>Attachment: `9f67ded93067466ce54e4e1e6959065890b2f5f664abd78ec829ef5cf6e94523`<br>Normal: `a32321e66bc298bacb05b86173f80a5c4ca5593c45986b04d1087ae09cc2c1d6` |
 | **出處** | `rocss_uno@1.0`/ee_swordsmen_militia_ug1(`poland`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/en_lmail_hmail_poland.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 201 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Slavic_poland_diff.texture`, `unit_models/AttachmentSets/Final Slavic_russia_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Slavic_poland_diff.texture`, `unit_models/AttachmentSets/Final Slavic_russia_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `0746efc89a37d1f67af59741ad75751799eda73f25ea62cc573300b7d94107b9`<br>Diffuse: `89c64e7ba5be1856bdc37cee519426187ea0a1e460b96cd6a735e778e1435ba6`<br>Attachment: `133f982a42af59ddfe8d2800e20ed5e04f496587d1f65dc04e02f85341459202`<br>Normal: `a32321e66bc298bacb05b86173f80a5c4ca5593c45986b04d1087ae09cc2c1d6` |
 | **出處** | `rocss_uno@1.0`/ee_swordsmen_militia_ug1(`russia`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/en_lmail_hmail_russia.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 201 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Slavic_poland_diff.texture`, `unit_models/AttachmentSets/Final Slavic_russia_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Slavic_poland_diff.texture`, `unit_models/AttachmentSets/Final Slavic_russia_diff.texture` |
 
 ---

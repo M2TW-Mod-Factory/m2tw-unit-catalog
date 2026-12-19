@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `add6da88af8598d33e1788ec54c11c832317aa18f711daa6823b2223bc8e8f1a`<br>Diffuse: `3d779f603793c21bc2ada82974fe356196d292ebdef252a32996210bc0fdf20d`<br>Attachment: `57a0a607b4976f15dd2cd6c4a44541bb3616b0d493b22ccd8bec49cd4885e199`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `crpfr@1.0`/ee_spear_militia_ug1(`lithuania`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_lithuania.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_turov_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_czernihov_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_galicia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_smolensk_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_riazan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_turov_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_czernihov_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_galicia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_smolensk_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_riazan_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `add6da88af8598d33e1788ec54c11c832317aa18f711daa6823b2223bc8e8f1a`<br>Diffuse: `4bba3f79a68d62894b6516b6d9fd5dc3518bb225c2ac9e56127447d6c3f3ec06`<br>Attachment: `c662d8a1cdfc99bab4cbdc29b56dcd6cca5f51b32d80568e114cfe65bc30a6fd`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `crpfr@1.0`/ee_spear_militia_ug1(`novgorod`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_novgorod.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_turov_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_czernihov_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_galicia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_smolensk_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_riazan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_turov_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_czernihov_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_galicia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_smolensk_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_riazan_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `add6da88af8598d33e1788ec54c11c832317aa18f711daa6823b2223bc8e8f1a`<br>Diffuse: `6dd28d0acc55fee6d9d1bceb0f2f5c8d3ef207dd110b8f34b97931dc408d37ee`<br>Attachment: `ceb5df6515e7408e17bdfe219f4a79023fee3c1d2ef13592faf43f9779fc5d90`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `crpfr@1.0`/ee_spear_militia_ug1(`russia`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_czernihov.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_turov_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_czernihov_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_galicia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_smolensk_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_riazan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_turov_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_czernihov_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_galicia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_smolensk_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_riazan_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `add6da88af8598d33e1788ec54c11c832317aa18f711daa6823b2223bc8e8f1a`<br>Diffuse: `334899d5ea4fb7821ffadf3525cb2dc46347a3766839d3371cf88271f78275b4`<br>Attachment: `b1a887b036c8c08080f3a15758eadf9347fbc30f9a47f15cf72761334a932c4b`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `rocss_uno@1.0`/ee_spear_militia_ug1(`hungary`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_hungary.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_poland_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_russia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_hungary_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_poland_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_russia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_hungary_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_slave_diff.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `add6da88af8598d33e1788ec54c11c832317aa18f711daa6823b2223bc8e8f1a`<br>Diffuse: `5e927af8ce151719737c3a4d974f5e3da9dca3c73f06c90e3802d7529cd3dedd`<br>Attachment: `adc3fd5d333ad4e5d17829201c862d547f7c3927f811e74f3f1bfbed7bb34e3f`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `rocss_uno@1.0`/ee_spear_militia_ug1(`poland`), `vanilla@m2tw`/ee_spear_militia_ug1(`poland`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_poland.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_poland_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_russia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_hungary_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_poland_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_russia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_hungary_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_slave_diff.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `add6da88af8598d33e1788ec54c11c832317aa18f711daa6823b2223bc8e8f1a`<br>Diffuse: `7b90ec694d2b92abafdd21ab322e6f4bb6f75da93c12c251237dc64248d9407f`<br>Attachment: `e55f726c04408ea0410e64a394b2d4302bd951d73ff2e30eac939014ce6e661c`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `rocss_uno@1.0`/ee_spear_militia_ug1(`russia`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_russia.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_poland_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_russia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_hungary_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_poland_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_russia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_hungary_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_slave_diff.texture` |
 
 ---
 
@@ -149,9 +149,9 @@
 | **精準資產 SHA256** | Mesh: `add6da88af8598d33e1788ec54c11c832317aa18f711daa6823b2223bc8e8f1a`<br>Diffuse: `49620999c8fc47bf9e2447ec2fc07e2ad9729fcd34895b95a92b60efb250a88a`<br>Attachment: `029b25d474aac84baf3841c67b88293d9e5213ed5bab9ec12f11cd8897e2b7e1`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `vanilla@m2tw`/ee_spear_militia_ug1(`hungary`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_hungary.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_poland_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_russia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_hungary_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_poland_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_russia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_hungary_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_slave_diff.texture` |
 
 ---
 
@@ -170,8 +170,8 @@
 | **精準資產 SHA256** | Mesh: `add6da88af8598d33e1788ec54c11c832317aa18f711daa6823b2223bc8e8f1a`<br>Diffuse: `72146f05a86150be944d298a5d7bd62500f711701d6c13b4128b8e505eb6aee9`<br>Attachment: `337cc1e60531d43eb5c259d481efbd2f7430917d1bc09152b461d087147f6625`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `vanilla@m2tw`/ee_spear_militia_ug1(`russia`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_russia.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_poland_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_russia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_hungary_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (long spear_52), `primaryactive1` (long spear_53), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_poland_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_russia_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_hungary_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_slave_diff.texture` |
 
 ---

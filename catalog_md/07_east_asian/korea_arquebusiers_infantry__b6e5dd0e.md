@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `b6e5dd0e983c8bae0059961781e15943a4e57257849c4a5ae22decc7e40f36aa`<br>Diffuse: `9de4d0c273c42547e67cd8b90deb8f8e730dc0da909e9228b756d11ffb75c8cc`<br>Attachment: `cd66e1eddb8a8023390415d72122958f4272e745c7f637c5eba578452fd8abf1`<br>Normal: `e2e92347673f6868c802b94780130ac4141766e862ad2e8f3f4c03d2291b75c9` |
 | **出處** | `hansoul_totalwar@1.0`/korea_arquebusiers_infantry(`russia`), `hansoul_totalwar@1.0`/korea_arquebusiers_infantry(`slave`) |
 | **皮膚路徑** | `unit_models/korea/textures/korea_infantry.texture` |
-| **素體子網格** | `attachments5`: nozhni_01, `flask`: flask_01, `head`: head_01 (+3), `toufa`: toufa, `toujing`: toujing_01, `attachments1`: shoulder, `body`: body_03 (+1), `mao`: mao_01, `leg`: leg_02 (+1), `yaodai`: yaodai_01, `waiyi`: waiyi_01 |
+| **素體子網格** | `flask`: flask_01, `head`: head_01 (+3), `toufa`: toufa, `toujing`: toujing_01, `body`: body_03 (+1), `mao`: mao_01, `leg`: leg_02 (+1), `yaodai`: yaodai_01, `waiyi`: waiyi_01 |
 | **動作清單** | `MTW2_Handgun` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `die_backward_1`, `die_backward_2`, `die_forward_1` 等 28 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Handgun_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (huochong)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `secondaryactive0` (sablia_01), `primaryactive0` (huochong), `attachments1` (shoulder)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
 
 ---

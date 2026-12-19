@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `2b2d9bd6a11e50695f980dc4f6c170470e7ddb245a95e2aedccf7b29355924ec`<br>Diffuse: `2211f4ebce2aa3882b191869cf3b1b1440cf0568a94cb89976a1d9b9f66a3180`<br>Attachment: `5db558db5b915fc7a9681db5fe17152731987d69b7cf26888a1fdf6eba35934b`<br>Normal: `9830a212ef3e7434c60070e429ba1918dbc0a22a0544ac5bf75a21975ed6be5c` |
 | **出處** | `thera@4.0`/baldwin(`malta`), `thera@4.0`/baldwin(`pisa`), `thera@4.0`/baldwin(`slave`), `thera@4.0`/baldwin(`venice`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/baldwin/textures/baldwin.texture` |
-| **素體子網格** | `hands`: Hands, `bandana`: bandana, `body`: Body, `arms`: Arms, `legs`: Legs, `attachments`: Cape_Short |
+| **素體子網格** | `hands`: Hands, `bandana`: bandana, `body`: Body, `arms`: Arms, `legs`: Legs |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`mask` (Mask), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_teutonic_order_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`mask` (Mask), `attachments` (Cape_Short), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_teutonic_order_diff.texture` |
 
 ---

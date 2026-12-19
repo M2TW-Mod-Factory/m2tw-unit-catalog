@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `234ac10a1914ad437433342839f2884bdea75e209801072b81eae779b7c141c0`<br>Diffuse: `6a21366c7a75ce6321fde13243110c80ccaf046b8e580afc28f963d28adab933`<br>Attachment: `336c6d50964ae4f317ebd590db3c9b9e89ce9a7717af94c2cb5f32bfbd252955`<br>Normal: `99d102e5c184a51c503b7019c9d37709ca2b045ab10351eebbfc741d202a68d4` |
 | **出處** | `sship@0.99b3`/russia_captain_early_flag(`cumans`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/russia_captain/textures/russia_captain_cumans.texture` |
-| **素體子網格** | `head`: head_01 (+2), `attachments3`: naruch_01, `arms`: arms_01 (+2), `legs`: barmiza_01 (+1), `body`: russ_General_01 (+1) |
+| **素體子網格** | `head`: head_01 (+2), `arms`: arms_01 (+2), `legs`: barmiza_01 (+1), `body`: russ_General_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0), `shield0` (pole04, pole01, pole02, pole03, pole05)<br>配件貼圖：`unit_models/AttachmentSets/final general_russia_Early.texture`, `unit_models/AttachmentSets/final general_kievan_Early.texture`, `unit_models/AttachmentSets/final general_georgia_Early.texture`, `unit_models/AttachmentSets/final general_hungary_Early.texture`, `unit_models/serbian_units/banners/serbia_banners.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0), `attachments3` (naruch_01), `shield0` (pole04, pole01, pole02, pole03, pole05)<br>配件貼圖：`unit_models/AttachmentSets/final general_russia_Early.texture`, `unit_models/AttachmentSets/final general_kievan_Early.texture`, `unit_models/AttachmentSets/final general_georgia_Early.texture`, `unit_models/AttachmentSets/final general_hungary_Early.texture`, `unit_models/serbian_units/banners/serbia_banners.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `234ac10a1914ad437433342839f2884bdea75e209801072b81eae779b7c141c0`<br>Diffuse: `2fe94e3e671520d1ab438e703dc40f34234475c3965a88f3b046d1c1b1835d37`<br>Attachment: `d7909e5d6421202f2f8fb3efd0afcf1d3eb25a472544b98566dad9d9c991c7da`<br>Normal: `99d102e5c184a51c503b7019c9d37709ca2b045ab10351eebbfc741d202a68d4` |
 | **出處** | `sship@0.99b3`/russia_captain_early_flag(`abbasid`), `sship@0.99b3`/russia_captain_early_flag(`egypt`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/russia_captain/textures/russia_captain_russia.texture` |
-| **素體子網格** | `head`: head_01 (+2), `attachments3`: naruch_01, `arms`: arms_01 (+2), `legs`: barmiza_01 (+1), `body`: russ_General_01 (+1) |
+| **素體子網格** | `head`: head_01 (+2), `arms`: arms_01 (+2), `legs`: barmiza_01 (+1), `body`: russ_General_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0), `shield0` (pole04, pole01, pole02, pole03, pole05)<br>配件貼圖：`unit_models/AttachmentSets/final general_russia_Early.texture`, `unit_models/AttachmentSets/final general_kievan_Early.texture`, `unit_models/AttachmentSets/final general_georgia_Early.texture`, `unit_models/AttachmentSets/final general_hungary_Early.texture`, `unit_models/serbian_units/banners/serbia_banners.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0), `attachments3` (naruch_01), `shield0` (pole04, pole01, pole02, pole03, pole05)<br>配件貼圖：`unit_models/AttachmentSets/final general_russia_Early.texture`, `unit_models/AttachmentSets/final general_kievan_Early.texture`, `unit_models/AttachmentSets/final general_georgia_Early.texture`, `unit_models/AttachmentSets/final general_hungary_Early.texture`, `unit_models/serbian_units/banners/serbia_banners.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `234ac10a1914ad437433342839f2884bdea75e209801072b81eae779b7c141c0`<br>Diffuse: `2fe94e3e671520d1ab438e703dc40f34234475c3965a88f3b046d1c1b1835d37`<br>Attachment: `47a28fb401995baf36786eb638b822e955d1b0d3d6c450c6b690faefda605e16`<br>Normal: `99d102e5c184a51c503b7019c9d37709ca2b045ab10351eebbfc741d202a68d4` |
 | **出處** | `sship@0.99b3`/russia_captain_early_flag(`mongols`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/russia_captain/textures/russia_captain_russia.texture` |
-| **素體子網格** | `head`: head_01 (+2), `attachments3`: naruch_01, `arms`: arms_01 (+2), `legs`: barmiza_01 (+1), `body`: russ_General_01 (+1) |
+| **素體子網格** | `head`: head_01 (+2), `arms`: arms_01 (+2), `legs`: barmiza_01 (+1), `body`: russ_General_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0), `shield0` (pole04, pole01, pole02, pole03, pole05)<br>配件貼圖：`unit_models/AttachmentSets/final general_russia_Early.texture`, `unit_models/AttachmentSets/final general_kievan_Early.texture`, `unit_models/AttachmentSets/final general_georgia_Early.texture`, `unit_models/AttachmentSets/final general_hungary_Early.texture`, `unit_models/serbian_units/banners/serbia_banners.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0), `attachments3` (naruch_01), `shield0` (pole04, pole01, pole02, pole03, pole05)<br>配件貼圖：`unit_models/AttachmentSets/final general_russia_Early.texture`, `unit_models/AttachmentSets/final general_kievan_Early.texture`, `unit_models/AttachmentSets/final general_georgia_Early.texture`, `unit_models/AttachmentSets/final general_hungary_Early.texture`, `unit_models/serbian_units/banners/serbia_banners.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `234ac10a1914ad437433342839f2884bdea75e209801072b81eae779b7c141c0`<br>Diffuse: `2fe94e3e671520d1ab438e703dc40f34234475c3965a88f3b046d1c1b1835d37`<br>Attachment: `53d2b6b521c96f9405ac5567318eeb8da4b2f715b8da5b35f22ccbb59b6229d8`<br>Normal: `99d102e5c184a51c503b7019c9d37709ca2b045ab10351eebbfc741d202a68d4` |
 | **出處** | `sship@0.99b3`/russia_captain_early_flag(`moors`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/russia_captain/textures/russia_captain_russia.texture` |
-| **素體子網格** | `head`: head_01 (+2), `attachments3`: naruch_01, `arms`: arms_01 (+2), `legs`: barmiza_01 (+1), `body`: russ_General_01 (+1) |
+| **素體子網格** | `head`: head_01 (+2), `arms`: arms_01 (+2), `legs`: barmiza_01 (+1), `body`: russ_General_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0), `shield0` (pole04, pole01, pole02, pole03, pole05)<br>配件貼圖：`unit_models/AttachmentSets/final general_russia_Early.texture`, `unit_models/AttachmentSets/final general_kievan_Early.texture`, `unit_models/AttachmentSets/final general_georgia_Early.texture`, `unit_models/AttachmentSets/final general_hungary_Early.texture`, `unit_models/serbian_units/banners/serbia_banners.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0), `attachments3` (naruch_01), `shield0` (pole04, pole01, pole02, pole03, pole05)<br>配件貼圖：`unit_models/AttachmentSets/final general_russia_Early.texture`, `unit_models/AttachmentSets/final general_kievan_Early.texture`, `unit_models/AttachmentSets/final general_georgia_Early.texture`, `unit_models/AttachmentSets/final general_hungary_Early.texture`, `unit_models/serbian_units/banners/serbia_banners.texture` |
 
 ---
 
@@ -107,8 +107,8 @@
 | **精準資產 SHA256** | Mesh: `234ac10a1914ad437433342839f2884bdea75e209801072b81eae779b7c141c0`<br>Diffuse: `2fe94e3e671520d1ab438e703dc40f34234475c3965a88f3b046d1c1b1835d37`<br>Attachment: `092d044adb1d7f3fcd47336afcd2917c19558bb55b3f4dbc702eca7b22f57484`<br>Normal: `99d102e5c184a51c503b7019c9d37709ca2b045ab10351eebbfc741d202a68d4` |
 | **出處** | `sship@0.99b3`/russia_captain_early_flag(`turks`), `sship@0.99b3`/russia_captain_early_flag(`zengid`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/russia_captain/textures/russia_captain_russia.texture` |
-| **素體子網格** | `head`: head_01 (+2), `attachments3`: naruch_01, `arms`: arms_01 (+2), `legs`: barmiza_01 (+1), `body`: russ_General_01 (+1) |
+| **素體子網格** | `head`: head_01 (+2), `arms`: arms_01 (+2), `legs`: barmiza_01 (+1), `body`: russ_General_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0), `shield0` (pole04, pole01, pole02, pole03, pole05)<br>配件貼圖：`unit_models/AttachmentSets/final general_russia_Early.texture`, `unit_models/AttachmentSets/final general_kievan_Early.texture`, `unit_models/AttachmentSets/final general_georgia_Early.texture`, `unit_models/AttachmentSets/final general_hungary_Early.texture`, `unit_models/serbian_units/banners/serbia_banners.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0), `attachments3` (naruch_01), `shield0` (pole04, pole01, pole02, pole03, pole05)<br>配件貼圖：`unit_models/AttachmentSets/final general_russia_Early.texture`, `unit_models/AttachmentSets/final general_kievan_Early.texture`, `unit_models/AttachmentSets/final general_georgia_Early.texture`, `unit_models/AttachmentSets/final general_hungary_Early.texture`, `unit_models/serbian_units/banners/serbia_banners.texture` |
 
 ---

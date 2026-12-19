@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `7bae0baa46c966bdd9b0b1ac7381e49a4a68ce4d731a0fb31dd6c4bd12ceb55e`<br>Diffuse: `065f61b3d908ced856eb5b4b4784ab0e0e1570911d42bcd15fa669091658fc8f`<br>Attachment: `5ea499ea890d4b577e13e38ab6f3a1e09d56040504204d277c1e7c37ab8b610e`<br>Normal: `6270fbc5ad65623bad8d3979a3cab5869b5278bbc930481b8011bb4d17b47210` |
 | **出處** | `sship@0.99b3`/varagianoi_captain(`byzantium`), `sship@0.99b3`/varagianoi_captain(`slave`) |
 | **皮膚路徑** | `unit_models/nikoz/textures/nikossaiz_varagianoi_captain.texture` |
-| **素體子網格** | `head`: head03 (+4), `attachments1`: mail padded (+2), `helmet`: helmet02 (+2), `legs`: legs brown (+2), `body`: body splint, `hands`: hands glove (+1), `arms`: skirt scale (+2), `underpadding`: 0, `attachments2`: neckguard3 |
+| **素體子網格** | `head`: head03 (+4), `helmet`: helmet02 (+2), `legs`: legs brown (+2), `body`: body splint, `hands`: hands glove (+1), `arms`: skirt scale (+2), `underpadding`: 0, `attachments2`: neckguard3 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Longsword_02, Longsword_01), `equipment2` (nozh_03), `shield0` (kaplevidniy_shit_05), `equipment0` (coat_02, coat_01)<br>配件貼圖：`unit_models/nikoz/textures/nikossaiz_varagianoi_captain_attach.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (mail padded, scale padded, mail mask), `primaryactive0` (Longsword_02, Longsword_01), `equipment2` (nozh_03), `shield0` (kaplevidniy_shit_05), `equipment0` (coat_02, coat_01)<br>配件貼圖：`unit_models/nikoz/textures/nikossaiz_varagianoi_captain_attach.texture` |
 
 ---

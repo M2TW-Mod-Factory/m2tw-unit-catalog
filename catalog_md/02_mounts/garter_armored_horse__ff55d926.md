@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `ff55d926f85efeb69170ba39faf7b2007b954ef397bde688b7bdb9fec4a1bf6e`<br>Diffuse: `5e5fa4d9f65258365ec18e5056895c05d815fc723d5bed06e3fb79695d2d6500`<br>Normal: `45980895f34df5b64780a70b9074c4df1dfb879bb5b897ba90108f85f7451f87` |
 | **出處** | `rocss_m2ex@1.00`/garter_armored_horse(`england`), `rocss_m2ex@1.00`/garter_armored_horse(`france`), `rocss_m2ex@1.00`/garter_armored_horse(`merc`), `rocss_m2ex@1.00`/garter_armored_horse(`scotland`), `rocss_m2ex@1.00`/garter_armored_horse(`slave`), `rocss_uno@1.0`/garter_armored_horse(`england`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/_units/rocm/mount/textures/garter_armoured_horse.texture` |
-| **素體子網格** | `body`: Body_1 (+1), `helmet0`: helmet_point1 (+3), `attachments`: cause_1, `horsecloth0`: horsecloth_1 (+1), `neck`: Neck_1 (+2), `plate`: Plate_2 (+2), `croup`: Croup_1 (+2), `head`: Head_3 (+1) |
+| **素體子網格** | `body`: Body_1 (+1), `helmet0`: helmet_point1 (+3), `horsecloth0`: horsecloth_1 (+1), `neck`: Neck_1 (+2), `plate`: Plate_2 (+2), `croup`: Croup_1 (+2), `head`: Head_3 (+1) |
 | **動作清單** | `fs_horse_marka_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (cause_1)<br>配件貼圖：無 |
 
 ---

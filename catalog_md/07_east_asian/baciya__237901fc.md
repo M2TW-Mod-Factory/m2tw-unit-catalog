@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `237901fc85b44bde122dba9ad88001944e0afeff88dc2239eaca9f8dfe88b350`<br>Diffuse: `54dd001f017736c153c51007e6f83fa1fbe0d76c9fee5cb80af9956e2279ea24`<br>Attachment: `2f369aefc637eb4a20bdc842224a63f1206a38bdfe625b726c9d6544da9d395c`<br>Normal: `03c650e2e74d7ff3e95dbe47ad9be2644c6adb9f8fef4553a93647b94ed52f4d` |
 | **出處** | `hansoul_totalwar@1.0`/baciya(`byzantium`), `hansoul_totalwar@1.0`/baciya(`hre`), `hansoul_totalwar@1.0`/baciya(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/baciya.texture` |
-| **素體子網格** | `attachments5`: sheath, `attachments6`: obves, `bi`: bi, `head`: face_01 (+2), `foot`: foot_01, `body`: body1, `attachments55`: zhuangshi_01, `limbs`: limbs_01, `helmet`: heavy_helmet_03, `attachments50`: stirrup |
+| **素體子網格** | `bi`: bi, `head`: face_01 (+2), `foot`: foot_01, `body`: body1, `limbs`: limbs_01, `helmet`: heavy_helmet_03 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_32), `secondaryactive0` (long spear02, long spear03, long spear04), `primaryactive0` (bow)<br>配件貼圖：`unit_models/qing/textures/bachiyawuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_32), `attachments5` (sheath), `secondaryactive0` (long spear02, long spear03, long spear04), `attachments6` (obves), `primaryactive0` (bow), `attachments55` (zhuangshi_01), `attachments50` (stirrup)<br>配件貼圖：`unit_models/qing/textures/bachiyawuqi.texture` |
 
 ---

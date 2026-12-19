@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a640270161ffb802e5a9cb3ed63798420152525bd6e2d30aae9db2551ee6ed31`<br>Diffuse: `35a8fc2d716a39a30684c15b51b1d939bbb25cc59bed405ac91edc511d714992`<br>Attachment: `f8bf06e1c843e7943a7dd90c2995413398f879f19400b12e602fbb4838d7c166`<br>Normal: `fd5d2cb44619064cfc37bda5bc1244dd2943e0713076e566979d889bb6d13bf4` |
 | **出處** | `hansoul_totalwar@1.0`/bianjunchangdao(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/bianjun.texture` |
-| **素體子網格** | `attachments100`: belt01 (+1), `head`: head_01 (+3), `attachments1`: Object05, `attachments55`: shoulder_guards_01, `body`: body3, `attachments101`: hat_pole, `attachments102`: flag1 (+2) |
+| **素體子網格** | `head`: head_01 (+3), `body`: body3 |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 153 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (tidao1)<br>配件貼圖：`unit_models/qing/textures/zuqingzhuangbei.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments100` (belt01, belt02), `attachments1` (Object05), `attachments55` (shoulder_guards_01), `attachments101` (hat_pole), `attachments102` (flag1, flag2, flag3), `primaryactive0` (tidao1)<br>配件貼圖：`unit_models/qing/textures/zuqingzhuangbei.texture` |
 
 ---

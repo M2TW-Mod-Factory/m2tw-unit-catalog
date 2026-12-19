@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `44da8d00f41476a9ba0ed500d53252973d1f33a04826f4f6d456a90c532f8447`<br>Diffuse: `625644ddeec7886662a00204cb57527b2cd80ffd9df069894e28d0df85c43784`<br>Attachment: `1f93a8c04c117b01ea2aaeed2d1c4ad853373b633446e0b357d088e017dac2e5`<br>Normal: `711216a62750596e436f8707d072cce390051470539048fd8fe2a8920341dcd5` |
 | **出處** | `roc_lma_ix@1.0`/venetian_heavy_infantry(`slave`), `roc_lma_ix@1.0`/venetian_heavy_infantry(`venice`), `rocss_m2ex@1.00`/venetian_heavy_infantry(`milan`), `rocss_m2ex@1.00`/venetian_heavy_infantry(`slave`), `rocss_m2ex@1.00`/venetian_heavy_infantry(`venice`), `rocss_uno@1.0`/venetian_heavy_infantry(`milan`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/_units/venice/textures/venetian_heavy_infantry.texture` |
-| **素體子網格** | `arms`: Arms 02 (+2), `legs`: Legs_01 (+6), `head`: helmet02 (+7), `attachments`: baudrier_1 (+1), `body`: Body_01 (+3), `face`: head_grizzled_01 (+3) |
+| **素體子網格** | `arms`: Arms 02 (+2), `legs`: Legs_01 (+6), `head`: helmet02 (+7), `body`: Body_01 (+3), `face`: head_grizzled_01 (+3) |
 | **動作清單** | `MTW2_Slow_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (heater arm_79, heater arm_80, tavelas1, tavelas2, tavelas3, oval_30, rect oval eastern_72, rect oval eastern_74, rect oval eastern_75, rect oval eastern_76, rect oval eastern_77, rect oval eastern_78), `primaryactive0` (poleaxe_07, sword_sidearm_03, poleaxe_09, poleaxe_08)<br>配件貼圖：`unit_models/_Units/venice/attachments/venetian_heavy_infantry_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (heater arm_79, heater arm_80, tavelas1, tavelas2, tavelas3, oval_30, rect oval eastern_72, rect oval eastern_74, rect oval eastern_75, rect oval eastern_76, rect oval eastern_77, rect oval eastern_78), `attachments` (baudrier_1, baudrier_2), `primaryactive0` (poleaxe_07, sword_sidearm_03, poleaxe_09, poleaxe_08)<br>配件貼圖：`unit_models/_Units/venice/attachments/venetian_heavy_infantry_att.texture` |
 
 ---

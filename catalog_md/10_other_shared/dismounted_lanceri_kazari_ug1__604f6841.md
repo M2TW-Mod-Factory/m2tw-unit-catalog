@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `604f68416b4cefbc9c10c8e16d2b13dbd1757a7c85abb4220eb72b40e906309d`<br>Diffuse: `962447728bea1ccef7caad67b05aa5518551765629ddc894404db3dfbf23ef9a`<br>Attachment: `97add1c53877669a4188213860c88bd54117bea29c79e8d37ba6b30ef57c9cd2`<br>Normal: `72e2c7a0308cb6d606af8dca6d88715dd2efe7a1a2d3fd776a75de8b93593789` |
 | **出處** | `bellum_crucis@7.0`/dismounted_lanceri_kazari_ug1(`merc`) |
 | **皮膚路徑** | `unit_models/_units/as_lamellar_heavy/textures/as_lamellar_cumans_kazh.texture` |
-| **素體子網格** | `hands`: hands_01, `legs`: legs_01 (+2), `body`: heavy_body_01 (+2), `head`: heavy_head_01 (+5), `helmet`: heavy_helmet_01 (+9), `arms`: heavy_arms_01 (+1), `attachments1`: Object01 (+2), `attachments3`: equip (+1), `attachments2`: Plane03 (+1) |
+| **素體子網格** | `hands`: hands_01, `legs`: legs_01 (+2), `body`: heavy_body_01 (+2), `head`: heavy_head_01 (+5), `helmet`: heavy_helmet_01 (+9), `arms`: heavy_arms_01 (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_11), `primaryactive1` (long spear_12), `shield0` (small round plain_44, small round plain_45, small round plain_46, small round plain_47, small round plain_48, small round plain_49, small round plain_50, small round plain_51, small round plain_52, small round plain_53)<br>配件貼圖：`unit_models/AttachmentSets/Final Asian_cumans_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Object01, attatchment_04, attatchment_05), `attachments3` (equip, equip01), `primaryactive0` (long spear_11), `primaryactive1` (long spear_12), `shield0` (small round plain_44, small round plain_45, small round plain_46, small round plain_47, small round plain_48, small round plain_49, small round plain_50, small round plain_51, small round plain_52, small round plain_53), `attachments2` (Plane03, Plane04)<br>配件貼圖：`unit_models/AttachmentSets/Final Asian_cumans_diff.texture` |
 
 ---

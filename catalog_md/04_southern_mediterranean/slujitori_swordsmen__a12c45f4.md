@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a12c45f4d4936ffa63b90429f9b580fe70b02cccc98c2bcdf33ff6ec701df2f7`<br>Diffuse: `d253de3ab79e3b09d9ea32743d299b39a00b257468fd3ff586cc6fffe7f66ec7`<br>Attachment: `856b22f0230f5d798101ca8550e915ee9b9d76621a4f49136bd893be1ab17ddf`<br>Normal: `9ae25e0f511785785bf34b169dc1734e5161dc112359304fe283fba66453fb38` |
 | **出處** | `fall_of_constantinople@2.0.13`/slujitori_swordsmen(`moldova`), `fall_of_constantinople@2.0.13`/slujitori_swordsmen(`slave`), `roc_lma_ix@1.0`/slujitori_swordsmen(`cumans`), `roc_lma_ix@1.0`/slujitori_swordsmen(`slave`), `rocss_m2ex@1.00`/slujitori_swordsmen(`cumans`), `rocss_m2ex@1.00`/slujitori_swordsmen(`slave`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/_units/wallachia/textures/mosneni_warband.texture` |
-| **素體子網格** | `head`: head_01 (+3), `hands`: hands1, `belt`: belt_01, `attachments4`: holster_01 (+1), `attachments`: flask_01 (+5), `attachments2`: bag_01 (+3), `legs`: leg_01 (+2), `strap`: Strap_01, `hat`: helmet_01 (+9), `body`: Body_01 (+4) |
+| **素體子網格** | `head`: head_01 (+3), `hands`: hands1, `belt`: belt_01, `legs`: leg_01 (+2), `strap`: Strap_01, `hat`: helmet_01 (+9), `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (scabbard_01, scabbard_02), `primaryactive0` (Sword_01, Sword_02, Sword_03), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05)<br>配件貼圖：`unit_models/_Units/wallachia/attachments/slujitori_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (holster_01, holster_02), `scabbard` (scabbard_01, scabbard_02), `attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `attachments2` (bag_01, bag_02, bag_03, bag_04), `primaryactive0` (Sword_01, Sword_02, Sword_03), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05)<br>配件貼圖：`unit_models/_Units/wallachia/attachments/slujitori_att.texture` |
 
 ---

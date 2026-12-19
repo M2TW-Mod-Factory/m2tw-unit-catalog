@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `532cc3332d6a377df52087f38da66ac1a507ec45f1402b15f337d754cf636a50`<br>Diffuse: `a6b4dc9c82380715f91346b01dd2f1489dd106229e32991f49d7136436772e95`<br>Normal: `8b637991d30af9e9058b99ace711fb67afbbf6f01be9b0109545c389c648fd4e` |
 | **出處** | `sship@0.99b3`/mount_montesa_mailed_horse(`aragon`) |
 | **皮膚路徑** | `unit_models/mounts/order_mailed_horse/textures/order_mailed_horse_montesa.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+6) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+6) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---

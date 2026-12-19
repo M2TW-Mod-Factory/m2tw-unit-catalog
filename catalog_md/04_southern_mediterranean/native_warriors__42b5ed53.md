@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `42b5ed53f6d4c1fac3dbe291ec2074949aa884450eb11512287f7cda7ae6762b`<br>Diffuse: `fd4f387db92f39a95b0cab1770a0d4451724beab1b0e8a473026e36276498ae7`<br>Attachment: `f38b6648a4c279643304715e5dd617c268b2562a27439647af6605fc7433fd85`<br>Normal: `d11baf33afc2fa988f74eda3bbde3768fd3529c11ba9c1a84a0121117123dd6c` |
 | **出處** | `vanilla@m2tw`/native_warriors(`slave`) |
 | **皮膚路徑** | `unit_models/_units/az_light/textures/mtw2_az_light_padded_rebels.texture` |
-| **素體子網格** | `body`: Body1, `head`: Head (+5), `arms`: Arm4 (+1), `legs`: Skirt1 (+2), `attachments`: Feet |
+| **素體子網格** | `body`: Body1, `head`: Head (+5), `arms`: Arm4 (+1), `legs`: Skirt1 (+2) |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (stone axe primary_24), `shield0` (az round_41, az round_42, az round_43, az round_44, az round_45, az round_46, az round_47, az round_48, az round_49, az round_50)<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Feet), `primaryactive0` (stone axe primary_24), `shield0` (az round_41, az round_42, az round_43, az round_44, az round_45, az round_46, az round_47, az round_48, az round_49, az round_50)<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_slave_diff.texture` |
 
 ---

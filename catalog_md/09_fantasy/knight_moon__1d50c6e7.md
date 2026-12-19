@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `1d50c6e7295c0d23008da4e29f552dd9731d7331009c5fa38bd26243db479b75`<br>Diffuse: `2b5f2096d84daece29f6775ced20f0f67ee2a705b39fb99019dd546b22ca3d2b`<br>Attachment: `2b5f2096d84daece29f6775ced20f0f67ee2a705b39fb99019dd546b22ca3d2b`<br>Normal: `025af01d3ff979f91f2e3a2c526764450e49ff262401db86244160d00b8ba845` |
 | **出處** | `testw@2.02.2`/knight_moon(`moors`), `testw@2.02.2`/knight_moon(`slave`), `testw@2.02.2`/knight_moon(`spain`) |
 | **皮膚路徑** | `unit_models/_units/redguard/textures/knom_tx.texture` |
-| **素體子網格** | `hands`: hands_01, `head`: head_helmet_long _hair_01, `arms`: arms_Lmail_01 (+2), `legs`: legs_01 (+1), `attachments1`: Plane01, `attachments`: ln_gothic_plate_shoulder_02 (+1), `helmet`: helmet_05 (+3), `helmethauberk`: helmet_04, `body`: L_mail_body_01, `armsplates`: shoulder_armor |
+| **素體子網格** | `hands`: hands_01, `head`: head_helmet_long _hair_01, `arms`: arms_Lmail_01 (+2), `legs`: legs_01 (+1), `helmet`: helmet_05 (+3), `helmethauberk`: helmet_04, `body`: L_mail_body_01, `armsplates`: shoulder_armor |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_8), `shield0` (heater teutonic knight_69)<br>配件貼圖：`unit_models/_Units/redguard/textures/knom_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `primaryactive0` (sword primary_8), `shield0` (heater teutonic knight_69), `attachments` (ln_gothic_plate_shoulder_02, ln_gothic_plate_shoulder_01)<br>配件貼圖：`unit_models/_Units/redguard/textures/knom_tx.texture` |
 
 ---

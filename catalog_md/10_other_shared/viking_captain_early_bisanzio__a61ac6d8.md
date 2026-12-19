@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `a61ac6d8896e738feb91598c5a87d14dd414d9ffc476a6f6af4d9b88f5304dcf`<br>Diffuse: `d785d601241f1ab999bb59d90d0c764180a70249c0d1a11f643745f3c9690126`<br>Attachment: `d785d601241f1ab999bb59d90d0c764180a70249c0d1a11f643745f3c9690126`<br>Normal: `53c500bc77dd3ffbe9a5d6c376d88b8fdff942ca8bf42ac8971d66b37d1733e9` |
 | **出處** | `bellum_crucis@7.0`/viking_captain_early_bisanzio(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_scandinavi_galloglaich.texture` |
-| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `arms`: hand_02, `body`: russ_General , `head`: head_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01, `helm`: helm_01, `visiera`: visiera_01, `scudoschiena`: arab round fancy_01, `fodero`: fodero |
+| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `arms`: hand_02, `body`: russ_General , `head`: head_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01, `helm`: helm_01, `visiera`: visiera_01, `scudoschiena`: arab round fancy_01 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (1h axe primary_14)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_bisanzio.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_galloglaich.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (1h axe primary_14), `fodero` (fodero)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_bisanzio.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_galloglaich.texture` |
 
 ---

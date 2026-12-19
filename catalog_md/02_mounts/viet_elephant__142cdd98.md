@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `142cdd98342f4ece5f416455d225c9b4f2b5dc61b78f37681f48d6fde0935b93`<br>Diffuse: `88ae019dcece23071e7ac2f3e6fe3554de10f50fe3aa409a12b92290b861fda0`<br>Normal: `aa67cdd1b94faca2034b6e6a245aa179c44d8bd0e809d9e12760e135eb2b66af` |
 | **出處** | `hansoul_totalwar@1.0`/viet_elephant(`aztecs`), `hansoul_totalwar@1.0`/viet_elephant(`hre`), `hansoul_totalwar@1.0`/viet_elephant(`merc`), `hansoul_totalwar@1.0`/viet_elephant(`slave`), `hansoul_totalwar@1.0`/viet_elephant(`turks`), `rise_of_tang@1.0`/viet_elephant(`Japan`) ...（共 37 處） |
 | **皮膚路徑** | `unit_models/mounts/elephant/textures/viet_elephant.texture` |
-| **素體子網格** | `attachments1`: tusks_01 (+3), `body`: elephant_01 (+1), `attachments0`: rolls_01, `attachments2`: howdah_01 (+1), `attachments3`: reins_01 |
+| **素體子網格** | `body`: elephant_01 (+1) |
 | **動作清單** | `fs_african_elephant` (`attack_mid_centre_1`, `attack_mid_high_1`, `attack_mid_low_1`, `charge`, `charge_attack`, `default`, `die_backward_1`, `die_forward_1` 等 31 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (tusks_01, tusks_02, tusks_03, tusks_04), `attachments0` (rolls_01), `attachments2` (howdah_01, howdah_02), `attachments3` (reins_01)<br>配件貼圖：無 |
 
 ---

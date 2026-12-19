@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `5c38efc1aa628463192023253c06fa42113d6a3b1d1b902e8e00155080797537`<br>Diffuse: `01241fb9a595c73d62fa226ff2e22687aba14e9850886b83ae572135fa3457bc`<br>Attachment: `1659ef31d6047c355076913926e712a70c10c14291e11a7ad33426d946c925bb`<br>Normal: `33a9bbec13c494f215b2fc2be808cfb28923c0219848bad832ec2b1fa4716103` |
 | **出處** | `hansoul_totalwar@1.0`/qingbaoyi(`merc`), `hansoul_totalwar@1.0`/qingbaoyi(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/qingbaoyi.texture` |
-| **素體子網格** | `shou_dao`: shou_dao, `legs`: leg_01 (+1), `foot`: foot_01, `yaodai`: yaodai_01, `head`: head_04 (+1), `attachments1`: shoulder, `body`: body_01, `helmet`: Helmet |
+| **素體子網格** | `shou_dao`: shou_dao, `legs`: leg_01 (+1), `foot`: foot_01, `yaodai`: yaodai_01, `head`: head_04 (+1), `body`: body_01, `helmet`: Helmet |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qing/textures/jinghu_arch_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder)<br>配件貼圖：`unit_models/qing/textures/jinghu_arch_equip.texture` |
 
 ---

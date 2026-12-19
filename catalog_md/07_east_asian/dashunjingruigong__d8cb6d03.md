@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `d8cb6d03f55011793bcfad968ee7a1bcf1076119ed811889bdf0014c694afcaf`<br>Diffuse: `c01ce2f35f016c6f134f2a265ecfbe000611bffa6078c9bf64d0812f2906e61c`<br>Attachment: `1da252476be0c0d9924e2151ba5b5d9cef1cf0f81877b1d376d83bebabd3bec7`<br>Normal: `f4793967fb7dc345495c968badce02867cfccd79a7bc45754d5202143cd8c59a` |
 | **出處** | `hansoul_totalwar@1.0`/dashunjingruigong(`moors`), `hansoul_totalwar@1.0`/dashunjingruigong(`slave`), `hansoul_totalwar@1.0`/liyan(`moors`), `hansoul_totalwar@1.0`/liyan(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/dashun_jingrui.texture` |
-| **素體子網格** | `attachments6`: obves, `weijin`: weijin 1 (+2), `armour`: armour1  (+2), `helmet`: helmet1, `band`: band3 (+1), `hnd`: hnd, `skin`: skin001 (+2), `jianjia`: jianjia1, `hutou`: hutou, `jia`: jia_02, `legs`: leg_02, `jiao`: jiao |
+| **素體子網格** | `weijin`: weijin 1 (+2), `armour`: armour1  (+2), `helmet`: helmet1, `band`: band3 (+1), `hnd`: hnd, `skin`: skin001 (+2), `jianjia`: jianjia1, `hutou`: hutou, `jia`: jia_02, `legs`: leg_02, `jiao`: jiao |
 | **動作清單** | `MTW2_Fast_Longbowman_String` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_32), `secondaryactive0` (jpudao), `primaryactive0` (hornbow1)<br>配件貼圖：`unit_models/_Units/chuang/textures/dashun_army.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments6` (obves), `equipment0` (quiver_32), `secondaryactive0` (jpudao), `primaryactive0` (hornbow1)<br>配件貼圖：`unit_models/_Units/chuang/textures/dashun_army.texture` |
 
 ---

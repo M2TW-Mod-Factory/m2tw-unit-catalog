@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `239377bcd2cac3338f31afe692f961808fc1755560b4a82d66d638c9f0790d6f`<br>Diffuse: `d6c5ff50354f270f5a57f338abedb077a268fb1a30213bbbf49aea5b3c8e6cc6`<br>Attachment: `498e1d5065a77c032f051a0aebe80302f6e616fc1fab141f299d37a1925cb43e`<br>Normal: `696cb76db70e26fa3eaf1819938f9ba0c6ff57e010ca1553880ba97d46868826` |
 | **出處** | `fall_of_constantinople@2.0.13`/hungarian_hussars(`croatia`), `fall_of_constantinople@2.0.13`/hungarian_hussars(`hungary`), `fall_of_constantinople@2.0.13`/hungarian_hussars(`poland`), `fall_of_constantinople@2.0.13`/hungarian_hussars(`slave`) |
 | **皮膚路徑** | `unit_models/_units/hungary/textures/hungarian_hussars.texture` |
-| **素體子網格** | `attachments4`: Holster_01, `head`: head1 (+3), `hands`: hands1, `thigh`: thigh1 (+1), `legs`: Legs1 (+1), `stirrup`: stirrup1, `attachments3`: Scabbard_01 (+1), `body`: body_1 (+3) |
+| **素體子網格** | `head`: head1 (+3), `hands`: hands1, `thigh`: thigh1 (+1), `legs`: Legs1 (+1), `body`: body_1 (+3) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword_Slash` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (strap_01), `secondaryactive0` (sabre), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `shield0` (wing-01, wing-02, wing-03, wing-04, wing-05, wing-06, wing-07)<br>配件貼圖：`unit_models/_units/hungary/attachments/hungarian_hussars_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (Holster_01), `shieldstrap` (strap_01), `secondaryactive0` (sabre), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `stirrup` (stirrup1), `attachments3` (Scabbard_01, Scabbard_02), `shield0` (wing-01, wing-02, wing-03, wing-04, wing-05, wing-06, wing-07)<br>配件貼圖：`unit_models/_units/hungary/attachments/hungarian_hussars_att.texture` |
 
 ---

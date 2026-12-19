@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `81d61c5bb524123cf61ad9a19da337749d449f60a694070a14f7d4d2936804ec`<br>Diffuse: `1e97ef66c9ffd8597273b239e008bc8e9645044ed90d33bbd491cfc29b14e77d`<br>Attachment: `1659ef31d6047c355076913926e712a70c10c14291e11a7ad33426d946c925bb`<br>Normal: `fc5fddeb98eb66074ac6145c3c82bb663327ae846a94c3a0a5cbbb842d538b08` |
 | **出處** | `hansoul_totalwar@1.0`/xiangyong(`merc`), `hansoul_totalwar@1.0`/xiangyong(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/yiyongjun.texture` |
-| **素體子網格** | `hairshortblack`: hairShortBlack, `skin`: skin002 (+3), `toukui`: toukui, `legs`: leg_02, `foot`: foot_01, `yaodai`: yaodai_01, `attachments1`: shoulder, `body`: body_02 |
+| **素體子網格** | `hairshortblack`: hairShortBlack, `skin`: skin002 (+3), `toukui`: toukui, `legs`: leg_02, `foot`: foot_01, `yaodai`: yaodai_01, `body`: body_02 |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_02)<br>配件貼圖：`unit_models/qing/textures/jinghu_arch_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_02), `attachments1` (shoulder)<br>配件貼圖：`unit_models/qing/textures/jinghu_arch_equip.texture` |
 
 ---
 
@@ -38,8 +38,8 @@
 | **精準資產 SHA256** | Mesh: `81d61c5bb524123cf61ad9a19da337749d449f60a694070a14f7d4d2936804ec`<br>Diffuse: `1e97ef66c9ffd8597273b239e008bc8e9645044ed90d33bbd491cfc29b14e77d`<br>Attachment: `1e97ef66c9ffd8597273b239e008bc8e9645044ed90d33bbd491cfc29b14e77d`<br>Normal: `fc5fddeb98eb66074ac6145c3c82bb663327ae846a94c3a0a5cbbb842d538b08` |
 | **出處** | `hansoul_totalwar@1.0`/xiangyong(`merc`), `hansoul_totalwar@1.0`/xiangyong(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/yiyongjun.texture` |
-| **素體子網格** | `hairshortblack`: hairShortBlack, `skin`: skin002 (+3), `toukui`: toukui, `legs`: leg_02, `foot`: foot_01, `yaodai`: yaodai_01, `attachments1`: shoulder, `body`: body_02 |
+| **素體子網格** | `hairshortblack`: hairShortBlack, `skin`: skin002 (+3), `toukui`: toukui, `legs`: leg_02, `foot`: foot_01, `yaodai`: yaodai_01, `body`: body_02 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_02)<br>配件貼圖：`unit_models/qing/textures/yiyongjun.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_02), `attachments1` (shoulder)<br>配件貼圖：`unit_models/qing/textures/yiyongjun.texture` |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `10717be57db9ae5e28c2160e38780d6e54c57a275cba957e34a2302211fd23ba`<br>Diffuse: `997f8b19525f4cf471abc0567815717c7abbe074a7f165a8a3f2d4ef4e54f8a4`<br>Attachment: `00c5e3a981ce2900f34797f10448e9a457fafd69512dfb717dcb141a8ff6636f`<br>Normal: `513f0c5c741dd8136e47b079a41e5251e6655a22cdb5c65ac1b1f40af7ae82a2` |
 | **出處** | `fall_of_constantinople@2.0.13`/spanish_flag(`byzantium`), `fall_of_constantinople@2.0.13`/spanish_flag(`kiev`), `fall_of_constantinople@2.0.13`/spanish_flag(`rhodes`), `fall_of_constantinople@2.0.13`/spanish_flag(`slave`), `fall_of_constantinople@2.0.13`/spanish_flag(`trinacria`), `tsardoms@3.0.15`/spanish_flag_fall(`byzantium`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/_units/athens/textures/catalan_crossbowmen.texture` |
-| **素體子網格** | `head`: head_2, `body`: body_2 (+3), `hands`: hands1, `legs`: Light_Legs_1 (+3), `helm`: Helm_01 (+6), `pole`: Pole_01 (+3) |
+| **素體子網格** | `head`: head_2, `body`: body_2 (+3), `hands`: hands1, `legs`: Light_Legs_1 (+3), `helm`: Helm_01 (+6) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Sword_01)<br>配件貼圖：`unit_models/_Units/Athens/attachments/spanish_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Sword_01), `pole` (Pole_01, Pole_02, Pole_03, Pole_04)<br>配件貼圖：`unit_models/_Units/Athens/attachments/spanish_officer.texture` |
 
 ---

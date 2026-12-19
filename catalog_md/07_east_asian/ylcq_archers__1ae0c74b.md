@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `1ae0c74b20067a61bb9a7d2e2758cbbea4fa8942b17fd929dbe9d10f99711818`<br>Diffuse: `1fb9b917a98fb06145332b5aabfff410b4b22a6ac02888e5413d5578dfe68c35`<br>Attachment: `fd1312a19cd67426bf7a7a1c71c17cd06f2a63ce5ec9056b7b267a3628cac77d`<br>Normal: `05a6911232c043ed431af485232fe54e8d7281ba50e9164b894eb3d15e14359e` |
 | **出處** | `hansoul_totalwar@1.0`/ylcq_archers(`sicily`) |
 | **皮膚路徑** | `unit_models/qing/textures/ylws_archers.texture` |
-| **素體子網格** | `attachments7`: flaga_02 (+1), `attachments1`: shoulder (+1), `helmet`: Helmet_01 (+6), `heidi`: heidi_01, `attachments5`: nozhni_01, `body`: body_01 |
+| **素體子網格** | `helmet`: Helmet_01 (+6), `heidi`: heidi_01, `body`: body_01 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_05, spear_05, spear_05), `secondaryactive0` (spear_05, spear_05, spear_05)<br>配件貼圖：`unit_models/qing/textures/YLWQ_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments7` (flaga_02, flaga_05), `primaryactive0` (spear_05, spear_05, spear_05), `secondaryactive0` (spear_05, spear_05, spear_05), `attachments1` (shoulder, shoulder), `attachments5` (nozhni_01)<br>配件貼圖：`unit_models/qing/textures/YLWQ_Archers.texture` |
 
 ---

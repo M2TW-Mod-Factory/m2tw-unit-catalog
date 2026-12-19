@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `4350add29073a133f53cf0f429f728165bead99114a8ce8abd8d3720fe524a9c`<br>Diffuse: `db9e9816990387d5585c48c98b8620a260d7253cbcb6d731a5bb4c93c5764736`<br>Attachment: `f1e27776e5360f9c35abc48948dcca830b1036471955523084c372aa2ac49f80`<br>Normal: `fa8c6fb4879602995475d390d24f30be220548bdc560f5d94b775ad69d479298` |
 | **出處** | `broken_crescent_kingdoms@2.4`/oman_aceh_spearmen(`aztecs`), `broken_crescent_kingdoms@2.4`/oman_aceh_spearmen(`byzantium`), `broken_crescent_kingdoms@2.4`/oman_aceh_spearmen(`denmark`), `broken_crescent_kingdoms@2.4`/oman_aceh_spearmen(`egypt`), `broken_crescent_kingdoms@2.4`/oman_aceh_spearmen(`england`), `broken_crescent_kingdoms@2.4`/oman_aceh_spearmen(`france`) ...（共 96 處） |
 | **皮膚路徑** | `unit_models/_units/oman/textures/oman_aceh_1.texture` |
-| **素體子網格** | `head`: head_01 (+4), `arms`: arms_01, `helmet`: helmet_01 (+2), `attachments`: Feet, `body`: body_01 (+4), `legs`: legs_01 (+3) |
+| **素體子網格** | `head`: head_01 (+4), `arms`: arms_01, `helmet`: helmet_01 (+2), `body`: body_01 (+4), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 156 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (shield_01, shield_02, shield_03), `primaryactive0` (spear_01), `primaryactive1` (spear_02)<br>配件貼圖：`unit_models/_Units/oman/textures/oman_shields_round_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Feet), `shield0` (shield_01, shield_02, shield_03), `primaryactive0` (spear_01), `primaryactive1` (spear_02)<br>配件貼圖：`unit_models/_Units/oman/textures/oman_shields_round_diff.texture` |
 
 ---

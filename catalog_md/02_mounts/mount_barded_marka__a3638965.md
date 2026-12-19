@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `5ce643cf2e78112cafcf536b3ab76c7f23582081e5b15c87597ec8616c8dc850`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`aragon`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_aragon.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `73f256e84670f1593c7a2c8c69b18729a82c33ecde118bf48b318070fc77d882`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`denmark`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_denmark.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `6fabcb8771f8a8d750f3eb1af20fc6a16a94ebb8e2ec40249f2ff1fc148c4c96`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`england`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_england.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `3582fd196c2b049bb5729ca36113c3d9557240a08694f3d09869bfa475eb1304`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`france`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_france.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -92,9 +92,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `027dfde2e9098eb6f8593df11dd24cb9fdc5042aab039007be411f72558942ba`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`georgia`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_armenia.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -110,9 +110,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `8c0209f40dda6a4c3bed83ea797218163cf3490b2a362e3ba9b4a217ecb9da51`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`hre`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_hre.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `924cbd104df018d398351f1c946ef96f34eb05b7898bfd39e001a49580b6deb3`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`hungary`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_hungary.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -146,9 +146,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `92196806f649e79d9acbeb255a3cd0cd93483a1b5f66f60697f07f845fb14df0`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`jerusalem`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_cruzad.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -164,9 +164,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `692e1545866473e5fc9cde790117e9a649d8ed13057ddd05c937a099b37e780e`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`lithuania`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_lituan.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -182,9 +182,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `8636f830df77bc5ad07af339afda15ec53b5f6119b55a5fb92e25968db42ca31`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`merc`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_mercs.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -200,9 +200,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `6aaee665268fd3dd37484b3563acb710451a8cc02226dc793c68e0a0823aedba`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`norway`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_norway.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -218,9 +218,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `63a223ff7ce47bf521a4c38c875f7f635589fb01fa37f991d93aa182a91e9c95`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`papal_states`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_papal_states.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -236,9 +236,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `738a062d085a1eaa4ddbcab166dce71a81d14cd2bd80b399d8acdda610c62740`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`pisa`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_pisa.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -254,9 +254,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `d4ccab38616c380fd97e9fe57329622994971ab4122bfa33ef56b74a93f8c587`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`poland`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_poland.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -272,9 +272,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `8c787afea8271de889df360ad22fb0d8129d1550ddf265aae90ae679d69072b6`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`portugal`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_portugal.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -290,9 +290,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `4453e759bdce3832eb1fcecdc607a244b8ace025199e2f0033082a523045d0e1`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`scotland`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_scotland.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -308,9 +308,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `61b034c346401c49c50f481116502cd258043a2017e9e8b3a6b3150a9d972bba`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`serbia`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_serbia.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -326,9 +326,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `9a9a683d4e41f246389016d2539667a093189c901d0b8f8e4e777632a66063b2`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`sicily`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_sicily.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -344,9 +344,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `52ca6ef50f04b1a72c044bd6c5880ee733f19f1d2d95db74b846052318aff6c4`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`abbasid`), `sship@0.99b3`/mount_barded_marka(`byzantium`), `sship@0.99b3`/mount_barded_marka(`cumans`), `sship@0.99b3`/mount_barded_marka(`egypt`), `sship@0.99b3`/mount_barded_marka(`kievan_rus`), `sship@0.99b3`/mount_barded_marka(`mongols`) ...（共 11 處） |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_rebels.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -362,9 +362,9 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `3c91d2387bbe1c1e0379ebf06f70223c4c011386f813820162e667ab56688657`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`spain`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_spain.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -380,8 +380,8 @@
 | **精準資產 SHA256** | Mesh: `a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2`<br>Diffuse: `72b874da3be71c8d856ecdca627644d85f3b0ee4b34f0867e8747327fdc0b424`<br>Normal: `9c3bbba9b0df3c807328d067e70c3f3863f69a2e1e501416ceee5be085ddc6da` |
 | **出處** | `sship@0.99b3`/mount_barded_marka(`venice`) |
 | **皮膚路徑** | `unit_models/sandy_units/mounts/gs_marka/ga_marka_venice.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_half (+8) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---

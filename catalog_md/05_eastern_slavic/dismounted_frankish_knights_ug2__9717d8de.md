@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `9717d8de99d4ecf9459488fb4cd177a279a41e348fd9ea6803ef0b8d2751e8b7`<br>Diffuse: `2c733806b12e5532eddaf66246a214bd720155311b33ceb78a8f8b501a9fc028`<br>Attachment: `f11a7c70f2a2de8f463aa24f286f83877d5fc0878e58d8cc62f632d62261c719`<br>Normal: `92e6275bcdd0eb0b3fa5090984592b0a94df03d285ad2cd574f78a606aec9188` |
 | **出處** | `rocss_m2ex@1.00`/dismounted_frankish_knights_ug2(`poland`), `rocss_uno@1.0`/dismounted_frankish_knights_ug2(`poland`) |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/frankish_knights_ug2_pole.texture` |
-| **素體子網格** | `body`: gothic_body1 (+2), `arms`: gothic_arms, `head`: head2 (+1), `helmet`: open_salet (+3), `hands`: hands, `legs`: legs, `attachments1`: cloak (+1), `atttachments122`: scabbard1 (+3), `attachments121`: straps1 |
+| **素體子網格** | `body`: gothic_body1 (+2), `arms`: gothic_arms, `head`: head2 (+1), `helmet`: open_salet (+3), `hands`: hands, `legs`: legs |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 201 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword), `shield0` (heater1, heater2, heater3, heater4)<br>配件貼圖：`unit_models/_Units/rocm/textures/frankish_knights_ug2_pole_att.texture`, `unit_models/_Units/Knights/attachments/frankish_knights_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (cloak, cloak1), `primaryactive0` (sword), `atttachments122` (scabbard1, scabbard2, scabbard3, scabbard4), `attachments121` (straps1), `shield0` (heater1, heater2, heater3, heater4)<br>配件貼圖：`unit_models/_Units/rocm/textures/frankish_knights_ug2_pole_att.texture`, `unit_models/_Units/Knights/attachments/frankish_knights_ug2_att.texture` |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `3b9bf3067e0b808e8aa0e26437a5ad133eb9130c45023ccdde19d4fba009b448`<br>Diffuse: `f2420b6506c345a483e25f742ec760ea7a6919bcf82c2d8a3de5d55971b25ceb`<br>Attachment: `282044ad23330176b67b6cbde78c5938b35cb5860e58cd2e04afabc9fd4200ce`<br>Normal: `4c561f541d576d99048c5e0612279e25718f8dc6f55c167f435a002a6dd4c7cf` |
 | **出處** | `hansoul_totalwar@1.0`/liaodongbiao_archer(`france`), `hansoul_totalwar@1.0`/liaodongbiao_archer(`slave`) |
 | **皮膚路徑** | `unit_models/ming/textures/liaodongying.texture` |
-| **素體子網格** | `sheath`: sheath_01, `jiandai`: jiandai_01, `legs`: leg_01 (+1), `attachments1`: shoulder, `jia`: jia_02 (+2), `body`: body_03 (+1), `daizi`: daizi, `jiao`: jiao, `hnd`: hnd, `toukui`: toukui, `tou`: tou4 (+3) |
+| **素體子網格** | `jiandai`: jiandai_01, `legs`: leg_01 (+1), `jia`: jia_02 (+2), `body`: body_03 (+1), `daizi`: daizi, `jiao`: jiao, `hnd`: hnd, `toukui`: toukui, `tou`: tou4 (+3) |
 | **動作清單** | `MTW2_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2` 等 115 項)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/ming/textures/shan_army.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sheath` (sheath_01), `secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow), `attachments1` (shoulder)<br>配件貼圖：`unit_models/ming/textures/shan_army.texture` |
 
 ---

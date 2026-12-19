@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `4c6dccd4039347714e2a816486046fcf5a108733daeb2452c41a13d7b4ca40a0`<br>Diffuse: `1a350868b9b49f328ec48f0221915de6b529e9eed1980aa82de80e8696bb3ed2`<br>Attachment: `922e5703569602cdf7fc995f3da143f48f6df57d19a56f90ab5c6e1745473c49`<br>Normal: `9e852e70c262d5808afc07e26ca61c7d4c53b020e05d3103149206f6a5749f61` |
 | **出處** | `bellum_crucis@7.0`/christian_guard(`moors`) |
 | **皮膚路徑** | `unit_models/_units/es_mail/textures/mtw2_es_mail_moors.texture` |
-| **素體子網格** | `arms`: Arms_1 (+1), `hands`: hands_06, `attachments`: Sash, `legs`: Legs_2 (+1), `helmet`: Helmet 1 (+2), `body`: Body_4_square (+1), `protezione`: protezione, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+2) |
+| **素體子網格** | `arms`: Arms_1 (+1), `hands`: hands_06, `legs`: Legs_2 (+1), `helmet`: Helmet 1 (+2), `body`: Body_4_square (+1), `protezione`: protezione, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `secondaryactive0` (sword primary_3, sword primary_4, sword primary_5), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_moors_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Sash), `shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `secondaryactive0` (sword primary_3, sword primary_4, sword primary_5), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_moors_diff.texture` |
 
 ---

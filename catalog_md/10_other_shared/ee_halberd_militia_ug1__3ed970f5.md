@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `3ed970f5b016de2181eb7bf152ab4ec4511f0b043d3df002aa318491364a3313`<br>Diffuse: `5439147d2498ac17ed9bb1352a6ee810159ef20332b0d098aeccbc9d2637a59f`<br>Attachment: `071e4e2c43e19d8a4d5b4872d6e4de33a36b16fa7521c280acefe8ac59bfbfa0`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `crpfr@1.0`/ee_halberd_militia_ug1(`prussia`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_prussia.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_turov_diff.texture`, `unit_models/AttachmentSets/Final European Light_czernihov_diff.texture`, `unit_models/AttachmentSets/Final European Light_galicia_diff.texture`, `unit_models/AttachmentSets/Final European Light_smolensk_diff.texture`, `unit_models/AttachmentSets/Final European Light_riazan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_turov_diff.texture`, `unit_models/AttachmentSets/Final European Light_czernihov_diff.texture`, `unit_models/AttachmentSets/Final European Light_galicia_diff.texture`, `unit_models/AttachmentSets/Final European Light_smolensk_diff.texture`, `unit_models/AttachmentSets/Final European Light_riazan_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `3ed970f5b016de2181eb7bf152ab4ec4511f0b043d3df002aa318491364a3313`<br>Diffuse: `eb6d64f16ab106f86716425fc818ab82981fa739dff4c58702b9a755841d3e4c`<br>Attachment: `94018b3164c0083a434a74948b09e583a502e2718afb82c5cc691e948ec89ef9`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `crpfr@1.0`/ee_halberd_militia_ug1(`slave`), `rocss_uno@1.0`/transilvanian_peasants_ug1(`slave`), `vanilla@m2tw`/transilvanian_peasants_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_rebels.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_turov_diff.texture`, `unit_models/AttachmentSets/Final European Light_czernihov_diff.texture`, `unit_models/AttachmentSets/Final European Light_galicia_diff.texture`, `unit_models/AttachmentSets/Final European Light_smolensk_diff.texture`, `unit_models/AttachmentSets/Final European Light_riazan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_turov_diff.texture`, `unit_models/AttachmentSets/Final European Light_czernihov_diff.texture`, `unit_models/AttachmentSets/Final European Light_galicia_diff.texture`, `unit_models/AttachmentSets/Final European Light_smolensk_diff.texture`, `unit_models/AttachmentSets/Final European Light_riazan_diff.texture` |
 
 ---

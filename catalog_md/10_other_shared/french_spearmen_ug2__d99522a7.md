@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `d99522a7060936efa29658533281024879584bb16c1d77aa0a7faea59d3dc73f`<br>Diffuse: `a8cb6ee4b88154d4eebb4c87322bc1707b2babe189819a3b9b7ce6f474669417`<br>Attachment: `99b70ce2378a66b2ed29b2d18c721033362c891678a965e40b6427bfb824f453`<br>Normal: `7e3e38cbb6853546699b3fd47de55ee99f367c98900c49745c31c150e9647b42` |
 | **出處** | `fall_of_constantinople@2.0.13`/french_spearmen_ug2(`merc`), `fall_of_constantinople@2.0.13`/french_spearmen_ug2(`slave`) |
 | **皮膚路徑** | `unit_models/_units/france/textures/french_spearmen_ug2.texture` |
-| **素體子網格** | `attachments`: flask_01 (+5), `attachments2`: bag_01 (+3), `hands`: hands_01, `leg`: leg_01 (+1), `shoes`: Shoes_01, `body`: Body_01 (+3), `head`: head1 (+2), `helmet`: Helmet_01 (+5) |
+| **素體子網格** | `hands`: hands_01, `leg`: leg_01 (+1), `shoes`: Shoes_01, `body`: Body_01 (+3), `head`: head1 (+2), `helmet`: Helmet_01 (+5) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02, spear_03, spear_04), `shieldstrap` (shieldstrap_01), `shield0` (Pavise_01, Pavise_02, Pavise_03, Pavise_04, Pavise_05, Pavise_06, Pavise_07)<br>配件貼圖：`unit_models/_Units/france/attachments/french_spearmen_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `attachments2` (bag_01, bag_02, bag_03, bag_04), `primaryactive0` (spear_01, spear_02, spear_03, spear_04), `shieldstrap` (shieldstrap_01), `shield0` (Pavise_01, Pavise_02, Pavise_03, Pavise_04, Pavise_05, Pavise_06, Pavise_07)<br>配件貼圖：`unit_models/_Units/france/attachments/french_spearmen_ug2_att.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `d99522a7060936efa29658533281024879584bb16c1d77aa0a7faea59d3dc73f`<br>Diffuse: `9c7c8170f4c91db3dcbf605c7276b052862bef880144766d21a7a0778d485ee2`<br>Attachment: `418352e728d15aaaa7925c647b43107a732796e7094fc816bda967df7098198c`<br>Normal: `7e3e38cbb6853546699b3fd47de55ee99f367c98900c49745c31c150e9647b42` |
 | **出處** | `tsardoms@3.0.15`/frankish_spearmen_ug2(`achaia`), `tsardoms@3.0.15`/frankish_spearmen_ug2(`merc`), `tsardoms@3.0.15`/frankish_spearmen_ug2(`rhodes`), `tsardoms@3.0.15`/frankish_spearmen_ug2(`slave`) |
 | **皮膚路徑** | `unit_models/_units/achaia/textures/frankish_spearmen_ug2.texture` |
-| **素體子網格** | `attachments`: flask_01 (+5), `attachments2`: bag_01 (+3), `hands`: hands_01, `leg`: leg_01 (+1), `shoes`: Shoes_01, `body`: Body_01 (+3), `head`: head1 (+2), `helmet`: Helmet_01 (+5) |
+| **素體子網格** | `hands`: hands_01, `leg`: leg_01 (+1), `shoes`: Shoes_01, `body`: Body_01 (+3), `head`: head1 (+2), `helmet`: Helmet_01 (+5) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02, spear_03, spear_04), `shieldstrap` (shieldstrap_01), `shield0` (Pavise_01, Pavise_02, Pavise_03, Pavise_04, Pavise_05, Pavise_06, Pavise_07)<br>配件貼圖：`unit_models/_Units/achaia/attachments/frankish_spearmen_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `attachments2` (bag_01, bag_02, bag_03, bag_04), `primaryactive0` (spear_01, spear_02, spear_03, spear_04), `shieldstrap` (shieldstrap_01), `shield0` (Pavise_01, Pavise_02, Pavise_03, Pavise_04, Pavise_05, Pavise_06, Pavise_07)<br>配件貼圖：`unit_models/_Units/achaia/attachments/frankish_spearmen_ug2_att.texture` |
 
 ---

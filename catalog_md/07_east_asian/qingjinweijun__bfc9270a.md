@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `bfc9270a7ac5d2c56bc239cbc83d6b84f85c6f5486b4759681718595ef717010`<br>Diffuse: `e11aaa5773528413e1c03fdba11bd3e9bc76ed3a2ac8545044a5e92bac963ab1`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `7f5aba8e031572164ded75ea9640888d804d3a19a3d684e7f702d4d021fc63ec` |
 | **出處** | `hansoul_totalwar@1.0`/baqijiangjun(`byzantium`), `hansoul_totalwar@1.0`/baqijiangjun(`hre`), `hansoul_totalwar@1.0`/baqijiangjun(`merc`), `hansoul_totalwar@1.0`/baqijiangjun(`milan`), `hansoul_totalwar@1.0`/baqijiangjun(`poland`), `hansoul_totalwar@1.0`/qingjinweijun(`byzantium`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/qing/textures/baqiyuqian.texture` |
-| **素體子網格** | `madeng`: madeng_01, `jiandai`: jiandai_01, `attachments5`: nozhni_01, `attachments55`: zhuangshi_06 (+1), `toukui`: toukui, `limbs`: limbs_01, `body`: body1, `head`: face_01 (+2), `foot`: foot_01, `attachments1`: Object01 |
+| **素體子網格** | `madeng`: madeng_01, `jiandai`: jiandai_01, `toukui`: toukui, `limbs`: limbs_01, `body`: body1, `head`: face_01 (+2), `foot`: foot_01 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/bq_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01), `attachments55` (zhuangshi_06, zhuangshi_03), `attachments1` (Object01)<br>配件貼圖：`unit_models/qing/textures/bq_pike_equip.texture` |
 
 ---

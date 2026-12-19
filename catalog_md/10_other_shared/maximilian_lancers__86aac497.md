@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `86aac49754ed49707ad21c21e38bd2bc47096d879ddee9ab1e78fb35975288b2`<br>Diffuse: `995e597c989dc2ab7e8b1e4ed2dfb3f76589c6f17a3d201e8bec4041eed56c5f`<br>Attachment: `23e05248fc206af903846cbee3e667126a76251ac354b6dbb54ba5a10ed84782`<br>Normal: `87ec7bc2ea422bae5cb0b5031eb52891878f13602eb1687990b8965936358e0a` |
 | **出處** | `fall_of_constantinople@2.0.13`/maximilian_lancers(`athens`), `fall_of_constantinople@2.0.13`/maximilian_lancers(`austria`), `fall_of_constantinople@2.0.13`/maximilian_lancers(`bavaria`), `fall_of_constantinople@2.0.13`/maximilian_lancers(`bohemia`), `fall_of_constantinople@2.0.13`/maximilian_lancers(`croatia`), `fall_of_constantinople@2.0.13`/maximilian_lancers(`ferrara`) ...（共 29 處） |
 | **皮膚路徑** | `unit_models/_units/austria/textures/maximilian_lancers.texture` |
-| **素體子網格** | `legs`: legs, `hands`: hands, `attachments`: Attachments, `body`: Body1 (+2), `arms`: arms-1, `helmet`: armet (+2) |
+| **素體子網格** | `legs`: legs, `hands`: hands, `body`: Body1 (+2), `arms`: arms-1, `helmet`: armet (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (sword_nozhna_01), `secondaryactive0` (Longsword_04), `primaryactive0` (spear_01, spear_02)<br>配件貼圖：`unit_models/_Units/austria/attachments/maximilian_lancers_ats_red.texture`, `unit_models/_Units/austria/attachments/maximilian_lancers_ats_green.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Attachments), `attachments3` (sword_nozhna_01), `secondaryactive0` (Longsword_04), `primaryactive0` (spear_01, spear_02)<br>配件貼圖：`unit_models/_Units/austria/attachments/maximilian_lancers_ats_red.texture`, `unit_models/_Units/austria/attachments/maximilian_lancers_ats_green.texture` |
 
 ---

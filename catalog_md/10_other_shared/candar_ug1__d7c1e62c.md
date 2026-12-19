@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `d7c1e62cd5a4914cb6db76d2cc387b2450ccb382f5b9ff5dd05b9b23b52a6e2b`<br>Diffuse: `4a186cefbb4b0caf2d92fcf8735a71d58260ade085ae04e637d124850b8e290c`<br>Attachment: `ee6c95d0972e5d05550fd2651e780ccde1152871982dc159b8f92db95b602485`<br>Normal: `e13f4bb50849f510db59e1e8d437c9d9a3eac0aacae731da77119a07b18d4cc0` |
 | **出處** | `bellum_crucis@7.0`/candar_ug1(`emirs`), `bellum_crucis@7.0`/candar_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/volga/textures/candar.texture` |
-| **素體子網格** | `body`: me_mail_plate_heavy_body_01 (+2), `arms`: me_mail_plate_heavy_arms_01 (+1), `legs`: me_mail_plate_heavey_legs_02 (+1), `head`: head_08 (+3), `helmet`: russian_helmet_light_03 (+4), `attachments4`: obves (+1) |
+| **素體子網格** | `body`: me_mail_plate_heavy_body_01 (+2), `arms`: me_mail_plate_heavy_arms_01 (+1), `legs`: me_mail_plate_heavey_legs_02 (+1), `head`: head_08 (+3), `helmet`: russian_helmet_light_03 (+4) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_1, sword primary_6, sword primary_2), `shield0` (conical fancy_68, conical fancy_69)<br>配件貼圖：`unit_models/AttachmentSets/armi_bulgare.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_1, sword primary_6, sword primary_2), `shield0` (conical fancy_68, conical fancy_69), `attachments4` (obves, obves1)<br>配件貼圖：`unit_models/AttachmentSets/armi_bulgare.texture` |
 
 ---

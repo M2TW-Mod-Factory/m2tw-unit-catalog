@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `1ac77fe3795ef030e51f99caa3a9ce41e6c4d2ba7d46ddebfedfee38ca259649`<br>Diffuse: `2eaad2db2b912ddb8b8f8db817a793b404cbaa909097a110fe6f69166737b468`<br>Attachment: `a67e733629dc8f4f60c7b56fbf6d0dd183b4cfc78653dbeead5c7ec9eebaaf90`<br>Normal: `9513e902b0d3dbc93558316e836fefe037828f8042f1ee28607addc7687c2ee8` |
 | **出處** | `thera@4.0`/english_knights_ug1(`merc`), `thera@4.0`/english_knights_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/rhun/textures/rhun_swordmen_diff.texture` |
-| **素體子網格** | `body`: Body 07 (+2), `legs`: legs 08, `hands`: hands_01, `accessories`: shoulder_armor01 (+1), `helmet`: Cylinder01 (+5), `head`: head_01 (+2) |
+| **素體子網格** | `body`: Body 07 (+2), `legs`: legs 08, `hands`: hands_01, `helmet`: Cylinder01 (+5), `head`: head_01 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Box01)<br>配件貼圖：`unit_models/_Units/rhun/textures/rhun_sworequi_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`accessories` (shoulder_armor01, shoulder_armor02), `primaryactive0` (Box01)<br>配件貼圖：`unit_models/_Units/rhun/textures/rhun_sworequi_diff.texture` |
 
 ---

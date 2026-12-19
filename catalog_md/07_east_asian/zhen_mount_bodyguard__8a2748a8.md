@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `8a2748a8ce33e5cda8094f00f42f55cb880e579c1ed38e7f7c9c4cb9a6ce73b3`<br>Diffuse: `6869ffc47c761b22ff87225343ce602dc425921a97bc1e96e4365d8d1e6fdcda`<br>Attachment: `10bddef65507caa5a3f4e349c10f45691d231f3db2a6600b82faf4b5c87e0c05`<br>Normal: `17f262598eabe3041a113c38b85290029999e527d1275b33e70a3f581d76bbdc` |
 | **出處** | `hansoul_totalwar@1.0`/zhen_mount_bodyguard(`poland`), `hansoul_totalwar@1.0`/zhen_mount_bodyguard(`slave`) |
 | **皮膚路徑** | `unit_models/zheng/textures/zheng_elite.texture` |
-| **素體子網格** | `head`: head_4 (+3), `toukui`: toukui (+1), `body`: body_06, `yaodai`: yaodai2 (+1), `tuijia`: tuijia, `limbs`: limbs (+3), `hnd`: hnd, `foot`: foot_02 (+1), `attachments5`: nozhni_01, `madeng`: madeng_01, `shenti`: shenti (+1) |
+| **素體子網格** | `head`: head_4 (+3), `toukui`: toukui (+1), `body`: body_06, `yaodai`: yaodai2 (+1), `tuijia`: tuijia, `limbs`: limbs (+3), `hnd`: hnd, `foot`: foot_02 (+1), `madeng`: madeng_01, `shenti`: shenti (+1) |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/zheng/textures/zheng_body.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/zheng/textures/zheng_body.texture` |
 
 ---

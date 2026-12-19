@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `6f77db818cbc2b995a58c0f9ecb8a30ff3a643904c12f172ed7b450ae15a783b`<br>Diffuse: `9c05006c348f835000724f78d0dfe483a03599e2bbaa9088c08884cf79ea5a85`<br>Normal: `e0d53585f9f02c1b31b61b67190c226d302ad6d590df17881648e687287acb15` |
 | **出處** | `bellum_crucis@7.0`/syrian_axemen(`merc`) |
 | **皮膚路徑** | `unit_models/atabeg/textures/me_leather_lamallea_zengi.texture` |
-| **素體子網格** | `protezione`: protezione1 (+2), `hands`: hands_02, `arms`: n_arms_04 (+2), `body`: brigadine_body_04 (+2), `attachments`: Plane01 (+3), `legs`: legs 04 (+2), `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1) |
+| **素體子網格** | `protezione`: protezione1 (+2), `hands`: hands_02, `arms`: n_arms_04 (+2), `body`: brigadine_body_04 (+2), `legs`: legs 04 (+2), `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (2h axe primary_31, 2h axe primary_32), `primaryactive1` (2h axe primary_33, 2h axe primary_34)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Plane01, Object01, Object02, Object03), `primaryactive0` (2h axe primary_31, 2h axe primary_32), `primaryactive1` (2h axe primary_33, 2h axe primary_34)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture` |
 
 ---
 
@@ -38,8 +38,8 @@
 | **精準資產 SHA256** | Mesh: `6f77db818cbc2b995a58c0f9ecb8a30ff3a643904c12f172ed7b450ae15a783b`<br>Diffuse: `9c05006c348f835000724f78d0dfe483a03599e2bbaa9088c08884cf79ea5a85`<br>Attachment: `9ae14b8579699464919132b509ea7bb06db7e694ca1c8e20ec052f6c8d491d4e`<br>Normal: `e0d53585f9f02c1b31b61b67190c226d302ad6d590df17881648e687287acb15` |
 | **出處** | `bellum_crucis@7.0`/syrian_axemen(`merc`) |
 | **皮膚路徑** | `unit_models/atabeg/textures/me_leather_lamallea_zengi.texture` |
-| **素體子網格** | `protezione`: protezione1 (+2), `hands`: hands_02, `arms`: n_arms_04 (+2), `body`: brigadine_body_04 (+2), `attachments`: Plane01 (+3), `legs`: legs 04 (+2), `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1) |
+| **素體子網格** | `protezione`: protezione1 (+2), `hands`: hands_02, `arms`: n_arms_04 (+2), `body`: brigadine_body_04 (+2), `legs`: legs 04 (+2), `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (2h axe primary_31, 2h axe primary_32), `primaryactive1` (2h axe primary_33, 2h axe primary_34)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_atabegs_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Plane01, Object01, Object02, Object03), `primaryactive0` (2h axe primary_31, 2h axe primary_32), `primaryactive1` (2h axe primary_33, 2h axe primary_34)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_atabegs_diff.texture` |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `2ef49898c55b84ea7bd18e19e62005cd63b05ca89d8cafef814bce789811cfd0`<br>Diffuse: `dd51d74d9bbef10eee7ddc764a930ba9acb4d63d64eac2ff94559a9b4b1b192b`<br>Attachment: `e52aff94a11deeda32fe9021a055e2f51fa48998184633bb0e656f86e8de4ccc`<br>Normal: `afae3117b114d194b37e02b4471ab9cf89014b574d585e31a40bf1f88c00a5ef` |
 | **出處** | `dlv_ext@6.2`/baltic_spearmen(`lit`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/baltic_early_spearmen/textures/mtw2_az_light_padded_aztecs.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01 (+1), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+2) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+2) |
 | **動作清單** | `MTW2_Fast_Spear` (`default`, `run`)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `shield0` (lithuanian plain_101, lithuanian plain_102, lithuanian plain_103, lithuanian plain_104, lithuanian plain_105, lithuanian plain_106), `primaryactive0` (cav spear_74, cav spear_75)<br>配件貼圖：`unit_models/_units/Lithuania/Baltic_Early_Spearmen/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/AttachmentSets/Final Aztec_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01, accesories), `attachments` (knife, Sash), `shield0` (lithuanian plain_101, lithuanian plain_102, lithuanian plain_103, lithuanian plain_104, lithuanian plain_105, lithuanian plain_106), `primaryactive0` (cav spear_74, cav spear_75)<br>配件貼圖：`unit_models/_units/Lithuania/Baltic_Early_Spearmen/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/AttachmentSets/Final Aztec_slave_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `2ef49898c55b84ea7bd18e19e62005cd63b05ca89d8cafef814bce789811cfd0`<br>Diffuse: `dd51d74d9bbef10eee7ddc764a930ba9acb4d63d64eac2ff94559a9b4b1b192b`<br>Attachment: `f38b6648a4c279643304715e5dd617c268b2562a27439647af6605fc7433fd85`<br>Normal: `afae3117b114d194b37e02b4471ab9cf89014b574d585e31a40bf1f88c00a5ef` |
 | **出處** | `dlv_ext@6.2`/baltic_spearmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/baltic_early_spearmen/textures/mtw2_az_light_padded_aztecs.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01 (+1), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+2) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+2) |
 | **動作清單** | `MTW2_Fast_Spear` (`default`, `run`)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `shield0` (lithuanian plain_101, lithuanian plain_102, lithuanian plain_103, lithuanian plain_104, lithuanian plain_105, lithuanian plain_106), `primaryactive0` (cav spear_74, cav spear_75)<br>配件貼圖：`unit_models/_units/Lithuania/Baltic_Early_Spearmen/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/AttachmentSets/Final Aztec_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01, accesories), `attachments` (knife, Sash), `shield0` (lithuanian plain_101, lithuanian plain_102, lithuanian plain_103, lithuanian plain_104, lithuanian plain_105, lithuanian plain_106), `primaryactive0` (cav spear_74, cav spear_75)<br>配件貼圖：`unit_models/_units/Lithuania/Baltic_Early_Spearmen/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/AttachmentSets/Final Aztec_slave_diff.texture` |
 
 ---

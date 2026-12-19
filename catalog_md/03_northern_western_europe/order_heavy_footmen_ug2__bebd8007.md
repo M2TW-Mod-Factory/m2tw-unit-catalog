@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `bebd8007b2fe39a46f0053df3b8cab3dc7dde8f06492bd64581da61b536851ce`<br>Diffuse: `a28d18d74d304cb9ea8d1760a7c6bea4aed5faf19b9dc1ca0a9f14778c1fe2f7`<br>Attachment: `08e528673219204aeba26747fe932c87daaeb6a442b45d2df537142d2c4bf511`<br>Normal: `7add36896dec3d88b635f0059e2f2ca6d98c37e95364d47622c8c315a022e610` |
 | **出處** | `crpfr@1.0`/order_heavy_footmen_ug2(`teutonic_order`) |
 | **皮膚路徑** | `unit_models/_units/ln_gothic_rn_plate/textures/ln_gothic_rn_plate_livonia.texture` |
-| **素體子網格** | `body`: rn_plate_body_01 (+2), `helmet`: rn_plate_shoulder_armor, `legs`: rn_plate_legs_01 (+2), `arms`: rn_plate_arms_01 (+2), `head`: RN_Helmet_01 (+2), `attachments`: armor_pieces, `attachments1`: Helmet_accent_01 (+2) |
+| **素體子網格** | `body`: rn_plate_body_01 (+2), `helmet`: rn_plate_shoulder_armor, `legs`: rn_plate_legs_01 (+2), `arms`: rn_plate_arms_01 (+2), `head`: RN_Helmet_01 (+2) |
 | **動作清單** | `MTW2_Slow_2H_Axe` (`default`, `run`)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (poleaxe_51), `primaryactive1` (poleaxe_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_teutonic_order_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_livonia_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (armor_pieces), `attachments1` (Helmet_accent_01, Helmet_accent_02, Helmet_accent_03), `primaryactive0` (poleaxe_51), `primaryactive1` (poleaxe_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_teutonic_order_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_livonia_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_slave_diff.texture` |
 
 ---

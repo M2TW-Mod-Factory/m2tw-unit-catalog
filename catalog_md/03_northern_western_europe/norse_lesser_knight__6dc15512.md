@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `6dc15512de2ca73b164f853601cdc04a7caaf3785de52268004118a23664f8de`<br>Diffuse: `4e19a7c2614c0818202105eaad3c40f6bddd58eec7e7030cb65693ef2e5bce99`<br>Attachment: `24ed4b5b028e407082dd96688762c744002fd030e69043f639c77bad003dfa91`<br>Normal: `78e4900b386dab1edac38d0ea96cdce542fbab6359c7e0d2a420e2ed2948ab6d` |
 | **出處** | `rocss_uno@1.0`/norse_lesser_knight(`merc`), `rocss_uno@1.0`/norse_lesser_knight(`norway`), `rocss_uno@1.0`/norse_lesser_knight(`slave`) |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/norse_lesser_knight.texture` |
-| **素體子網格** | `armss`: armss_1, `legs`: Light_Legs_1, `boots`: Boots_1, `body`: armour_01 (+4), `attachments1`: pauldron_1 (+2), `head`: head_01 (+2), `handddd`: shou |
+| **素體子網格** | `armss`: armss_1, `legs`: Light_Legs_1, `boots`: Boots_1, `body`: armour_01 (+4), `head`: head_01 (+2), `handddd`: shou |
 | **動作清單** | `MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (Pike1), `sword` (sword_03), `primaryactive0` (heavy lance_1.001, heavy lance_1.002, heavy lance_1.003), `shield` (shield02, shield01, shield03, shield04)<br>配件貼圖：`unit_models/_Units/rocm/textures/norse_lesser_knight_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (Pike1), `sword` (sword_03), `primaryactive0` (heavy lance_1.001, heavy lance_1.002, heavy lance_1.003), `attachments1` (pauldron_1, pauldron_3, pauldron_2), `shield` (shield02, shield01, shield03, shield04)<br>配件貼圖：`unit_models/_Units/rocm/textures/norse_lesser_knight_att.texture` |
 
 ---

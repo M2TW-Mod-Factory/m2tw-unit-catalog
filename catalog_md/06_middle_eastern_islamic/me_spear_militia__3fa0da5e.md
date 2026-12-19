@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `3fa0da5e431cc6555d67d2be4f8f564d12815879b121419d94231da917487bc1`<br>Diffuse: `ea7548b8d477e236f139a325e504e181031032362ecc89ce1c3f83d792355d40`<br>Attachment: `bd76f5423e1e3566b3b04f3b10faaf9bfaf2839e22923fade897105ed2670edc`<br>Normal: `37ee90555800c268899fbcce2f5f05d659b9084c94aef91916de1707f0d8b5bb` |
 | **出處** | `crpfr@1.0`/me_spear_militia(`mongols`), `vanilla@m2tw`/me_spear_militia(`mongols`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_peasant_variant_mongols.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_slave_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `3fa0da5e431cc6555d67d2be4f8f564d12815879b121419d94231da917487bc1`<br>Diffuse: `74135b7ed1385e098c08277d707fb1222b7e5398274f11d8cd0d7c190537c49e`<br>Attachment: `bab05400d01cdd83630926899a57365536518a993d8d3a8ecee28e8ffd5a8156`<br>Normal: `37ee90555800c268899fbcce2f5f05d659b9084c94aef91916de1707f0d8b5bb` |
 | **出處** | `rocss_uno@1.0`/me_spear_militia(`egypt`) |
 | **皮膚路徑** | `unit_models/_units/egypt/textures/me_peasant_variant_egypt.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_timurids_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_timurids_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `3fa0da5e431cc6555d67d2be4f8f564d12815879b121419d94231da917487bc1`<br>Diffuse: `82f8f1537b340f6fb1787449838c81dd383eb71fc02561058cc327341ae7f20c`<br>Attachment: `bab05400d01cdd83630926899a57365536518a993d8d3a8ecee28e8ffd5a8156`<br>Normal: `37ee90555800c268899fbcce2f5f05d659b9084c94aef91916de1707f0d8b5bb` |
 | **出處** | `rocss_uno@1.0`/me_spear_militia(`egypt`), `vanilla@m2tw`/me_spear_militia(`egypt`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_peasant_variant_egypt.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_kwarezm_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_kwarezm_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `3fa0da5e431cc6555d67d2be4f8f564d12815879b121419d94231da917487bc1`<br>Diffuse: `70a177795f5098bd6b3a1ba7f6abfdf3d5f86dafa528e94248ce0276c7c27d15`<br>Attachment: `bd76f5423e1e3566b3b04f3b10faaf9bfaf2839e22923fade897105ed2670edc`<br>Normal: `37ee90555800c268899fbcce2f5f05d659b9084c94aef91916de1707f0d8b5bb` |
 | **出處** | `rocss_uno@1.0`/me_spear_militia(`mongols`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_peasant_variant_mongols.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_timurids_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_timurids_diff.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `3fa0da5e431cc6555d67d2be4f8f564d12815879b121419d94231da917487bc1`<br>Diffuse: `555495d707dbef95915d3f5967eda5da828aac918183aa4af83e337bcdc81f6b`<br>Attachment: `3fd1f4fa5e5e8615038c34b93c05d5ca4e02c2e7fe3e96c7884def1da219e1f6`<br>Normal: `37ee90555800c268899fbcce2f5f05d659b9084c94aef91916de1707f0d8b5bb` |
 | **出處** | `rocss_uno@1.0`/me_spear_militia(`moors`), `vanilla@m2tw`/me_spear_militia(`moors`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_peasant_variant_moors.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_timurids_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_timurids_diff.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `3fa0da5e431cc6555d67d2be4f8f564d12815879b121419d94231da917487bc1`<br>Diffuse: `2f92f152a8602eed3b7fad325fde250ea3ba71896ba4229221556898177a0491`<br>Attachment: `ec71b185fa1d25f4990bde057d1e10c48e00746a9df4c6be3da6e135fac26352`<br>Normal: `37ee90555800c268899fbcce2f5f05d659b9084c94aef91916de1707f0d8b5bb` |
 | **出處** | `rocss_uno@1.0`/me_spear_militia(`timurids`), `vanilla@m2tw`/me_spear_militia(`timurids`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_peasant_variant_timurids.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_timurids_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_timurids_diff.texture` |
 
 ---
 
@@ -149,9 +149,9 @@
 | **精準資產 SHA256** | Mesh: `3fa0da5e431cc6555d67d2be4f8f564d12815879b121419d94231da917487bc1`<br>Diffuse: `1470ff9549377b28cdbf4dc72e2faf0bced8475474bfd0bff2baaf61b2b47f63`<br>Attachment: `bfb47033f86c8d49652f239fc11ad871f7af9407be6ddb6d682dfea6cec033e1`<br>Normal: `37ee90555800c268899fbcce2f5f05d659b9084c94aef91916de1707f0d8b5bb` |
 | **出處** | `rocss_uno@1.0`/me_spear_militia(`turks`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_peasant_variant_turks.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_timurids_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_timurids_diff.texture` |
 
 ---
 
@@ -170,8 +170,8 @@
 | **精準資產 SHA256** | Mesh: `3fa0da5e431cc6555d67d2be4f8f564d12815879b121419d94231da917487bc1`<br>Diffuse: `93c6273725c57098153d4da6ff50a1ab85d3e8fc923aa0a2a7edf08d1f9a6616`<br>Attachment: `bfb47033f86c8d49652f239fc11ad871f7af9407be6ddb6d682dfea6cec033e1`<br>Normal: `37ee90555800c268899fbcce2f5f05d659b9084c94aef91916de1707f0d8b5bb` |
 | **出處** | `vanilla@m2tw`/me_spear_militia(`turks`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_peasant_variant_turks.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_timurids_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_timurids_diff.texture` |
 
 ---

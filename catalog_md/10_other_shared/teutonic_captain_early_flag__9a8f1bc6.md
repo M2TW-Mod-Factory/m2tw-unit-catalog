@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `9a8f1bc655e67f4b48f6b202a0ed78a301472608a5cfa3a0a63bbfb6a6fbcfd3`<br>Diffuse: `8d5e95038235b9fc53d1ed8bde955b4fc1dd2f24520ddc55f7e7f46a520fb82e`<br>Attachment: `8a419a34403f1d577d026dc3850258f20567b376261b918191593fdac6cd90ea`<br>Normal: `d2b98eb692ee3c9856b23d10cedeb801ffb8eab8c61b2360452a3ffc4c2c4d19` |
 | **出處** | `sship@0.99b3`/teutonic_captain_early_flag(`merc`) |
 | **皮膚路徑** | `unit_models/bc_units/textures/koj_teutonic_diff.texture` |
-| **素體子網格** | `attachments3`: accessories_02, `attachments2`: knie_a (+1), `arms`: arms_01 (+1), `head`: head_01 (+1), `body`: body_B, `legs`: legs_large, `helmet`: helm_half (+4), `face`: face_01 (+1) |
+| **素體子網格** | `arms`: arms_01 (+1), `head`: head_01 (+1), `body`: body_B, `legs`: legs_large, `helmet`: helm_half (+4), `face`: face_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01, pole02, pole03, pole04, pole05), `primaryactive0` (sword_01, sword_02, axe_01, axe_02), `equipment0` (ceinture_01, ceinture_02)<br>配件貼圖：`unit_models/bc_units/textures/attach_teutonic_knights_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01, pole02, pole03, pole04, pole05), `attachments3` (accessories_02), `attachments2` (knie_a, knie_b), `primaryactive0` (sword_01, sword_02, axe_01, axe_02), `equipment0` (ceinture_01, ceinture_02)<br>配件貼圖：`unit_models/bc_units/textures/attach_teutonic_knights_diff.texture` |
 
 ---

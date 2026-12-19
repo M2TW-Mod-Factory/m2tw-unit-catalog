@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `5048892d9478117baa4a48bf70fb087517b0dbebfd4ca7c5769bc956cb787ecd`<br>Diffuse: `f0fccdd56916c826f10a83d285374c856893207ad861541c6cd08ed934b1d93b`<br>Attachment: `ff9723483a2f65d579ba4b1ccfdac4a931fc47667b91f661aaba7263110e33d7`<br>Normal: `ba92e09dca22f27451d0a36cdb9945ab57b2a5f06db39e2e751d7274db2e5958` |
 | **出處** | `roc_lma_ix@1.0`/al_haqa_infantry(`kwarezm`), `rocss_uno@1.0`/al_haqa_infantry(`kwarezm`) |
 | **皮膚路徑** | `unit_models/_units/me_light_mail_heavy_mail/textures/mtw2_me_light_mail_kwarezm.texture` |
-| **素體子網格** | `legs`: legs 2 (+2), `body`: Body 03 (+2), `attachments`: Cylinder06 (+1), `arms`: Arms03 (+2), `head`: head 2 (+4), `helmet`: Helmet 03 (+1), `hands`: hands_04 |
+| **素體子網格** | `legs`: legs 2 (+2), `body`: Body 03 (+2), `arms`: Arms03 (+2), `head`: head 2 (+4), `helmet`: Helmet 03 (+1), `hands`: hands_04 |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_11, scimitar primary_12), `primaryactive1` (scimitar primary_15), `shield0` (arab round regular_79)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_kwarezm_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder06, Cylinder07), `primaryactive0` (scimitar primary_11, scimitar primary_12), `primaryactive1` (scimitar primary_15), `shield0` (arab round regular_79)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_kwarezm_diff.texture` |
 
 ---

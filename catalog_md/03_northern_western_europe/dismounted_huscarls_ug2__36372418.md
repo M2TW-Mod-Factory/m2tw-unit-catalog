@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `3637241882db39797a32105e2edcca77800b109d76b9736f86b62cdf38d230e7`<br>Diffuse: `761f1fb7089b962341d0f5ed1b00880566d855c84710c516e57092cb0c713611`<br>Attachment: `d7ea89000a8686e0d636133f6c889fd18c5cd8b80192ae65361af1713bc80a3b`<br>Normal: `382bb03e348599db47532ba7e0f455d835295305df02123fd286a06157b58fb5` |
 | **出處** | `dlv_ext@6.2`/dismounted_huscarls_ug2(`denmark`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_denmark.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `attachments`: Satchle, `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
 | **動作清單** | `MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 133 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52, viking patterned_53, viking patterned_54, viking patterned_55, viking patterned_56, viking patterned_57, viking patterned_58), `primaryactive0` (1h axe primary_12), `primaryactive1` (1h axe primary_14, 1h axe primary_15, 1h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_denmark_diff.texture`, `unit_models/AttachmentSets/Final Danish_norway_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52, viking patterned_53, viking patterned_54, viking patterned_55, viking patterned_56, viking patterned_57, viking patterned_58), `primaryactive0` (1h axe primary_12), `primaryactive1` (1h axe primary_14, 1h axe primary_15, 1h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_denmark_diff.texture`, `unit_models/AttachmentSets/Final Danish_norway_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `3637241882db39797a32105e2edcca77800b109d76b9736f86b62cdf38d230e7`<br>Diffuse: `1fc88a6d63bced4ba9fed2869ced8b4e1880f84f06eab7f26dc1f5532c89978e`<br>Attachment: `03a60960b31c6387f1f3676f4d0cd0caaeee78709521ad49dc04f67daff51685`<br>Normal: `382bb03e348599db47532ba7e0f455d835295305df02123fd286a06157b58fb5` |
 | **出處** | `dlv_ext@6.2`/dismounted_huscarls_ug2(`norway`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_norway.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `attachments`: Satchle, `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
 | **動作清單** | `MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 133 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52, viking patterned_53, viking patterned_54, viking patterned_55, viking patterned_56, viking patterned_57, viking patterned_58), `primaryactive0` (1h axe primary_12), `primaryactive1` (1h axe primary_14, 1h axe primary_15, 1h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_denmark_diff.texture`, `unit_models/AttachmentSets/Final Danish_norway_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52, viking patterned_53, viking patterned_54, viking patterned_55, viking patterned_56, viking patterned_57, viking patterned_58), `primaryactive0` (1h axe primary_12), `primaryactive1` (1h axe primary_14, 1h axe primary_15, 1h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_denmark_diff.texture`, `unit_models/AttachmentSets/Final Danish_norway_diff.texture` |
 
 ---

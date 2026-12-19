@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `bf1b48117d36cc720f2420c66a4ba3d1cb2983494e1a40aa03c94ffa92d729aa`<br>Diffuse: `220cd06ee323d4cb20f54a078d6610cd80f3cf459167fc0ced2842819b5add01`<br>Attachment: `220cd06ee323d4cb20f54a078d6610cd80f3cf459167fc0ced2842819b5add01`<br>Normal: `9381d30f3ab6bfde66457a8116f8283dee884ddf92da62e0f78a8b3717717a41` |
 | **出處** | `hansoul_totalwar@1.0`/siam_civil_militia(`hungary`), `hansoul_totalwar@1.0`/siam_civil_militia(`slave`), `rise_of_tang@1.0`/siam_civil_militia(`Jin`), `rise_of_tang@1.0`/siam_civil_militia(`Qi`), `rise_of_tang@1.0`/siam_civil_militia(`Song`), `rise_of_tang@1.0`/siam_civil_militia(`Tibet`) ...（共 32 處） |
 | **皮膚路徑** | `unit_models/myanmar/textures/siam_civil_militia.texture` |
-| **素體子網格** | `waiyi`: waiyi (+2), `body`: Body1, `arms`: Arm4, `attachments`: Feet, `legs`: Leg2, `yaodai`: yaodai, `limbs`: limbs1 (+2), `toukui`: toukui2 (+3), `tou`: tou (+3), `attachments1`: shoulder |
+| **素體子網格** | `waiyi`: waiyi (+2), `body`: Body1, `arms`: Arm4, `legs`: Leg2, `yaodai`: yaodai, `limbs`: limbs1 (+2), `toukui`: toukui2 (+3), `tou`: tou (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02), `shield` (shield1, shield2, shield3, shield4)<br>配件貼圖：`unit_models/Myanmar/textures/siam_civil_militia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Feet), `primaryactive0` (sablia_01, sablia_02), `attachments1` (shoulder), `shield` (shield1, shield2, shield3, shield4)<br>配件貼圖：`unit_models/Myanmar/textures/siam_civil_militia.texture` |
 
 ---

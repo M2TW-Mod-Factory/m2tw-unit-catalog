@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `f2b082d3086dba94e237ce184e795603e814f72599412b1ac78d628ad272be38`<br>Diffuse: `fac2d242ece8032665882b55057c92a32c039ceae5b4110d797d740f9c6da921`<br>Attachment: `7f289e797ebf549e1ac4a2a450865abb755053f84cddaf9cf19d22db3d57e810`<br>Normal: `fd5fe11746fcd0f6bdcd132fbced7cd83b7077305fa5ed82f629ad4c8c11aa9f` |
 | **出處** | `thera@4.0`/dismounted_ritterbruder_ug1(`merc`), `thera@4.0`/dismounted_ritterbruder_ug1(`slave`), `thera@4.0`/valhal_horsesmen_ug1(`merc`), `thera@4.0`/valhal_horsesmen_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/dale_paladin.texture` |
-| **素體子網格** | `arms`: arms01 (+1), `legs`: legs01, `body`: body01 (+1), `attachments3`: barmica_01, `head`: face_01 (+2), `helmet`: helmet_08 (+2), `attachments02`: plates2, `acloak`: Cloak01, `fell`: fell01 (+1) |
+| **素體子網格** | `arms`: arms01 (+1), `legs`: legs01, `body`: body01 (+1), `head`: face_01 (+2), `helmet`: helmet_08 (+2), `acloak`: Cloak01, `fell`: fell01 (+1) |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword1, sword2), `shield0` (round_shield_01, round_shield_02, round_shield_03, round_shield_04, round_shield_05, round_shield_06)<br>配件貼圖：`unit_models/AttachmentSets/dale_equip3_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (barmica_01), `attachments02` (plates2), `primaryactive0` (sword1, sword2), `shield0` (round_shield_01, round_shield_02, round_shield_03, round_shield_04, round_shield_05, round_shield_06)<br>配件貼圖：`unit_models/AttachmentSets/dale_equip3_diff.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `469b53c1c557982c7ec6a486d787d50103b6a3e8da7cff794d1160f0cf512bac`<br>Diffuse: `3a2600949e9d42721410a3dec56d4435d69661474bc49d0750b118b72e4ed6c4`<br>Attachment: `99a630a22c1d8719a6c037902c3af39a2c0446ffe76912ff9bd95274c15ac0ca`<br>Normal: `9f5882dfa9c2eaf2033579804c24ee99ddd63d20893232a1b64070730532643c` |
 | **出處** | `sigh_of_empire@1.0`/hand_canno(`denmark`), `sigh_of_empire@1.0`/hand_canno(`hre`), `sigh_of_empire@1.0`/hand_canno(`merc`), `sigh_of_empire@1.0`/hand_canno(`milan`), `sigh_of_empire@1.0`/hand_canno(`moors`), `sigh_of_empire@1.0`/hand_canno(`papal_states`) ...（共 20 處） |
 | **皮膚路徑** | `unit_models/_units/huai/textures/new_army1.texture` |
-| **素體子網格** | `beibao`: beibao1, `head`: face_05 (+3), `helmet`: Helmet_02, `maozi`: maozi, `limbs`: limbs1 (+1), `xiezi`: xiezi, `zhifu`: zhifu, `attachments2`: flaga_02 (+2), `zhuangshi`: zhuangshi_02 (+1) |
+| **素體子網格** | `beibao`: beibao1, `head`: face_05 (+3), `helmet`: Helmet_02, `maozi`: maozi, `limbs`: limbs1 (+1), `xiezi`: xiezi, `zhifu`: zhifu, `zhuangshi`: zhuangshi_02 (+1) |
 | **動作清單** | `MTW2_Crew_Ribault` (`crew_left`, `crew_rear`, `crew_rear_to_crew_stand`, `crew_stand_to_push`, `default`, `push`, `push_to_crew_stand`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/_Units/Huai/textures/xinjunpaobing.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `attachments2` (flaga_02, flaga_01, flaga_03)<br>配件貼圖：`unit_models/_Units/Huai/textures/xinjunpaobing.texture` |
 
 ---

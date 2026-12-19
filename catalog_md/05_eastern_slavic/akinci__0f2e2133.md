@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0f2e21332780d193d84746db48839836fabfddd1e197492eb7c23f3bac7205f4`<br>Diffuse: `5402d08e840f1e6b3a824cd1632730957da291b66ae9f460d321bc6d3f8c1b11`<br>Normal: `6a1b5c8a6834ce2139d5f8720b0ffcbf6c5208773c57372929bef75901d9becf` |
 | **出處** | `1648_thirty_years_of_war@2.0`/akinci(`osmanen`), `1648_thirty_years_of_war@2.0`/akinci(`slave`) |
 | **皮膚路徑** | `unit_models/osmanen/textures/akinci.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01, `attachments1`: attatchment, `buegel`: buegel |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `buegel`: buegel |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (quiver), `primaryactive0` (cav composite bow_20), `secondaryactive0` (saeble_secondary, cav spear_74)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `attachments2` (quiver), `attachments1` (attatchment), `primaryactive0` (cav composite bow_20), `secondaryactive0` (saeble_secondary, cav spear_74)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_merc_diff.texture` |
 
 ---

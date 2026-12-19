@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `8c9b75d4a5448ba7b2d85b240c718453119d8bc2215c1676e9e6a5117bd326c9`<br>Diffuse: `5062b90497c703eaf6a554698da536dfd183e74164c820a74313ee8721c944b4`<br>Attachment: `5062b90497c703eaf6a554698da536dfd183e74164c820a74313ee8721c944b4`<br>Normal: `37f70a6efdc787afaec87c3801672f4b810f36ff178acff33407c3cd705a3473` |
 | **出處** | `testw@2.02.2`/rg_nomad_archers(`moors`), `testw@2.02.2`/rg_nomad_archers(`slave`), `testw@2.02.2`/rg_nomad_archers(`spain`) |
 | **皮膚路徑** | `unit_models/_units/redguard/textures/norg_tx.texture` |
-| **素體子網格** | `arms`: ln_gothic_arms_03, `legs`: ln_gothic_legs_02, `body`: ln_gothic_body_01 (+1), `attachments03`: Belt01, `tkan`: Plane01, `head`: B_N_Redguard_M_Neck (+3), `helmet`: scarf_01 |
+| **素體子網格** | `arms`: ln_gothic_arms_03, `legs`: ln_gothic_legs_02, `body`: ln_gothic_body_01 (+1), `tkan`: Plane01, `head`: B_N_Redguard_M_Neck (+3), `helmet`: scarf_01 |
 | **動作清單** | `MTW2_Fast_Shortbowman_String` (`default`, `run`)<br>`MTW2_Fast_Knifeman` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment` (ln_gothic_body_02), `primaryactive0` (Bow1), `quiver` (quiver, quiver01), `secondaryactive0` (scimitar primary_38), `shieldactive0` (strela)<br>配件貼圖：`unit_models/_Units/redguard/textures/norg_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment` (ln_gothic_body_02), `attachments03` (Belt01), `primaryactive0` (Bow1), `quiver` (quiver, quiver01), `secondaryactive0` (scimitar primary_38), `shieldactive0` (strela)<br>配件貼圖：`unit_models/_Units/redguard/textures/norg_tx.texture` |
 
 ---

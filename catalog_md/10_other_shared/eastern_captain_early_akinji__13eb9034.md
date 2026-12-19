@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `41bbe0e8b4b9e5940eef12a0b823ca79372c3e19cef2e0c31a0c083056c258d1`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_akinji(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_akinji_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_akinji_Royal_Early.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `9e0fd64280f58b3af95ecd0d4658d9791b871b80d8f16c097fbc3d1840527db8`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_alani(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_alani_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_alani_Royal_Early.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `4833d2c49fa13b9cbf77d208bb8c5780e3fbd7d8f066f62239678a915ec840b7`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_andal(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_andal_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_andal_Royal_Early.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `c6cbd7e93cc724f9a277e5f235ab8ac0a7354d062a4fdce9d1fb078437715c67`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_antiochia(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_antiochia_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_antiochia_Royal_Early.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `6b09afa4269e2acbae83afabbd9e6ba3a3625c87647df6b5cbb01dd889b3eaeb`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_arabia(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_arabia_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_arabia_Royal_Early.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `ead9329647d5709cc88a0ca53067de14e5b46cbbe164dc8cde1c946797b72414`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_azeri(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_azeri_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_azeri_Royal_Early.texture` |
 
 ---
 
@@ -149,9 +149,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `3031812fbe6108f52671790d73831de302d016627f220762bbc2dbea7f144200`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_banu(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_banu_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_banu_Royal_Early.texture` |
 
 ---
 
@@ -170,9 +170,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `a17c9df3d5bbe7686cbb4b576ef3ab77928b1bde4e02bd60204ad38e8b7449e7`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_berber(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_berber_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_berber_Royal_Early.texture` |
 
 ---
 
@@ -191,9 +191,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `9fad1b60dc1831943d4f94a1da11b44ed6a9a1fd79e8fc66418ceab4b5845a69`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_desert(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_desert_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_desert_Royal_Early.texture` |
 
 ---
 
@@ -212,9 +212,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `f02f89fc0795dbf54f84f6b67156d4e5e5ebb122a6df2a254987b067a29c56c5`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_fatimid(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_fatimid_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_fatimid_Royal_Early.texture` |
 
 ---
 
@@ -233,9 +233,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `4ff50dc4c4d2a97745bf8b19fe2d35d2e5ba240f2bf8a7a14b06b03ed6f0ff07`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_fitiyan(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_fytiyan_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_fytiyan_Royal_Early.texture` |
 
 ---
 
@@ -254,9 +254,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `6a0ab38d2adab6482beb4546a72e2f55256520152053eb8a0f72c1716d0e64d7`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_guanci(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_guanci_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_guanci_Royal_Early.texture` |
 
 ---
 
@@ -275,9 +275,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `cbcbf5688a480c01a50f0bc2de351d5df4700872f5970bbc3c9a9ab3a4c526d4`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_hashi(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_hashi_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_hashi_Royal_Early.texture` |
 
 ---
 
@@ -296,9 +296,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `4b110fa0fde19c1263b5c8518154713d3d37029ea6c3487ebaa0d1fe1045365d`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_kazaki(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_kazaki_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_kazaki_Royal_Early.texture` |
 
 ---
 
@@ -317,9 +317,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `086766442f0869e79ef3e922023e285d43ac837cf166277ad16e5e6799aa5a58`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_khazar(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_khazar_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_khazar_Royal_Early.texture` |
 
 ---
 
@@ -338,9 +338,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `810db0fdf7cf6fa3ee2ed4f4c3c9b70cde38364cac679c018d76754198794f57`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_khwarzhem(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_khwarzhem_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_khwarzhem_Royal_Early.texture` |
 
 ---
 
@@ -359,9 +359,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `3a43b167f6232fe0938449a2888733ea73d440ebd1e8422c06536f3aa1c0834d`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_kiev(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_kiev_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_kiev_Royal_Early.texture` |
 
 ---
 
@@ -380,9 +380,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `51d27c5092d44ec330b82a3d1aa86d5783e7410a02c17cd5474007bfe72f1630`<br>Attachment: `24d74b8a0f6df35c4ce534a98e66b7e0f422dd74fb2783b086a1a3a36b9d4e5c`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_kingdom(`zenghids`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_zengh.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_baybars_Royal_Early.texture`, `unit_models/AttachmentSets/final general_slave_atabeg_Royal_Early.texture`, `unit_models/AttachmentSets/final general_slave_khalifa_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_baybars_Royal_Early.texture`, `unit_models/AttachmentSets/final general_slave_atabeg_Royal_Early.texture`, `unit_models/AttachmentSets/final general_slave_khalifa_Royal_Early.texture` |
 
 ---
 
@@ -401,9 +401,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `247c133115420f8cc4f5bbffa47618a7ea62e6d244e8c9a9c9052f3ed64c7f8f`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_kipchaq(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_kipchaq_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_kipchaq_Royal_Early.texture` |
 
 ---
 
@@ -422,9 +422,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `5dcf5d75589e280c0f9dc0e14c31ae8f08bdb90dcdebf32ebbc4912d91ee80e7`<br>Attachment: `fc1c1ff745419623e9e3107fcf8b5f2badc56deba346dcd98e9269556383fbbc`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_makuria(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_makuria.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_makuria_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_makuria_Royal_Early.texture` |
 
 ---
 
@@ -443,9 +443,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `b0532137896e835234b9f059523dd0a68650f080179ef8f376133d4749d3bac7`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_palermo(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_palermo_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_palermo_Royal_Early.texture` |
 
 ---
 
@@ -464,9 +464,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `ed66f98807e08d2dcce7504169abadf5d203cadb33ff3b6621681e8adab6378b`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_peceneg(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_peceneg_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_peceneg_Royal_Early.texture` |
 
 ---
 
@@ -485,9 +485,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `3dbba126afeb1e86eae2b16a2e225724a02ed728f372c9756e98077278ed08e7`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_rostov(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_rostov_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_rostov_Royal_Early.texture` |
 
 ---
 
@@ -506,9 +506,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `b75e8fc458e475b4ad96a588e35c1918d1559d06f53454eaeb17a579231dff1d`<br>Attachment: `53042fceb3b3b692e8a29583e2bea624a9e34b2466b86cc810bc82cb05735635`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_royal(`emirs`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_egypt.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_moors_Royal_Early.texture`, `unit_models/AttachmentSets/final general_egypt_Royal_Early.texture`, `unit_models/AttachmentSets/final general_emirs_Royal_Early.texture`, `unit_models/AttachmentSets/final general_zengh_Royal_Early.texture`, `unit_models/AttachmentSets/final general_turks_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_moors_Royal_Early.texture`, `unit_models/AttachmentSets/final general_egypt_Royal_Early.texture`, `unit_models/AttachmentSets/final general_emirs_Royal_Early.texture`, `unit_models/AttachmentSets/final general_zengh_Royal_Early.texture`, `unit_models/AttachmentSets/final general_turks_Royal_Early.texture` |
 
 ---
 
@@ -527,9 +527,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `65c26ec4cbffe8ce828de6e249142cd8509b11995687f01865a73fe3ac017f0b`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_royal(`aztecs`), `bellum_crucis@7.0`/eastern_captain_early_royal(`merc`), `bellum_crucis@7.0`/eastern_captain_early_royal(`slave`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_moors_Royal_Early.texture`, `unit_models/AttachmentSets/final general_egypt_Royal_Early.texture`, `unit_models/AttachmentSets/final general_emirs_Royal_Early.texture`, `unit_models/AttachmentSets/final general_zengh_Royal_Early.texture`, `unit_models/AttachmentSets/final general_turks_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_moors_Royal_Early.texture`, `unit_models/AttachmentSets/final general_egypt_Royal_Early.texture`, `unit_models/AttachmentSets/final general_emirs_Royal_Early.texture`, `unit_models/AttachmentSets/final general_zengh_Royal_Early.texture`, `unit_models/AttachmentSets/final general_turks_Royal_Early.texture` |
 
 ---
 
@@ -548,9 +548,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `51d27c5092d44ec330b82a3d1aa86d5783e7410a02c17cd5474007bfe72f1630`<br>Attachment: `2636bb87b63071e4732bb65a23026d7242b792d10b171281e7576069a1e4e073`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_royal(`zenghids`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_zengh.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_moors_Royal_Early.texture`, `unit_models/AttachmentSets/final general_egypt_Royal_Early.texture`, `unit_models/AttachmentSets/final general_emirs_Royal_Early.texture`, `unit_models/AttachmentSets/final general_zengh_Royal_Early.texture`, `unit_models/AttachmentSets/final general_turks_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_moors_Royal_Early.texture`, `unit_models/AttachmentSets/final general_egypt_Royal_Early.texture`, `unit_models/AttachmentSets/final general_emirs_Royal_Early.texture`, `unit_models/AttachmentSets/final general_zengh_Royal_Early.texture`, `unit_models/AttachmentSets/final general_turks_Royal_Early.texture` |
 
 ---
 
@@ -569,9 +569,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `4ed47cd63c6a6bfcf1d6d85a39ab01907d9b4656f151189f17b3edf1c797f490`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_sala(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_sala_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_sala_Royal_Early.texture` |
 
 ---
 
@@ -590,9 +590,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `8289d2fd62f77e61763046264a98d9bc7da468746c87421b68e2f1d44517e602`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_seljuk(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_seljuk_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_seljuk_Royal_Early.texture` |
 
 ---
 
@@ -611,9 +611,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `bea053d67fcdd5565cc1cf58fb6c25c059f38a998253eb26a64afa6773e33ad6`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_shirvans(`merc`), `bellum_crucis@7.0`/eastern_captain_early_shirvans(`slave`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_shirvans_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_shirvans_Royal_Early.texture` |
 
 ---
 
@@ -632,9 +632,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `96485bb2d0da76718c1471756f480ef55b683cb3bff689697c288b1878aa66ae`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_suzdal(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_suzdal_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_suzdal_Royal_Early.texture` |
 
 ---
 
@@ -653,9 +653,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `f053ad3e42dc388fb5f0c3e61fa3ab57552408ca6056b180d27b9791e9435ed3`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_taqlaq(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_taqlaq_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_taqlaq_Royal_Early.texture` |
 
 ---
 
@@ -674,9 +674,9 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `66da4b0070e773386cf9dd19357b1827e845fb8d61f50f33c45fef607eeb9c0b`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_tuareg(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_tuareg_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_tuareg_Royal_Early.texture` |
 
 ---
 
@@ -695,8 +695,8 @@
 | **精準資產 SHA256** | Mesh: `13eb9034869c57e0e28a2267619a66d1dfce19ed92a0c3ed4e0285b259f490c1`<br>Diffuse: `3ae233d7bb705b9b3465ea8f2a34671096503f272bb218d87ef28641ae63a86a`<br>Attachment: `68895f45c692b7e8f1c401f24b1f795f7fa2fa05db34df7b6a6a323a014e5d63`<br>Normal: `87e6b564c99851e0bc2f2683c9522acd9295b68262cddeffbf42d0b764f0c702` |
 | **出處** | `bellum_crucis@7.0`/eastern_captain_early_turkman(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/islamic_captain_rebels.texture` |
-| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1), `attachments2`: attatchment_01 |
+| **素體子網格** | `body`: default, `protezione`: protezione2, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_turkman_Royal_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (scimitar primary_3), `attachments2` (attatchment_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_slave_turkman_Royal_Early.texture` |
 
 ---

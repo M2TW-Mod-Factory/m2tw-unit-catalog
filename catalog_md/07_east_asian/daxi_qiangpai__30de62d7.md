@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `30de62d725e6b8fd09a50ed49bc9ee3e31ed0c536bb2f46a67f67f17229d14a8`<br>Diffuse: `d1d50833233966e953a3b0d27fda37e97db3c5b012d4ff1b1fe7c17a0af942d6`<br>Attachment: `4d6ee205f95cea7fd6b17b6472fe69aab1d225ac6cf375a151a23799c7e538a0`<br>Normal: `27a4258d9c3b3ab211ef0ebc1072793f630cb524f33790f2d85ee6a6b1f100a3` |
 | **出處** | `hansoul_totalwar@1.0`/daxi_qiangpai(`hanhund`), `hansoul_totalwar@1.0`/daxi_qiangpai(`hre`), `hansoul_totalwar@1.0`/daxi_qiangpai(`slave`), `hansoul_totalwar@1.0`/daxi_qiangpai(`turks`) |
 | **皮膚路徑** | `unit_models/qing/textures/daxi_infantry.texture` |
-| **素體子網格** | `maozi`: maozi1 (+4), `skin`: skin001 (+3), `legs`: leg_01 (+2), `attachments20`: wrist_holder, `attachments21`: wraist_holder, `attachments3`: waistHolder, `attachments1`: shoulder, `attachments123`: arm03 (+2), `attachments212`: weijin01 (+1), `body`: Body |
+| **素體子網格** | `maozi`: maozi1 (+4), `skin`: skin001 (+3), `legs`: leg_01 (+2), `body`: Body |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (nj_yuandun _1, nj_yuandun _2), `primaryactive0` (sablia_02)<br>配件貼圖：`unit_models/qing/textures/daxi_dun.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (nj_yuandun _1, nj_yuandun _2), `primaryactive0` (sablia_02), `attachments20` (wrist_holder), `attachments21` (wraist_holder), `attachments3` (waistHolder), `attachments1` (shoulder), `attachments123` (arm03, arm02, arm01), `attachments212` (weijin01, weijin02)<br>配件貼圖：`unit_models/qing/textures/daxi_dun.texture` |
 
 ---

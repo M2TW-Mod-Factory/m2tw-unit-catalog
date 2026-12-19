@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `40d197d277300fb921e4baafc47ef29efc6111b9f73fb1e5ed3ffed46d40f437`<br>Diffuse: `19fdde4e9e70859bcf63076ff22056be8a72dd8f192a76c4fa73f2496feef093`<br>Attachment: `e8c7f6a92a7930affe61b1a04fc9b2b19929ac26ed44512ab6082998c23d343e`<br>Normal: `7448d79818f8ed952f0daa990769d8d8fa285557b572c75ba28c6af7ab1f07d0` |
 | **出處** | `thera@4.0`/polish_retainers(`russia`), `thera@4.0`/polish_retainers(`slave`) |
 | **皮膚路徑** | `unit_models/_units/poland/textures/woodster_lithuania_armor.texture` |
-| **素體子網格** | `head`: head_14 (+6), `body`: Body 08 (+2), `legs`: legs 08 (+2), `arms`: Arms09 (+2), `hands`: hands_06, `helmet`: Head_Band (+4), `attachments1`: accessories_01 |
+| **素體子網格** | `head`: head_14 (+6), `body`: Body 08 (+2), `legs`: legs 08 (+2), `arms`: Arms09 (+2), `hands`: hands_06, `helmet`: Head_Band (+4) |
 | **動作清單** | `MTW2_Fast_2H_Axe` (`default`, `run`)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `primaryactive0` (2h axe primary_15, 2h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/prus_midle_spearman_stuff_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `attachments1` (accessories_01), `primaryactive0` (2h axe primary_15, 2h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/prus_midle_spearman_stuff_diff.texture` |
 
 ---

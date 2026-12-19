@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `3560eec87e8b54d8cafb30e3fc99d2e8dad4eda5d0f817411ab7f8580990361b`<br>Diffuse: `9ecb318bb1fbd1e3595b9999c5304eb8e27084db14348eefb8dd6af5ccd813b5`<br>Normal: `edb153faf475a7849317c48998847cfe45fa27cf277f7d326a960d6fe07b6144` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_timur(`slave`), `fall_of_constantinople@2.0.13`/mount_timur(`tatars`), `tsardoms@3.0.15`/mount_timur(`slave`), `tsardoms@3.0.15`/mount_timur(`timurids`) |
 | **皮膚路徑** | `unit_models/mounts/me_armoured_horse/textures/timurid_armored_horse.texture` |
-| **素體子網格** | `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horse_01 (+3), `barding`: barding_1 (+3) |
+| **素體子網格** | `body`: heavy_horse_01 (+3), `barding`: barding_1 (+3) |
 | **動作清單** | `fs_heavy_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---

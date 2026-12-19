@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `1fd67847ff87d6b161cf7d9633341f908aaa976f4b80465c05bfcec9882ef3c9`<br>Diffuse: `4c0188d194f2c752bf3e1f2e66cc4ca603bd1bf74fc72d6035a272384b111ccd`<br>Attachment: `c89ad2f92962359819c7b326266405ee48102b606d70793153f25fb4069ae778`<br>Normal: `a9e0ab3d281a0f3732d947ca6140170493a3b9b127172645fdc3d5daf5d85840` |
 | **出處** | `hansoul_totalwar@1.0`/ld_infantry(`france`), `hansoul_totalwar@1.0`/ld_infantry(`slave`) |
 | **皮膚路徑** | `unit_models/guanning/textures/ningyuanwei.texture` |
-| **素體子網格** | `tou`: tou1 (+3), `band`: band3 (+2), `hnd`: hnd, `leg`: leg3 (+2), `sleeve`: sleeve_02 (+2), `helmet`: Helmet_01, `armour`: armour2 (+2), `sheath`: sheath_01, `huxiang`: huxiang1 (+2), `attachments7`: flaga_02 (+1), `yumao`: yumao_01 |
+| **素體子網格** | `tou`: tou1 (+3), `band`: band3 (+2), `hnd`: hnd, `leg`: leg3 (+2), `sleeve`: sleeve_02 (+2), `helmet`: Helmet_01, `armour`: armour2 (+2), `huxiang`: huxiang1 (+2), `yumao`: yumao_01 |
 | **動作清單** | `MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 137 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield0` (nj_yuandun2, nj_yuandun1, nj_yuandun3)<br>配件貼圖：`unit_models/ming/attachments/xinshiwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `sheath` (sheath_01), `attachments7` (flaga_02, flaga_05), `shield0` (nj_yuandun2, nj_yuandun1, nj_yuandun3)<br>配件貼圖：`unit_models/ming/attachments/xinshiwuqi.texture` |
 
 ---

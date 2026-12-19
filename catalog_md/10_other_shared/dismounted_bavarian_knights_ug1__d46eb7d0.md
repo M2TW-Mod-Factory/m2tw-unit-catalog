@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `d46eb7d045792781f64ac2fc3cd6a5c433a1fa155344d8a241b0e686d51fa7f2`<br>Diffuse: `a038bfd004b748d475edcbd8af5b9e7624569c1791eb8954a0f41d044ba7233b`<br>Attachment: `8d098d15c39a93afe5d01f9a3d5df41de312e3868a7bebcb9ed081060b730ffc`<br>Normal: `62512e165e7434e45f4c8d6a335d33a7291a30a6b06d2d05bc49bfbf773c62fe` |
 | **出處** | `fall_of_constantinople@2.0.13`/dismounted_bavarian_knights_ug1(`austria`), `fall_of_constantinople@2.0.13`/dismounted_bavarian_knights_ug1(`bavaria`), `fall_of_constantinople@2.0.13`/dismounted_bavarian_knights_ug1(`bohemia`), `fall_of_constantinople@2.0.13`/dismounted_bavarian_knights_ug1(`slave`), `fall_of_constantinople@2.0.13`/dismounted_bavarian_knights_ug1(`switzerland`), `roc_lma_ix@1.0`/dismounted_bavarian_knights_ug1(`hre`) ...（共 18 處） |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/bavarian_knights_ug1.texture` |
-| **素體子網格** | `legs`: leg_01, `attachments2`: perchatki_03, `helmet`: helmet2 (+4), `face`: face1 (+2), `body`: body_1 (+4) |
+| **素體子網格** | `legs`: leg_01, `helmet`: helmet2 (+4), `face`: face1 (+2), `body`: body_1 (+4) |
 | **動作清單** | `MTW2_Slow_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 198 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (sword_nozhna_01), `primaryactive0` (mace_01, mace_02, mace_03, warhammer_02, warhammer_03)<br>配件貼圖：`unit_models/_Units/bavaria/attachments/bavarian_bodyguard_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (perchatki_03), `attachments3` (sword_nozhna_01), `primaryactive0` (mace_01, mace_02, mace_03, warhammer_02, warhammer_03)<br>配件貼圖：`unit_models/_Units/bavaria/attachments/bavarian_bodyguard_ug1_att.texture` |
 
 ---

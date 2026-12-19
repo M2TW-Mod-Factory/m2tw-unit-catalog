@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `48dc0781acde3f5528118f1c7b9e48dd9a35123b7b86bc0fd6107a0fb15c5ff4`<br>Diffuse: `3c976748a1217da4f8d33ca752c5e5b5ae766047f2fcf7b6fa664e918ef8801a`<br>Attachment: `7c1ddfcccca8dbd3db41e74609bd30f7dfc7563d56205d38ab363507dba4005c`<br>Normal: `6c8e4652e2036197c3b4b7b077b74c6728600a62ca1d8df7b6c5348bed3e09e8` |
 | **出處** | `thera@4.0`/bedouin_camel_riders(`merc`), `thera@4.0`/bedouin_camel_riders(`slave`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/en_tmail_tmail_harad.texture` |
-| **素體子網格** | `body`: body_01 (+2), `legs`: legs_02 (+1), `hands`: hands_02, `helmet`: scarf_padded_01 (+4), `attachments02`: brosche01 (+1), `attachments3`: gauntlet_01  (+1), `attachments05`: kragen01 (+1), `arms`: arms_02 (+1) |
+| **素體子網格** | `body`: body_01 (+2), `legs`: legs_02 (+1), `hands`: hands_02, `helmet`: scarf_padded_01 (+4), `arms`: arms_02 (+1) |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (flag_38, quiver_61, quiver_62, quiver_63), `primaryactive0` (composite bow_17), `primaryactive1` (composite bow_18, composite bow_19), `secondaryactive0` (sword secondary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_harad_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (flag_38, quiver_61, quiver_62, quiver_63), `primaryactive0` (composite bow_17), `primaryactive1` (composite bow_18, composite bow_19), `attachments02` (brosche01, brosche02), `attachments3` (gauntlet_01 , gauntlet_02 ), `attachments05` (kragen01, kragen02), `secondaryactive0` (sword secondary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_harad_diff.texture` |
 
 ---

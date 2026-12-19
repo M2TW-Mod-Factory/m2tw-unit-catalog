@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `224aca27bd90beb7f03fd09825eb9416b6b5493f9fac77393a5d62d3ece50e87`<br>Diffuse: `ab146b9dce5e3e4820e034068ef531c06bbc96fd79aa96805cf7f5a362fcdc34`<br>Attachment: `c835074c0c52f5ecb75777997d771d993e14efdd01c7a8a907ac981b6d3e5479`<br>Normal: `ed68c8d42bce2a6db5a1f12e6038acc52ad964638a0ae001831087f618f940aa` |
 | **出處** | `hansoul_totalwar@1.0`/yijunjiangjunzhangqi(`france`) |
 | **皮膚路徑** | `unit_models/qing/textures/nongmingweidui.texture` |
-| **素體子網格** | `dao`: dao, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `boy`: boy |
+| **素體子網格** | `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `boy`: boy |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01)<br>配件貼圖：`unit_models/qing/textures/yijunjiangjunzhangqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao), `shield0` (pole01)<br>配件貼圖：`unit_models/qing/textures/yijunjiangjunzhangqi.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `224aca27bd90beb7f03fd09825eb9416b6b5493f9fac77393a5d62d3ece50e87`<br>Diffuse: `75e67e08bfdda6d84e99c98524e93e79154f4a8f89ee32fac08c2e35d8339650`<br>Attachment: `c835074c0c52f5ecb75777997d771d993e14efdd01c7a8a907ac981b6d3e5479`<br>Normal: `870b61d6e74004ab50ed725abab2bf167db721b50c866cc860643ef04323163f` |
 | **出處** | `hansoul_totalwar@1.0`/yijunjiangjunzhangqi(`poland`) |
 | **皮膚路徑** | `unit_models/qing/textures/nongmingweidui_luo.texture` |
-| **素體子網格** | `dao`: dao, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `boy`: boy |
+| **素體子網格** | `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `boy`: boy |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01)<br>配件貼圖：`unit_models/qing/textures/yijunjiangjunzhangqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao), `shield0` (pole01)<br>配件貼圖：`unit_models/qing/textures/yijunjiangjunzhangqi.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `224aca27bd90beb7f03fd09825eb9416b6b5493f9fac77393a5d62d3ece50e87`<br>Diffuse: `535fd62a59bd2fdc014ad0596425d96cec72333587463787723b454372302db2`<br>Attachment: `c835074c0c52f5ecb75777997d771d993e14efdd01c7a8a907ac981b6d3e5479`<br>Normal: `870b61d6e74004ab50ed725abab2bf167db721b50c866cc860643ef04323163f` |
 | **出處** | `hansoul_totalwar@1.0`/yijunjiangjunzhangqi(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/nongmingweidui_zei.texture` |
-| **素體子網格** | `dao`: dao, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `boy`: boy |
+| **素體子網格** | `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `boy`: boy |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01)<br>配件貼圖：`unit_models/qing/textures/yijunjiangjunzhangqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao), `shield0` (pole01)<br>配件貼圖：`unit_models/qing/textures/yijunjiangjunzhangqi.texture` |
 
 ---
 
@@ -86,8 +86,8 @@
 | **精準資產 SHA256** | Mesh: `224aca27bd90beb7f03fd09825eb9416b6b5493f9fac77393a5d62d3ece50e87`<br>Diffuse: `f4336b662997ec75d5418445fe6e188ae13e40c3b68be51130150451fabdb59b`<br>Attachment: `c835074c0c52f5ecb75777997d771d993e14efdd01c7a8a907ac981b6d3e5479`<br>Normal: `870b61d6e74004ab50ed725abab2bf167db721b50c866cc860643ef04323163f` |
 | **出處** | `hansoul_totalwar@1.0`/yijunjiangjunzhangqi(`merc`), `hansoul_totalwar@1.0`/yijunjiangjunzhangqi(`spain`) |
 | **皮膚路徑** | `unit_models/qing/textures/nongmingweidui_daxi.texture` |
-| **素體子網格** | `dao`: dao, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `boy`: boy |
+| **素體子網格** | `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `boy`: boy |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01)<br>配件貼圖：`unit_models/qing/textures/yijunjiangjunzhangqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao), `shield0` (pole01)<br>配件貼圖：`unit_models/qing/textures/yijunjiangjunzhangqi.texture` |
 
 ---

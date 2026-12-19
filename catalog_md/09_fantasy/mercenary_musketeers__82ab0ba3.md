@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `82ab0ba3c768588d7b3ed3fc36c5309a79f41f8560a535458f76d323f4707ad8`<br>Diffuse: `a6e02959d5342747c525df9b16dde7841654230c0f924611f0959c9081231fda`<br>Attachment: `893334fdebf9b69b59b6933bc9363c42e3cc56c524b61e5af2b4cedbfbfb3802`<br>Normal: `00f732b956685b16fb237783f2af137d4ef5277dac0c38ef3730d68e900409b9` |
 | **出處** | `thera@4.0`/mercenary_musketeers(`merc`) |
 | **皮膚路徑** | `unit_models/_units/mercenary/textures/musket_merc_poland.texture` |
-| **素體子網格** | `head`: head_01 (+5), `body`: Body 5 (+3), `helmet`: helmet02 (+3), `legs`: Legs_Mail_01 (+1), `attachments1`: Helmet_accent_01 (+1), `attachments2`: strap_01, `attachments3`: field_sign01 (+1), `arms`: arms_mail_01 (+1) |
+| **素體子網格** | `head`: head_01 (+5), `body`: Body 5 (+3), `helmet`: helmet02 (+3), `legs`: Legs_Mail_01 (+1), `arms`: arms_mail_01 (+1) |
 | **動作清單** | `MTW2_Fast_Musket` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `ramrod0` (hand ramrod_42), `equipment20` (powderbag_43, powderbag_44, powderbag_45), `primaryactive0` (musket_30)<br>配件貼圖：`unit_models/_Units/Weapons/firearms.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `attachments1` (Helmet_accent_01, Helmet_accent_02), `ramrod0` (hand ramrod_42), `attachments2` (strap_01), `equipment20` (powderbag_43, powderbag_44, powderbag_45), `attachments3` (field_sign01, Field_sign03), `primaryactive0` (musket_30)<br>配件貼圖：`unit_models/_Units/Weapons/firearms.texture` |
 
 ---

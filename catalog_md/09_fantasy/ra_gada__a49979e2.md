@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a49979e2d715517b0e6fad025851982ddc881b1ed2f4dd54684929add7be5810`<br>Diffuse: `930121255cef628701d7621f2135add9a3a3bea9ba401063fc3a5073ba84e582`<br>Attachment: `930121255cef628701d7621f2135add9a3a3bea9ba401063fc3a5073ba84e582`<br>Normal: `6bb95c5597900169593cd6b2ed88ceb56689f23eb049b802b890fc8bf27b9ee0` |
 | **出處** | `testw@2.02.2`/ra_gada(`moors`), `testw@2.02.2`/ra_gada(`slave`) |
 | **皮膚路徑** | `unit_models/_units/redguard/textures/raga_tx.texture` |
-| **素體子網格** | `legs`: Legs_03, `head`: B_N_Redguard_M_Neck (+3), `bodyragada`: Body_2_Trim_plain01, `attachments`: Sash01, `arms`: Arms02, `beltround`: Cone01, `helmet`: Helmet01 (+1), `neck`: Neck, `coif`: CoifHelmet, `cape`: Cape01, `legsfootarmor`: Footarmor, `plates`: Plates, `legsarmor`: LegArmor, `gloves`: Gloves, `legspelt`: Pelt |
+| **素體子網格** | `legs`: Legs_03, `head`: B_N_Redguard_M_Neck (+3), `bodyragada`: Body_2_Trim_plain01, `arms`: Arms02, `beltround`: Cone01, `helmet`: Helmet01 (+1), `neck`: Neck, `coif`: CoifHelmet, `cape`: Cape01, `legsfootarmor`: Footarmor, `plates`: Plates, `legsarmor`: LegArmor, `gloves`: Gloves, `legspelt`: Pelt |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`body` (MaskHelmet), `shield` (Shield01), `primaryactive0` (Sword, Sword01)<br>配件貼圖：`unit_models/_Units/redguard/textures/raga_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Sash01), `body` (MaskHelmet), `shield` (Shield01), `primaryactive0` (Sword, Sword01)<br>配件貼圖：`unit_models/_Units/redguard/textures/raga_tx.texture` |
 
 ---

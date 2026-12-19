@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `fb8d1f4c9950fb2a6d0eb72a05ba247b48e674d8cbaff62b081607f4d59f9608`<br>Diffuse: `617e7dfc8bc6b7168f036dc4c92949b394a12545a02072c4766b245d6291038f`<br>Attachment: `4a7384451cfc03c26c7cf146029d1048c0a83374de509dab1cde12ec7bd88b51`<br>Normal: `d872ec015767248a39e247b14996908df231fa5ced81b96ee3dc9447ee3d2d06` |
 | **出處** | `rise_of_tang@1.0`/song_ranger(`Song`), `rise_of_tang@1.0`/song_ranger(`slave`) |
 | **皮膚路徑** | `unit_models/_units/song/textures/song_ranger.texture` |
-| **素體子網格** | `body`: body, `handfeet`: handfeet, `attachments50`: stirrup, `head`: head_04 (+3), `lizi`: lizi |
+| **素體子網格** | `body`: body, `handfeet`: handfeet, `head`: head_04 (+3), `lizi`: lizi |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`sword` (sword), `shieldactive0` (mid_shield_03, mid_shield_04)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/sword_and_shield.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments50` (stirrup), `sword` (sword), `shieldactive0` (mid_shield_03, mid_shield_04)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/sword_and_shield.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `fb8d1f4c9950fb2a6d0eb72a05ba247b48e674d8cbaff62b081607f4d59f9608`<br>Diffuse: `a0f84e571e191481b6dc22bcbc05f23d9c21ee8413f6cd8914ba86ffec7bbd98`<br>Attachment: `4a7384451cfc03c26c7cf146029d1048c0a83374de509dab1cde12ec7bd88b51`<br>Normal: `cb633fb12d6be55ebe840e39be207534937a8f191e83c270cdf2a9b6d813e68d` |
 | **出處** | `rise_of_tang@1.0`/song_ranger(`papal_states`), `rise_of_tang@1.0`/song_ranger(`portugal`) |
 | **皮膚路徑** | `unit_models/_units/song/textures/song_ranger_lianghuai.texture` |
-| **素體子網格** | `body`: body, `handfeet`: handfeet, `attachments50`: stirrup, `head`: head_04 (+3), `lizi`: lizi |
+| **素體子網格** | `body`: body, `handfeet`: handfeet, `head`: head_04 (+3), `lizi`: lizi |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`sword` (sword), `shieldactive0` (mid_shield_03, mid_shield_04)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/sword_and_shield.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments50` (stirrup), `sword` (sword), `shieldactive0` (mid_shield_03, mid_shield_04)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/sword_and_shield.texture` |
 
 ---

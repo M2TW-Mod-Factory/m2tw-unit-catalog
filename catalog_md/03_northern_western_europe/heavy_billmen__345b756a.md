@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `345b756ad5522091e129fa5c728de852daa899587a47f4555eb3e530ce57f127`<br>Diffuse: `5b0304d7cc088c3fdbc83b46cc74faeb831c4a9c1e6f8f4692562f834f5dfe38`<br>Attachment: `d1f892f781dd80a130f4e38c9cc26b5b1ae27ebecda0fd4cbdbdd4f5d70d249f`<br>Normal: `382bb03e348599db47532ba7e0f455d835295305df02123fd286a06157b58fb5` |
 | **出處** | `dlv_ext@6.2`/heavy_bill_militia(`england`), `dlv_ext@6.2`/heavy_billmen(`Ireland`), `dlv_ext@6.2`/heavy_billmen(`armenia`), `dlv_ext@6.2`/heavy_billmen(`aztecs`), `dlv_ext@6.2`/heavy_billmen(`byzantium`), `dlv_ext@6.2`/heavy_billmen(`denmark`) ...（共 31 處） |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_england.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Halberd_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_b_slashlr_fail`, `eager_attack_centre_mid_b_slashlr_fatality`, `eager_attack_centre_mid_b_slashlr_success`, `eager_attack_centre_mid_b_slashlr_victim`, `eager_attack_centre_mid_b_stab_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bill_62)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_england_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bill_62), `attachments` (Satchle)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_england_diff.texture` |
 
 ---

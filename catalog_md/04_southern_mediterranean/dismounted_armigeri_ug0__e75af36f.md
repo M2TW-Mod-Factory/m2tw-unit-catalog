@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `e75af36f5e0298191dc04f319141d16ecfd523c7427537238ed95634c71defcb`<br>Diffuse: `84528cab131a2c754d80d6e2c4d02e46e2067d3368622bdfc47cf3d7acc29646`<br>Attachment: `84528cab131a2c754d80d6e2c4d02e46e2067d3368622bdfc47cf3d7acc29646`<br>Normal: `42ab8fe2a530d70047325491a22c82d9bc3feb1cf3afaccfe7a7209baa14af3b` |
 | **出處** | `fall_of_constantinople@2.0.13`/dismounted_armigeri_ug0(`merc`), `fall_of_constantinople@2.0.13`/dismounted_armigeri_ug0(`slave`), `roc_lma_ix@1.0`/dismounted_armigeri_ug0(`sicily`), `roc_lma_ix@1.0`/dismounted_armigeri_ug0(`slave`), `rocss_m2ex@1.00`/dismounted_armigeri_ug0(`hungary`), `rocss_m2ex@1.00`/dismounted_armigeri_ug0(`milan`) ...（共 29 處） |
 | **皮膚路徑** | `unit_models/_units/venice/textures/venice_knights_ug0.texture` |
-| **素體子網格** | `body`: body_09 (+2), `facialhair`: facialhair_03 (+2), `helmet`: Celletephoenix_02 (+2), `face`: head_grizzled_01 (+1), `knee_armor`: Knee_armor_01 (+1), `transarmor`: Transarmor_01 (+2), `attachments`: baudrier_1 |
+| **素體子網格** | `body`: body_09 (+2), `facialhair`: facialhair_03 (+2), `helmet`: Celletephoenix_02 (+2), `face`: head_grizzled_01 (+1), `knee_armor`: Knee_armor_01 (+1), `transarmor`: Transarmor_01 (+2) |
 | **動作清單** | `MTW2_Slow_2H_Poleaxe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (glaive, Poleaxe, Poleaxe2, Poleaxe3, Longsword)<br>配件貼圖：`unit_models/_Units/venice/textures/venice_knights_ug0.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (baudrier_1), `primaryactive0` (glaive, Poleaxe, Poleaxe2, Poleaxe3, Longsword)<br>配件貼圖：`unit_models/_Units/venice/textures/venice_knights_ug0.texture` |
 
 ---

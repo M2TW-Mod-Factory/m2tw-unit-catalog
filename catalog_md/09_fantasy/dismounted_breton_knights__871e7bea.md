@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `871e7bea959dd322f40f1fd3c8ef9353d9b3c2ab19ef48b632576e8318bb4206`<br>Diffuse: `a7a7908d4ba3076dd816c007be705e2927eda7c2e76d3b2184f619ce4b70dd0f`<br>Attachment: `a7a7908d4ba3076dd816c007be705e2927eda7c2e76d3b2184f619ce4b70dd0f`<br>Normal: `b6d51990d808114ad6cc8ec96d3ad6d5297717f122310bc47637c53918250351` |
 | **出處** | `testw@2.02.2`/dismounted_breton_knights(`mongols`), `testw@2.02.2`/dismounted_breton_knights(`slave`), `testw@2.02.2`/dismounted_breton_knights(`venice`) |
 | **皮膚路徑** | `unit_models/_units/breton/textures/kg_tx.texture` |
-| **素體子網格** | `helmet`: rn_plate_shoulder_armor, `arms`: rn_plate_arms_01, `legs`: rn_plate_legs_03, `attachments`: armor_pieces, `head`: RN_Helmet_03, `body`: rn_plate_body_01, `belt`: Object01, `helmetattachmentsandplum`: HeadAttachment01 (+12), `bodytabbard`: BodyTabbard01 (+5) |
+| **素體子網格** | `helmet`: rn_plate_shoulder_armor, `arms`: rn_plate_arms_01, `legs`: rn_plate_legs_03, `head`: RN_Helmet_03, `body`: rn_plate_body_01, `belt`: Object01, `helmetattachmentsandplum`: HeadAttachment01 (+12), `bodytabbard`: BodyTabbard01 (+5) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword secondary_25, sword secondary_33)<br>配件貼圖：`unit_models/_Units/breton/textures/kg_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (armor_pieces), `primaryactive0` (sword secondary_25, sword secondary_33)<br>配件貼圖：`unit_models/_Units/breton/textures/kg_tx.texture` |
 
 ---

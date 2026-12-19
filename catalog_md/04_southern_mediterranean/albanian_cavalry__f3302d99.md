@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `f3302d99ad53534108f64abc55647c4208add2684db6e3e4d09d8bea98682fa3`<br>Diffuse: `45862feeb0e5e731bdbdeb23a5493173c7a485975ecb5e453a8d5df2aa636f71`<br>Attachment: `516d40db11f4faf2a4111e90439b6714b226a231287d7d582e7ba0279ea7d2da`<br>Normal: `3a2151fc3435496b526860d586d9507dd3c931231093e550795170a2d3d0f7b0` |
 | **出處** | `rocss_uno@1.0`/albanian_cavalry(`merc`) |
 | **皮膚路徑** | `unit_models/_units/lb_plain_fancy/textures/lb_plain_fancy_mercs.texture` |
-| **素體子網格** | `attachments2`: extra_sleeve (+2), `arms`: arms_01 (+1), `hands`: hands_01 (+1), `legs`: legs_01 (+1), `body`: body_01 (+2), `attachments1`: hat_01, `head`: head_01 (+5) |
+| **素體子網格** | `arms`: arms_01 (+1), `hands`: hands_01 (+1), `legs`: legs_01 (+1), `body`: body_01 (+2), `head`: head_01 (+5) |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 77 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (mace secondary_51, mace secondary_53), `secondaryactive1` (mace secondary_55, mace secondary_57), `primaryactive0` (cav spear_74)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (extra_sleeve, extra_sleeve01, extra_sleeve02), `attachments1` (hat_01), `secondaryactive0` (mace secondary_51, mace secondary_53), `secondaryactive1` (mace secondary_55, mace secondary_57), `primaryactive0` (cav spear_74)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_merc_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `f3302d99ad53534108f64abc55647c4208add2684db6e3e4d09d8bea98682fa3`<br>Diffuse: `afdbbb21ced25b2dd9b6f5565f40e28eff7718d27ea8acf5d62191a400b851a5`<br>Attachment: `516d40db11f4faf2a4111e90439b6714b226a231287d7d582e7ba0279ea7d2da`<br>Normal: `93bb50cd1adc530434645ac6ad839db216a70bf9f14d4664736f687ef5bf61f1` |
 | **出處** | `vanilla@m2tw`/albanian_cavalry(`merc`) |
 | **皮膚路徑** | `unit_models/_units/lb_plain_fancy/textures/lb_plain_fancy_mercs.texture` |
-| **素體子網格** | `attachments2`: extra_sleeve (+2), `arms`: arms_01 (+1), `hands`: hands_01 (+1), `legs`: legs_01 (+1), `body`: body_01 (+2), `attachments1`: hat_01, `head`: head_01 (+5) |
+| **素體子網格** | `arms`: arms_01 (+1), `hands`: hands_01 (+1), `legs`: legs_01 (+1), `body`: body_01 (+2), `head`: head_01 (+5) |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 85 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (mace secondary_51, mace secondary_53), `secondaryactive1` (mace secondary_55, mace secondary_57), `primaryactive0` (cav spear_74)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (extra_sleeve, extra_sleeve01, extra_sleeve02), `attachments1` (hat_01), `secondaryactive0` (mace secondary_51, mace secondary_53), `secondaryactive1` (mace secondary_55, mace secondary_57), `primaryactive0` (cav spear_74)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_merc_diff.texture` |
 
 ---

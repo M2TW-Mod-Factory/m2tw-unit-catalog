@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `89c929ad66ec43131df7c13bd0539e4666591249c28f531051a68d3d7ae09c5c`<br>Diffuse: `24fb278d131c7ff27f75ca02d174f9abda1bc9484c5bd1f128cdfb9426ebfbc6`<br>Attachment: `cd66e1eddb8a8023390415d72122958f4272e745c7f637c5eba578452fd8abf1`<br>Normal: `77780c5647fefba488e6cf20591bb72aab519334857419d3bd0d0013222c1c32` |
 | **出處** | `hansoul_totalwar@1.0`/ming_light_archers(`france`), `hansoul_totalwar@1.0`/ming_light_archers(`hre`), `hansoul_totalwar@1.0`/ming_light_archers(`papal_states`), `hansoul_totalwar@1.0`/ming_light_archers(`scotland`), `hansoul_totalwar@1.0`/ming_light_archers(`slave`) |
 | **皮膚路徑** | `unit_models/ming/textures/buyi.texture` |
-| **素體子網格** | `limbs`: limbs (+2), `yaodai`: yaodai_02 (+1), `hnd`: hnd, `helmet`: helmet_01, `jiao`: jiao, `body`: Body2 (+1), `attachments411`: wristHolder, `skin`: skin001 (+3), `attachments5`: nozhni_01, `jiandai`: jiandai_01 |
+| **素體子網格** | `limbs`: limbs (+2), `yaodai`: yaodai_02 (+1), `hnd`: hnd, `helmet`: helmet_01, `jiao`: jiao, `body`: Body2 (+1), `skin`: skin001 (+3), `jiandai`: jiandai_01 |
 | **動作清單** | `MTW2_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2` 等 115 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments411` (wristHolder), `attachments5` (nozhni_01), `secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
 
 ---

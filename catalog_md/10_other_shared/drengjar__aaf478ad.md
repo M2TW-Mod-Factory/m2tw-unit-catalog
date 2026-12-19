@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `aaf478addab3857ae339c097abfc9ee2c221d17cdc90cbc277deb016ed21f1d5`<br>Diffuse: `b2796a05713363f965a3276c1e8864bda025800be65f101c96b8e1ef167e43c4`<br>Attachment: `10da85a81bc4fbf62d87d95fe47baa5a0645d9b4373b58bcdc63a4ef1d232ccf`<br>Normal: `ce391831a96ebb562ce5f66a32ed5d2ba160cfea2c10f10141e9e4375332997e` |
 | **出處** | `sship@0.99b3`/drengjar(`denmark`), `sship@0.99b3`/drengjar(`merc`), `sship@0.99b3`/drengjar(`norway`), `sship@0.99b3`/drengjar(`slave`) |
 | **皮膚路徑** | `unit_models/_units/ferrum/textures/drengjar.texture` |
-| **素體子網格** | `legs`: legs, `hands`: hands_01, `body`: Body 1 (+1), `accessories`: accessories_01, `head`: head_12 (+1) |
+| **素體子網格** | `legs`: legs, `hands`: hands_01, `body`: Body 1 (+1), `head`: head_12 (+1) |
 | **動作清單** | `MTW2_Fast_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (scabbard), `primaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5, sword secondary_9, sword secondary_10, sword secondary_11), `shield0` (viking plain_45, viking plain_46, viking plain_47, viking plain_48)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_norway_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (scabbard), `accessories` (accessories_01), `primaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5, sword secondary_9, sword secondary_10, sword secondary_11), `shield0` (viking plain_45, viking plain_46, viking plain_47, viking plain_48)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_norway_diff.texture` |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `47fd3919cb88eda7cea7af6df24e6d7011ca53a37a1e4712988f601a857af574`<br>Diffuse: `7c858ce67c7bb9feeea4476f47e1de5520e8c08989859ef98f628236ea9aad23`<br>Attachment: `147b44afcbf8dae3f3ea29cb3f163bd5c158bdadc58e6a9d650275cfa075112e` |
 | **出處** | `bellum_crucis@7.0`/battlefield_assassins(`merc`) |
 | **皮膚路徑** | `unit_models/_units/lb_plain_fancy/textures/lb_plain_fancy_hungary.texture` |
-| **素體子網格** | `arms`: arms_01 (+1), `hands`: hands_01 (+1), `legs`: legs_01 (+1), `body`: body_01 (+2), `attachments1`: hat_02 (+1), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
+| **素體子網格** | `arms`: arms_01 (+1), `hands`: hands_01 (+1), `legs`: legs_01 (+1), `body`: body_01 (+2), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_34, scimitar primary_35), `primaryactive1` (scimitar primary_38), `shield0` (hungarian simple_82, hungarian simple_83, hungarian simple_84, hungarian simple_85, hungarian simple_86)<br>配件貼圖：`unit_models/AttachmentSets/Final Slavic_hajduci_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_34, scimitar primary_35), `primaryactive1` (scimitar primary_38), `shield0` (hungarian simple_82, hungarian simple_83, hungarian simple_84, hungarian simple_85, hungarian simple_86), `attachments1` (hat_02, fancy_hat_03)<br>配件貼圖：`unit_models/AttachmentSets/Final Slavic_hajduci_diff.texture` |
 
 ---

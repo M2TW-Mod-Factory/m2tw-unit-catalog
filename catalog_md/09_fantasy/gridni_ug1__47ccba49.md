@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `47ccba4923f4201c41b5f64ee6cda6a134000666075351042bb55cabb06eeb84`<br>Diffuse: `472ca9558e7f7622813f1d70fe0c42f1420eb71b8b009ccd8db6209588cc742a`<br>Attachment: `45e7f42f657b3b56d90434ec0e7d8ea97001d34cee29d2d1d4e07c74ce8b694f`<br>Normal: `f7e029257ed1f625a9d7afce25b3630241c7300105fe0ce874fc9b0eb40277b5` |
 | **出處** | `thera@4.0`/gridni_ug1(`merc`) |
 | **皮膚路徑** | `unit_models/_units/wot/textures/rus_militia_senior_up_wot.texture` |
-| **素體子網格** | `attachments4`: sumka_01 (+2), `helmet`: helmet_05 (+4), `legs`: leg_03 (+2), `body`: body_04 (+3), `attachments0`: barmica_03 (+2), `head`: head_03 (+2) |
+| **素體子網格** | `helmet`: helmet_05 (+4), `legs`: leg_03 (+2), `body`: body_04 (+3), `head`: head_03 (+2) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_02, spear_01), `shield0` (shield_06, shield_03, shield_05, shield_01, shield_04, shield_02)<br>配件貼圖：`unit_models/_Units/Wot/attachments/rus_equipment_advans_wot.texture`, `unit_models/_Units/Wot/attachments/rus_equipment_advans_reb.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (sumka_01, sumka_02, sumka_03), `attachments0` (barmica_03, barmica_01, barmica_02), `primaryactive0` (spear_02, spear_01), `shield0` (shield_06, shield_03, shield_05, shield_01, shield_04, shield_02)<br>配件貼圖：`unit_models/_Units/Wot/attachments/rus_equipment_advans_wot.texture`, `unit_models/_Units/Wot/attachments/rus_equipment_advans_reb.texture` |
 
 ---

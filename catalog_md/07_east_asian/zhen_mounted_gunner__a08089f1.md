@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a08089f188fe35fb755f12d7233630ea293ad723f6894ba89a2028a494835d81`<br>Diffuse: `11c0432e532e02052bf6bab2412b518c2171fb482dc6cc87b84fb04e1256d59c`<br>Attachment: `9659813aaacfb1ce9aed596af2666f23d47cbde9f559c222c61faf68c2e63506`<br>Normal: `a9092a4ffcc7d8818d024f1120938a0848d0eb69652cece0d191f536d26ee065` |
 | **出處** | `hansoul_totalwar@1.0`/zhen_mounted_gunner(`poland`), `hansoul_totalwar@1.0`/zhen_mounted_gunner(`slave`) |
 | **皮膚路徑** | `unit_models/ming/textures/nanjun_huoqj.texture` |
-| **素體子網格** | `attachments1`: shoulder, `legs`: leg_01 (+2), `body`: body01 (+2), `head`: head_3 (+3), `toukui_01`: toukui_01, `nozhni_01`: nozhni_01 |
+| **素體子網格** | `legs`: leg_01 (+2), `body`: body01 (+2), `head`: head_3 (+3), `toukui_01`: toukui_01 |
 | **動作清單** | `MTW2_CR_Arquebus` (`attack_missile_ready`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 40 項)<br>`MTW2_CR_Sword` (`charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping`, `die_refusing` 等 39 項)<br>`MTW2_HR_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (musket_01), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/ming/attachments/nanjun_wuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder), `nozhni_01` (nozhni_01), `primaryactive0` (musket_01), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/ming/attachments/nanjun_wuqi.texture` |
 
 ---

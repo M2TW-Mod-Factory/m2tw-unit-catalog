@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `2f895090002682a0e463d8bc25bfc65e7222beda6d3b2b1a98a2f220df74ec3b`<br>Diffuse: `351b7c8040cdfd22dee214a9b906b3a2e376b89fad6dacabb56e5671701f2772`<br>Attachment: `351b7c8040cdfd22dee214a9b906b3a2e376b89fad6dacabb56e5671701f2772`<br>Normal: `80c94406a2def1224f83975418bf39cf8f03c5eef7ca573d4f601b13c10ed3da` |
 | **出處** | `testw@2.02.2`/knights_of_the_rim(`england`), `testw@2.02.2`/knights_of_the_rim(`merc`), `testw@2.02.2`/knights_of_the_rim(`moors`), `testw@2.02.2`/knights_of_the_rim(`papal_states`), `testw@2.02.2`/knights_of_the_rim(`scotland`), `testw@2.02.2`/knights_of_the_rim(`slave`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/_units/kotn/textures/kotr_tx.texture` |
-| **素體子網格** | `arms`: KOTC_Arms, `legs`: KOTC_Legs, `attachments`: KOTC_Armor, `head`: KOTC_Helm, `body`: KOTC_Body |
+| **素體子網格** | `arms`: KOTC_Arms, `legs`: KOTC_Legs, `head`: KOTC_Helm, `body`: KOTC_Body |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 29 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (KOTC_Sword)<br>配件貼圖：`unit_models/_Units/kotn/textures/kotr_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (KOTC_Armor), `primaryactive0` (KOTC_Sword)<br>配件貼圖：`unit_models/_Units/kotn/textures/kotr_tx.texture` |
 
 ---

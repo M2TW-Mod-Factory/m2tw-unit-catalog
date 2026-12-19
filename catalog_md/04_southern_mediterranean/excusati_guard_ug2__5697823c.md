@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `5697823c2db93b71374b175fdd50c5fdda792c318107923681b1d4421ffbc862`<br>Diffuse: `7a15b489c459d564ed4c4476f02081567766d6ba66f9449c9aaf6e1e3f4573e4`<br>Attachment: `7a15b489c459d564ed4c4476f02081567766d6ba66f9449c9aaf6e1e3f4573e4`<br>Normal: `a71352a51f80cd00ba3c7dd7331b240dc72a01665bb9f2274971becfd2f3983b` |
 | **出處** | `fall_of_constantinople@2.0.13`/excusati_guard_ug2(`slave`), `fall_of_constantinople@2.0.13`/excusati_guard_ug2(`venice`) |
 | **皮膚路徑** | `unit_models/_units/venice/textures/excusati_guard_ug2.texture` |
-| **素體子網格** | `fodero`: fodero_01 (+1), `body`: body1 (+4) |
+| **素體子網格** | `body`: body1 (+4) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Slow_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (strap1), `secondaryactive0` (Longsword, Hammer), `primaryactive0` (spear_01, spear_02, spear_03), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05)<br>配件貼圖：`unit_models/_Units/venice/textures/excusati_guard_ug2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (strap1), `secondaryactive0` (Longsword, Hammer), `fodero` (fodero_01, fodero_02), `primaryactive0` (spear_01, spear_02, spear_03), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05)<br>配件貼圖：`unit_models/_Units/venice/textures/excusati_guard_ug2.texture` |
 
 ---

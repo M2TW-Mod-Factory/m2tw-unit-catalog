@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `a08598f907680fba704b78a20b7bee7e2219f42357e6cf124525e1322c12dce4`<br>Diffuse: `47f7176415a5face6fcaa2f16d5969436e546f61ecd11b549257a1f849f7f319`<br>Attachment: `e8bff45495394669b99178b05e774dc4fa48b379c91b5e1fb7e417386f2903fc`<br>Normal: `3504e3dbcb408a36f2e11ef2f0bf3e1f73981f00c628fda9bc1a96b415fcc16c` |
 | **出處** | `crpfr@1.0`/scandinavian_footmen_ug1(`denmark`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_denmark.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `attachments`: Satchle, `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
 | **動作清單** | `MTW2_Slow_2H_Axe` (`default`, `run`)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (poleaxe_51), `primaryactive1` (poleaxe_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_denmark_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sweden_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_norway_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (poleaxe_51), `primaryactive1` (poleaxe_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_denmark_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sweden_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_norway_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `a08598f907680fba704b78a20b7bee7e2219f42357e6cf124525e1322c12dce4`<br>Diffuse: `1fbe9fb39b13cb419900e41f35eb9baa674d23c34bd8bef57717e2fcca122891`<br>Attachment: `46d867f875a00d77cfa960d190eead5c05cc15789fcb3d55ab353ee7888cb6f0`<br>Normal: `3504e3dbcb408a36f2e11ef2f0bf3e1f73981f00c628fda9bc1a96b415fcc16c` |
 | **出處** | `crpfr@1.0`/scandinavian_footmen_ug1(`england`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_sweden.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `attachments`: Satchle, `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
 | **動作清單** | `MTW2_Slow_2H_Axe` (`default`, `run`)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (poleaxe_51), `primaryactive1` (poleaxe_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_denmark_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sweden_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_norway_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (poleaxe_51), `primaryactive1` (poleaxe_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_denmark_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sweden_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_norway_diff.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `a08598f907680fba704b78a20b7bee7e2219f42357e6cf124525e1322c12dce4`<br>Diffuse: `1fc88a6d63bced4ba9fed2869ced8b4e1880f84f06eab7f26dc1f5532c89978e`<br>Attachment: `4cd2979ac299aa52906edd91b5a5e2a13165c5c4b7fcd240ed5405ae086476b2`<br>Normal: `3504e3dbcb408a36f2e11ef2f0bf3e1f73981f00c628fda9bc1a96b415fcc16c` |
 | **出處** | `crpfr@1.0`/scandinavian_footmen_ug1(`norway`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_norway.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `attachments`: Satchle, `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
 | **動作清單** | `MTW2_Slow_2H_Axe` (`default`, `run`)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (poleaxe_51), `primaryactive1` (poleaxe_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_denmark_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sweden_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_norway_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (poleaxe_51), `primaryactive1` (poleaxe_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_denmark_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sweden_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_norway_diff.texture` |
 
 ---

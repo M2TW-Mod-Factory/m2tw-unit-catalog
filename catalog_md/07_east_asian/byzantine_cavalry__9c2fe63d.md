@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `9c2fe63df02d03d1f8fbf6a7fdd5978298ccfd5159beea4b5c7c8d9fe3b751c0`<br>Diffuse: `a6c8d826ef5a07316fbe9055cb0dd543a5e639d4c8cd8a7347af0f85defba458`<br>Attachment: `5fc7d5bc336c465ec2fae95ba93846e98606410edc03a51a1f53362f4656c308`<br>Normal: `5de7b44e5e5d1b0cb400addbf97db7e98592213b723a0e4cc636146770139127` |
 | **出處** | `sigh_of_empire@1.0`/byzantine_cavalry(`byzantium`), `sigh_of_empire@1.0`/byzantine_cavalry(`slave`) |
 | **皮膚路徑** | `unit_models/_units/baqi/textures/qing_baqi_red_cavalvy.texture` |
-| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `helmet`: Helmet_01, `limbs`: limbs_02 (+1), `body`: body1, `madeng`: madeng_01, `attachments22`: daizi_02 (+2), `attachments55`: zhuangshi_01 (+3) |
+| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `helmet`: Helmet_01, `limbs`: limbs_02 (+1), `body`: body1, `madeng`: madeng_01 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_falling_cycle` 等 55 項)<br>`MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 77 項)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments11` (khergit_bow_case), `attachments10` (quiver_b), `primaryactive0` (khergit_bow, khergit_bow1), `secondaryactive0` (khergit_sword, khergit_sword1)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments22` (daizi_02, daizi_01, daizi_03), `attachments55` (zhuangshi_01, zhuangshi_02, zhuangshi_03, zhuangshi_04), `attachments11` (khergit_bow_case), `attachments10` (quiver_b), `primaryactive0` (khergit_bow, khergit_bow1), `secondaryactive0` (khergit_sword, khergit_sword1)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip1.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `9c2fe63df02d03d1f8fbf6a7fdd5978298ccfd5159beea4b5c7c8d9fe3b751c0`<br>Diffuse: `a4c6b450dcda377f7966efde9b4b77b544317d899cc0efd20b7719d728af8aef`<br>Attachment: `5fc7d5bc336c465ec2fae95ba93846e98606410edc03a51a1f53362f4656c308`<br>Normal: `5de7b44e5e5d1b0cb400addbf97db7e98592213b723a0e4cc636146770139127` |
 | **出處** | `sigh_of_empire@1.0`/qing_zhengbai_cav(`byzantium`), `sigh_of_empire@1.0`/qing_zhengbai_cav(`slave`) |
 | **皮膚路徑** | `unit_models/_units/baqi/textures/qing_baqi_white_cavalvy.texture` |
-| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `helmet`: Helmet_01, `limbs`: limbs_02 (+1), `body`: body1, `madeng`: madeng_01, `attachments22`: daizi_02 (+2), `attachments55`: zhuangshi_01 (+3) |
+| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `helmet`: Helmet_01, `limbs`: limbs_02 (+1), `body`: body1, `madeng`: madeng_01 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_falling_cycle` 等 55 項)<br>`MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 77 項)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments11` (khergit_bow_case), `attachments10` (quiver_b), `primaryactive0` (khergit_bow, khergit_bow1), `secondaryactive0` (khergit_sword, khergit_sword1)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments22` (daizi_02, daizi_01, daizi_03), `attachments55` (zhuangshi_01, zhuangshi_02, zhuangshi_03, zhuangshi_04), `attachments11` (khergit_bow_case), `attachments10` (quiver_b), `primaryactive0` (khergit_bow, khergit_bow1), `secondaryactive0` (khergit_sword, khergit_sword1)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip1.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `9c2fe63df02d03d1f8fbf6a7fdd5978298ccfd5159beea4b5c7c8d9fe3b751c0`<br>Diffuse: `c8322bc8bbf1bf12f0b4a9544806a297f632c05c2eceb33cd72f4e64b383272e`<br>Attachment: `5fc7d5bc336c465ec2fae95ba93846e98606410edc03a51a1f53362f4656c308`<br>Normal: `5de7b44e5e5d1b0cb400addbf97db7e98592213b723a0e4cc636146770139127` |
 | **出處** | `sigh_of_empire@1.0`/qing_zhenghuang_cav(`byzantium`), `sigh_of_empire@1.0`/qing_zhenghuang_cav(`slave`) |
 | **皮膚路徑** | `unit_models/_units/baqi/textures/qing_baqi_yellow_cavalvy.texture` |
-| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `helmet`: Helmet_01, `limbs`: limbs_02 (+1), `body`: body1, `madeng`: madeng_01, `attachments22`: daizi_02 (+2), `attachments55`: zhuangshi_01 (+3) |
+| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `helmet`: Helmet_01, `limbs`: limbs_02 (+1), `body`: body1, `madeng`: madeng_01 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_falling_cycle` 等 55 項)<br>`MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 77 項)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments11` (khergit_bow_case), `attachments10` (quiver_b), `primaryactive0` (khergit_bow, khergit_bow1), `secondaryactive0` (khergit_sword, khergit_sword1)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments22` (daizi_02, daizi_01, daizi_03), `attachments55` (zhuangshi_01, zhuangshi_02, zhuangshi_03, zhuangshi_04), `attachments11` (khergit_bow_case), `attachments10` (quiver_b), `primaryactive0` (khergit_bow, khergit_bow1), `secondaryactive0` (khergit_sword, khergit_sword1)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip1.texture` |
 
 ---
 
@@ -86,8 +86,8 @@
 | **精準資產 SHA256** | Mesh: `9c2fe63df02d03d1f8fbf6a7fdd5978298ccfd5159beea4b5c7c8d9fe3b751c0`<br>Diffuse: `266a31cea4e7789b55a8edf9427a624627873a53b86c4893e90122ab43262aab`<br>Attachment: `5fc7d5bc336c465ec2fae95ba93846e98606410edc03a51a1f53362f4656c308`<br>Normal: `5de7b44e5e5d1b0cb400addbf97db7e98592213b723a0e4cc636146770139127` |
 | **出處** | `sigh_of_empire@1.0`/qing_zhenglan_cav(`byzantium`), `sigh_of_empire@1.0`/qing_zhenglan_cav(`slave`) |
 | **皮膚路徑** | `unit_models/_units/baqi/textures/qing_baqi_blue_cavalvy.texture` |
-| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `helmet`: Helmet_01, `limbs`: limbs_02 (+1), `body`: body1, `madeng`: madeng_01, `attachments22`: daizi_02 (+2), `attachments55`: zhuangshi_01 (+3) |
+| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `helmet`: Helmet_01, `limbs`: limbs_02 (+1), `body`: body1, `madeng`: madeng_01 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_falling_cycle` 等 55 項)<br>`MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 77 項)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments11` (khergit_bow_case), `attachments10` (quiver_b), `primaryactive0` (khergit_bow, khergit_bow1), `secondaryactive0` (khergit_sword, khergit_sword1)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments22` (daizi_02, daizi_01, daizi_03), `attachments55` (zhuangshi_01, zhuangshi_02, zhuangshi_03, zhuangshi_04), `attachments11` (khergit_bow_case), `attachments10` (quiver_b), `primaryactive0` (khergit_bow, khergit_bow1), `secondaryactive0` (khergit_sword, khergit_sword1)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip1.texture` |
 
 ---

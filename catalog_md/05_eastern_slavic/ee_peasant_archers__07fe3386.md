@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `07fe3386e8dd248fc01cf1ec34e5f9703f1f2ba1c9e7990ac57816eac4fdfec6`<br>Diffuse: `24b8460bd029ee47eabec8523668554945fe4d741f43bb976b65365b33d9e3be`<br>Attachment: `24b8460bd029ee47eabec8523668554945fe4d741f43bb976b65365b33d9e3be`<br>Normal: `48ef046774e4f06ed914df6d6493977a3203a2d0ae8ca6621f7f5b39fbb091ad` |
 | **出處** | `bellum_crucis@7.0`/ee_peasant_archers(`barons`), `bellum_crucis@7.0`/ee_peasant_archers(`denmark`), `bellum_crucis@7.0`/ee_peasant_archers(`novgorod`), `bellum_crucis@7.0`/ee_peasant_archers(`poland`), `bellum_crucis@7.0`/ee_peasant_archers(`russia`), `bellum_crucis@7.0`/ee_peasant_archers(`saxons`) ...（共 7 處） |
 | **皮膚路徑** | `unit_models/_units/miliziecittadine/textures/arcieri_nord.texture` |
-| **素體子網格** | `body`: Body 10 (+2), `helmet`: helmet_01 (+2), `attachments2`: Plane03, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `collo`: collo, `barba`: barba_01 (+1) |
+| **素體子網格** | `body`: Body 10 (+2), `helmet`: helmet_01 (+2), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `collo`: collo, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Knifeman` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (1h axe primary_01, 1h axe primary_02), `primaryactive0` (self bow_41, self bow_42)<br>配件貼圖：`unit_models/_Units/miliziecittadine/textures/arcieri_nord.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (Plane03), `secondaryactive0` (1h axe primary_01, 1h axe primary_02), `primaryactive0` (self bow_41, self bow_42)<br>配件貼圖：`unit_models/_Units/miliziecittadine/textures/arcieri_nord.texture` |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `d0191eabac22c97a1215d6de57d27af364d4c63e7caaf0cd94b1a2d99989fa52`<br>Diffuse: `72bcdc969e40d63777f496eba2700d21ef92a2de458810085369b46751bb2294`<br>Attachment: `72bcdc969e40d63777f496eba2700d21ef92a2de458810085369b46751bb2294`<br>Normal: `4920165db8fc7f6d86951b839226d82661baabf94c564fa754c9411401e73cb5` |
 | **出處** | `bellum_crucis@7.0`/kartlian_heavy(`merc`), `bellum_crucis@7.0`/kartlian_heavy(`slave`) |
 | **皮膚路徑** | `unit_models/bcvari/textures/mtw2_me_kartlian_diff.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `hands`: hands_01, `helmet`: russian_helmet_light_01 , `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia, `barba`: barba_01 (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `hands`: hands_01, `helmet`: russian_helmet_light_01 , `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (long spear_41), `shield0` (oval_28, oval_29, oval_30, oval_31)<br>配件貼圖：`unit_models/BCvari/textures/mtw2_me_kartlian_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (long spear_41), `shield0` (oval_28, oval_29, oval_30, oval_31)<br>配件貼圖：`unit_models/BCvari/textures/mtw2_me_kartlian_diff.texture` |
 
 ---

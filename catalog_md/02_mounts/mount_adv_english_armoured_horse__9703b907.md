@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `9dad6225675bb603cc02edc9accef5f244982aafab89a69b586abd994481fd01`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_adv_english_armoured_horse(`teutonic_order`), `vanilla@m2tw`/mount_armoured_horse(`england`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_england.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `c7cb56780528721ff04e2c4db3ccddfcdb93d8b73c7d11293c17ad45504e4cf8`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`aztecs`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_livonia.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `ee03805821e9cd9142b77779ae04f7d4871cadc8aba704ac723dcbc28a3a3761`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`byzantium`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_opole.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `8fce2f59e781ecca8087ad481423c1e6a2446aed1be58067ca694b9238618394`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`denmark`), `crpfr@1.0`/mount_armoured_horse(`merc`), `vanilla@m2tw`/mount_armoured_horse(`denmark`), `vanilla@m2tw`/mount_armoured_horse(`merc`), `vanilla@m2tw`/mount_armoured_horse(`slave`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_denmark.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -92,9 +92,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `1eee6fce199df293c79608c85757cc46e56a0fa93611e5603c7938695d600e10`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`egypt`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_turov.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -110,9 +110,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `d4cad821501503b453db7b66723b0af0bef1b209b501d940f4d819997b152262`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`england`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_sweden.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `92201ebfeda4c0e17d827d304811fbcc8c9696a779a5f9cd4bcdeb57f79b3785`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`france`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_branderburg.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -146,9 +146,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `8fd474168f2e39475858bd76593ef1462603a8a13b6aff4d72fea4d1cc93e871`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`hungary`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_pomerania.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -164,9 +164,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `a264cd51177c826892f09ed790c7bc17fb493e8981ce18f3a072c772f2aa002d`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`kalmar_union`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_szczecin.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -182,9 +182,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `69cd8e44162c42fb62733aa4cc58695aaf570e012f0df3e2fc77f6ca5ba90dc8`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`masovia`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_masovia.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -200,9 +200,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `ac9e46a1a13d8568ea4a4a74a7b4768a168a2f1ec65bae374c6820a72d450eee`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`milan`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_bohemia.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -218,9 +218,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `ad219bb644d3194e77619bf3972c74feb1dd4e7294f7b539e5f6d1525859b78a`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`moors`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_smolensk.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -236,9 +236,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `e92f9b504440ef182e20b28ce20ab4b73b737098658bb5dd2022ea5249db4757`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`normans`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_pereyeslav.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -254,9 +254,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `a5d9e165b3d9bea0d036255c0f68e5b973b287e23bfd1f247b5ce4eaf4a93de2`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`norway`), `rocss_m2ex@1.00`/mount_armoured_horse(`norway`), `rocss_uno@1.0`/mount_armoured_horse(`norway`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_norway.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -272,9 +272,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `1a03c7f69645666b1205c58412df8a9fa31484a5ef193e8599e035641edf3893`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`papal_states`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_polock.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -290,9 +290,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `76c9d6c457bc0d40f2982d40bf432471adff86a42b15dc9cc79909bb27a720ff`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`poland`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_krakow.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -308,9 +308,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `9f47663695fb18e2543de9bb425777cdf8176fa91722f8f19443bb0e2a2e9981`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`portugal`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_poznan.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -326,9 +326,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `36669460c1f93b0aff911b8fc3f24646da7be2b8d3f632dea86dfae736b32e45`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`prussia`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_prussia.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -344,9 +344,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `9c480f614b0b6c9aea110a6fbc97e2de29319bce32f6320d64333fe7cc805da7`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`russia`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_czernihov.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -362,9 +362,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `247652ccab02e939fb533b5e976b223bf2656caac0ced847e6c6d100569abca0`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`saxons`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_vladimir.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -380,9 +380,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `88eae5774498d4eea3fa1cccb93be1339f6138f47244fb79f708df7df6f30bd1`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`scotland`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_czersk.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -398,9 +398,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `62b1aa655fe2f2bc85c034074ee602f929293d9768a7d5c8f21340a5c8dd8a1f`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`sicily`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_kalisz.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -416,9 +416,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `9e225285f01db16d537169a3586c90b0bf03b0c21297d06976511ca484e4aec5`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`slave`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_rebels.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -434,9 +434,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `6d0fcad721441d908862b536c9ec4aa7f09203ff4fae0de587d4c107602d84a1`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`spain`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_kujavia.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -452,9 +452,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `5c528d01460ce4f2bb34110aee6591f09801caa0b9fd090aa7b31058b5982598`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`teutonic_order`), `rocss_m2ex@1.00`/mount_armoured_horse(`teutonic_order`), `rocss_uno@1.0`/mount_armoured_horse(`teutonic_order`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_teutonic_order.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -470,9 +470,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `1dc98287d51e184276f2c261c163e9f05931776a75344f09c725b8b069d7eab0`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`timurids`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_galicia.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -488,9 +488,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `069c4f7d978e9e9d43261c567234accd744c5dbc3d220ebf58b773694b73e2e9`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`turks`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_riazan.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -506,9 +506,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `ab3147a02cde96eb405c5ed912a6db07d86b2a18b07b06fe3e02093fa867ea04`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `crpfr@1.0`/mount_armoured_horse(`venice`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_silesia.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -524,9 +524,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `e210e40dc3a7df765d6e9a89ec31b24ec54e95ff57dcfba6771938672b60480d`<br>Normal: `4cea03fb1e823b09b21da81c9bc6ff5684a531df76822e74f518be4d65204ce6` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`bulgaria`), `rocss_m2ex@1.00`/mount_armoured_horse(`cumans`), `rocss_m2ex@1.00`/mount_armoured_horse(`kwarezm`), `rocss_uno@1.0`/mount_armoured_horse(`bulgaria`), `rocss_uno@1.0`/mount_armoured_horse(`cumans`), `rocss_uno@1.0`/mount_armoured_horse(`kwarezm`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_kwarezm.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -542,9 +542,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `8a610725a47497744ce926bc81db6b869fb792c9f7dc35f40ae7b15f0a0cd6ee`<br>Normal: `52dce5b43edd20e2cc12d3012eb398b008296bea0be476d78d1ab3aed89ff546` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`denmark`), `rocss_m2ex@1.00`/mount_armoured_horse(`ireland`), `rocss_m2ex@1.00`/mount_armoured_horse(`jerusalem`), `rocss_m2ex@1.00`/mount_armoured_horse(`merc`), `rocss_m2ex@1.00`/mount_armoured_horse(`slave`), `rocss_uno@1.0`/mount_armoured_horse(`denmark`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_denmark.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -560,9 +560,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `37e8ebf9e3dfa4d071f9618c1333581f50e371292945be0e83e0491c655c6997`<br>Normal: `52dce5b43edd20e2cc12d3012eb398b008296bea0be476d78d1ab3aed89ff546` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`england`), `rocss_uno@1.0`/mount_armoured_horse(`england`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_england.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -578,9 +578,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `1a1455ec78483643e7258d037c55698c7573d8d13e0d482ed87c425a59e94391`<br>Normal: `52dce5b43edd20e2cc12d3012eb398b008296bea0be476d78d1ab3aed89ff546` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`france`), `rocss_uno@1.0`/mount_armoured_horse(`france`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_france.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -596,9 +596,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `abbadb7a1ceb1ffe52572cf236e2ac8ef20d43892919d171d47b1478ff8ebb00`<br>Normal: `52dce5b43edd20e2cc12d3012eb398b008296bea0be476d78d1ab3aed89ff546` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`hre`), `rocss_uno@1.0`/mount_armoured_horse(`hre`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_hre.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -614,9 +614,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `1de571fae693b2fc88e9be9b4c0c1e3adc8bda96e91615d8459f56970c81cdd2`<br>Normal: `52dce5b43edd20e2cc12d3012eb398b008296bea0be476d78d1ab3aed89ff546` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`hungary`), `rocss_uno@1.0`/mount_armoured_horse(`hungary`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_hungary.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -632,9 +632,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `c529c4b7d3bb8afe906ce3af64fe84d9741cf719b4f5becaea2a401c19e8b7d4`<br>Normal: `52dce5b43edd20e2cc12d3012eb398b008296bea0be476d78d1ab3aed89ff546` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`lithuania`), `rocss_uno@1.0`/mount_armoured_horse(`lithuania`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_lithuania.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -650,9 +650,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `a045daefbe334cbf2a7a8c1b2510e5ba8f0e0c5a57889d2fbdeb1e2166253aff`<br>Normal: `52dce5b43edd20e2cc12d3012eb398b008296bea0be476d78d1ab3aed89ff546` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`milan`), `rocss_uno@1.0`/mount_armoured_horse(`milan`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_milan.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -668,9 +668,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `dae27498dca4cf057cfdf2f2c23450dc9f20fd8afd2c11a357d8c67949bceb5c`<br>Normal: `52dce5b43edd20e2cc12d3012eb398b008296bea0be476d78d1ab3aed89ff546` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`knights_templar`), `rocss_m2ex@1.00`/mount_armoured_horse(`papal_states`), `rocss_uno@1.0`/mount_armoured_horse(`knights_templar`), `rocss_uno@1.0`/mount_armoured_horse(`papal_states`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_papal_states.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -686,9 +686,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `6ef7f89a6cc811e5100246285518775e8de982b050845cf02fbc12eb6aed563e`<br>Normal: `52dce5b43edd20e2cc12d3012eb398b008296bea0be476d78d1ab3aed89ff546` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`poland`), `rocss_uno@1.0`/mount_armoured_horse(`poland`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_poland.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -704,9 +704,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `4852364973830c5e3064799c4d506503c696e9a3d5199fb37d4dfb9c6f161533`<br>Normal: `52dce5b43edd20e2cc12d3012eb398b008296bea0be476d78d1ab3aed89ff546` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`portugal`), `rocss_uno@1.0`/mount_armoured_horse(`portugal`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_portugal.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -722,9 +722,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `02e89555fe55f1bdd780df9dcff814eba7983170cca9eb5188686587f6a9f237`<br>Normal: `52dce5b43edd20e2cc12d3012eb398b008296bea0be476d78d1ab3aed89ff546` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`scotland`), `rocss_uno@1.0`/mount_armoured_horse(`scotland`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_scotland.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -740,9 +740,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `da2874582fbdd7382939324f1f767cd5add2c63eb83a01750156f1b097a7cb12`<br>Normal: `52dce5b43edd20e2cc12d3012eb398b008296bea0be476d78d1ab3aed89ff546` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`sicily`), `rocss_uno@1.0`/mount_armoured_horse(`sicily`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_sicily.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -758,9 +758,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `973fd6bd9fa8374f0cb4665cc24dbbe9e0e13d68991e4c6627817392ab793659`<br>Normal: `52dce5b43edd20e2cc12d3012eb398b008296bea0be476d78d1ab3aed89ff546` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`aragon`), `rocss_m2ex@1.00`/mount_armoured_horse(`spain`), `rocss_uno@1.0`/mount_armoured_horse(`aragon`), `rocss_uno@1.0`/mount_armoured_horse(`spain`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_spain.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -776,9 +776,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `2804cc417f6bdc450701e77bd19db1e474dcdd7d9f5692565469c9b42363f1ac`<br>Normal: `52dce5b43edd20e2cc12d3012eb398b008296bea0be476d78d1ab3aed89ff546` |
 | **出處** | `rocss_m2ex@1.00`/mount_armoured_horse(`venice`), `rocss_uno@1.0`/mount_armoured_horse(`venice`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_venice.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -794,9 +794,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `a5da93568091c50f09db7028b8487e4b0ee481c3d443bdf766c9e335b42c6eb9`<br>Normal: `4b024077d007459f387eb3f0d4751ad74a828f6aa933c32c914114c5394c9926` |
 | **出處** | `rocss_uno@1.0`/mount_bc_full_cat(`merc`), `rocss_uno@1.0`/mount_bc_full_cat(`slave`), `rocss_uno@1.0`/mount_bc_full_cat(`spain`) |
 | **皮膚路徑** | `unit_models/_units/khwarezm/textures/khwarezm_full_cat.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_horse` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -812,9 +812,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `673c6fbff3590adc91da01abd4941b8dba1b31010c202091f2a50b94bd446f46`<br>Normal: `d641798439a46ee34196542818e04fb22e2cd08bf3b65b83d08c40104160c3b1` |
 | **出處** | `rocss_uno@1.0`/mount_bc_half_cat(`merc`), `rocss_uno@1.0`/mount_bc_half_cat(`slave`), `rocss_uno@1.0`/mount_bc_half_cat(`spain`) |
 | **皮膚路徑** | `unit_models/_units/khwarezm/textures/khwarezm_half_cat.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_horse` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -830,9 +830,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `45f1c352db2fd639cde97f3823e7571a9f321cfb250e07ce9590a8158f1704d2`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `vanilla@m2tw`/mount_armoured_horse(`france`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_france.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -848,9 +848,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `d5bd7b96907ce78e6db509f5110786093bd45c505d73aa7e7a2ccd9800e81d75`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `vanilla@m2tw`/mount_armoured_horse(`hre`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_hre.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -866,9 +866,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `22a1b1f80bb7cf2ea8341e0838fb5a4686ff19bcec2008dba4cb3de841f08c86`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `vanilla@m2tw`/mount_armoured_horse(`hungary`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_hungary.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -884,9 +884,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `178c57ffedd39db2adbc62f760ed5d13e4f1300b10dc7e12f359a0606bc999e6`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `vanilla@m2tw`/mount_armoured_horse(`milan`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_milan.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -902,9 +902,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `d3c13e7924557e7f269d0d29b2dd4d4dd90bb74b41d80c85e503c11ffa3f9292`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `vanilla@m2tw`/mount_armoured_horse(`papal_states`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_papal_states.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -920,9 +920,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `28e6436291dc192a8f376197701e26f8eb4880b07afee4a23d5d29be539802f7`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `vanilla@m2tw`/mount_armoured_horse(`poland`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_poland.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -938,9 +938,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `bfc7720b7b66a803bdba129f3b44896c5e495f8457b3c70c2f9224a9fd9f38a2`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `vanilla@m2tw`/mount_armoured_horse(`portugal`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_portugal.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -956,9 +956,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `41e74fe32e1ae0bd0222bc1418c3bc6d764d4fb887998972c058a7e155dfe3c5`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `vanilla@m2tw`/mount_armoured_horse(`scotland`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_scotland.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -974,9 +974,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `0da7a27fb453b3cdad9cef6be610bd7bac05b403f0c2bf1a4083d7cfa0610d7c`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `vanilla@m2tw`/mount_armoured_horse(`sicily`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_sicily.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -992,9 +992,9 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `4e7def7a560dc94ebe2d7f05e74106cc6d1f19c651d0688b2cf42143a2ea309d`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `vanilla@m2tw`/mount_armoured_horse(`spain`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_spain.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---
 
@@ -1010,8 +1010,8 @@
 | **精準資產 SHA256** | Mesh: `9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70`<br>Diffuse: `e861d69ca486cbd56bf5a452763da14dcc39314a8ec2f4a799ea74922c0ae767`<br>Normal: `83e8fecfc75e44ffe696a1734c63b90fc9f50c8c3d954ef04e2a225cdde61d9f` |
 | **出處** | `vanilla@m2tw`/mount_armoured_horse(`venice`) |
 | **皮膚路徑** | `unit_models/mounts/european_armoured_horse/textures/european_armoured_horse_venice.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---

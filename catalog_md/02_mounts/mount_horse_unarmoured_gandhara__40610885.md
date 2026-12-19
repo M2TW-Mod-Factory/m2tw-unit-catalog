@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `40610885bcb4872567df7bd4ce0af802620725720aa3c0b376b20ed82e1822a5`<br>Diffuse: `cbd1611475979a472e2f0f3873149e09a19075cc48514da3e00ca03670974a33`<br>Normal: `48eada4e0101231cfdc51efe9744d981ce6eff6331ba97bb269b903d47e6cc23` |
 | **出處** | `hansoul_totalwar@1.0`/mount_horse_unarmoured_gandhara(`aztecs`), `hansoul_totalwar@1.0`/mount_horse_unarmoured_gandhara(`byzantium`), `hansoul_totalwar@1.0`/mount_horse_unarmoured_gandhara(`denmark`), `hansoul_totalwar@1.0`/mount_horse_unarmoured_gandhara(`egypt`), `hansoul_totalwar@1.0`/mount_horse_unarmoured_gandhara(`england`), `hansoul_totalwar@1.0`/mount_horse_unarmoured_gandhara(`hre`) ...（共 19 處） |
 | **皮膚路徑** | `unit_models/mounts/horses/textures/horse_unarmoured_gandhara.texture` |
-| **素體子網格** | `eyes`: Eyes_01 (+3), `horses`: Horse_01 (+3), `bridles`: Bridles_01, `noseband`: noseband, `decors1`: decors1, `decors2`: decors2, `saddles`: saddle |
+| **素體子網格** | `eyes`: Eyes_01 (+3), `horses`: Horse_01 (+3), `bridles`: Bridles_01, `noseband`: noseband, `decors1`: decors1, `decors2`: decors2 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`saddles` (saddle)<br>配件貼圖：無 |
 
 ---

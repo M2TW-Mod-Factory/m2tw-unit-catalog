@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `cb773cf995cfd98651dc087d7534b635a848d5c1a60e5759af30706fea33f062`<br>Diffuse: `b64f228a8c9955d728fff6add13c288805ec199b2159a95c91f3d20cb96ded24`<br>Attachment: `b64f228a8c9955d728fff6add13c288805ec199b2159a95c91f3d20cb96ded24`<br>Normal: `8c709d96f5dec41cf15e6bf054f1d969eb48872a36d2c74bd87019fb6ac726b6` |
 | **出處** | `hansoul_totalwar@1.0`/qinjunhanjiang(`byzantium`), `hansoul_totalwar@1.0`/qinjunhanjiang(`egypt`), `hansoul_totalwar@1.0`/qinjunhanjiang(`france`), `hansoul_totalwar@1.0`/qinjunhanjiang(`hanhuna`), `hansoul_totalwar@1.0`/qinjunhanjiang(`merc`), `hansoul_totalwar@1.0`/qinjunhanjiang(`portugal`) ...（共 7 處） |
 | **皮膚路徑** | `unit_models/qing/textures/daqinghuoqiying.texture` |
-| **素體子網格** | `attachments5`: nozhni_01, `sablia_01`: sablia_01, `xiezi`: xiezi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `tui`: tui3, `skin`: skin001 (+3), `tou`: tou |
+| **素體子網格** | `sablia_01`: sablia_01, `xiezi`: xiezi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `tui`: tui3, `skin`: skin001 (+3), `tou`: tou |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qing/textures/daqinghuoqiying.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01)<br>配件貼圖：`unit_models/qing/textures/daqinghuoqiying.texture` |
 
 ---

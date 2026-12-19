@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `54fb61ef666f1e9291453555527be64fa2dba05746893f67d9653cfb82eecd32`<br>Diffuse: `78b4c9d980928be3762bf5d003657589c85520486458f1e606a3a13c1dd48836`<br>Attachment: `78b4c9d980928be3762bf5d003657589c85520486458f1e606a3a13c1dd48836`<br>Normal: `ef304e1b37b18d563de433c2a716be7e703090235cb1b5648c59a0d985cdcdf1` |
 | **出處** | `testw@2.02.2`/townguard_swordsmen(`england`), `testw@2.02.2`/townguard_swordsmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/imperial/textures/etgs_tx.texture` |
-| **素體子網格** | `body`: body_anvil (+7), `head`: Im_Head_02 (+3), `helmethr`: Helm04, `attachments`: Plates_02, `scarf`: attach04, `legs`: Legs01, `helmethauberk`: helmet_04 |
+| **素體子網格** | `body`: body_anvil (+7), `head`: Im_Head_02 (+3), `helmethr`: Helm04, `scarf`: attach04, `legs`: Legs01, `helmethauberk`: helmet_04 |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment3` (nojni_01), `primaryactive0` (sword_01)<br>配件貼圖：`unit_models/_Units/imperial/textures/etgs_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment3` (nojni_01), `primaryactive0` (sword_01), `attachments` (Plates_02)<br>配件貼圖：`unit_models/_Units/imperial/textures/etgs_tx.texture` |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `8a3e1d7f1a58497684a106b75606ec5a2e3cab73d32dacb18d6450c1680eddc7`<br>Diffuse: `74b73382414d8d8d045db7ac1e1f7cf373e5e29e2c20b91f09e573b926b55f75`<br>Attachment: `74b73382414d8d8d045db7ac1e1f7cf373e5e29e2c20b91f09e573b926b55f75`<br>Normal: `8d3b12001326dfe328d1ad0dacf739c17beab1f09acf35f5f0b72e149220ce30` |
 | **出處** | `fall_of_constantinople@2.0.13`/austrian_duke(`austria`) |
 | **皮膚路徑** | `unit_models/_units/eur_king/textures/austrian_duke.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `straps`: straps1, `body`: Body_02, `attachments4`: stirrup_01, `face`: face4, `neck`: Neck_01, `helm`: Helm_03, `visor`: Visor_01, `legs`: Legs_01 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `straps`: straps1, `body`: Body_02, `face`: face4, `neck`: Neck_01, `helm`: Helm_03, `visor`: Visor_01, `legs`: Legs_01 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_Elephant_Crew` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 199 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace)<br>配件貼圖：`unit_models/_units/eur_king/textures/austrian_duke.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `attachments4` (stirrup_01), `primaryactive0` (Mace)<br>配件貼圖：`unit_models/_units/eur_king/textures/austrian_duke.texture` |
 
 ---

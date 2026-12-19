@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `b573ed9b88084f2f1a16e54dd93e2f1de875ee49075279947a38491b6c04e6b5`<br>Diffuse: `0cda832f7c34a1cde0a8841102581023a1011e1baf3cb65160e2a5eba2249266`<br>Attachment: `9b438ec4981c043a595cb8a83f5828eb7b3b4ee1404315dd23613ae71f5a1a77`<br>Normal: `fdfaf678b7277c64c324f95ca60040cab15ef4b3951405ec446a55d6ba572b34` |
 | **出處** | `sigh_of_empire@1.0`/taipingwomenhong(`merc`), `sigh_of_empire@1.0`/taipingwomenhong(`milan`), `sigh_of_empire@1.0`/taipingwomenhong(`papal_states`), `sigh_of_empire@1.0`/taipingwomenhong(`scotland`), `sigh_of_empire@1.0`/taipingwomenhong(`slave`) |
 | **皮膚路徑** | `unit_models/_units/taiping/textures/taiping_women.texture` |
-| **素體子網格** | `foot`: foot_01, `belt`: belt_02, `fa`: fa_01, `helmet`: Helmet_01, `head`: head_04, `legs`: nogi_03 (+1), `body`: body_02, `attachments5`: sheath |
+| **素體子網格** | `foot`: foot_01, `belt`: belt_02, `fa`: fa_01, `helmet`: Helmet_01, `head`: head_04, `legs`: nogi_03 (+1), `body`: body_02 |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 32 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (han_sabre)<br>配件貼圖：`unit_models/_Units/hero/textures/nvbingjian.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (han_sabre), `attachments5` (sheath)<br>配件貼圖：`unit_models/_Units/hero/textures/nvbingjian.texture` |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `9ef404a87a55f9815ab3601e9e2b17e7a6e015bc290d8d43e5a544af090a4495`<br>Diffuse: `a2587f2e5da6a489018c88a18867a72518e462342b374fb0ba43a59a88e05268`<br>Attachment: `1b65c56499de4751c9be8b529dc6cf3bf9aee07482f9ee6c5ad2d78ed25ef05f`<br>Normal: `e6c8457696129d607dedc645ab5da0eb6a63a917ee3973b7de082a592c8ca250` |
 | **出處** | `roc_lma_ix@1.0`/syrian_auxilliaries(`jerusalem`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_light_padded_turks.texture` |
-| **素體子網格** | `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+3), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments1`: accessories_01, `body`: padded_body_04 (+2), `attachments2`: attatchment01 (+2) |
+| **素體子網格** | `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+3), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `body`: padded_body_04 (+2) |
 | **動作清單** | `MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 191 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (1h axe primary_45), `primaryactive1` (1h axe primary_46, 1h axe primary_47, 1h axe primary_48), `shield0` (arab round regular_79)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_turks_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_01), `attachments2` (attatchment01, attatchment02, attatchment03), `primaryactive0` (1h axe primary_45), `primaryactive1` (1h axe primary_46, 1h axe primary_47, 1h axe primary_48), `shield0` (arab round regular_79)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_turks_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `9ef404a87a55f9815ab3601e9e2b17e7a6e015bc290d8d43e5a544af090a4495`<br>Diffuse: `a2587f2e5da6a489018c88a18867a72518e462342b374fb0ba43a59a88e05268`<br>Attachment: `63528c6dd8ff4eb5b9dd97aacea8b06f3a851de9b3ddaacd253f05c5c0286758`<br>Normal: `f9c2fb686c8e2763e6350c7dd08ed968d3d936c66abb8ac9e473b9e0278bb406` |
 | **出處** | `rocss_uno@1.0`/syrian_auxilliaries(`jerusalem`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_light_padded_turks.texture` |
-| **素體子網格** | `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+3), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments1`: accessories_01, `body`: padded_body_04 (+2), `attachments2`: attatchment01 (+2) |
+| **素體子網格** | `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+3), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `body`: padded_body_04 (+2) |
 | **動作清單** | `MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 194 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (1h axe primary_45), `primaryactive1` (1h axe primary_46, 1h axe primary_47, 1h axe primary_48), `shield0` (arab round regular_79)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_turks_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_01), `attachments2` (attatchment01, attatchment02, attatchment03), `primaryactive0` (1h axe primary_45), `primaryactive1` (1h axe primary_46, 1h axe primary_47, 1h axe primary_48), `shield0` (arab round regular_79)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_turks_diff.texture` |
 
 ---

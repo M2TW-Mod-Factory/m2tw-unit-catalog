@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `6d9a7b183f747bf20839f138a5a0a18451c9292dded616cbecb013cf8afd89d3`<br>Diffuse: `135b3dba24cbb2eb5ec65c6666e633974f72482103258421aa466ad9b7c2d01f`<br>Attachment: `363d67bedfebf383670384b32acf75c42ffdfc90a5ee17c5d2c44d36a9bc7d3f`<br>Normal: `832f0e9c62e6d35517836d43a5a697ef49601932be699c2cbd2e7a77b3072e87` |
 | **出處** | `sship@0.99b3`/daylami_ug1(`hungary`) |
 | **皮膚路徑** | `unit_models/_units/me_light_mail_heavy_mail/textures/daylami_fatim.texture` |
-| **素體子網格** | `legs`: legs_01 (+1), `hands`: hands_01, `body`: body_01 (+4), `attachments`: Sash_01 (+2), `head`: head_01 (+6) |
+| **素體子網格** | `legs`: legs_01 (+1), `hands`: hands_01, `body`: body_01 (+4), `head`: head_01 (+6) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round regular_01, arab round regular_02, arab round regular_03, arab round regular_04, arab round regular_05, oval_1, oval_2, oval_3), `primaryactive0` (sword_01, sword_02, sword_03, spear_01, spear_03)<br>配件貼圖：`unit_models/_Units/ghulams/textures/daylami_chris_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_abbas_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_rum___diff.texture`, `unit_models/_Units/ghulams/textures/daylami_seldj_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_zengi_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Sash_01, Sash_02, Sash_03), `shield0` (arab round regular_01, arab round regular_02, arab round regular_03, arab round regular_04, arab round regular_05, oval_1, oval_2, oval_3), `primaryactive0` (sword_01, sword_02, sword_03, spear_01, spear_03)<br>配件貼圖：`unit_models/_Units/ghulams/textures/daylami_chris_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_abbas_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_rum___diff.texture`, `unit_models/_Units/ghulams/textures/daylami_seldj_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_zengi_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `6d9a7b183f747bf20839f138a5a0a18451c9292dded616cbecb013cf8afd89d3`<br>Diffuse: `f626529729471cdb7ffb92c56c66b164cbd1aa9c717fbfda469c614cc2f7f6e4`<br>Attachment: `363d67bedfebf383670384b32acf75c42ffdfc90a5ee17c5d2c44d36a9bc7d3f`<br>Normal: `832f0e9c62e6d35517836d43a5a697ef49601932be699c2cbd2e7a77b3072e87` |
 | **出處** | `sship@0.99b3`/daylami_ug1(`byzantium`), `sship@0.99b3`/daylami_ug1(`lithuania`), `sship@0.99b3`/daylami_ug1(`pisa`), `sship@0.99b3`/daylami_ug1(`russia`), `sship@0.99b3`/daylami_ug1(`sicily`) |
 | **皮膚路徑** | `unit_models/_units/me_light_mail_heavy_mail/textures/daylami_slave.texture` |
-| **素體子網格** | `legs`: legs_01 (+1), `hands`: hands_01, `body`: body_01 (+4), `attachments`: Sash_01 (+2), `head`: head_01 (+6) |
+| **素體子網格** | `legs`: legs_01 (+1), `hands`: hands_01, `body`: body_01 (+4), `head`: head_01 (+6) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round regular_01, arab round regular_02, arab round regular_03, arab round regular_04, arab round regular_05, oval_1, oval_2, oval_3), `primaryactive0` (sword_01, sword_02, sword_03, spear_01, spear_03)<br>配件貼圖：`unit_models/_Units/ghulams/textures/daylami_chris_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_abbas_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_rum___diff.texture`, `unit_models/_Units/ghulams/textures/daylami_seldj_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_zengi_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Sash_01, Sash_02, Sash_03), `shield0` (arab round regular_01, arab round regular_02, arab round regular_03, arab round regular_04, arab round regular_05, oval_1, oval_2, oval_3), `primaryactive0` (sword_01, sword_02, sword_03, spear_01, spear_03)<br>配件貼圖：`unit_models/_Units/ghulams/textures/daylami_chris_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_abbas_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_rum___diff.texture`, `unit_models/_Units/ghulams/textures/daylami_seldj_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_zengi_diff.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `6d9a7b183f747bf20839f138a5a0a18451c9292dded616cbecb013cf8afd89d3`<br>Diffuse: `68b8574e94b23629aee4a54317d3c30fab0ba0557ea2923d131be969cc2042ab`<br>Attachment: `363d67bedfebf383670384b32acf75c42ffdfc90a5ee17c5d2c44d36a9bc7d3f`<br>Normal: `832f0e9c62e6d35517836d43a5a697ef49601932be699c2cbd2e7a77b3072e87` |
 | **出處** | `sship@0.99b3`/daylami_ug1(`serbia`) |
 | **皮膚路徑** | `unit_models/_units/me_light_mail_heavy_mail/textures/daylami_moors.texture` |
-| **素體子網格** | `legs`: legs_01 (+1), `hands`: hands_01, `body`: body_01 (+4), `attachments`: Sash_01 (+2), `head`: head_01 (+6) |
+| **素體子網格** | `legs`: legs_01 (+1), `hands`: hands_01, `body`: body_01 (+4), `head`: head_01 (+6) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round regular_01, arab round regular_02, arab round regular_03, arab round regular_04, arab round regular_05, oval_1, oval_2, oval_3), `primaryactive0` (sword_01, sword_02, sword_03, spear_01, spear_03)<br>配件貼圖：`unit_models/_Units/ghulams/textures/daylami_chris_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_abbas_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_rum___diff.texture`, `unit_models/_Units/ghulams/textures/daylami_seldj_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_zengi_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Sash_01, Sash_02, Sash_03), `shield0` (arab round regular_01, arab round regular_02, arab round regular_03, arab round regular_04, arab round regular_05, oval_1, oval_2, oval_3), `primaryactive0` (sword_01, sword_02, sword_03, spear_01, spear_03)<br>配件貼圖：`unit_models/_Units/ghulams/textures/daylami_chris_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_abbas_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_rum___diff.texture`, `unit_models/_Units/ghulams/textures/daylami_seldj_diff.texture`, `unit_models/_Units/ghulams/textures/daylami_zengi_diff.texture` |
 
 ---

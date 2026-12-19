@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `4f318f9ca15d1dce38126d4d1e1c51b21ed3cc6d288c5601f6f9f72a1f0d270d`<br>Diffuse: `18f16e44d0b1503de099a19c1297c09894c20e94ea952731b8e36b09216f9928`<br>Attachment: `18f16e44d0b1503de099a19c1297c09894c20e94ea952731b8e36b09216f9928`<br>Normal: `9a9e6a4342b885a3960b76794f807c67ec9324c284266202d4cfac6c672ba2f8` |
 | **出處** | `hansoul_totalwar@1.0`/jizhou_lancer(`papal_states`), `hansoul_totalwar@1.0`/jizhou_lancer(`slave`) |
 | **皮膚路徑** | `unit_models/ming/textures/jinzhen_cav.texture` |
-| **素體子網格** | `foot`: foot_01, `limbs`: limbs_01 (+2), `attachments55`: zhuangshi_02 (+1), `shoulder`: shoulder, `hnd`: hnd, `skin`: skin001 (+3), `body`: body1 (+1), `lingzi`: lingzi, `attachments210`: flask_01, `madeng`: madeng_01 |
+| **素體子網格** | `foot`: foot_01, `limbs`: limbs_01 (+2), `shoulder`: shoulder, `hnd`: hnd, `skin`: skin001 (+3), `body`: body1 (+1), `lingzi`: lingzi, `madeng`: madeng_01 |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 71 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (spear_01)<br>配件貼圖：`unit_models/ming/textures/jinzhen_cav.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_02, zhuangshi_01), `attachments210` (flask_01), `secondaryactive0` (sablia_01), `primaryactive0` (spear_01)<br>配件貼圖：`unit_models/ming/textures/jinzhen_cav.texture` |
 
 ---

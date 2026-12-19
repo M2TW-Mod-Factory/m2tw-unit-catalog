@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0d794b5a60fff5ad737599e8428dc2c1e1ed7627fe239068d8d60c5d864c35c0`<br>Diffuse: `69519733bed849f9a957066f9b9e60a67bf225d88ff1c0b1a80e7e04b45c7411`<br>Attachment: `f836ef2c6cb076414a91ccfe330c0728adb60dd21242b0c2251f55668b914d38`<br>Normal: `1f481c91ed6a40c1f749d7c7eab2c18c3a9f25b35ad1017424b8d44e660ae337` |
 | **出處** | `hansoul_totalwar@1.0`/lvyingzonggong(`byzantium`), `hansoul_totalwar@1.0`/lvyingzonggong(`hre`), `hansoul_totalwar@1.0`/lvyingzonggong(`milan`), `hansoul_totalwar@1.0`/lvyingzonggong(`poland`), `hansoul_totalwar@1.0`/lvyingzonggong(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/lvyingzongjia.texture` |
-| **素體子網格** | `jiandai`: jiandai_01, `helmet`: Helmet_01, `head`: face_01 (+3), `foot`: foot_01, `body`: body1, `attachments5`: nozhni_01, `attachments22`: daizi_01 (+2), `attachments55`: zhuangshi_01, `limbs`: limbs_01 (+1) |
+| **素體子網格** | `jiandai`: jiandai_01, `helmet`: Helmet_01, `head`: face_01 (+3), `foot`: foot_01, `body`: body1, `limbs`: limbs_01 (+1) |
 | **動作清單** | `MTW2_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2` 等 115 項)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/AZAQ_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01), `attachments5` (nozhni_01), `attachments22` (daizi_01, daizi_02, daizi_03), `attachments55` (zhuangshi_01)<br>配件貼圖：`unit_models/qing/textures/AZAQ_Archers.texture` |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `6a616a9a6ee621b69480a261de034fb886544600b6354b83c29e4f18eb3c6384`<br>Diffuse: `4dca45997f3e682a0ee01543a9f1dfcabd71874f1fc9a853f821d048efc89282`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `97142ef44c846bf9109909fcbeff75d61c5a6e43fe6fce108cf9295cad1eb4c1` |
 | **出處** | `hansoul_totalwar@1.0`/xinmingweisuodao(`england`) |
 | **皮膚路徑** | `unit_models/qing/textures/ming_weisuo.texture` |
-| **素體子網格** | `toukui`: toukui, `touying`: touying, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi, `attachments5`: nozhni_01 |
+| **素體子網格** | `toukui`: toukui, `touying`: touying, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi |
 | **動作清單** | `MTW2_jianK`<br>`MTW2_jianK_Primary`<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02), `attachments5` (nozhni_01)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `6a616a9a6ee621b69480a261de034fb886544600b6354b83c29e4f18eb3c6384`<br>Diffuse: `c9950ddde258f37cedc033a16a2c541951866fac8147af36382a3423e3faa51d`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `97142ef44c846bf9109909fcbeff75d61c5a6e43fe6fce108cf9295cad1eb4c1` |
 | **出處** | `hansoul_totalwar@1.0`/xinmingweisuodao(`normans`), `hansoul_totalwar@1.0`/xinmingweisuodao(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/ming_weisuo2.texture` |
-| **素體子網格** | `toukui`: toukui, `touying`: touying, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi, `attachments5`: nozhni_01 |
+| **素體子網格** | `toukui`: toukui, `touying`: touying, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi |
 | **動作清單** | `MTW2_jianK`<br>`MTW2_jianK_Primary`<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02), `attachments5` (nozhni_01)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `6a616a9a6ee621b69480a261de034fb886544600b6354b83c29e4f18eb3c6384`<br>Diffuse: `d1c902d5b186e3e03f0d026088049f451e473606166848dfdd7c9f25937adc8c`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `97142ef44c846bf9109909fcbeff75d61c5a6e43fe6fce108cf9295cad1eb4c1` |
 | **出處** | `hansoul_totalwar@1.0`/xinmingweisuodao(`papal_states`) |
 | **皮膚路徑** | `unit_models/qing/textures/ming_weisuo1.texture` |
-| **素體子網格** | `toukui`: toukui, `touying`: touying, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi, `attachments5`: nozhni_01 |
+| **素體子網格** | `toukui`: toukui, `touying`: touying, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi |
 | **動作清單** | `MTW2_jianK`<br>`MTW2_jianK_Primary`<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02), `attachments5` (nozhni_01)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `6a616a9a6ee621b69480a261de034fb886544600b6354b83c29e4f18eb3c6384`<br>Diffuse: `0eab10abcb367551259cdd877c59ce655fb61d724d6033ba4b744b99e06fca3c`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `97142ef44c846bf9109909fcbeff75d61c5a6e43fe6fce108cf9295cad1eb4c1` |
 | **出處** | `hansoul_totalwar@1.0`/xinmingweisuodao(`saxons`) |
 | **皮膚路徑** | `unit_models/qing/textures/ming_weisuo5.texture` |
-| **素體子網格** | `toukui`: toukui, `touying`: touying, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi, `attachments5`: nozhni_01 |
+| **素體子網格** | `toukui`: toukui, `touying`: touying, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi |
 | **動作清單** | `MTW2_jianK`<br>`MTW2_jianK_Primary`<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02), `attachments5` (nozhni_01)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `6a616a9a6ee621b69480a261de034fb886544600b6354b83c29e4f18eb3c6384`<br>Diffuse: `4d87f90d449515c81957767dac1e18f2fa0e96d4cf9d31e449a0082b1f4d4997`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `97142ef44c846bf9109909fcbeff75d61c5a6e43fe6fce108cf9295cad1eb4c1` |
 | **出處** | `hansoul_totalwar@1.0`/xinmingweisuodao(`sicily`) |
 | **皮膚路徑** | `unit_models/qing/textures/ming_weisuo3.texture` |
-| **素體子網格** | `toukui`: toukui, `touying`: touying, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi, `attachments5`: nozhni_01 |
+| **素體子網格** | `toukui`: toukui, `touying`: touying, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi |
 | **動作清單** | `MTW2_jianK`<br>`MTW2_jianK_Primary`<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02), `attachments5` (nozhni_01)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
 
 ---
 
@@ -128,8 +128,8 @@
 | **精準資產 SHA256** | Mesh: `6a616a9a6ee621b69480a261de034fb886544600b6354b83c29e4f18eb3c6384`<br>Diffuse: `f66878fe7a74f49c6b46bbcfc9de1d811da961e677534aee172541dfafb541e2`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `97142ef44c846bf9109909fcbeff75d61c5a6e43fe6fce108cf9295cad1eb4c1` |
 | **出處** | `hansoul_totalwar@1.0`/xinmingweisuodao(`turks`) |
 | **皮膚路徑** | `unit_models/qing/textures/ming_weisuo4.texture` |
-| **素體子網格** | `toukui`: toukui, `touying`: touying, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi, `attachments5`: nozhni_01 |
+| **素體子網格** | `toukui`: toukui, `touying`: touying, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi |
 | **動作清單** | `MTW2_jianK`<br>`MTW2_jianK_Primary`<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02), `attachments5` (nozhni_01)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
 
 ---

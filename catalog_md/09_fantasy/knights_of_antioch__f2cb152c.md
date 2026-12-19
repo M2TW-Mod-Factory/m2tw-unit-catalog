@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `f2cb152cd96e46b2dfa785b661f935493f6c41a2634adeb6e4b37d1cc31cb4fe`<br>Diffuse: `f4a21bd625e2311e9da5c8f37c8e533d89f68b590df2c234e8cfd550d75febe3`<br>Attachment: `7ee030a71b2b9d8a14728fc0fe84c1490dfa6b9b994e0157fbe902527b77d706`<br>Normal: `5a828c1d9ba78973e1f008cc2477e24adc9da8bdef75d7536143dd8161aec76d` |
 | **出處** | `thera@4.0`/knights_of_antioch(`merc`), `thera@4.0`/knights_of_antioch(`slave`), `thera@4.0`/squires(`merc`), `thera@4.0`/squires(`slave`) |
 | **皮膚路徑** | `unit_models/_units/warhammer/estalia/estalia/textures/estalian_heavy_inf.texture` |
-| **素體子網格** | `helmet`: Morion_02 (+3), `legs`: plate_legs_01 (+7), `arms`: plate_arms_01 (+2), `attachments38`: Shoulders2, `body`: Cuirass_1 (+2), `vorot`: vorot_1, `head`: head_01 (+6) |
+| **素體子網格** | `helmet`: Morion_02 (+3), `legs`: plate_legs_01 (+7), `arms`: plate_arms_01 (+2), `body`: Cuirass_1 (+2), `vorot`: vorot_1, `head`: head_01 (+6) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (new_scabbard_1, new_scabbard_2, new_scabbard_3), `secondaryactive0` (war hammer_21, war hammer_21), `primaryactive0` (war hammer_21)<br>配件貼圖：`unit_models/_Units/warhammer/Estalia/Estalia/attach/Estalian_Caballeros_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments38` (Shoulders2), `equipment0` (new_scabbard_1, new_scabbard_2, new_scabbard_3), `secondaryactive0` (war hammer_21, war hammer_21), `primaryactive0` (war hammer_21)<br>配件貼圖：`unit_models/_Units/warhammer/Estalia/Estalia/attach/Estalian_Caballeros_att.texture` |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `698899593f7cf88917f50e34255673dab4ac0393a32b80996dd4630646d5ed71`<br>Diffuse: `9bb8691122a03f63ea144c5185ddb9f3da5339d8047e51ecd9ddd70abe00ddfa`<br>Normal: `09d8143c0b08bde7edda87138f6114680d4fd17e9b405eead087a5084bea7457` |
 | **出處** | `hansoul_totalwar@1.0`/siam_elephant(`hungary`), `hansoul_totalwar@1.0`/siam_elephant(`slave`), `rise_of_tang@1.0`/siam_elephant(`Jin`), `rise_of_tang@1.0`/siam_elephant(`Qi`), `rise_of_tang@1.0`/siam_elephant(`Song`), `rise_of_tang@1.0`/siam_elephant(`Tibet`) ...（共 32 處） |
 | **皮膚路徑** | `unit_models/mounts/elephant/textures/siam_senior_elephant.texture` |
-| **素體子網格** | `xiangyu`: xiangyu1 (+1), `attachments1`: tusks_01 (+3), `body`: elephant_01 (+1) |
+| **素體子網格** | `xiangyu`: xiangyu1 (+1), `body`: elephant_01 (+1) |
 | **動作清單** | `fs_asian_elephant` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (tusks_01, tusks_02, tusks_03, tusks_04)<br>配件貼圖：無 |
 
 ---

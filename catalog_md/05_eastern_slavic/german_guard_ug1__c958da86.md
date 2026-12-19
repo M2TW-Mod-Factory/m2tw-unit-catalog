@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `c958da86dc7dbdffc362ffa369080727eed836ca4b07e8932e2e41d6b116f0c4`<br>Diffuse: `7bccaf3081525041bf9881ca30d5c93747a33143091ab1c02fbbdf4af9649a2b`<br>Attachment: `7bccaf3081525041bf9881ca30d5c93747a33143091ab1c02fbbdf4af9649a2b`<br>Normal: `21546c78b4278494ff5a8f842422b0bde0f6511823027764e056757d824b2dd8` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_guard_ug1(`serbia`), `tsardoms@3.0.15`/german_guard_ug1(`serbia`) |
 | **皮膚路徑** | `unit_models/_units/serbia/textures/german_guard_ug1.texture` |
-| **素體子網格** | `stirrup`: stirrup1, `attachments4`: Holster_01, `attachments3`: Scabbard_01 (+1), `attachments2`: bag_01 (+2), `coif`: coif_01, `helmet`: Helmet_01 (+10), `leg`: Leg_01, `body`: Body_01 (+4) |
+| **素體子網格** | `coif`: coif_01, `helmet`: Helmet_01 (+10), `leg`: Leg_01, `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (shieldstrap_01), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/serbia/textures/german_guard_ug1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`stirrup` (stirrup1), `shieldstrap` (shieldstrap_01), `attachments4` (Holster_01), `attachments3` (Scabbard_01, Scabbard_02), `attachments2` (bag_01, bag_02, bag_03), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/serbia/textures/german_guard_ug1.texture` |
 
 ---

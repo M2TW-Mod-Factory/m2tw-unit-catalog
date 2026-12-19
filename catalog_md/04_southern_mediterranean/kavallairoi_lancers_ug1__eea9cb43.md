@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `eea9cb4354443774c7ea794e2981874f65859594e610d814b6835dee24b78e36`<br>Diffuse: `4eeb71ef60ea0d206eade2458b1704731b299516e51c2cab749f17cc2baff5cf`<br>Attachment: `4eeb71ef60ea0d206eade2458b1704731b299516e51c2cab749f17cc2baff5cf`<br>Normal: `eb0a1eff69e3bb83e48bbef4527266a5718a161d8fd05ee0da0d12fcaae01759` |
 | **出處** | `fall_of_constantinople@2.0.13`/kavallairoi_lancers_ug1(`byzantium`), `fall_of_constantinople@2.0.13`/kavallairoi_lancers_ug1(`slave`), `roc_lma_ix@1.0`/kavallairoi_lancers_ug1(`byzantium`), `roc_lma_ix@1.0`/kavallairoi_lancers_ug1(`slave`), `rocss_uno@1.0`/kavallairoi_lancers_ug1(`byzantium`), `rocss_uno@1.0`/kavallairoi_lancers_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/byzantium/textures/byz_kavallairoi_ug2.texture` |
-| **素體子網格** | `fodero`: fodero_01 (+2), `head`: Head_01 (+3), `belt`: Belt_01, `attachments4`: stirrup_01, `armour`: milanese_armour_01 (+6) |
+| **素體子網格** | `head`: Head_01 (+3), `belt`: Belt_01, `armour`: milanese_armour_01 (+6) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02, spear_03, spear_04), `secondaryactive0` (Longsword, Hammer), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_kavallairoi_ug2_ats.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02, spear_03, spear_04), `secondaryactive0` (Longsword, Hammer), `fodero` (fodero_01, fodero_02, fodero_03), `attachments4` (stirrup_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_kavallairoi_ug2_ats.texture` |
 
 ---

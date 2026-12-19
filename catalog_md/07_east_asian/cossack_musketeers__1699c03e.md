@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `1699c03ee2d88e7b570e259dd55cde87f435bde2120de0297745d3635db9b00f`<br>Diffuse: `bb3df5b602cee1de05d1e41414892c888610cf0cece2f5b34859cc6979038f93`<br>Attachment: `105ee88c788253dd707a4ecb92f30c95a615c460c9ceb7a630cc25fdd0b6a737`<br>Normal: `62ad45c60d9e00f84544004e8e88a721d93bb1eadf907ea884af558f7424a477` |
 | **出處** | `sigh_of_empire@1.0`/cossack_musketeers(`russia`), `sigh_of_empire@1.0`/cossack_musketeers(`slave`), `sigh_of_empire@1.0`/cossack_musketeers_ug1(`russia`), `sigh_of_empire@1.0`/cossack_musketeers_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/lieqiang/textures/russian_exp.texture` |
-| **素體子網格** | `maozi`: maozi, `head`: head2 (+5), `junxue`: junxue, `attachments55`: zhuangshi_04, `zhifu`: zhifu, `zhuangshi`: zidandai (+1), `shenti`: shenti, `hnd`: hnd, `zidanhe`: zidanhe, `kouzi`: kouzi |
+| **素體子網格** | `maozi`: maozi, `head`: head2 (+5), `junxue`: junxue, `zhifu`: zhifu, `zhuangshi`: zidandai (+1), `shenti`: shenti, `hnd`: hnd, `zidanhe`: zidanhe, `kouzi`: kouzi |
 | **動作清單** | `MTW2_Fast_Musket_3` (`attack_missile_ready`, `attack_missile_reload`, `attack_missile_reload_extended`, `default`, `run`, `stand_a_idle`)<br>`MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 154 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (buqiang1), `secondaryactive0` (buqiang2)<br>配件貼圖：`unit_models/_Units/merc/textures/russian_item.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_04), `primaryactive0` (buqiang1), `secondaryactive0` (buqiang2)<br>配件貼圖：`unit_models/_Units/merc/textures/russian_item.texture` |
 
 ---

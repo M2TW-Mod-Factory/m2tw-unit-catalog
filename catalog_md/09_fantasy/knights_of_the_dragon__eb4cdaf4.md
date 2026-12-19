@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `eb4cdaf4716fe9fae4a8da1693917885cec3a77bbf65a9208b390088d85ee9d6`<br>Diffuse: `c62600b1a1f28731cca9ed3d3ecc00983d9467bafe6b7efc2a39f35243f4592e`<br>Attachment: `c62600b1a1f28731cca9ed3d3ecc00983d9467bafe6b7efc2a39f35243f4592e`<br>Normal: `c44154a718cfc2870760e42291d9da80d8902617cfec729e2d3654929ae13f16` |
 | **出處** | `testw@2.02.2`/knights_of_the_dragon(`slave`), `testw@2.02.2`/knights_of_the_dragon(`venice`), `testw@2.02.2`/knights_of_the_dragon_d(`slave`), `testw@2.02.2`/knights_of_the_dragon_d(`venice`) |
 | **皮膚路徑** | `unit_models/_units/breton/textures/kd_tx.texture` |
-| **素體子網格** | `hands`: hands_01, `head`: head_helmet_long _hair_01, `arms`: arms_Lmail_01 (+2), `legs`: legs_01 (+1), `attachments1`: Plane01, `attachments`: ln_gothic_plate_shoulder_02 (+1), `helmet`: helmet_05 (+3), `helmethauberk`: helmet_04, `body`: L_mail_body_01, `armsplates`: shoulder_armor |
+| **素體子網格** | `hands`: hands_01, `head`: head_helmet_long _hair_01, `arms`: arms_Lmail_01 (+2), `legs`: legs_01 (+1), `helmet`: helmet_05 (+3), `helmethauberk`: helmet_04, `body`: L_mail_body_01, `armsplates`: shoulder_armor |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 63 項)<br>`MTW2_HR_Sword` (`eager_attack_centre_mid_c_stab_v0_fail`, `eager_attack_centre_mid_c_stab_v0_success`, `eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success` 等 22 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword primary_8), `shield0` (heater teutonic knight_69), `primaryactive0` (heavy lance_1)<br>配件貼圖：`unit_models/_Units/breton/textures/kd_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `secondaryactive0` (sword primary_8), `shield0` (heater teutonic knight_69), `attachments` (ln_gothic_plate_shoulder_02, ln_gothic_plate_shoulder_01), `primaryactive0` (heavy lance_1)<br>配件貼圖：`unit_models/_Units/breton/textures/kd_tx.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `eb4cdaf4716fe9fae4a8da1693917885cec3a77bbf65a9208b390088d85ee9d6`<br>Diffuse: `cf2f0a26361fbbdf279c43a7d51b3593ccbf8a9d15d25e00ea954167720222d4`<br>Attachment: `cf2f0a26361fbbdf279c43a7d51b3593ccbf8a9d15d25e00ea954167720222d4`<br>Normal: `29550e4c23a67b1d254be6fe20874ad740c994005c25a2504d5798b26b80f60c` |
 | **出處** | `testw@2.02.2`/knights_of_the_rose(`mongols`), `testw@2.02.2`/knights_of_the_rose(`slave`) |
 | **皮膚路徑** | `unit_models/_units/breton/textures/ro_tx.texture` |
-| **素體子網格** | `hands`: hands_01, `head`: head_helmet_long _hair_01, `arms`: arms_Lmail_01 (+2), `legs`: legs_01 (+1), `attachments1`: Plane01, `attachments`: ln_gothic_plate_shoulder_02 (+1), `helmet`: helmet_05 (+3), `helmethauberk`: helmet_04, `body`: L_mail_body_01, `armsplates`: shoulder_armor |
+| **素體子網格** | `hands`: hands_01, `head`: head_helmet_long _hair_01, `arms`: arms_Lmail_01 (+2), `legs`: legs_01 (+1), `helmet`: helmet_05 (+3), `helmethauberk`: helmet_04, `body`: L_mail_body_01, `armsplates`: shoulder_armor |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 63 項)<br>`MTW2_HR_Sword` (`eager_attack_centre_mid_c_stab_v0_fail`, `eager_attack_centre_mid_c_stab_v0_success`, `eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success` 等 22 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword primary_8), `shield0` (heater teutonic knight_69), `primaryactive0` (heavy lance_1)<br>配件貼圖：`unit_models/_Units/breton/textures/ro_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `secondaryactive0` (sword primary_8), `shield0` (heater teutonic knight_69), `attachments` (ln_gothic_plate_shoulder_02, ln_gothic_plate_shoulder_01), `primaryactive0` (heavy lance_1)<br>配件貼圖：`unit_models/_Units/breton/textures/ro_tx.texture` |
 
 ---

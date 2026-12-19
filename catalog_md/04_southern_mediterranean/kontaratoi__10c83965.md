@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `10c8396521bf1c73c3d74e3b8d5a910f94cafefb9ac5c8e2e60bbeb889b3f6fd`<br>Diffuse: `a7f318c5bb3879d1326cf3fb7d7c53110929892fd9b5d0086a79d4fabbf542c1`<br>Attachment: `aada5ed22ec06de014fcd93bdea83a697d60e7bf171ff9159c0075683cc2ede1`<br>Normal: `39caa63a92e76f13d83f1d05e9d26ff2aa04da0aca29ac930f9635f5c2dd4454` |
 | **出處** | `fall_of_constantinople@2.0.13`/kontaratoi(`albania`), `fall_of_constantinople@2.0.13`/kontaratoi(`athens`), `fall_of_constantinople@2.0.13`/kontaratoi(`byzantium`), `fall_of_constantinople@2.0.13`/kontaratoi(`florence`), `fall_of_constantinople@2.0.13`/kontaratoi(`genoa`), `fall_of_constantinople@2.0.13`/kontaratoi(`rhodes`) ...（共 20 處） |
 | **皮膚路徑** | `unit_models/_units/byzantium/textures/byz_light_spearmen.texture` |
-| **素體子網格** | `head`: head01 (+4), `body`: body_01 (+3), `hands`: hand, `attachments`: flask_01 (+5), `attachments2`: bag_01 (+2), `legs`: legs_01 (+2), `attachments0`: barmica01 (+2), `helmet`: helmet_01 (+4) |
+| **素體子網格** | `head`: head01 (+4), `body`: body_01 (+3), `hands`: hand, `legs`: legs_01 (+2), `helmet`: helmet_01 (+4) |
 | **動作清單** | `MTW2_Fast_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_02, light_spear_03), `shieldstrap` (strap), `shield0` (Kite_02, Kite_03, Kite_04, Kite_05)<br>配件貼圖：`unit_models/_Units/byzantium/attachments/byz_light_spearmen_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_02, light_spear_03), `attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `attachments2` (bag_01, bag_02, bag_04), `shieldstrap` (strap), `shield0` (Kite_02, Kite_03, Kite_04, Kite_05), `attachments0` (barmica01, barmica02, barmica03)<br>配件貼圖：`unit_models/_Units/byzantium/attachments/byz_light_spearmen_att.texture` |
 
 ---

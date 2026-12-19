@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `2ee44ead6a2a5a591784d29bf6700287ac6ddb1189c68cf9f481e295885436c8`<br>Diffuse: `e68a3db3af6f566ebdb5ee9d76d1230cec628fe503000cf9acd6ec736b404ca3`<br>Normal: `cc994a38b1a152977c9841e4de5dc60834193db0ee1fa8e75f9fb2af53fcf60a` |
 | **出處** | `rocss_m2ex@1.00`/mount_camel(`egypt`), `rocss_m2ex@1.00`/mount_camel(`merc`), `rocss_m2ex@1.00`/mount_camel(`moors`), `rocss_m2ex@1.00`/mount_camel(`portugal`), `rocss_m2ex@1.00`/mount_camel(`slave`), `rocss_uno@1.0`/mount_camel(`denmark`) ...（共 16 處） |
 | **皮膚路徑** | `unit_models/mounts/camel/textures/camel.texture` |
-| **素體子網格** | `body`: camel01 (+3), `arms`: leash01 (+3), `attachments1`: padded_accessories_01 (+1), `legs`: saddle01 (+3) |
+| **素體子網格** | `body`: camel01 (+3), `arms`: leash01 (+3) |
 | **動作清單** | `fs_camel_brawler` (`charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping`, `die_refusing` 等 39 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (padded_accessories_01, padded_accessories_02), `legs` (saddle01, saddle03, saddle04, saddle02)<br>配件貼圖：無 |
 
 ---

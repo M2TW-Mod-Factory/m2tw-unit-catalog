@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `39f210faf1ee3b2d131b594511d2989d1f3b0ef78f83cc167a7b4329e740deb0`<br>Diffuse: `b96933bb4aefc2e064f6112dc29610aa68c48ea8acbebd830b5f7bfd59f2eee6`<br>Attachment: `3d67f6e7c9160e6e929cc9f3aacfb1e82c7d24ddea123683a2215b474d63d6e6`<br>Normal: `7f6f737245d181f5517c0bf99c27a4e9867ca8ac41e74e13742f664ae066719a` |
 | **出處** | `fall_of_constantinople@2.0.13`/bosnian_vlastela_ug1(`bosnia`), `fall_of_constantinople@2.0.13`/bosnian_vlastela_ug1(`slave`), `tsardoms@3.0.15`/bosnian_vlastela_ug1(`bosnia`), `tsardoms@3.0.15`/bosnian_vlastela_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/bosnia/textures/bosnian_vlastela_ug1.texture` |
-| **素體子網格** | `head`: Head1 (+7), `legs`: Legs1 (+3), `attachments7`: straps1, `body`: Body_6 (+3) |
+| **素體子網格** | `head`: Head1 (+7), `legs`: Legs1 (+3), `body`: Body_6 (+3) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_1, sword_2, sword_3), `primaryactive0` (heavy lance_2, heavy lance_1)<br>配件貼圖：`unit_models/_Units/Bosnia/attachments/bosnian_vlastela_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_1, sword_2, sword_3), `attachments7` (straps1), `primaryactive0` (heavy lance_2, heavy lance_1)<br>配件貼圖：`unit_models/_Units/Bosnia/attachments/bosnian_vlastela_ug1_att.texture` |
 
 ---

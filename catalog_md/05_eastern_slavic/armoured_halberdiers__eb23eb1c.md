@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `eb23eb1ce3cf2ee8fd039a32d27c98668cb46a08cfde96b29ae26233f43582a4`<br>Diffuse: `931066e2cd8ca0a525d3d7e94c9cf964ead2d4df14417fe2cc82785b67121589`<br>Attachment: `a79832b3f486876eb7ed3b85a2491393f91cbc1de89664cbd37ecba78443f665`<br>Normal: `8ef3003fe28b2b1c0b01a3ed06eab77d58a129826b96f1c183d96270b7fe908f` |
 | **出處** | `roc_lma_ix@1.0`/armoured_halberdiers(`poland`) |
 | **皮膚路徑** | `unit_models/_units/poland/textures/polish_armoured_halberdiers.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `attachments`: flask_01 (+5), `attachments2`: bag_02 (+2), `body`: Body_01 (+4) |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_Slow_Halberd_Primary_Aggressive` (`default`, `run`, `shuffle_backward`, `shuffle_forward`)<br>`MTW2_Slow_Halberd_Secondary` (`default`, `run`)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03)<br>配件貼圖：`unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03), `attachments2` (bag_02, bag_03, bag_04)<br>配件貼圖：`unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `eb23eb1ce3cf2ee8fd039a32d27c98668cb46a08cfde96b29ae26233f43582a4`<br>Diffuse: `28effbd40333028565166e6f9b0a3994b4d0a0e954847e9120b675843206ca00`<br>Attachment: `28effbd40333028565166e6f9b0a3994b4d0a0e954847e9120b675843206ca00`<br>Normal: `8ef3003fe28b2b1c0b01a3ed06eab77d58a129826b96f1c183d96270b7fe908f` |
 | **出處** | `roc_lma_ix@1.0`/armoured_halberdiers(`slave`), `rocss_m2ex@1.00`/armoured_halberdiers(`aragon`), `rocss_m2ex@1.00`/armoured_halberdiers(`bulgaria`), `rocss_m2ex@1.00`/armoured_halberdiers(`cumans`), `rocss_m2ex@1.00`/armoured_halberdiers(`egypt`), `rocss_m2ex@1.00`/armoured_halberdiers(`england`) ...（共 48 處） |
 | **皮膚路徑** | `unit_models/_units/bohemia/textures/bohemian_armoured_halberdiers.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `attachments`: flask_01 (+5), `attachments2`: bag_02 (+2), `body`: Body_01 (+4) |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01 (+5), `belt`: belt_01, `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_Slow_Halberd_Primary_Aggressive` (`default`, `run`, `shuffle_backward`, `shuffle_forward`)<br>`MTW2_Slow_Halberd_Secondary` (`default`, `run`)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03)<br>配件貼圖：`unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03), `attachments2` (bag_02, bag_03, bag_04)<br>配件貼圖：`unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture`, `unit_models/_Units/austria/textures/austrian_armoured_halberdiers.texture`, `unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture` |
 
 ---

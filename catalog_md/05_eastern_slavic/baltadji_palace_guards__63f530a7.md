@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `63f530a7d9f137bd42f8096c6146d8e62896342931a440ae0ac569618af36a0a`<br>Diffuse: `c3cb50c07aecd8e640e1d6b2d1d40b86fc2f7b64b1f30f4c61bcb94e38aacf61`<br>Attachment: `4463698e924461d2ad3ea61e4f90f5cc2f55ba1987e783077c72e53155ca1bea`<br>Normal: `a0613b48a6819172c90a9ce1af253f6469d4b763e2511071a63e3038ba518871` |
 | **出處** | `fall_of_constantinople@2.0.13`/baltadji_palace_guards(`ottoman`), `fall_of_constantinople@2.0.13`/baltadji_palace_guards(`slave`), `rocss_m2ex@1.00`/baltadji_palace_guards(`slave`), `rocss_m2ex@1.00`/baltadji_palace_guards(`turks`), `rocss_uno@1.0`/baltadji_palace_guards(`slave`), `rocss_uno@1.0`/baltadji_palace_guards(`turks`) |
 | **皮膚路徑** | `unit_models/_units/ottomans/textures/baltadji.texture` |
-| **素體子網格** | `attachments3`: Scabbard_01 (+1), `sabre`: sabre2, `body`: body_01 (+5), `other`: nozhhy_01 |
+| **素體子網格** | `sabre`: sabre2, `body`: body_01 (+5), `other`: nozhhy_01 |
 | **動作清單** | `MTW2_Fast_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 197 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (balta_01, balta_03, balta_04, balta_05, balta_06)<br>配件貼圖：`unit_models/_units/ottomans/attachments/baltadji_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (Scabbard_01, Scabbard_02), `primaryactive0` (balta_01, balta_03, balta_04, balta_05, balta_06)<br>配件貼圖：`unit_models/_units/ottomans/attachments/baltadji_att.texture` |
 
 ---

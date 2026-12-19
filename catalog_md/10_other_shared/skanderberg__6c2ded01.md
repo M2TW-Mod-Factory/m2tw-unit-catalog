@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `6c2ded01217211051c725dbaa86f72f0447f5191ad3428465afb3cb168342324`<br>Diffuse: `5a1227d9e906c5a319793671062f9e5cc9d9698e57077775e67162d87f899bce`<br>Attachment: `5a1227d9e906c5a319793671062f9e5cc9d9698e57077775e67162d87f899bce`<br>Normal: `0efd434de6743f92b6efe16e4046a348c45e97fc218b4cc53d26825e21da032f` |
 | **出處** | `fall_of_constantinople@2.0.13`/skanderberg(`albania`), `fall_of_constantinople@2.0.13`/skanderberg(`slave`) |
 | **皮膚路徑** | `unit_models/_units/albania/textures/skanderbeg.texture` |
-| **素體子網格** | `body`: White_harness_dress, `head`: head_03, `attachments0`: boroda_04, `helmet`: helmet_01, `attachments4`: stirrup_01 |
+| **素體子網格** | `body`: White_harness_dress, `head`: head_03, `helmet`: helmet_01 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_Elephant_Crew` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 199 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Falchion_02), `shieldstrap` (Shieldstrap_03), `shield0` (shield_01)<br>配件貼圖：`unit_models/_Units/albania/textures/skanderbeg.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments0` (boroda_04), `primaryactive0` (Falchion_02), `attachments4` (stirrup_01), `shieldstrap` (Shieldstrap_03), `shield0` (shield_01)<br>配件貼圖：`unit_models/_Units/albania/textures/skanderbeg.texture` |
 
 ---

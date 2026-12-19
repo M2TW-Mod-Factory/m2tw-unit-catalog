@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `fd23f63c5ebc9a1be0e404a93329601948a260f2cb98a61ee649daf760d3cffa`<br>Diffuse: `370a7111b9320ad752285eeff66ce5dcc8945081d1bea6c9c4d9734c3c7fd90a`<br>Attachment: `66a61ab5d53d5b18412043870a8dddd22df9c5451226206547d0e391850b8859`<br>Normal: `dcbdb1477820d59056b5bdba5be41e33138e8fde2dbfbc9b06a4d9e7daa58e8e` |
 | **出處** | `hansoul_totalwar@1.0`/tusidaoke(`merc`) |
 | **皮膚路徑** | `unit_models/ming/textures/tusirui.texture` |
-| **素體子網格** | `foot`: foot_01, `shou`: shou, `yifu`: yifu, `yijia`: yijia, `maozi`: maozi, `dao02qiao`: dao02qiao, `skin`: skin |
+| **素體子網格** | `foot`: foot_01, `shou`: shou, `yifu`: yifu, `yijia`: yijia, `maozi`: maozi, `skin`: skin |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 153 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (dao02)<br>配件貼圖：`unit_models/ming/textures/miaodao.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (dao02), `dao02qiao` (dao02qiao)<br>配件貼圖：`unit_models/ming/textures/miaodao.texture` |
 
 ---

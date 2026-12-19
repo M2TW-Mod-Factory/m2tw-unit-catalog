@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `8284cf4c5c15dbe39f81d92ff07b35372d13312bbaa5644d06c1faae5ee2a891`<br>Diffuse: `1d9c7197ed093ffd9b0d7a370d48e526bf36fc2f24e7a076b38a41d818ab9a9a`<br>Attachment: `41cd2ad5f79620980eb12eb8926b653f50307465d2d561c6da5e23310f9d96a3`<br>Normal: `798d9e6686c5161e6b40c8a9b90219447b4aa8e95b2a7e18a8e6ccb6394a2af7` |
 | **出處** | `broken_crescent_kingdoms@2.4`/turkmen_yaycisi(`turks`), `roc_lma_ix@1.0`/turkmen_yaycisi(`turks`), `rocss_uno@1.0`/turkmen_yaycisi(`turks`) |
 | **皮膚路徑** | `unit_models/_units/erol/textures/turkmen_yaycisi_diff.texture` |
-| **素體子網格** | `hair`: hair_05 (+2), `head`: head_01 (+3), `body`: tors2 (+3), `hand`: hand_01, `leg`: legs_01 (+2), `helmet`: hat_01 (+1), `attachments0`: kosi_01 (+4) |
+| **素體子網格** | `hair`: hair_05 (+2), `head`: head_01 (+3), `body`: tors2 (+3), `hand`: hand_01, `leg`: legs_01 (+2), `helmet`: hat_01 (+1) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (shield_01, shield_02, shield_03, shield_04, shield_05), `primaryactive0` (bow_01, bow_02), `secondaryactive0` (sword_01, sword_02, sword_03)<br>配件貼圖：`unit_models/_Units/erol/textures/karaislam_attach_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (shield_01, shield_02, shield_03, shield_04, shield_05), `primaryactive0` (bow_01, bow_02), `secondaryactive0` (sword_01, sword_02, sword_03), `attachments0` (kosi_01, kosi_02, kosi_03, kosi_04, kosi_05)<br>配件貼圖：`unit_models/_Units/erol/textures/karaislam_attach_diff.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `de5c273650271da57caffd9dbc1065468280ee0b84d31f0869097e0420cc676c`<br>Diffuse: `f4b4a9bd953095b3943ceeb297eff873f0747c466b9e518ce805486ca309615c`<br>Attachment: `b6786d7f1f58ba969ac1c34f5f83e3822688995e7f05c813e6ac314cea4c3749`<br>Normal: `137c3bb53735c5acb13c4f65c91418791107c57cf405897b72f9d0daa97ff5b6` |
 | **出處** | `dlv_ext@6.2`/monaspa_infantry_ug1(`timurids`), `dlv_ext@6.2`/monaspa_infantry_ug2(`timurids`) |
 | **皮膚路徑** | `unit_models/_units/normal/georgia/georgian_heavy_inf.texture` |
-| **素體子網格** | `head`: head03 (+4), `attachments1`: mail padded (+2), `helmet`: helmet02 (+3), `legs`: legs brown (+2), `body`: body splint (+3), `hands`: hands glove (+1), `arms`: skirt scale (+2), `underpadding`: 0 |
+| **素體子網格** | `head`: head03 (+4), `helmet`: helmet02 (+3), `legs`: legs brown (+2), `body`: body splint (+3), `hands`: hands glove (+1), `arms`: skirt scale (+2), `underpadding`: 0 |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (viking plain_45, viking plain_46, viking plain_47, viking plain_48, teardrop simple_97, teardrop simple_98, teardrop simple_99), `primaryactive0` (sabre secondary_63, sabre secondary_64)<br>配件貼圖：`unit_models/AttachmentSets/normal_cumans_shild_georgia_diffms.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (viking plain_45, viking plain_46, viking plain_47, viking plain_48, teardrop simple_97, teardrop simple_98, teardrop simple_99), `primaryactive0` (sabre secondary_63, sabre secondary_64), `attachments1` (mail padded, scale padded, mail mask)<br>配件貼圖：`unit_models/AttachmentSets/normal_cumans_shild_georgia_diffms.texture` |
 
 ---

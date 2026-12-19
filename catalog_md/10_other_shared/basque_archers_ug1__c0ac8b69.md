@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `c0ac8b69ab4d09a44d15c8ef2a2cba9a37c79d1b2a2590ce00d7a5b01c00ebea`<br>Diffuse: `9033189628a4acafc3c9a9b2627f6172db515e74e59677cf8ead0a03b5b90472`<br>Attachment: `0fc0b6cf70b0788e6b85952ed40db5512ea91ff84c520ee8ed336ec2e3a4d37b`<br>Normal: `fdc78474fb6bdf1fc93c7fd5883d568ab0184d259536998e76eeb26e7af1a393` |
 | **出處** | `sship@0.99b3`/basque_archers_ug1(`merc`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/ko_basque_archer.texture` |
-| **素體子網格** | `body`: Body 02 (+2), `hands`: hands_06, `legs`: legs 03 (+1), `attachments`: saccoche_01 (+2), `helmet`: cap_01 (+6), `head`: head_01 (+6) |
+| **素體子網格** | `body`: Body 02 (+2), `hands`: hands_06, `legs`: legs 03 (+1), `helmet`: cap_01 (+6), `head`: head_01 (+6) |
 | **動作清單** | `MTW2_Fast_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 158 項)<br>`MTW2_Fast_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_67, quiver_68, quiver_69), `primaryactive0` (primaryactive_sword_02), `secondaryactive0` (secondaryactive_sword_02)<br>配件貼圖：`unit_models/bgskin/attachmentsets/almughav_slave_kostic_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (saccoche_01, saccoche_02, knife), `equipment0` (quiver_67, quiver_68, quiver_69), `primaryactive0` (primaryactive_sword_02), `secondaryactive0` (secondaryactive_sword_02)<br>配件貼圖：`unit_models/bgskin/attachmentsets/almughav_slave_kostic_diff.texture` |
 
 ---

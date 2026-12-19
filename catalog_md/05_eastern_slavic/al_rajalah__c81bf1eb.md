@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `c81bf1eb5a08116403fae29b833d2d4c4bd62ee80930e5a5c505c57aeeff4715`<br>Diffuse: `769b09d8914145474db3163488ffbc4d655dff890b415d1d00e570f8943b3c4e`<br>Attachment: `b893899230dfbf5b503638806bd92646863a8749475bfd8ed207996d9b00c61d`<br>Normal: `f6fa840d7cdcfd937756be0693772dc70124bd159bf122bfcc430a8f2489efaa` |
 | **出處** | `broken_crescent_kingdoms@2.4`/al_rajalah(`normans`), `broken_crescent_kingdoms@2.4`/al_rajalah(`slave`), `broken_crescent_kingdoms@2.4`/al_rajalah(`yemen`) |
 | **皮膚路徑** | `unit_models/_units/yemen/textures/al_rajalah_yemen.texture` |
-| **素體子網格** | `hands`: hands_06, `helmet`: turbin_02 (+4), `body`: Body_01 (+3), `legs`: legs_01 (+1), `head`: head_01 (+3), `sheath`: sheath_01 (+2) |
+| **素體子網格** | `hands`: hands_06, `helmet`: turbin_02 (+4), `body`: Body_01 (+3), `legs`: legs_01 (+1), `head`: head_01 (+3) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality`, `eager_attack_centre_mid_c_slashlr_v0_success`, `eager_attack_centre_mid_c_slashlr_v0_victim` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (shield_01, shield_02), `primaryactive0` (sword_1, sword_2, sword_3), `dagger` (dagger)<br>配件貼圖：`unit_models/_Units/yemen/textures/Final al_rajalah_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (shield_01, shield_02), `primaryactive0` (sword_1, sword_2, sword_3), `dagger` (dagger), `sheath` (sheath_01, sheath_02, sheath_03)<br>配件貼圖：`unit_models/_Units/yemen/textures/Final al_rajalah_diff.texture` |
 
 ---

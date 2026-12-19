@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `8a5bcfb106db1f40ba4211a22ebfcbe3fbcf9392b4e12f927b5a7885a757f77a`<br>Diffuse: `b482c72e962d22327d1222afb10207cb1d0523e50557ea3e3a7fabd1c7691a72`<br>Attachment: `b482c72e962d22327d1222afb10207cb1d0523e50557ea3e3a7fabd1c7691a72`<br>Normal: `80dd11eb65c81bfd7053f0577a14abacc1ac2ed2a5af9bb89b01418e84b7224f` |
 | **出處** | `bellum_crucis@7.0`/dismounted_frankish_knights(`merc`) |
 | **皮膚路徑** | `unit_models/crociati/textures/ifranj_diff.texture` |
-| **素體子網格** | `hands`: hands_01, `legs`: legs_01 (+1), `body`: H_mail_body_01 (+2), `helmet`: Helmet 1 (+3), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+2), `lacci`: Lacci, `attachments1`: accessories_02 |
+| **素體子網格** | `hands`: hands_01, `legs`: legs_01 (+1), `body`: H_mail_body_01 (+2), `helmet`: Helmet 1 (+3), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+2), `lacci`: Lacci |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear), `shield0` (Orderkite_01, Orderkite_02, Orderkite_03, Orderkite_04, Orderkite_05, Orderkite_06)<br>配件貼圖：`unit_models/crociati/textures/ifranj_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear), `shield0` (Orderkite_01, Orderkite_02, Orderkite_03, Orderkite_04, Orderkite_05, Orderkite_06), `attachments1` (accessories_02)<br>配件貼圖：`unit_models/crociati/textures/ifranj_diff.texture` |
 
 ---

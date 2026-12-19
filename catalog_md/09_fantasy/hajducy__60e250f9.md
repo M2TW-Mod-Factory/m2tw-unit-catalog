@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `60e250f922d7a1806165de70ee01906090b5b3f4c562df53ceb1b0a5c0523a7b`<br>Diffuse: `105c7409775a783760f2c3292c744d310eb347f1136dd5882427b0f640dc44cb`<br>Attachment: `ec8a3ec0d74f73b6477fed69e588914e310e86fece26567d524314a75bb8e65c`<br>Normal: `fdb6c72a779dbdd912c18d1c5d6c916b3033c486d12aeb1c79c3221a5b1580ce` |
 | **出處** | `thera@4.0`/hajducy(`merc`) |
 | **皮膚路徑** | `unit_models/_units/poland/textures/hajducy.texture` |
-| **素體子網格** | `head`: head_14 (+5), `arms`: Arms09, `hands`: hands_06, `helmet`: Hat_3 (+3), `attachments3`: field_sign01, `attachments2`: strap_01, `legs`: Legs 1, `body`: as_light_fancy_body_02 (+1) |
+| **素體子網格** | `head`: head_14 (+5), `arms`: Arms09, `hands`: hands_06, `helmet`: Hat_3 (+3), `legs`: Legs 1, `body`: as_light_fancy_body_02 (+1) |
 | **動作清單** | `MTW2_Fast_Musket` (`default`, `run`)<br>`MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 191 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`ramrod0` (hand ramrod_1), `secondaryactive0` (siekierka), `primaryactive0` (arquebus_32)<br>配件貼圖：`unit_models/_Units/Weapons/h_weapons.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`ramrod0` (hand ramrod_1), `attachments3` (field_sign01), `secondaryactive0` (siekierka), `attachments2` (strap_01), `primaryactive0` (arquebus_32)<br>配件貼圖：`unit_models/_Units/Weapons/h_weapons.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `60e250f922d7a1806165de70ee01906090b5b3f4c562df53ceb1b0a5c0523a7b`<br>Diffuse: `f5736f20b9a094d71e54ca5a889e6343dd0df48733bb1932990a0b05fb73d9a0`<br>Attachment: `ec8a3ec0d74f73b6477fed69e588914e310e86fece26567d524314a75bb8e65c`<br>Normal: `fdb6c72a779dbdd912c18d1c5d6c916b3033c486d12aeb1c79c3221a5b1580ce` |
 | **出處** | `thera@4.0`/hajducy(`slave`) |
 | **皮膚路徑** | `unit_models/_units/poland/textures/hajducy_slave.texture` |
-| **素體子網格** | `head`: head_14 (+5), `arms`: Arms09, `hands`: hands_06, `helmet`: Hat_3 (+3), `attachments3`: field_sign01, `attachments2`: strap_01, `legs`: Legs 1, `body`: as_light_fancy_body_02 (+1) |
+| **素體子網格** | `head`: head_14 (+5), `arms`: Arms09, `hands`: hands_06, `helmet`: Hat_3 (+3), `legs`: Legs 1, `body`: as_light_fancy_body_02 (+1) |
 | **動作清單** | `MTW2_Fast_Musket` (`default`, `run`)<br>`MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 191 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`ramrod0` (hand ramrod_1), `secondaryactive0` (siekierka), `primaryactive0` (arquebus_32)<br>配件貼圖：`unit_models/_Units/Weapons/h_weapons.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`ramrod0` (hand ramrod_1), `attachments3` (field_sign01), `secondaryactive0` (siekierka), `attachments2` (strap_01), `primaryactive0` (arquebus_32)<br>配件貼圖：`unit_models/_Units/Weapons/h_weapons.texture` |
 
 ---

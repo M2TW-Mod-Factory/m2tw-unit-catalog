@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `1234e3589be81c1438210225c7025f8e31d55a48ac222c5393eb5023bffef464`<br>Diffuse: `5860da7dd6fd35436556e1efdb7eeeeaa508458d45c1c42b6dfdb22282be9c0b`<br>Attachment: `cd66e1eddb8a8023390415d72122958f4272e745c7f637c5eba578452fd8abf1`<br>Normal: `7a38565050c0026382cc5eb548e2a841c9e93fab60de9c39d47b3db4d0c7e5da` |
 | **出處** | `hansoul_totalwar@1.0`/korea_heavy_cavalvy(`russia`), `hansoul_totalwar@1.0`/korea_heavy_cavalvy(`slave`) |
 | **皮膚路徑** | `unit_models/korea/textures/korea_bow_cavalvy.texture` |
-| **素體子網格** | `attachments1`: shoulder (+1), `helmet`: helmet_01 (+4), `body`: body_03 (+2), `leg`: leg_01 (+1), `heidi`: heidi_01, `yaodai`: yaodai_01, `huoyaodai`: huoyaodai_01, `madeng`: madeng_01, `attachments5`: nozhni_01, `head`: head_01 (+3), `toufa`: toufa |
+| **素體子網格** | `helmet`: helmet_01 (+4), `body`: body_03 (+2), `leg`: leg_01 (+1), `heidi`: heidi_01, `yaodai`: yaodai_01, `huoyaodai`: huoyaodai_01, `madeng`: madeng_01, `head`: head_01 (+3), `toufa`: toufa |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `shield` (shield_04, shield_02, shield_01, shield_03), `primaryactive0` (changqiang_02)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder, shoulder), `secondaryactive0` (sablia_01), `shield` (shield_04, shield_02, shield_01, shield_03), `attachments5` (nozhni_01), `primaryactive0` (changqiang_02)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `1234e3589be81c1438210225c7025f8e31d55a48ac222c5393eb5023bffef464`<br>Diffuse: `1023280e69ad589453e987e9fc316a52cbb581f438b138a7df37509731a4e95c`<br>Attachment: `cd66e1eddb8a8023390415d72122958f4272e745c7f637c5eba578452fd8abf1`<br>Normal: `5aa12ce47d6f8707e3192293509101fdc96af3d13968979cdd3682c4062ed405` |
 | **出處** | `hansoul_totalwar@1.0`/korea_heavy_cavalvy(`russia`), `hansoul_totalwar@1.0`/korea_heavy_cavalvy(`slave`) |
 | **皮膚路徑** | `unit_models/korea/textures/korea_musketeers.texture` |
-| **素體子網格** | `attachments1`: shoulder (+1), `helmet`: helmet_01 (+4), `body`: body_03 (+2), `leg`: leg_01 (+1), `heidi`: heidi_01, `yaodai`: yaodai_01, `huoyaodai`: huoyaodai_01, `madeng`: madeng_01, `attachments5`: nozhni_01, `head`: head_01 (+3), `toufa`: toufa |
+| **素體子網格** | `helmet`: helmet_01 (+4), `body`: body_03 (+2), `leg`: leg_01 (+1), `heidi`: heidi_01, `yaodai`: yaodai_01, `huoyaodai`: huoyaodai_01, `madeng`: madeng_01, `head`: head_01 (+3), `toufa`: toufa |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 71 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `shield` (shield_04, shield_02, shield_01, shield_03), `primaryactive0` (changqiang_02)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder, shoulder), `secondaryactive0` (sablia_01), `shield` (shield_04, shield_02, shield_01, shield_03), `attachments5` (nozhni_01), `primaryactive0` (changqiang_02)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
 
 ---

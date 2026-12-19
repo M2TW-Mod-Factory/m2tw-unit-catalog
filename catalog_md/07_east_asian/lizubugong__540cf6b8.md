@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `540cf6b83e1883f98703b761a12edb868e0c4565a9b23451e1d0f4cb181a81dd`<br>Diffuse: `b632072b8db41d0f99d7d3a75468bba7df143902a8c8ed90c91c3590d95d6848`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `b66b5b8715b8bae451b4cadb15aea93db4bdb283c800c24f813c8bf511a8daef` |
 | **出處** | `hansoul_totalwar@1.0`/lizubugong(`aragon`), `hansoul_totalwar@1.0`/lizubugong(`aztecs`), `hansoul_totalwar@1.0`/lizubugong(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/lizz.texture` |
-| **素體子網格** | `helmet`: Helmet_01, `head`: face_03 (+2), `foot`: foot_01, `body`: body3, `attachments5`: nozhni_01, `jiandai`: jiandai_01 |
+| **素體子網格** | `helmet`: Helmet_01, `head`: face_03 (+2), `foot`: foot_01, `body`: body3, `jiandai`: jiandai_01 |
 | **動作清單** | `MTW2_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2` 等 115 項)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
 
 ---

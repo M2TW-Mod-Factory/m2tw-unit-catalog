@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `2145db0410267e7023a755b250e5bdaefc64c3594343ce85a3e85ac5fe6690a7`<br>Diffuse: `1e97ef66c9ffd8597273b239e008bc8e9645044ed90d33bbd491cfc29b14e77d`<br>Attachment: `1e97ef66c9ffd8597273b239e008bc8e9645044ed90d33bbd491cfc29b14e77d`<br>Normal: `fc5fddeb98eb66074ac6145c3c82bb663327ae846a94c3a0a5cbbb842d538b08` |
 | **出處** | `hansoul_totalwar@1.0`/huopaoshou(`merc`), `hansoul_totalwar@1.0`/huopaoshou(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/yiyongjun.texture` |
-| **素體子網格** | `hairshortblack`: hairShortBlack, `skin`: skin002 (+3), `toukui`: toukui, `legs`: leg_02, `foot`: foot_01, `yaodai`: yaodai_01, `attachments1`: shoulder, `body`: body_02 |
+| **素體子網格** | `hairshortblack`: hairShortBlack, `skin`: skin002 (+3), `toukui`: toukui, `legs`: leg_02, `foot`: foot_01, `yaodai`: yaodai_01, `body`: body_02 |
 | **動作清單** | `MTW2_Crew_Bombard` (`crew_left`, `crew_left_cover`, `crew_left_stoke_1`, `crew_left_stoke_2`, `crew_left_stoke_3cycle`, `crew_left_stoke_4`, `crew_left_to_crew_stand`, `crew_rear` 等 22 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `ramrod0` (ramrod_75), `cannon ball0` (l_cannon_ball_79)<br>配件貼圖：`unit_models/qing/textures/yiyongjun.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `ramrod0` (ramrod_75), `cannon ball0` (l_cannon_ball_79), `attachments1` (shoulder)<br>配件貼圖：`unit_models/qing/textures/yiyongjun.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `2145db0410267e7023a755b250e5bdaefc64c3594343ce85a3e85ac5fe6690a7`<br>Diffuse: `07f2495bde7cf44a66e77a75fed2d77ef758441389398ee25c06f000ef3d2cf7`<br>Attachment: `5856536fbf3aba18d93108a1b5c805b9e98a014733faaab8a43fccae6ef13c54`<br>Normal: `3d9ec6936ec8fd2dec4b473f8dbef025c7f47a0834d837ba0b309deb41fa8176` |
 | **出處** | `hansoul_totalwar@1.0`/paoshou(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/damingpaoshou.texture` |
-| **素體子網格** | `hairshortblack`: hairShortBlack, `skin`: skin002 (+3), `toukui`: toukui, `legs`: leg_02, `foot`: foot_01, `yaodai`: yaodai_01, `attachments1`: shoulder, `body`: body_02 |
+| **素體子網格** | `hairshortblack`: hairShortBlack, `skin`: skin002 (+3), `toukui`: toukui, `legs`: leg_02, `foot`: foot_01, `yaodai`: yaodai_01, `body`: body_02 |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `ramrod0` (ramrod_75), `cannon ball0` (l_cannon_ball_79)<br>配件貼圖：`unit_models/qing/textures/jianglingrongsi_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `ramrod0` (ramrod_75), `cannon ball0` (l_cannon_ball_79), `attachments1` (shoulder)<br>配件貼圖：`unit_models/qing/textures/jianglingrongsi_pike_equip.texture` |
 
 ---
 
@@ -56,8 +56,8 @@
 | **精準資產 SHA256** | Mesh: `2145db0410267e7023a755b250e5bdaefc64c3594343ce85a3e85ac5fe6690a7`<br>Diffuse: `d3da442ef686f097776ebed524845a95de0e0ceeda16e3b366af6ad6a33a116f`<br>Attachment: `5856536fbf3aba18d93108a1b5c805b9e98a014733faaab8a43fccae6ef13c54`<br>Normal: `3d9ec6936ec8fd2dec4b473f8dbef025c7f47a0834d837ba0b309deb41fa8176` |
 | **出處** | `hansoul_totalwar@1.0`/paoshou(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/zcgbubing.texture` |
-| **素體子網格** | `hairshortblack`: hairShortBlack, `skin`: skin002 (+3), `toukui`: toukui, `legs`: leg_02, `foot`: foot_01, `yaodai`: yaodai_01, `attachments1`: shoulder, `body`: body_02 |
+| **素體子網格** | `hairshortblack`: hairShortBlack, `skin`: skin002 (+3), `toukui`: toukui, `legs`: leg_02, `foot`: foot_01, `yaodai`: yaodai_01, `body`: body_02 |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `ramrod0` (ramrod_75), `cannon ball0` (l_cannon_ball_79)<br>配件貼圖：`unit_models/qing/textures/jianglingrongsi_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `ramrod0` (ramrod_75), `cannon ball0` (l_cannon_ball_79), `attachments1` (shoulder)<br>配件貼圖：`unit_models/qing/textures/jianglingrongsi_pike_equip.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `35ddaa784c60319ed86ff037c38ee6945a1b0afdbaf7389caee027b551bfa7b0`<br>Diffuse: `2733f283adf85604a048cfdafa3da2f6089003d2cba5f294fe5bee453319ef53`<br>Attachment: `7e3de2f183555b7508be83d5cf05859855faeb6dc3e60cc214aa476a11ddc3f9`<br>Normal: `6997f6acfad74484e7f90708d5f9f7312921fcb3330c7ac6b17a17f39e02b8d0` |
 | **出處** | `fall_of_constantinople@2.0.13`/bosnian_royal_guard(`bosnia`), `fall_of_constantinople@2.0.13`/bosnian_royal_guard(`slave`), `roc_lma_ix@1.0`/bosnian_royal_guard(`cumans`), `roc_lma_ix@1.0`/bosnian_royal_guard(`slave`), `rocss_m2ex@1.00`/bosnian_royal_guard(`hungary`), `rocss_m2ex@1.00`/bosnian_royal_guard(`slave`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/_units/bosnia/textures/bosnian_kings_elite.texture` |
-| **素體子網格** | `legs`: Legs_01 (+1), `attachments8`: straps1, `head`: head_nohair02 (+3), `body`: brigadine_body_03 (+2), `attachments77`: bag_01, `arms`: Arms, `helmet`: bascinet (+3) |
+| **素體子網格** | `legs`: Legs_01 (+1), `head`: head_nohair02 (+3), `body`: brigadine_body_03 (+2), `arms`: Arms, `helmet`: bascinet (+3) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (schiavona), `shield0` (shield_05, shield_02, shield_01, shield_03, shield_04, shield_06)<br>配件貼圖：`unit_models/_Units/Bosnia/attachments/bosnian_kings_elite_ats.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (schiavona), `attachments8` (straps1), `attachments77` (bag_01), `shield0` (shield_05, shield_02, shield_01, shield_03, shield_04, shield_06)<br>配件貼圖：`unit_models/_Units/Bosnia/attachments/bosnian_kings_elite_ats.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `e418b11c8eaa71aa4307443530a8ca09c8bd5fd2278b3a2546c4ff88ece3b8e7`<br>Diffuse: `5dcd270a6701fe0580b2b9bed0393a60475046b4a7ed14bb1c1bec1cb61cc225`<br>Attachment: `f4b03aa326b413cabb94c80d42cb8204207713d4b003f0d4cf10e6f29c8f7ecd`<br>Normal: `fa68ad6bcfed341dae35247f88a390ff45c3e392d373403267bc608e39dc9f2f` |
 | **出處** | `hansoul_totalwar@1.0`/qshenjiying2(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/lvying.texture` |
-| **素體子網格** | `head`: face_03 (+5), `foot`: foot_01, `attachments22`: daizi_02 (+1), `body`: body3, `belt`: belt_02 (+1), `plane`: Plane_01, `ling`: ling_01, `helmet`: Helmet_02, `attachments58`: cuirass, `attachments7`: flaga_05, `attachments5`: nozhni_01, `attachments2`: obves_luk_01 (+1) |
+| **素體子網格** | `head`: face_03 (+5), `foot`: foot_01, `body`: body3, `belt`: belt_02 (+1), `plane`: Plane_01, `ling`: ling_01, `helmet`: Helmet_02 |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 153 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (tri_gun), `secondaryactive0` (tri_gun1)<br>配件貼圖：`unit_models/qing/textures/MILC_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments22` (daizi_02, daizi_01), `attachments58` (cuirass), `attachments7` (flaga_05), `attachments5` (nozhni_01), `attachments2` (obves_luk_01, obves_luk_02), `primaryactive0` (tri_gun), `secondaryactive0` (tri_gun1)<br>配件貼圖：`unit_models/qing/textures/MILC_Archers.texture` |
 
 ---

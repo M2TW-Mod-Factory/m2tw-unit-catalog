@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `5cf1d1d176e33fe5dd1a97e1f581d6583eaf0621a0101168ebb9c97a5cc2617c`<br>Diffuse: `77f0d9b299ada6d5179889d12ed476315aca652496412f098a29907b3f3d95a9`<br>Attachment: `77f0d9b299ada6d5179889d12ed476315aca652496412f098a29907b3f3d95a9`<br>Normal: `fff7f01c8cb75cee7f958aa3239298a97e0b36851b88749dbcc0f6e64968e0d1` |
 | **出處** | `fall_of_constantinople@2.0.13`/royal_heavy_cavalry(`hungary`), `fall_of_constantinople@2.0.13`/royal_heavy_cavalry(`slave`), `roc_lma_ix@1.0`/royal_heavy_cavalry(`hungary`), `roc_lma_ix@1.0`/royal_heavy_cavalry(`slave`), `rocss_m2ex@1.00`/royal_heavy_cavalry(`hungary`), `rocss_m2ex@1.00`/royal_heavy_cavalry(`slave`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/_units/hungary/textures/royal_heavy_cavalry.texture` |
-| **素體子網格** | `head`: head_01 (+3), `stirrup`: Stirrup1, `attachments1`: Scabbard_01 (+1), `attachments3`: Holster, `body`: Body_01 (+4) |
+| **素體子網格** | `head`: head_01 (+3), `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (strap), `secondaryactive0` (Mace_01, Mace_02, Mace_03, Sword_01), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `shield0` (pavese-1, pavese-2, pavese-3, pavese-4, pavese-5, pavese-6)<br>配件貼圖：`unit_models/_units/hungary/textures/royal_heavy_cavalry.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (strap), `stirrup` (Stirrup1), `attachments1` (Scabbard_01, Scabbard_02), `attachments3` (Holster), `secondaryactive0` (Mace_01, Mace_02, Mace_03, Sword_01), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `shield0` (pavese-1, pavese-2, pavese-3, pavese-4, pavese-5, pavese-6)<br>配件貼圖：`unit_models/_units/hungary/textures/royal_heavy_cavalry.texture` |
 
 ---

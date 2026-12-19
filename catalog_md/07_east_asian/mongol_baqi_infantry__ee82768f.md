@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ee82768f04bf93576a12a81a117fd05708c2198fd203ece226e7feb4c7434810`<br>Diffuse: `7b6df2b9164420b8fd099b77c5dbc4904a9ac319a734f391aee19897abc3f80d`<br>Attachment: `0e03bb8d63c70712ba930a0a7235bcefe7ff074c439b3229973fa43f9bef14bf`<br>Normal: `7e55221a202fcc2ba0a5a354b2c35a5f904aadff714ae2fbe6946471dc6e961e` |
 | **出處** | `hansoul_totalwar@1.0`/mongol_baqi_infantry(`byzantium`), `hansoul_totalwar@1.0`/mongol_baqi_infantry(`slave`) |
 | **皮膚路徑** | `unit_models/qingchao/textures/mongol_mid.texture` |
-| **素體子網格** | `foot`: foot_01, `limbs`: limbs_02 (+1), `attachments55`: zhuangshi_01 (+3), `body`: body1 (+3), `head`: face_02 (+3), `gebo`: gebo1 (+2), `attachments3`: sumka_01 (+2), `attachments4`: verevka_01 |
+| **素體子網格** | `foot`: foot_01, `limbs`: limbs_02 (+1), `body`: body1 (+3), `head`: face_02 (+3), `gebo`: gebo1 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bulava_01, bulava_02, bulava_03, bulava_04), `dun` (low_shield_02, low_shield_04, low_shield_05, low_shield_07, low_shield_08, low_shield_09)<br>配件貼圖：`unit_models/qingchao/attachments/mongol_midwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_01, zhuangshi_02, zhuangshi_03, zhuangshi_04), `primaryactive0` (bulava_01, bulava_02, bulava_03, bulava_04), `dun` (low_shield_02, low_shield_04, low_shield_05, low_shield_07, low_shield_08, low_shield_09), `attachments3` (sumka_01, sumka_02, sumka_03), `attachments4` (verevka_01)<br>配件貼圖：`unit_models/qingchao/attachments/mongol_midwuqi.texture` |
 
 ---

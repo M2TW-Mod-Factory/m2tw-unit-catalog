@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a46235735c5de1875ca759d497990c14d4be730cd15bd64ce427866d26f03fe2`<br>Diffuse: `67d4af9e179d055eef8bf4d187b2f29aeb5f6cff3678cd4e40618f5d0818521b`<br>Attachment: `f3e8c9515f716299c49e29a1ac38ffac11b8a8514dffe6cda241f3824c073855`<br>Normal: `d0f7d607a98266e20064bf58aa790b094fae6fc32b1139e1991994844a0f59d6` |
 | **出處** | `rise_of_tang@1.0`/xixia_tieyaozi(`Japan`), `rise_of_tang@1.0`/xixia_tieyaozi(`Jin`), `rise_of_tang@1.0`/xixia_tieyaozi(`Qi`), `rise_of_tang@1.0`/xixia_tieyaozi(`Song`), `rise_of_tang@1.0`/xixia_tieyaozi(`Tibet`), `rise_of_tang@1.0`/xixia_tieyaozi(`XiLiao`) ...（共 32 處） |
 | **皮膚路徑** | `unit_models/_units/xixia/textures/tieyoazi_hevy_infan.texture` |
-| **素體子網格** | `body`: Body 01, `attachments1`: shoulder, `attachments5`: sheath, `attachments52`: armor3, `helmet`: helmet_02, `head`: head_01 (+1) |
+| **素體子網格** | `body`: Body 01, `helmet`: helmet_02, `head`: head_01 (+1) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 71 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment` (quiver, quiver2), `shield0` (hi_shield_01, hi_shield_02), `primaryactive0` (changqiang), `secondaryactive0` (xiaguojian)<br>配件貼圖：`unit_models/Units/Xixia/attachments/xixia_wuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder), `attachments5` (sheath), `attachments52` (armor3), `equipment` (quiver, quiver2), `shield0` (hi_shield_01, hi_shield_02), `primaryactive0` (changqiang), `secondaryactive0` (xiaguojian)<br>配件貼圖：`unit_models/Units/Xixia/attachments/xixia_wuqi.texture` |
 
 ---

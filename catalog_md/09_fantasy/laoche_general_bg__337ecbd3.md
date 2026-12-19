@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `337ecbd3e7b706c5d1f45b4d702612e8923dc32663b9db370343dd56b55d1dd1`<br>Diffuse: `5ef4170574a4bdeffb51680478f52a5bf726d058196ca40f4fccf18a026364be`<br>Attachment: `000991e6567847a30b0b1993c5b181f3cfd7075569442da8506445910ca30b00`<br>Normal: `ee3ebb5390d3a1e4ebcfdd7925d965a1e8a46b85b1137c51a3bb649b936b0c67` |
 | **出處** | `thera@4.0`/laoche_general_bg(`jerusalem`), `thera@4.0`/laoche_general_bg(`merc`) |
 | **皮膚路徑** | `unit_models/_units/japis/textures/samurai_gbg.texture` |
-| **素體子網格** | `head`: head_01 (+2), `ornaments`: ornament_01 (+3), `body`: body_01 (+7), `flag`: stendardo_3 (+3) |
+| **素體子網格** | `head`: head_01 (+2), `ornaments`: ornament_01 (+3), `body`: body_01 (+7) |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (katana_1, katana_2, katana_3)<br>配件貼圖：`unit_models/_Units/japis/textures/samurah_weapons.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (katana_1, katana_2, katana_3), `flag` (stendardo_3, stendardo_4, stendardo_5, stendardo_6)<br>配件貼圖：`unit_models/_Units/japis/textures/samurah_weapons.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `337ecbd3e7b706c5d1f45b4d702612e8923dc32663b9db370343dd56b55d1dd1`<br>Diffuse: `caaffebeee31ab5953d79b0ad1213ba048fea5539d002c6a12c727096510e50b`<br>Attachment: `000991e6567847a30b0b1993c5b181f3cfd7075569442da8506445910ca30b00`<br>Normal: `ee3ebb5390d3a1e4ebcfdd7925d965a1e8a46b85b1137c51a3bb649b936b0c67` |
 | **出處** | `thera@4.0`/laoche_general_rbg(`jerusalem`), `thera@4.0`/laoche_general_rbg(`merc`), `thera@4.0`/laoche_general_rbg(`mongols`) |
 | **皮膚路徑** | `unit_models/_units/japis/textures/samurai_rbg.texture` |
-| **素體子網格** | `head`: head_01 (+2), `ornaments`: ornament_01 (+3), `body`: body_01 (+7), `flag`: stendardo_3 (+3) |
+| **素體子網格** | `head`: head_01 (+2), `ornaments`: ornament_01 (+3), `body`: body_01 (+7) |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (katana_1, katana_2, katana_3)<br>配件貼圖：`unit_models/_Units/japis/textures/samurah_weapons.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (katana_1, katana_2, katana_3), `flag` (stendardo_3, stendardo_4, stendardo_5, stendardo_6)<br>配件貼圖：`unit_models/_Units/japis/textures/samurah_weapons.texture` |
 
 ---

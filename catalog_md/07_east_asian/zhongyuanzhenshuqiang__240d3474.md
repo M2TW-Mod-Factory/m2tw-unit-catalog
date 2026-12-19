@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `240d347404ff1e5fb640f72eb2df4de15ccfa03e9297914a84ec119f4b83d82e`<br>Diffuse: `af61e2c00c2a15438016cb9bf22e6f786d6e2ea441f3923ceaabee967f632105`<br>Attachment: `c89ad2f92962359819c7b326266405ee48102b606d70793153f25fb4069ae778`<br>Normal: `4ad7d31b8e95fc0be11fa42f22b1bee646acb871f3ed522dc97d79394b747e85` |
 | **出處** | `hansoul_totalwar@1.0`/zhongyuanzhenshuqiang(`merc`), `hansoul_totalwar@1.0`/zhongyuanzhenshuqiang(`slave`), `hansoul_totalwar@1.0`/zhongyuanzhenshuqibing(`merc`), `hansoul_totalwar@1.0`/zhongyuanzhenshuqibing(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/zhongyuanjingrui.texture` |
-| **素體子網格** | `sheath`: sheath_01, `tou`: tou1 (+3), `band`: band3 (+2), `hnd`: hnd, `leg`: leg3 (+2), `sleeve`: sleeve_01, `armour`: armour3, `huxinjing`: huxinjing_01, `toukui`: toukui, `touying`: touying |
+| **素體子網格** | `tou`: tou1 (+3), `band`: band3 (+2), `hnd`: hnd, `leg`: leg3 (+2), `sleeve`: sleeve_01, `armour`: armour3, `huxinjing`: huxinjing_01, `toukui`: toukui, `touying`: touying |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield_02), `primaryactive0` (spear_02)<br>配件貼圖：`unit_models/ming/attachments/xinshiwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield_02), `sheath` (sheath_01), `primaryactive0` (spear_02)<br>配件貼圖：`unit_models/ming/attachments/xinshiwuqi.texture` |
 
 ---

@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `0b020ae0c3b1a170f1931225ea6bdaa2650947cc4a0221c5e3b15215c3250858`<br>Diffuse: `b723d22802cf32bca61007fe64ec63be22fd62f0ffb2fa685557c5708686f75e`<br>Normal: `34947d9f769cff1b5d798c19875cb91b75c6bdcae44657d154b91e9995211a7a` |
 | **出處** | `thera@4.0`/fancy_general(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/fancy_general/textures/fancy_general_rebels.texture` |
-| **素體子網格** | `body`: Body, `hands`: Hands, `head`: Head, `legs`: Legs, `arms`: Arms, `attachments`: Belt |
+| **素體子網格** | `body`: Body, `hands`: Hands, `head`: Head, `legs`: Legs, `arms`: Arms |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_antioch_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Belt), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_antioch_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture` |
 
 ---
 
@@ -38,8 +38,8 @@
 | **精準資產 SHA256** | Mesh: `0b020ae0c3b1a170f1931225ea6bdaa2650947cc4a0221c5e3b15215c3250858`<br>Diffuse: `bfe0e60eb44ce4a0f8cac8f1c2377b71dd31e1418c60cf051407d02d560f16e6`<br>Normal: `34947d9f769cff1b5d798c19875cb91b75c6bdcae44657d154b91e9995211a7a` |
 | **出處** | `thera@4.0`/fancy_general(`malta`), `thera@4.0`/fancy_general(`pisa`), `thera@4.0`/fancy_general(`venice`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/fancy_general/textures/fancy_general_antioch.texture` |
-| **素體子網格** | `body`: Body, `hands`: Hands, `head`: Head, `legs`: Legs, `arms`: Arms, `attachments`: Belt |
+| **素體子網格** | `body`: Body, `hands`: Hands, `head`: Head, `legs`: Legs, `arms`: Arms |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_antioch_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Belt), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_antioch_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture` |
 
 ---

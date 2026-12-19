@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `6867632e93e019197cbf06b52d543ef663c47441e9f8e2b102dc84e49ee100ee`<br>Diffuse: `1e1884e026632aac7ca5f4e9d04f9bcac66afe5bcece14858e5083cfb6440528`<br>Attachment: `93288aa3f988a9dc36c0eaf6d7bed1df33e2aabd1c94908e500688831fc216c9`<br>Normal: `3f5ddad801ed11c5f4a4ad0f9f0d499e1036eeae47409f4d9274d06c6146a16c` |
 | **出處** | `hansoul_totalwar@1.0`/daxijunhuwei(`slave`), `hansoul_totalwar@1.0`/daxijunhuwei(`spain`), `hansoul_totalwar@1.0`/daxishandinu(`slave`), `hansoul_totalwar@1.0`/daxishandinu(`spain`) |
 | **皮膚路徑** | `unit_models/qing/textures/daxizhongqiang.texture` |
-| **素體子網格** | `huxin`: huxin, `handfeet`: handfeet, `head`: head_02 (+3), `body`: body, `helmet`: helmet1, `pijian`: pijian, `attachments2`: flaga_03 |
+| **素體子網格** | `huxin`: huxin, `handfeet`: handfeet, `head`: head_02 (+3), `body`: body, `helmet`: helmet1, `pijian`: pijian |
 | **動作清單** | `MTW2_Pavise_Crossbow` (`attack_missile_hold`, `attack_missile_ready`, `default`)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (crossbow), `secondaryactive0` (shou_dao), `equipment` (quiver), `shieldpassive0` (bigSheild1), `shieldactive0` (bigSheild2  )<br>配件貼圖：`unit_models/qing/textures/jinghu_xbow_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (flaga_03), `primaryactive0` (crossbow), `secondaryactive0` (shou_dao), `equipment` (quiver), `shieldpassive0` (bigSheild1), `shieldactive0` (bigSheild2  )<br>配件貼圖：`unit_models/qing/textures/jinghu_xbow_equip.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `af837c736ec90179dea7edcaf25578f81ba13da5100922d589b69c3d261ffcab`<br>Diffuse: `af3a49af53757c1ee69988657da6608291f30b728b33b5b2987187627d8442ca`<br>Attachment: `eea5b414151f4372825e3f593df4ad3e960e515947b5b4190c7adda08ee2ad46`<br>Normal: `b80f2cbafef08b081a2c9fb5cb066fd1ca6b07a403d95c24261e30bb315c8a31` |
 | **出處** | `sigh_of_empire@1.0`/feudal_knights(`denmark`), `sigh_of_empire@1.0`/feudal_knights(`england`), `sigh_of_empire@1.0`/feudal_knights(`france`), `sigh_of_empire@1.0`/feudal_knights(`hre`), `sigh_of_empire@1.0`/feudal_knights(`hungary`), `sigh_of_empire@1.0`/feudal_knights(`milan`) ...（共 13 處） |
 | **皮膚路徑** | `unit_models/_units/eaf/textures/yingweidui.texture` |
-| **素體子網格** | `zhifu`: zhifu, `limbs`: limbs1, `junxue`: junxue, `jianzhang`: jianzhang, `wuzhuangdai`: wuzhuangdai, `jianqiao`: jianqiao, `attachments50`: stirrup, `helmet`: Helmet, `head`: head1 (+2) |
+| **素體子網格** | `zhifu`: zhifu, `limbs`: limbs1, `junxue`: junxue, `jianzhang`: jianzhang, `wuzhuangdai`: wuzhuangdai, `jianqiao`: jianqiao, `helmet`: Helmet, `head`: head1 (+2) |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (madao1)<br>配件貼圖：`unit_models/_Units/eaf/textures/eng_generalen.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (madao1), `attachments50` (stirrup)<br>配件貼圖：`unit_models/_Units/eaf/textures/eng_generalen.texture` |
 
 ---

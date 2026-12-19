@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `97595ea6e4052dcc8271aac6533cf53c412736455d115dc6c933455437d4f065`<br>Diffuse: `a0721f53fee547f252c2879ce83ca10bf483f118f8f0f697f49501c7fb80f086`<br>Attachment: `a0721f53fee547f252c2879ce83ca10bf483f118f8f0f697f49501c7fb80f086`<br>Normal: `862b7cc89b547682e976eddda6f2fd9c4a32058392a58b1a7e3959e52fabc753` |
 | **出處** | `fall_of_constantinople@2.0.13`/bulgarian_bodyguards_ug0(`poland`), `tsardoms@3.0.15`/bulgarian_bodyguards_ug0(`bulgaria`) |
 | **皮膚路徑** | `unit_models/_units/bulgaria/textures/bul_bodyguards_ug0.texture` |
-| **素體子網格** | `legs`: Legs_01, `upperlegs`: Upperlegs_01, `stirrup`: stirrup1, `attachments4`: Holster_01, `attachments2`: Scabbard_01 (+1), `coif`: coif_01, `hands`: Visby_Gauntlets_01 (+1), `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `arms`: Arms_01, `body`: Body_01 (+4) |
+| **素體子網格** | `legs`: Legs_01, `upperlegs`: Upperlegs_01, `coif`: coif_01, `hands`: Visby_Gauntlets_01 (+1), `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `arms`: Arms_01, `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (shieldstrap_01), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/Bulgaria/textures/bul_bodyguards_ug0.texture`, `unit_models/_Units/Bulgaria/textures/shadow_bul_bodyguards_ug0.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`stirrup` (stirrup1), `shieldstrap` (shieldstrap_01), `attachments4` (Holster_01), `attachments2` (Scabbard_01, Scabbard_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/Bulgaria/textures/bul_bodyguards_ug0.texture`, `unit_models/_Units/Bulgaria/textures/shadow_bul_bodyguards_ug0.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `97595ea6e4052dcc8271aac6533cf53c412736455d115dc6c933455437d4f065`<br>Diffuse: `27b964d582cd80c1d7ce73a452feac6438181aa2588868362d8084077948e836`<br>Attachment: `27b964d582cd80c1d7ce73a452feac6438181aa2588868362d8084077948e836`<br>Normal: `862b7cc89b547682e976eddda6f2fd9c4a32058392a58b1a7e3959e52fabc753` |
 | **出處** | `fall_of_constantinople@2.0.13`/bulgarian_bolyars_ug0(`poland`), `fall_of_constantinople@2.0.13`/bulgarian_bolyars_ug0(`slave`), `tsardoms@3.0.15`/bulgarian_bolyars_ug0(`bulgaria`), `tsardoms@3.0.15`/bulgarian_bolyars_ug0(`moldova`), `tsardoms@3.0.15`/bulgarian_bolyars_ug0(`serbia`), `tsardoms@3.0.15`/bulgarian_bolyars_ug0(`shadow_serbia`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/_units/bulgaria/textures/bul_nobles_ug0.texture` |
-| **素體子網格** | `legs`: Legs_01, `upperlegs`: Upperlegs_01, `stirrup`: stirrup1, `attachments4`: Holster_01, `attachments2`: Scabbard_01 (+1), `coif`: coif_01, `hands`: Visby_Gauntlets_01 (+1), `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `arms`: Arms_01, `body`: Body_01 (+4) |
+| **素體子網格** | `legs`: Legs_01, `upperlegs`: Upperlegs_01, `coif`: coif_01, `hands`: Visby_Gauntlets_01 (+1), `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `arms`: Arms_01, `body`: Body_01 (+4) |
 | **動作清單** | `MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (shieldstrap_01), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/Bulgaria/textures/bul_nobles_ug0.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`stirrup` (stirrup1), `shieldstrap` (shieldstrap_01), `attachments4` (Holster_01), `attachments2` (Scabbard_01, Scabbard_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/Bulgaria/textures/bul_nobles_ug0.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ede22edaee1735d14ba1f009cad36d516b8f26761b0ed4440443ac611fd6bdd3`<br>Diffuse: `fa00ef76a3768294d5a9ffc3bd666c33c7ecb01bb54409390336049f46ce5f30`<br>Attachment: `61b5652b13d97cea600ddacef367d5fb6988812e1c275e4ca47d9a811abd91e2`<br>Normal: `eae0f6133aacb45d95679abcaea1a6348c179f1b944de4dded6f954b46716820` |
 | **出處** | `rocss_m2ex@1.00`/bulgarian_spearmen_ug2(`bulgaria`), `rocss_m2ex@1.00`/bulgarian_spearmen_ug2(`slave`), `rocss_uno@1.0`/bulgarian_spearmen_ug2(`bulgaria`), `rocss_uno@1.0`/bulgarian_spearmen_ug2(`slave`) |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/bulgarian_armor_upg.texture` |
-| **素體子網格** | `body`: Body 3 (+1), `attachments`: Attachment-mail (+1), `legs`: legs_02, `head`: Helmet_02 (+9), `arms`: Arms_01 (+2), `straps`: straps1, `belt`: belt3, `cloak`: mantello_01 (+2) |
+| **素體子網格** | `body`: Body 3 (+1), `legs`: legs_02, `head`: Helmet_02 (+9), `arms`: Arms_01 (+2), `straps`: straps1, `belt`: belt3, `cloak`: mantello_01 (+2) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield_32, shield_29, shield_22, shield_07, shield_06, shield_05, shield_21, shield_20, shield_19, shield_18, shield_14, shield_13), `primaryactive0` (light_spear_06, light_spear_05, light_spear_04, light_spear_020, light_spear_02, light_spear_01)<br>配件貼圖：`unit_models/_Units/rocm/textures/bulgarian_armor_upg_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Attachment-mail, Attachment-tasset), `shield` (shield_32, shield_29, shield_22, shield_07, shield_06, shield_05, shield_21, shield_20, shield_19, shield_18, shield_14, shield_13), `primaryactive0` (light_spear_06, light_spear_05, light_spear_04, light_spear_020, light_spear_02, light_spear_01)<br>配件貼圖：`unit_models/_Units/rocm/textures/bulgarian_armor_upg_att.texture` |
 
 ---

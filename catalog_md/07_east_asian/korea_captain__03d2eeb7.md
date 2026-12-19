@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `03d2eeb7f43a053f13c96770e6c14dc04aad0716035fb5d45241686570f3ed87`<br>Diffuse: `1023280e69ad589453e987e9fc316a52cbb581f438b138a7df37509731a4e95c`<br>Attachment: `cd66e1eddb8a8023390415d72122958f4272e745c7f637c5eba578452fd8abf1`<br>Normal: `5aa12ce47d6f8707e3192293509101fdc96af3d13968979cdd3682c4062ed405` |
 | **出處** | `hansoul_totalwar@1.0`/korea_captain(`merc`), `hansoul_totalwar@1.0`/korea_captain(`russia`), `hansoul_totalwar@1.0`/korea_captain(`slave`) |
 | **皮膚路徑** | `unit_models/korea/textures/korea_musketeers.texture` |
-| **素體子網格** | `toufa`: toufa, `attachments1`: shoulder (+1), `helmet`: helmet_01 (+4), `body`: body_03 (+2), `leg`: leg_01 (+1), `heidi`: heidi_01, `yaodai`: yaodai_01, `attachments5`: nozhni_01, `head`: head_01 (+3) |
+| **素體子網格** | `toufa`: toufa, `helmet`: helmet_01 (+4), `body`: body_03 (+2), `leg`: leg_01 (+1), `heidi`: heidi_01, `yaodai`: yaodai_01, `head`: head_01 (+3) |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_03)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder, shoulder), `primaryactive0` (sablia_01), `attachments5` (nozhni_01), `shield` (shield_03)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
 
 ---

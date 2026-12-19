@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `195972dd3b7cc19878e0634a113d6d65154f7f05336936726ef0aba7c7d7742d`<br>Diffuse: `14dc88e3fff76d096f4bf7f91c5aa0420742bd8147ec6884ef67a6ac55abdb94`<br>Attachment: `f836ef2c6cb076414a91ccfe330c0728adb60dd21242b0c2251f55668b914d38`<br>Normal: `1d7d095635a64abf364ea9f0fe27aba0129dbb23a30083249d8b43baf0d5e19f` |
 | **出處** | `hansoul_totalwar@1.0`/dayuanchangqiang(`merc`), `hansoul_totalwar@1.0`/dayuanchangqiangq(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/menggubuzu.texture` |
-| **素體子網格** | `attachments5`: nozhni_01, `body`: body_04 (+1), `head`: head_01 (+3), `legs`: nogi_01 (+1), `helmet`: shapka_01 |
+| **素體子網格** | `body`: body_04 (+1), `head`: head_01 (+3), `legs`: nogi_01 (+1), `helmet`: shapka_01 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_02)<br>配件貼圖：`unit_models/qing/textures/BZZQ_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (sablia_02)<br>配件貼圖：`unit_models/qing/textures/BZZQ_Archers.texture` |
 
 ---

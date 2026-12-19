@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `f670e5f2f0df8150b6c28ee3cad80c32b4d380fa64648133dafb0c5e036a52dd`<br>Diffuse: `551dcf5bbec5f50281c049e73caadbe6581a8b4d2192fdbf82e03bb761720d5f`<br>Attachment: `551dcf5bbec5f50281c049e73caadbe6581a8b4d2192fdbf82e03bb761720d5f`<br>Normal: `64183ae92a03b0f224a6b6eeb0161319a15e99458186452ea95fa617379cab34` |
 | **出處** | `hansoul_totalwar@1.0`/manzuxianghuang(`merc`), `hansoul_totalwar@1.0`/manzuxianghuang(`slave`), `hansoul_totalwar@1.0`/nikan(`merc`), `hansoul_totalwar@1.0`/nikan(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/manqingxianghuangqi.texture` |
-| **素體子網格** | `dao`: dao, `hnd`: hnd, `head`: head_01 (+3), `toukui`: toukui, `shenti`: shenti, `xiezi`: xiezi, `huxing`: huxing |
+| **素體子網格** | `hnd`: hnd, `head`: head_01 (+3), `toukui`: toukui, `shenti`: shenti, `xiezi`: xiezi, `huxing`: huxing |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 153 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qing/textures/manqingxianghuangqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao)<br>配件貼圖：`unit_models/qing/textures/manqingxianghuangqi.texture` |
 
 ---

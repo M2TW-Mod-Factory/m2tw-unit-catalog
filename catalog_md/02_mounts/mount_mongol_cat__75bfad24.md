@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `75bfad2407f9e29ee8c0000755dbea900ab711a2bcbf36ee749dcdd809a8ab55`<br>Diffuse: `a81b0a9550710b220426199ce29ff410a97f9e0a5faec5a38078830ed4938ccc`<br>Normal: `140c851a7fa75711ac5d90cc1f1dc8f2cc82ed6aea69119fc4a1b6dece832d85` |
 | **出處** | `rocss_uno@1.0`/mount_mongol_cat(`merc`), `rocss_uno@1.0`/mount_mongol_cat(`mongols`), `rocss_uno@1.0`/mount_mongol_cat(`slave`) |
 | **皮膚路徑** | `unit_models/_units/mongols/mounts/mongol_half_cat_diff.texture` |
-| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1, `attachments3`: helmet_point |
+| **素體子網格** | `head`: European_Horse_Armor_01 (+2), `body`: Horse_big_1 |
 | **動作清單** | `fs_horse` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (helmet_point)<br>配件貼圖：無 |
 
 ---

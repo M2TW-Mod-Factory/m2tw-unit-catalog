@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `c006b96645ab7b54cbdccb35a98e4f06c92201c9ae187c531bd7adb718c43ff1`<br>Diffuse: `81f9d667d3264c27fa5939fdb0f22015c806db2670179a1e73e87e1ac488f6f7`<br>Attachment: `af1c334715893ddd4cbdcc00c0d2b73c192af023665beab68e4c9e612068b99d`<br>Normal: `8c3d6f896fd2549f18253f36a41420b650fd6344d89b74bfd26a38dcfdd6bdf1` |
 | **出處** | `sigh_of_empire@1.0`/huayongy_gunners(`england`), `sigh_of_empire@1.0`/huayongy_gunners(`merc`), `sigh_of_empire@1.0`/huayongy_gunners(`slave`) |
 | **皮膚路徑** | `unit_models/_units/eaf/textures/sina_regiment.texture` |
-| **素體子網格** | `zhifu`: zhifu, `head`: head_04 (+3), `yaodai`: yaodai, `limbs`: limbs1, `maozi`: maozi, `xiezi`: xiezi (+1), `attachments55`: zhuangshi_02 (+2), `zidanhe`: zidanhe |
+| **素體子網格** | `zhifu`: zhifu, `head`: head_04 (+3), `yaodai`: yaodai, `limbs`: limbs1, `maozi`: maozi, `xiezi`: xiezi (+1), `zidanhe`: zidanhe |
 | **動作清單** | `MTW2_Fast_Musket_3` (`attack_missile_ready`, `attack_missile_reload`, `attack_missile_reload_extended`, `default`, `run`, `stand_a_idle`)<br>`MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 154 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lee1), `secondaryactive0` (lee2)<br>配件貼圖：`unit_models/_Units/eaf/textures/bri_late.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_02, zhuangshi_04, zhuangshi_03), `primaryactive0` (lee1), `secondaryactive0` (lee2)<br>配件貼圖：`unit_models/_Units/eaf/textures/bri_late.texture` |
 
 ---

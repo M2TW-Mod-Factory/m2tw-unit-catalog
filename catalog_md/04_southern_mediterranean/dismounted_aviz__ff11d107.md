@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `ff11d107c11dee9a02a54d16748204b8e8fb5b06477e3a8622ee4c44814d6fc3`<br>Diffuse: `1202b7518330537a1728f89e0fbf3d32be1e663235cf498fd2c933ec22414152`<br>Attachment: `3b8694d30ec31cddb51737197cef5daece29553172115cddb72c81b4044fadc0`<br>Normal: `48eee392fae55d764a735dd1011187c47046d3119df7a95d141bf8d60f4568e9` |
 | **出處** | `bellum_crucis@7.0`/dismounted_aviz(`merc`) |
 | **皮膚路徑** | `unit_models/crociati/textures/tuniche_crociatey_diff.texture` |
-| **素體子網格** | `attachments3`: accessories_01, `attachments2`: knie_a, `head_protection`: head_protection_02, `hands`: hands_01 (+1), `legs`: legs_01 (+1), `lacci`: Lacci, `helmet`: Helmet7 (+1), `body`: Body2 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `head_protection`: head_protection_02, `hands`: hands_01 (+1), `legs`: legs_01 (+1), `lacci`: Lacci, `helmet`: Helmet7 (+1), `body`: Body2 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (norm_shield_05, norm_shield_03, kite_santiago_02, kite_santiago_03, kite_santiago_04, kite_santiago_01, Heater_Templ_03), `primaryactive0` (light lance_1, light lance_2, light lance_3, light lance_4)<br>配件貼圖：`unit_models/AttachmentSets/Scudi_crociatiAVI_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `attachments2` (knie_a), `shield0` (norm_shield_05, norm_shield_03, kite_santiago_02, kite_santiago_03, kite_santiago_04, kite_santiago_01, Heater_Templ_03), `primaryactive0` (light lance_1, light lance_2, light lance_3, light lance_4)<br>配件貼圖：`unit_models/AttachmentSets/Scudi_crociatiAVI_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `ff11d107c11dee9a02a54d16748204b8e8fb5b06477e3a8622ee4c44814d6fc3`<br>Diffuse: `bda1c7730ab6ddfbe19bf099159aa8c52dc42e6eb341ef47bd06b326964c7ae6`<br>Attachment: `b24181d932e92686c2ae9d42339be69d41e202e67268da5c0d516e16514b5ce7`<br>Normal: `48eee392fae55d764a735dd1011187c47046d3119df7a95d141bf8d60f4568e9` |
 | **出處** | `bellum_crucis@7.0`/dismounted_santiago(`merc`) |
 | **皮膚路徑** | `unit_models/crociati/textures/tuniche_crociatex_diff.texture` |
-| **素體子網格** | `attachments3`: accessories_01, `attachments2`: knie_a, `head_protection`: head_protection_02, `hands`: hands_01 (+1), `legs`: legs_01 (+1), `lacci`: Lacci, `helmet`: Helmet7 (+1), `body`: Body2 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `head_protection`: head_protection_02, `hands`: hands_01 (+1), `legs`: legs_01 (+1), `lacci`: Lacci, `helmet`: Helmet7 (+1), `body`: Body2 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (norm_shield_05, norm_shield_03, kite_santiago_02, kite_santiago_03, kite_santiago_04, kite_santiago_01, Heater_Templ_03), `primaryactive0` (light lance_1, light lance_2, light lance_3, light lance_4)<br>配件貼圖：`unit_models/AttachmentSets/Scudi_crociatic_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `attachments2` (knie_a), `shield0` (norm_shield_05, norm_shield_03, kite_santiago_02, kite_santiago_03, kite_santiago_04, kite_santiago_01, Heater_Templ_03), `primaryactive0` (light lance_1, light lance_2, light lance_3, light lance_4)<br>配件貼圖：`unit_models/AttachmentSets/Scudi_crociatic_diff.texture` |
 
 ---

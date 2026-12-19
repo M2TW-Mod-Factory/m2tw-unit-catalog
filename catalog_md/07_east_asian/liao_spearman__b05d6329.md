@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `b05d632940a6e39fa6ab6e063ee462e2d019a185eec75815f1cc6923e7e46c0e`<br>Diffuse: `f4eb3bb85aa85c0491b35cbfa16aa3e2ef21c95e38e1e137332d2ec4d5fc158f`<br>Attachment: `a5a924e2e644b822664911e41f874d8ac3dd2990b64404d1751a42dc4373a442`<br>Normal: `fa4d83d4e419d0292941d77e871d1be8f8c1ef8617562439c48f7d0fffef2e26` |
 | **出處** | `rise_of_tang@1.0`/liao_spearman(`Jin`), `rise_of_tang@1.0`/liao_spearman(`Qi`), `rise_of_tang@1.0`/liao_spearman(`Song`), `rise_of_tang@1.0`/liao_spearman(`Tibet`), `rise_of_tang@1.0`/liao_spearman(`XiLiao`), `rise_of_tang@1.0`/liao_spearman(`XiXia`) ...（共 30 處） |
 | **皮膚路徑** | `unit_models/_units/liao/textures/yuanchenglanzijun.texture` |
-| **素體子網格** | `limbs`: limbs, `body`: Body1 (+1), `legs`: nogi_01, `head`: head_4 (+3), `attachments6`: flaga_01 (+3), `maozi`: maozi (+3), `yuandun`: yuandun (+1), `peidao`: peidao (+2) |
+| **素體子網格** | `limbs`: limbs, `body`: Body1 (+1), `legs`: nogi_01, `head`: head_4 (+3), `maozi`: maozi (+3), `yuandun`: yuandun (+1), `peidao`: peidao (+2) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 140 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_04)<br>配件貼圖：`unit_models/_Units/liao/textures/woluduo.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments6` (flaga_01, flaga_02, flaga_05, flaga_03), `primaryactive0` (spear_04)<br>配件貼圖：`unit_models/_Units/liao/textures/woluduo.texture` |
 
 ---

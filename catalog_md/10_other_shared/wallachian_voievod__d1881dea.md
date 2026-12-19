@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `d1881deaca9038a11d172068e783702bab7a33f000aad3a5e69615bbcdce23fa`<br>Diffuse: `cf75c0a3593c3da9d6283d49cb3ef590dfe7190058c7fe06e0e0d8ea0267cca0`<br>Attachment: `cf75c0a3593c3da9d6283d49cb3ef590dfe7190058c7fe06e0e0d8ea0267cca0`<br>Normal: `685c8989091dd963de70e8a97bea8e9ebba804778ea5323587e987b108712317` |
 | **出處** | `fall_of_constantinople@2.0.13`/wallachian_voievod(`moldova`) |
 | **皮膚路徑** | `unit_models/_units/eur_king/textures/eur_king_mld.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `straps`: straps1, `legs`: Legs_01, `body`: Body_02, `attachments4`: stirrup_01, `cloak`: cloak1, `head`: head1, `hat`: hat1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `straps`: straps1, `legs`: Legs_01, `body`: Body_02, `cloak`: cloak1, `head`: head1, `hat`: hat1 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_Elephant_Crew` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 199 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (mace1)<br>配件貼圖：`unit_models/_units/eur_king/textures/wallachian_voievod.texture`, `unit_models/_units/eur_king/textures/eur_king_mld.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `attachments4` (stirrup_01), `primaryactive0` (mace1)<br>配件貼圖：`unit_models/_units/eur_king/textures/wallachian_voievod.texture`, `unit_models/_units/eur_king/textures/eur_king_mld.texture` |
 
 ---

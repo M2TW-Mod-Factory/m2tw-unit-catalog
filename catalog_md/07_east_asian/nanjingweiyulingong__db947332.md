@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `db947332e2ae7bf0f21833943dca6c2db24204d7a57e410ec26e4970714c11b9`<br>Diffuse: `03411356d3f217018a857e8be8af497bcd60911db511f2128b59641193ef16ab`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `888ef06b69562db70eb10e4c95de9a8caf1baa4a90f554c75f7807f21ad57a60` |
 | **出處** | `hansoul_totalwar@1.0`/nanjingweiyulingong(`merc`), `hansoul_totalwar@1.0`/nanjingweiyulingong(`slave`), `hansoul_totalwar@1.0`/nanminggongjiangjun(`merc`), `hansoul_totalwar@1.0`/nanminggongjiangjun(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/nanjingweigong.texture` |
-| **素體子網格** | `boy`: boy, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `attachments5`: nozhni_01, `jiandai`: jiandai_01 |
+| **素體子網格** | `boy`: boy, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `jiandai`: jiandai_01 |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `41c6f29ed92cbe9a2eb0fdb82d01dd4283c41a5e2a8dbe18d86373f81ad387f3`<br>Diffuse: `02cc63f1e4857e9a28e6bd897b4a6491a29b5cbbbd3616a3c7031d17d09927e1`<br>Attachment: `02cc63f1e4857e9a28e6bd897b4a6491a29b5cbbbd3616a3c7031d17d09927e1`<br>Normal: `730530fe34db975a1228b0858bbdd12262990ef1f720878d1133861df5a1d49c` |
 | **出處** | `tsardoms@3.0.15`/albanian_general(`albania`), `tsardoms@3.0.15`/albanian_general(`merc`), `tsardoms@3.0.15`/albanian_general(`slave`) |
 | **皮膚路徑** | `unit_models/_units/albania/textures/albanian_bodyguards_ug1.texture` |
-| **素體子網格** | `stirrup`: stirrup1, `attachments4`: Holster_01, `attachments1`: Holster_02, `attachments3`: Scabbard_01 (+1), `attachments2`: bag_01 (+2), `coif`: coif_01, `helmet`: Helmet_01 (+9), `leg`: Leg_01, `body`: Body_01 |
+| **素體子網格** | `coif`: coif_01, `helmet`: Helmet_01 (+9), `leg`: Leg_01, `body`: Body_01 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Mace_02, Mace_03, Mace_05), `weapons` (Sword_passive_01, Sword_passive_02), `shieldstrap` (strap)<br>配件貼圖：`unit_models/_Units/albania/textures/albanian_bodyguards_ug1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`stirrup` (stirrup1), `attachments4` (Holster_01), `attachments1` (Holster_02), `attachments3` (Scabbard_01, Scabbard_02), `attachments2` (bag_01, bag_02, bag_03), `primaryactive0` (Mace_02, Mace_03, Mace_05), `weapons` (Sword_passive_01, Sword_passive_02), `shieldstrap` (strap)<br>配件貼圖：`unit_models/_Units/albania/textures/albanian_bodyguards_ug1.texture` |
 
 ---

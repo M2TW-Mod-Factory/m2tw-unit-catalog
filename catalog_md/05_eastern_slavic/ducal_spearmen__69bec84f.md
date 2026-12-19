@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `69bec84f4476f71e91b8583e0d5e8dc6730926879571a5e5ef4f4de91e67cc6c`<br>Diffuse: `87e431236eeb96c3ebe35f718c2c3cd7a8ac07f15cbc3fdb980c86a32c619085`<br>Attachment: `9b01ffc413d26b908cc4a729d7ec9634114e301e646dcc4331f014202dad18cc`<br>Normal: `fdb01ca3effa126741dec359a459313052183f5830c168e5127a251e187b0512` |
 | **出處** | `roc_lma_ix@1.0`/ducal_spearmen(`lithuania`), `roc_lma_ix@1.0`/ducal_spearmen_ug1(`lithuania`), `rocss_m2ex@1.00`/ducal_spearmen(`lithuania`), `rocss_m2ex@1.00`/ducal_spearmen_ug1(`lithuania`), `rocss_uno@1.0`/ducal_spearmen(`lithuania`), `rocss_uno@1.0`/ducal_spearmen_ug1(`lithuania`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/ducal_cavalry/textures/rn_half_3q_plate_aztecs.texture` |
-| **素體子網格** | `legs`: legs 09 (+2), `head`: head_08 (+6), `helmet`: russian_helmet_light_01 (+3), `attachments1`: accessories_01 (+1), `hands`: hands_01, `arms`: arms_Lmail_01 (+2), `body`: L_mail_body_01 (+2) |
+| **素體子網格** | `legs`: legs 09 (+2), `head`: head_08 (+6), `helmet`: russian_helmet_light_01 (+3), `hands`: hands_01, `arms`: arms_Lmail_01 (+2), `body`: L_mail_body_01 (+2) |
 | **動作清單** | `MTW2_Fast_Spear` (`default`, `run`)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (rect oval eastern_72, rect oval eastern_73, rect oval eastern_74, rect oval eastern_75, rect oval eastern_76, rect oval eastern_77), `attachments` (knife, Sash), `primaryactive0` (cav spear_75, cav spear_75)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spaiz_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (rect oval eastern_72, rect oval eastern_73, rect oval eastern_74, rect oval eastern_75, rect oval eastern_76, rect oval eastern_77), `attachments` (knife, Sash), `attachments1` (accessories_01, Object01), `primaryactive0` (cav spear_75, cav spear_75)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spaiz_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `69bec84f4476f71e91b8583e0d5e8dc6730926879571a5e5ef4f4de91e67cc6c`<br>Diffuse: `64d7c4bcb3eb3089350058b60c50aa123b569bf45ebb800fd705e642429891ba`<br>Attachment: `9b01ffc413d26b908cc4a729d7ec9634114e301e646dcc4331f014202dad18cc`<br>Normal: `b3001ea1ac31d3fc53f8886d35801edbc88e6bd6f15b14d978a871dd3430829d` |
 | **出處** | `sship@0.99b3`/ducal_spearmen(`lithuania`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/ducal_cavalry/textures/rn_half_3q_plate_aztecs.texture` |
-| **素體子網格** | `legs`: legs 09 (+2), `head`: head_08 (+6), `helmet`: russian_helmet_light_01 (+3), `attachments1`: accessories_01 (+1), `hands`: hands_01, `arms`: arms_Lmail_01 (+2), `body`: L_mail_body_01 (+2) |
+| **素體子網格** | `legs`: legs 09 (+2), `head`: head_08 (+6), `helmet`: russian_helmet_light_01 (+3), `hands`: hands_01, `arms`: arms_Lmail_01 (+2), `body`: L_mail_body_01 (+2) |
 | **動作清單** | `MTW2_Fast_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (rect oval eastern_72, rect oval eastern_73, rect oval eastern_74, rect oval eastern_75, rect oval eastern_76, rect oval eastern_77), `attachments` (knife, Sash), `primaryactive0` (cav spear_75, cav spear_75)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spaiz_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (rect oval eastern_72, rect oval eastern_73, rect oval eastern_74, rect oval eastern_75, rect oval eastern_76, rect oval eastern_77), `attachments` (knife, Sash), `attachments1` (accessories_01, Object01), `primaryactive0` (cav spear_75, cav spear_75)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spaiz_diff.texture` |
 
 ---

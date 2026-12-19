@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `dd304a1e868ee23f6a328fcc5b7e0bc8e46c46a230dc226390c7c25e7458bf17`<br>Diffuse: `e028e18116b1bd73bb17b0d3d2471ae04e8796be868335f1f059a374cb8ae05b`<br>Attachment: `4b6f280fc51cfd05c55c18fcb8c18f49cfbeec148227cb4f451f525d0a39ad8a`<br>Normal: `e6a3d5935ba1e742de289626f27761a8efa9102862c24e99104133b98354c441` |
 | **出處** | `sigh_of_empire@1.0`/aztec_warrior(`aztecs`), `sigh_of_empire@1.0`/aztec_warrior(`slave`) |
 | **皮膚路徑** | `unit_models/_units/jp/textures/jap_kabn.texture` |
-| **素體子網格** | `junxue`: junxue, `head`: head_01 (+4), `jianzhang`: jianzhang, `limbs`: limbs1, `attachments55`: zhuangshi_02 (+2), `zidanhe`: zidanhe, `maozi`: maozi, `daoqiao`: daoqiao, `zhifu`: zhifu, `yaodai`: yaodai, `kouzi`: kouzi |
+| **素體子網格** | `junxue`: junxue, `head`: head_01 (+4), `jianzhang`: jianzhang, `limbs`: limbs1, `zidanhe`: zidanhe, `maozi`: maozi, `zhifu`: zhifu, `yaodai`: yaodai, `kouzi`: kouzi |
 | **動作清單** | `MTW2_CR_Arquebus` (`attack_missile_ready`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 40 項)<br>`MTW2_CR_Sword` (`charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping`, `die_refusing` 等 39 項)<br>`MTW2_HR_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (madao1), `primaryactive0` (qiqiang1)<br>配件貼圖：`unit_models/_Units/jp/textures/cab_wuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_02, zhuangshi_04, zhuangshi_03), `daoqiao` (daoqiao), `secondaryactive0` (madao1), `primaryactive0` (qiqiang1)<br>配件貼圖：`unit_models/_Units/jp/textures/cab_wuqi.texture` |
 
 ---

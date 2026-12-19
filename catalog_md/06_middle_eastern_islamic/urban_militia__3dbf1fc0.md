@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `3dbf1fc03eafa08c9496e7a766e9d95f522a4cad7934ce3442158dab3e1d816b`<br>Diffuse: `1a350868b9b49f328ec48f0221915de6b529e9eed1980aa82de80e8696bb3ed2`<br>Attachment: `922e5703569602cdf7fc995f3da143f48f6df57d19a56f90ab5c6e1745473c49`<br>Normal: `9e852e70c262d5808afc07e26ca61c7d4c53b020e05d3103149206f6a5749f61` |
 | **出處** | `bellum_crucis@7.0`/urban_militia(`moors`) |
 | **皮膚路徑** | `unit_models/_units/es_mail/textures/mtw2_es_mail_moors.texture` |
-| **素體子網格** | `legs`: legs 2 (+2), `body`: Body 03 (+2), `attachments`: Cylinder06 (+1), `arms`: Arms03 (+2), `head`: head 2 (+4), `hands`: hands_04, `helmet`: Barrel_Helmet_05 (+1) |
+| **素體子網格** | `legs`: legs 2 (+2), `body`: Body 03 (+2), `arms`: Arms03 (+2), `head`: head 2 (+4), `hands`: hands_04, `helmet`: Barrel_Helmet_05 (+1) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_5), `shield0` (adarge heart_44, adarge heart_45, adarge heart_46, adarge heart_47)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_moors_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder06, Cylinder07), `primaryactive0` (sword primary_5), `shield0` (adarge heart_44, adarge heart_45, adarge heart_46, adarge heart_47)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_moors_diff.texture` |
 
 ---

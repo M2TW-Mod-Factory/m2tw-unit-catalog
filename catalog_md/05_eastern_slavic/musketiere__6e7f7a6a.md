@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `6e7f7a6a0594d9bf3b8adfca10cad6ee1b3c2b9d4a559bc29f68cf4b15736a0d`<br>Diffuse: `17b928a88500f9f49538e5157c70d9eb3adb953c712f250e0eabaac2d822cbfe`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `81373d41ec4a21fc2c968dacf57b7d5f74e5cd83a7b31064331da27e6708f72c` |
 | **出處** | `1648_thirty_years_of_war@2.0`/musketiere(`bayreuth`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug1_bayreuth.texture` |
-| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `attachments4`: flask_01 (+2), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
+| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 140 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `attachments4` (flask_01, flask_02, flask_03), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `6e7f7a6a0594d9bf3b8adfca10cad6ee1b3c2b9d4a559bc29f68cf4b15736a0d`<br>Diffuse: `849d7158210a38314ac108a7ddacec630df5727d0eab8e13d7b1a7c950ea29ef`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `81373d41ec4a21fc2c968dacf57b7d5f74e5cd83a7b31064331da27e6708f72c` |
 | **出處** | `1648_thirty_years_of_war@2.0`/musketiere(`hungary`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug1_hungary.texture` |
-| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `attachments4`: flask_01 (+2), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
+| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 140 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `attachments4` (flask_01, flask_02, flask_03), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `6e7f7a6a0594d9bf3b8adfca10cad6ee1b3c2b9d4a559bc29f68cf4b15736a0d`<br>Diffuse: `65d26c9e250678d11429e902e307bc59ca5edb7b8fc97361b84af46c49daaefb`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `81373d41ec4a21fc2c968dacf57b7d5f74e5cd83a7b31064331da27e6708f72c` |
 | **出處** | `1648_thirty_years_of_war@2.0`/musketiere(`malta`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug1_malta.texture` |
-| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `attachments4`: flask_01 (+2), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
+| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 140 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `attachments4` (flask_01, flask_02, flask_03), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `6e7f7a6a0594d9bf3b8adfca10cad6ee1b3c2b9d4a559bc29f68cf4b15736a0d`<br>Diffuse: `ae6c434cb5aa148a39401d1e9302c8f24d4382358f6ca0afc55028705909be2a`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `81373d41ec4a21fc2c968dacf57b7d5f74e5cd83a7b31064331da27e6708f72c` |
 | **出處** | `1648_thirty_years_of_war@2.0`/musketiere(`poland`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug1_poland.texture` |
-| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `attachments4`: flask_01 (+2), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
+| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 140 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `attachments4` (flask_01, flask_02, flask_03), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `6e7f7a6a0594d9bf3b8adfca10cad6ee1b3c2b9d4a559bc29f68cf4b15736a0d`<br>Diffuse: `97be54710ede8aa3c62a054a516000e6c68c25378f2faa3409da0d98084cd525`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `81373d41ec4a21fc2c968dacf57b7d5f74e5cd83a7b31064331da27e6708f72c` |
 | **出處** | `1648_thirty_years_of_war@2.0`/musketiere(`russia`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug1_russia.texture` |
-| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `attachments4`: flask_01 (+2), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
+| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 140 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `attachments4` (flask_01, flask_02, flask_03), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `6e7f7a6a0594d9bf3b8adfca10cad6ee1b3c2b9d4a559bc29f68cf4b15736a0d`<br>Diffuse: `2ed63c1b95b2a64c970d6212f65996500ab8417408d23d33677859d9ab7cc3bd`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `81373d41ec4a21fc2c968dacf57b7d5f74e5cd83a7b31064331da27e6708f72c` |
 | **出處** | `1648_thirty_years_of_war@2.0`/musketiere(`siebenbuergen`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug1_siebenbuergen.texture` |
-| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `attachments4`: flask_01 (+2), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
+| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 140 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `attachments4` (flask_01, flask_02, flask_03), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---
 
@@ -149,9 +149,9 @@
 | **精準資產 SHA256** | Mesh: `6e7f7a6a0594d9bf3b8adfca10cad6ee1b3c2b9d4a559bc29f68cf4b15736a0d`<br>Diffuse: `f92c9b46964f0af57b636e54cb2492a5c5e54c5e8559afa92e85f0595d1f14d8`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `81373d41ec4a21fc2c968dacf57b7d5f74e5cd83a7b31064331da27e6708f72c` |
 | **出處** | `1648_thirty_years_of_war@2.0`/musketiere(`slave`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug1_slave.texture` |
-| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `attachments4`: flask_01 (+2), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
+| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 140 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `attachments4` (flask_01, flask_02, flask_03), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---
 
@@ -170,8 +170,8 @@
 | **精準資產 SHA256** | Mesh: `6e7f7a6a0594d9bf3b8adfca10cad6ee1b3c2b9d4a559bc29f68cf4b15736a0d`<br>Diffuse: `36a4f42cc276fb0dd103b3c586991b31134f3ba6354ae5007f280d1b35dae2a6`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `81373d41ec4a21fc2c968dacf57b7d5f74e5cd83a7b31064331da27e6708f72c` |
 | **出處** | `1648_thirty_years_of_war@2.0`/musketiere(`trier`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug1_trier.texture` |
-| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `attachments4`: flask_01 (+2), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
+| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_light_01 (+1), `helmet`: Helmet_01 (+1), `gurt`: gurt_01, `flasks`: flasks, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01 |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 140 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_45), `attachments4` (flask_01, flask_02, flask_03), `primaryactive0` (musket_01), `secondaryactive0` (musket_secondary)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---

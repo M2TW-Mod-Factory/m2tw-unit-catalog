@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `c49be930a01f6fe29dd5f0fa1cd0a9bb77e4fb62d21c5e337ca8ef1dd3dd5175`<br>Diffuse: `6aca7164dddc4786085fa77fa7e1bb9b0fe00cd9db9f0274939ef4ba773ee7a4`<br>Attachment: `6aca7164dddc4786085fa77fa7e1bb9b0fe00cd9db9f0274939ef4ba773ee7a4`<br>Normal: `5a014e9646f5d2140c8ad8c0fd133b91e15a1f124622556078174d7bd59f2473` |
 | **出處** | `hansoul_totalwar@1.0`/lvyingjingruigong(`byzantium`), `hansoul_totalwar@1.0`/lvyingjingruigong(`egypt`), `hansoul_totalwar@1.0`/lvyingjingruigong(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/lvyingjingrui.texture` |
-| **素體子網格** | `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3), `attachments5`: nozhni_01 |
+| **素體子網格** | `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
 | **動作清單** | `MTW2_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2` 等 115 項)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_33), `bow_case` (bow_case), `primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `equipment0` (quiver_33), `bow_case` (bow_case), `primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `c49be930a01f6fe29dd5f0fa1cd0a9bb77e4fb62d21c5e337ca8ef1dd3dd5175`<br>Diffuse: `edc345994872412567f5b9112c6125099a87533d1577d644bbac086167af776a`<br>Attachment: `6aca7164dddc4786085fa77fa7e1bb9b0fe00cd9db9f0274939ef4ba773ee7a4`<br>Normal: `5a014e9646f5d2140c8ad8c0fd133b91e15a1f124622556078174d7bd59f2473` |
 | **出處** | `hansoul_totalwar@1.0`/lvyingjingruigong(`france`), `hansoul_totalwar@1.0`/lvyingjingruigong(`hanhuna`) |
 | **皮膚路徑** | `unit_models/qing/textures/lvyingjingruihong.texture` |
-| **素體子網格** | `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3), `attachments5`: nozhni_01 |
+| **素體子網格** | `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
 | **動作清單** | `MTW2_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2` 等 115 項)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_33), `bow_case` (bow_case), `primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `equipment0` (quiver_33), `bow_case` (bow_case), `primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
 
 ---
 
@@ -56,8 +56,8 @@
 | **精準資產 SHA256** | Mesh: `c49be930a01f6fe29dd5f0fa1cd0a9bb77e4fb62d21c5e337ca8ef1dd3dd5175`<br>Diffuse: `8a6d2fdf2b3127940a266877682fd64cb3cbad91b24c6477b8a23995ed59bedd`<br>Attachment: `6aca7164dddc4786085fa77fa7e1bb9b0fe00cd9db9f0274939ef4ba773ee7a4`<br>Normal: `5a014e9646f5d2140c8ad8c0fd133b91e15a1f124622556078174d7bd59f2473` |
 | **出處** | `hansoul_totalwar@1.0`/lvyingjingruigong(`portugal`) |
 | **皮膚路徑** | `unit_models/qing/textures/lvyingjingruihei.texture` |
-| **素體子網格** | `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3), `attachments5`: nozhni_01 |
+| **素體子網格** | `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
 | **動作清單** | `MTW2_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2` 等 115 項)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_33), `bow_case` (bow_case), `primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `equipment0` (quiver_33), `bow_case` (bow_case), `primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
 
 ---

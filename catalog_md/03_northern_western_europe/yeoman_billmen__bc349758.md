@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `bc3497583db5db530c87377c96ee7177b48ca4be5e020b66511f4350af69b5cb`<br>Diffuse: `9f2b2219c3743a608e980963734e6af3d20b79c2b87805d238375f3c8f4090f2`<br>Attachment: `6e1495455b19c0caafa02d4b05e3b763d3311958ef04c0070e5d8d7380210a9e`<br>Normal: `ee86993d34a0b43333d023f8b79e047d0317b250b2b049e48d0ec55262b7ef61` |
 | **出處** | `roc_lma_ix@1.0`/yeoman_billmen(`england`), `roc_lma_ix@1.0`/yeoman_billmen(`france`), `rocss_m2ex@1.00`/yeoman_billmen(`england`), `rocss_m2ex@1.00`/yeoman_billmen(`france`), `rocss_uno@1.0`/yeoman_billmen(`england`), `rocss_uno@1.0`/yeoman_billmen(`france`) |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/english_guard_final.texture` |
-| **素體子網格** | `head`: head_01 (+1), `body`: Body_01 (+2), `leg`: Leg_01, `gloves`: gloves_01, `kniff`: kniff_01, `helm`: Helm_01 (+8), `attachments`: Scabbard_01 (+1) |
+| **素體子網格** | `head`: head_01 (+1), `body`: Body_01 (+2), `leg`: Leg_01, `gloves`: gloves_01, `kniff`: kniff_01, `helm`: Helm_01 (+8) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (poleaxe_01, poleaxe_02)<br>配件貼圖：`unit_models/_Units/rocm/textures/bill_guard_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Scabbard_01, Scabbard_02), `primaryactive0` (poleaxe_01, poleaxe_02)<br>配件貼圖：`unit_models/_Units/rocm/textures/bill_guard_att.texture` |
 
 ---

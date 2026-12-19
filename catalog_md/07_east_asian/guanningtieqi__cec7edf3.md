@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `cec7edf395d918680847e5a1ae68b34bbb39868c1ce8ef95c0458b464be7895f`<br>Diffuse: `ceabf3c2a08b0767719765702e415424e2d2bca92b5686fc00e3fb7d7469c73b`<br>Attachment: `dc344f9c799ec731cd2f6105f1eb17e1c2fb8d91c2b69edfd51052462c853c06`<br>Normal: `a7a32f2cc27f7fb276b4ebfbba58cad2ca902359c8300fc012b2ffd6d99bef36` |
 | **出處** | `hansoul_totalwar@1.0`/guanningtieqi(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/guanningtieqi.texture` |
-| **素體子網格** | `handfeet`: handfeet, `attachments50`: stirrup, `attachments5`: sheath, `head`: head_02 (+3), `hushou`: hushou1 (+3), `body`: body, `attachments55`: shoulder_guards_01, `hat`: hat, `attachments1`: Object05, `attachments101`: hat_pole, `pifeng`: pifeng1 |
+| **素體子網格** | `handfeet`: handfeet, `head`: head_02 (+3), `hushou`: hushou1 (+3), `body`: body, `hat`: hat, `pifeng`: pifeng1 |
 | **動作清單** | `MTW2_CR_Arquebus` (`attack_missile_ready`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 40 項)<br>`MTW2_CR_Sword` (`charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping`, `die_refusing` 等 39 項)<br>`MTW2_HR_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (tri_gun), `secondaryactive0` (tidao1)<br>配件貼圖：`unit_models/qing/textures/daquanzhuang_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (tri_gun), `attachments50` (stirrup), `attachments5` (sheath), `attachments55` (shoulder_guards_01), `attachments1` (Object05), `secondaryactive0` (tidao1), `attachments101` (hat_pole)<br>配件貼圖：`unit_models/qing/textures/daquanzhuang_equip.texture` |
 
 ---

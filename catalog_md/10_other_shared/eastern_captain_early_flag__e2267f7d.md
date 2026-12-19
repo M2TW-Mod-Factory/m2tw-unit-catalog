@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `e2267f7d439d63aa722c44712e272bc89b48ba426f4e6c3338d21fcb6478d5f0`<br>Diffuse: `2391b1d52dfdb0427abe9c468c612cbef8e6f6f6027d3eaef228c10bbe7e3b6a`<br>Attachment: `d7909e5d6421202f2f8fb3efd0afcf1d3eb25a472544b98566dad9d9c991c7da`<br>Normal: `b78b7a8b773b72a13ba6ee005617fea91b6b674571a1e1635e7e770260e57228` |
 | **出處** | `sship@0.99b3`/eastern_captain_early_flag(`abbasid`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/k_islamic_captain_abbasid.texture` |
-| **素體子網格** | `hands`: hands_01, `head`: head_01 (+10), `legs`: legs_01 (+2), `attachments1`: accessories_01, `body`: body_01 (+5), `foulard`: foulard_01 (+2) |
+| **素體子網格** | `hands`: hands_01, `head`: head_01 (+10), `legs`: legs_01 (+2), `body`: body_01 (+5), `foulard`: foulard_01 (+2) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01, pole02, pole03, pole04, pole05), `primaryactive0` (sword_02)<br>配件貼圖：`unit_models/AttachmentSets/final general_egypt_Early.texture`, `unit_models/AttachmentSets/final general_moors_Early.texture`, `unit_models/AttachmentSets/final general_turks_Early.texture`, `unit_models/AttachmentSets/final general_rum_Early.texture`, `unit_models/AttachmentSets/final general_mongols_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01, pole02, pole03, pole04, pole05), `primaryactive0` (sword_02), `attachments1` (accessories_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_egypt_Early.texture`, `unit_models/AttachmentSets/final general_moors_Early.texture`, `unit_models/AttachmentSets/final general_turks_Early.texture`, `unit_models/AttachmentSets/final general_rum_Early.texture`, `unit_models/AttachmentSets/final general_mongols_Early.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `e2267f7d439d63aa722c44712e272bc89b48ba426f4e6c3338d21fcb6478d5f0`<br>Diffuse: `0f005c46dd47989ec069a3db2bf9d1499962ed8806d8f426332f8a31b173c742`<br>Attachment: `8238d4d078fc9e4679340a63051f602e2c61b720d9fc7d17492a1204a02c8752`<br>Normal: `b78b7a8b773b72a13ba6ee005617fea91b6b674571a1e1635e7e770260e57228` |
 | **出處** | `sship@0.99b3`/eastern_captain_early_flag(`georgia`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/k_islamic_captain_zengid.texture` |
-| **素體子網格** | `hands`: hands_01, `head`: head_01 (+10), `legs`: legs_01 (+2), `attachments1`: accessories_01, `body`: body_01 (+5), `foulard`: foulard_01 (+2) |
+| **素體子網格** | `hands`: hands_01, `head`: head_01 (+10), `legs`: legs_01 (+2), `body`: body_01 (+5), `foulard`: foulard_01 (+2) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01, pole02, pole03, pole04, pole05), `primaryactive0` (sword_02)<br>配件貼圖：`unit_models/AttachmentSets/final general_egypt_Early.texture`, `unit_models/AttachmentSets/final general_moors_Early.texture`, `unit_models/AttachmentSets/final general_turks_Early.texture`, `unit_models/AttachmentSets/final general_rum_Early.texture`, `unit_models/AttachmentSets/final general_mongols_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01, pole02, pole03, pole04, pole05), `primaryactive0` (sword_02), `attachments1` (accessories_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_egypt_Early.texture`, `unit_models/AttachmentSets/final general_moors_Early.texture`, `unit_models/AttachmentSets/final general_turks_Early.texture`, `unit_models/AttachmentSets/final general_rum_Early.texture`, `unit_models/AttachmentSets/final general_mongols_Early.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `e2267f7d439d63aa722c44712e272bc89b48ba426f4e6c3338d21fcb6478d5f0`<br>Diffuse: `a021017663f7d01430ea8ac4e23cff189d5aa4e2d9066fe7d544314381a6c79e`<br>Attachment: `5854ee5ad5dcbe54bd62aaa7a5e46b9f925a2a0e201b65ee5c7ea9b5ab873b20`<br>Normal: `b78b7a8b773b72a13ba6ee005617fea91b6b674571a1e1635e7e770260e57228` |
 | **出處** | `sship@0.99b3`/eastern_captain_early_flag(`pisa`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/k_islamic_captain_egypt.texture` |
-| **素體子網格** | `hands`: hands_01, `head`: head_01 (+10), `legs`: legs_01 (+2), `attachments1`: accessories_01, `body`: body_01 (+5), `foulard`: foulard_01 (+2) |
+| **素體子網格** | `hands`: hands_01, `head`: head_01 (+10), `legs`: legs_01 (+2), `body`: body_01 (+5), `foulard`: foulard_01 (+2) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01, pole02, pole03, pole04, pole05), `primaryactive0` (sword_02)<br>配件貼圖：`unit_models/AttachmentSets/final general_egypt_Early.texture`, `unit_models/AttachmentSets/final general_moors_Early.texture`, `unit_models/AttachmentSets/final general_turks_Early.texture`, `unit_models/AttachmentSets/final general_rum_Early.texture`, `unit_models/AttachmentSets/final general_mongols_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01, pole02, pole03, pole04, pole05), `primaryactive0` (sword_02), `attachments1` (accessories_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_egypt_Early.texture`, `unit_models/AttachmentSets/final general_moors_Early.texture`, `unit_models/AttachmentSets/final general_turks_Early.texture`, `unit_models/AttachmentSets/final general_rum_Early.texture`, `unit_models/AttachmentSets/final general_mongols_Early.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `e2267f7d439d63aa722c44712e272bc89b48ba426f4e6c3338d21fcb6478d5f0`<br>Diffuse: `205e21c33b2fb53305bca0aca4f3aa549f88e8bb959e758d1636523c5f0704f0`<br>Attachment: `c0cb5e21641b3c97ba249c084f737e27b8f327d567bd3d4c04bedc7fc4adad7e`<br>Normal: `b78b7a8b773b72a13ba6ee005617fea91b6b674571a1e1635e7e770260e57228` |
 | **出處** | `sship@0.99b3`/eastern_captain_early_flag(`rum`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/k_islamic_captain_rum.texture` |
-| **素體子網格** | `hands`: hands_01, `head`: head_01 (+10), `legs`: legs_01 (+2), `attachments1`: accessories_01, `body`: body_01 (+5), `foulard`: foulard_01 (+2) |
+| **素體子網格** | `hands`: hands_01, `head`: head_01 (+10), `legs`: legs_01 (+2), `body`: body_01 (+5), `foulard`: foulard_01 (+2) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01, pole02, pole03, pole04, pole05), `primaryactive0` (sword_02)<br>配件貼圖：`unit_models/AttachmentSets/final general_egypt_Early.texture`, `unit_models/AttachmentSets/final general_moors_Early.texture`, `unit_models/AttachmentSets/final general_turks_Early.texture`, `unit_models/AttachmentSets/final general_rum_Early.texture`, `unit_models/AttachmentSets/final general_mongols_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01, pole02, pole03, pole04, pole05), `primaryactive0` (sword_02), `attachments1` (accessories_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_egypt_Early.texture`, `unit_models/AttachmentSets/final general_moors_Early.texture`, `unit_models/AttachmentSets/final general_turks_Early.texture`, `unit_models/AttachmentSets/final general_rum_Early.texture`, `unit_models/AttachmentSets/final general_mongols_Early.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `e2267f7d439d63aa722c44712e272bc89b48ba426f4e6c3338d21fcb6478d5f0`<br>Diffuse: `b95c3c3aef765a5b224f62df6d59efff9ea8157993f69a8684a6526d3d66dc46`<br>Attachment: `1efd59bc5a72b937112dd39a9fa86df559c8b3a160f0e37fb2849ddf3d6f8f1f`<br>Normal: `b78b7a8b773b72a13ba6ee005617fea91b6b674571a1e1635e7e770260e57228` |
 | **出處** | `sship@0.99b3`/eastern_captain_early_flag(`merc`), `sship@0.99b3`/eastern_captain_early_flag(`slave`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/k_islamic_captain_rebels.texture` |
-| **素體子網格** | `hands`: hands_01, `head`: head_01 (+10), `legs`: legs_01 (+2), `attachments1`: accessories_01, `body`: body_01 (+5), `foulard`: foulard_01 (+2) |
+| **素體子網格** | `hands`: hands_01, `head`: head_01 (+10), `legs`: legs_01 (+2), `body`: body_01 (+5), `foulard`: foulard_01 (+2) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01, pole02, pole03, pole04, pole05), `primaryactive0` (sword_02)<br>配件貼圖：`unit_models/AttachmentSets/final general_egypt_Early.texture`, `unit_models/AttachmentSets/final general_moors_Early.texture`, `unit_models/AttachmentSets/final general_turks_Early.texture`, `unit_models/AttachmentSets/final general_rum_Early.texture`, `unit_models/AttachmentSets/final general_mongols_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01, pole02, pole03, pole04, pole05), `primaryactive0` (sword_02), `attachments1` (accessories_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_egypt_Early.texture`, `unit_models/AttachmentSets/final general_moors_Early.texture`, `unit_models/AttachmentSets/final general_turks_Early.texture`, `unit_models/AttachmentSets/final general_rum_Early.texture`, `unit_models/AttachmentSets/final general_mongols_Early.texture` |
 
 ---
 
@@ -128,8 +128,8 @@
 | **精準資產 SHA256** | Mesh: `e2267f7d439d63aa722c44712e272bc89b48ba426f4e6c3338d21fcb6478d5f0`<br>Diffuse: `0f005c46dd47989ec069a3db2bf9d1499962ed8806d8f426332f8a31b173c742`<br>Attachment: `d7909e5d6421202f2f8fb3efd0afcf1d3eb25a472544b98566dad9d9c991c7da`<br>Normal: `b78b7a8b773b72a13ba6ee005617fea91b6b674571a1e1635e7e770260e57228` |
 | **出處** | `sship@0.99b3`/eastern_captain_early_flag(`zengid`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/islamic_captain/textures/k_islamic_captain_zengid.texture` |
-| **素體子網格** | `hands`: hands_01, `head`: head_01 (+10), `legs`: legs_01 (+2), `attachments1`: accessories_01, `body`: body_01 (+5), `foulard`: foulard_01 (+2) |
+| **素體子網格** | `hands`: hands_01, `head`: head_01 (+10), `legs`: legs_01 (+2), `body`: body_01 (+5), `foulard`: foulard_01 (+2) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01, pole02, pole03, pole04, pole05), `primaryactive0` (sword_02)<br>配件貼圖：`unit_models/AttachmentSets/final general_egypt_Early.texture`, `unit_models/AttachmentSets/final general_moors_Early.texture`, `unit_models/AttachmentSets/final general_turks_Early.texture`, `unit_models/AttachmentSets/final general_rum_Early.texture`, `unit_models/AttachmentSets/final general_mongols_Early.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01, pole02, pole03, pole04, pole05), `primaryactive0` (sword_02), `attachments1` (accessories_01)<br>配件貼圖：`unit_models/AttachmentSets/final general_egypt_Early.texture`, `unit_models/AttachmentSets/final general_moors_Early.texture`, `unit_models/AttachmentSets/final general_turks_Early.texture`, `unit_models/AttachmentSets/final general_rum_Early.texture`, `unit_models/AttachmentSets/final general_mongols_Early.texture` |
 
 ---

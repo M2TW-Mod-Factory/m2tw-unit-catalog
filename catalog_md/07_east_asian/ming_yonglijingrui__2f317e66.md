@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `2f317e669d52d57a3aeb2342ec85a62832ccde44c9daf2b9392b19e45e88214a`<br>Diffuse: `706a6d809ba4d3a2bcd12819e3638d2900ab7b2aa1d5fad05a7e65fccf8e28bc`<br>Attachment: `655ba395726555ecf3c94c0d857a705f1b42ca5f4a9cb6a68ad3cc2c8473e842`<br>Normal: `0ba99fd5a86c216a4e9e8c17c9871a3a1ea278f0e71f9e1390b47883c557b4af` |
 | **出處** | `hansoul_totalwar@1.0`/ming_yonglijingrui(`england`), `hansoul_totalwar@1.0`/ming_yonglijingrui(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/ming_yongli2.texture` |
-| **素體子網格** | `dao`: dao, `dun`: dun, `boy`: boy, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `huxing`: huxing, `toukui`: toukui, `touying`: touying |
+| **素體子網格** | `dun`: dun, `boy`: boy, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `huxing`: huxing, `toukui`: toukui, `touying`: touying |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qing/textures/ming_wuqidao.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao)<br>配件貼圖：`unit_models/qing/textures/ming_wuqidao.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `2f317e669d52d57a3aeb2342ec85a62832ccde44c9daf2b9392b19e45e88214a`<br>Diffuse: `54c630b51d58e96bd95a50c1223795f4e4b9c91ba539866da9b0bae525ede4e6`<br>Attachment: `655ba395726555ecf3c94c0d857a705f1b42ca5f4a9cb6a68ad3cc2c8473e842`<br>Normal: `0ba99fd5a86c216a4e9e8c17c9871a3a1ea278f0e71f9e1390b47883c557b4af` |
 | **出處** | `hansoul_totalwar@1.0`/ming_yonglijingrui(`normans`) |
 | **皮膚路徑** | `unit_models/qing/textures/ming_yongli3.texture` |
-| **素體子網格** | `dao`: dao, `dun`: dun, `boy`: boy, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `huxing`: huxing, `toukui`: toukui, `touying`: touying |
+| **素體子網格** | `dun`: dun, `boy`: boy, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `huxing`: huxing, `toukui`: toukui, `touying`: touying |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qing/textures/ming_wuqidao.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao)<br>配件貼圖：`unit_models/qing/textures/ming_wuqidao.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `2f317e669d52d57a3aeb2342ec85a62832ccde44c9daf2b9392b19e45e88214a`<br>Diffuse: `2f9073332abee0fcb47371e2abec38b67c4e7badacd92703dee852ea869e6552`<br>Attachment: `655ba395726555ecf3c94c0d857a705f1b42ca5f4a9cb6a68ad3cc2c8473e842`<br>Normal: `0ba99fd5a86c216a4e9e8c17c9871a3a1ea278f0e71f9e1390b47883c557b4af` |
 | **出處** | `hansoul_totalwar@1.0`/ming_yonglijingrui(`egypt`), `hansoul_totalwar@1.0`/ming_yonglijingrui(`sicily`), `hansoul_totalwar@1.0`/ming_yonglijingrui(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/ming_yongli.texture` |
-| **素體子網格** | `dao`: dao, `dun`: dun, `boy`: boy, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `huxing`: huxing, `toukui`: toukui, `touying`: touying |
+| **素體子網格** | `dun`: dun, `boy`: boy, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `huxing`: huxing, `toukui`: toukui, `touying`: touying |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qing/textures/ming_wuqidao.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao)<br>配件貼圖：`unit_models/qing/textures/ming_wuqidao.texture` |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `0b020ae0c3b1a170f1931225ea6bdaa2650947cc4a0221c5e3b15215c3250858`<br>Diffuse: `b723d22802cf32bca61007fe64ec63be22fd62f0ffb2fa685557c5708686f75e`<br>Attachment: `fda53c362d7acc63610db412fa3151e87202fa7adf7bce5999d2d483ba460be6`<br>Normal: `34947d9f769cff1b5d798c19875cb91b75c6bdcae44657d154b91e9995211a7a` |
 | **出處** | `rocss_m2ex@1.00`/fancy_general(`slave`), `rocss_uno@1.0`/fancy_general(`slave`), `thera@4.0`/fancy_general(`slave`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/fancy_general/textures/fancy_general_rebels.texture` |
-| **素體子網格** | `body`: Body, `hands`: Hands, `head`: Head, `legs`: Legs, `arms`: Arms, `attachments`: Belt |
+| **素體子網格** | `body`: Body, `hands`: Hands, `head`: Head, `legs`: Legs, `arms`: Arms |
 | **動作清單** | `MTW2_Non_Shield_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 201 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_Elephant_Crew` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 197 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Belt), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture` |
 
 ---

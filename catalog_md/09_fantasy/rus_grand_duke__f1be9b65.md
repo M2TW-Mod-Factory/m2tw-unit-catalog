@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `f1be9b65829c013995df3137d059aeadeba845deec329e9e2d025ecae56a7e1d`<br>Diffuse: `5855c9e7579a37298fb059a60a418d450df707a6ea91aec9d9b72cb6d4b64654`<br>Attachment: `c7c53da9b637d85adbbbdf24553f354132479106a52d530e4a3f58d66bd041a8`<br>Normal: `2beb94e94e9c0dffa85c6553ccba9c352205c112c0ffe6ebbd34cfeaf1119baf` |
 | **出處** | `thera@4.0`/rus_grand_duke(`russia`) |
 | **皮膚路徑** | `unit_models/_units/wot/textures/rus_grand_duke_wot.texture` |
-| **素體子網格** | `body`: body_01, `attachments1`: nozhna, `attachments3`: plash |
+| **素體子網格** | `body`: body_01 |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword)<br>配件貼圖：`unit_models/_Units/Wot/attachments/rus_general_wot_attachment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (nozhna), `primaryactive0` (sword), `attachments3` (plash)<br>配件貼圖：`unit_models/_Units/Wot/attachments/rus_general_wot_attachment_diff.texture` |
 
 ---
 
@@ -38,8 +38,8 @@
 | **精準資產 SHA256** | Mesh: `f1be9b65829c013995df3137d059aeadeba845deec329e9e2d025ecae56a7e1d`<br>Diffuse: `28b38cdda8f720d1c205baf5a0c69e1fc66f75c9f1055879dc0b7ef89b246cb3`<br>Attachment: `c7c53da9b637d85adbbbdf24553f354132479106a52d530e4a3f58d66bd041a8`<br>Normal: `2beb94e94e9c0dffa85c6553ccba9c352205c112c0ffe6ebbd34cfeaf1119baf` |
 | **出處** | `thera@4.0`/rus_grand_duke(`merc`), `thera@4.0`/rus_grand_duke(`slave`) |
 | **皮膚路徑** | `unit_models/_units/wot/textures/rus_grand_duke_rebel.texture` |
-| **素體子網格** | `body`: body_01, `attachments1`: nozhna, `attachments3`: plash |
+| **素體子網格** | `body`: body_01 |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword)<br>配件貼圖：`unit_models/_Units/Wot/attachments/rus_general_wot_attachment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (nozhna), `primaryactive0` (sword), `attachments3` (plash)<br>配件貼圖：`unit_models/_Units/Wot/attachments/rus_general_wot_attachment_diff.texture` |
 
 ---

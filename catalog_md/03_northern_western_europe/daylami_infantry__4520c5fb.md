@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `4520c5fb045e14e95e448adcbd76963467e48be72af6ef544c8806b03a6650bc`<br>Diffuse: `1e54f204d504892edb2fdc5e5dc1be21f0b5a813a36db4ca1886c7f399d13856`<br>Attachment: `8f2a70b87d951e3527b2d1fddf605ae1c72b7891103c9e8ceaa028086cab7416`<br>Normal: `cd76f6eac0010d86f14f0b44201aff5cbf34d90075ad96e4d0f056e143b0bb3c` |
 | **出處** | `broken_crescent_kingdoms@2.4`/daylami_infantry(`aztecs`), `broken_crescent_kingdoms@2.4`/daylami_infantry(`byzantium`), `broken_crescent_kingdoms@2.4`/daylami_infantry(`denmark`), `broken_crescent_kingdoms@2.4`/daylami_infantry(`egypt`), `broken_crescent_kingdoms@2.4`/daylami_infantry(`england`), `broken_crescent_kingdoms@2.4`/daylami_infantry(`france`) ...（共 75 處） |
 | **皮膚路徑** | `unit_models/_units/daylami/textures/daylami_infantry_1.texture` |
-| **素體子網格** | `legs`: legs 07 (+1), `hands`: hands_01, `body`: Body 06 (+5), `head`: head_08 (+3), `helmet`: helmet_04 (+2), `attachments1`: static_javs |
+| **素體子網格** | `legs`: legs 07 (+1), `hands`: hands_01, `body`: Body 06 (+5), `head`: head_08 (+3), `helmet`: helmet_04 (+2) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 137 項)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (daylami_oval_1, daylami_oval_2, daylami_oval_3, daylami_oval_4, daylami_oval_5, daylami_oval_6, daylami_oval_7), `secondaryactive0` (afghan_axe_01, afghan_axe_02), `secondaryactive1` (afghan_axe_03, afghan_axe_04), `primaryactive0` (javelin_29), `primaryactive1` (javelin_30)<br>配件貼圖：`unit_models/_Units/daylami/textures/daylami_shield_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (daylami_oval_1, daylami_oval_2, daylami_oval_3, daylami_oval_4, daylami_oval_5, daylami_oval_6, daylami_oval_7), `secondaryactive0` (afghan_axe_01, afghan_axe_02), `secondaryactive1` (afghan_axe_03, afghan_axe_04), `primaryactive0` (javelin_29), `primaryactive1` (javelin_30), `attachments1` (static_javs)<br>配件貼圖：`unit_models/_Units/daylami/textures/daylami_shield_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `4520c5fb045e14e95e448adcbd76963467e48be72af6ef544c8806b03a6650bc`<br>Diffuse: `1e54f204d504892edb2fdc5e5dc1be21f0b5a813a36db4ca1886c7f399d13856`<br>Attachment: `bb3bff53f9d8a6ba2087f49587f237224571e88d3289565228b0168c99d682fe`<br>Normal: `cd76f6eac0010d86f14f0b44201aff5cbf34d90075ad96e4d0f056e143b0bb3c` |
 | **出處** | `broken_crescent_remastered@1.05`/daylami_infantry(`aztecs`), `broken_crescent_remastered@1.05`/daylami_infantry(`byzantium`), `broken_crescent_remastered@1.05`/daylami_infantry(`denmark`), `broken_crescent_remastered@1.05`/daylami_infantry(`egypt`), `broken_crescent_remastered@1.05`/daylami_infantry(`england`), `broken_crescent_remastered@1.05`/daylami_infantry(`france`) ...（共 24 處） |
 | **皮膚路徑** | `unit_models/_units/daylami/textures/daylami_infantry_1.texture` |
-| **素體子網格** | `legs`: legs 07 (+1), `hands`: hands_01, `body`: Body 06 (+5), `head`: head_08 (+3), `helmet`: helmet_04 (+2), `attachments1`: static_javs |
+| **素體子網格** | `legs`: legs 07 (+1), `hands`: hands_01, `body`: Body 06 (+5), `head`: head_08 (+3), `helmet`: helmet_04 (+2) |
 | **動作清單** | `MTW2_Fast_Javelin`<br>`MTW2_Mace`<br>`MTW2_Javelin_primary`<br>`fs_test_shield`<br>`MTW2_Mace_Primary` |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (daylami_oval_1, daylami_oval_2, daylami_oval_3, daylami_oval_4, daylami_oval_5, daylami_oval_6, daylami_oval_7), `secondaryactive0` (afghan_axe_01, afghan_axe_02), `secondaryactive1` (afghan_axe_03, afghan_axe_04), `primaryactive0` (javelin_29), `primaryactive1` (javelin_30)<br>配件貼圖：`unit_models/_Units/daylami/textures/daylami_shield_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (daylami_oval_1, daylami_oval_2, daylami_oval_3, daylami_oval_4, daylami_oval_5, daylami_oval_6, daylami_oval_7), `secondaryactive0` (afghan_axe_01, afghan_axe_02), `secondaryactive1` (afghan_axe_03, afghan_axe_04), `primaryactive0` (javelin_29), `primaryactive1` (javelin_30), `attachments1` (static_javs)<br>配件貼圖：`unit_models/_Units/daylami/textures/daylami_shield_diff.texture` |
 
 ---

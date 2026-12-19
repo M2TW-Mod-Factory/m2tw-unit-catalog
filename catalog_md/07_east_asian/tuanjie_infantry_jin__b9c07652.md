@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `b9c0765295b1e000240ebb3ec917e9b5f5387a03fcdf920e9af92eee22f8acac`<br>Diffuse: `4e1a00a9d5cf581cafba354c374e83c9b4ef06bf0b67edd2deedf3da9b29d9b1`<br>Attachment: `3b1354d4c503234c46c98909f55f5ae66537d02b259eca2e66ed83e385dd9d3e`<br>Normal: `2f0f2e40dfc467947902acc765c395002b509b07a636cd7d7aa9c25cc909f4f4` |
 | **出處** | `rise_of_tang@1.0`/tuanjie_infantry_jin(`Jin`), `rise_of_tang@1.0`/tuanjie_infantry_jin(`Song`) |
 | **皮膚路徑** | `unit_models/_units/song/textures/jin_tuanjie_infantry.texture` |
-| **素體子網格** | `attachments2`: flaga_02 (+2), `head`: head_03 (+3), `legs`: leg_04 (+3), `body`: Body2 (+1) |
+| **素體子網格** | `head`: head_03 (+3), `legs`: leg_04 (+3), `body`: Body2 (+1) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldactive0` (song_round_03, song_round_02 , song_round_04), `primaryactive0` (shou_dao)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/tuanjie_infantry_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (flaga_02, flaga_01, flaga_03), `shieldactive0` (song_round_03, song_round_02 , song_round_04), `primaryactive0` (shou_dao)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/tuanjie_infantry_equip.texture` |
 
 ---

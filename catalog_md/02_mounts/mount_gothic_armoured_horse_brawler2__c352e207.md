@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `c352e207fff5d5d02b1d460ad0e6db1ec9fe657767a6f72cd0e50995f653fdc6`<br>Diffuse: `4b98ef9e80d57fdeba47a62043dde06cc3361fd00405d354ff5d2cc8649976a4`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_brawler2(`poland`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/poland2_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded2 (+5) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded2, barded3, barded4, barded5, barded6, barded7)<br>配件貼圖：無 |
 
 ---
 
@@ -38,8 +38,8 @@
 | **精準資產 SHA256** | Mesh: `c352e207fff5d5d02b1d460ad0e6db1ec9fe657767a6f72cd0e50995f653fdc6`<br>Diffuse: `be5dd3750d10ad7e4f3233c881c807cb4c7be64e2290947e08cd72b7dbf0a642`<br>Normal: `511ba03dd3d39f4db7e4469ec0c23d3a0ddf78ef52c6c6c0c262e9ca16055719` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_gothic_armoured_horse_brawler2(`slave`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/slave2_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded2 (+5) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded2, barded3, barded4, barded5, barded6, barded7)<br>配件貼圖：無 |
 
 ---

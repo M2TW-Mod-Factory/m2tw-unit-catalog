@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `2f918057711a9c3c50b8de7a19a0cf2d64f6f4a0e27c1819ad2c40dd16b24192`<br>Diffuse: `6921c107fa6f04e7e9be9b29626087c14778f76e7eb84d0e4d636e0040317684`<br>Attachment: `522e99e28b9ed3ebe20de6df97b0bd3fe7ba6df15c84bc2680304da84b39198a`<br>Normal: `30bc248e87e11537039a73f476f1ccfc769e0c5c86c9dcc4a4d5d52f27163cab` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_breuner_m(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_breuner_m.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `attachments`: accessories_01, `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01), `attachments` (accessories_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `2f918057711a9c3c50b8de7a19a0cf2d64f6f4a0e27c1819ad2c40dd16b24192`<br>Diffuse: `dd827b3b2eb11500408b521f99e82f2b66dd8b97ad7bcdd4bdc2574e8ebee84e`<br>Attachment: `522e99e28b9ed3ebe20de6df97b0bd3fe7ba6df15c84bc2680304da84b39198a`<br>Normal: `30bc248e87e11537039a73f476f1ccfc769e0c5c86c9dcc4a4d5d52f27163cab` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_comargo_m(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_comargo_m.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `attachments`: accessories_01, `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01), `attachments` (accessories_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `2f918057711a9c3c50b8de7a19a0cf2d64f6f4a0e27c1819ad2c40dd16b24192`<br>Diffuse: `75e4b152bf7cef73ad35e6b1de86a6d654969ad5922732dd741ccf8e7fe0d550`<br>Attachment: `522e99e28b9ed3ebe20de6df97b0bd3fe7ba6df15c84bc2680304da84b39198a`<br>Normal: `30bc248e87e11537039a73f476f1ccfc769e0c5c86c9dcc4a4d5d52f27163cab` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_fuerstenberg_m(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_fuerstenberg_m.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `attachments`: accessories_01, `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01), `attachments` (accessories_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `2f918057711a9c3c50b8de7a19a0cf2d64f6f4a0e27c1819ad2c40dd16b24192`<br>Diffuse: `c3230ddd36463af171d15a2fb35ff97754042267c19b0ffaa8dcb3c9a91067d2`<br>Attachment: `522e99e28b9ed3ebe20de6df97b0bd3fe7ba6df15c84bc2680304da84b39198a`<br>Normal: `30bc248e87e11537039a73f476f1ccfc769e0c5c86c9dcc4a4d5d52f27163cab` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_grana_m(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_grana_m.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `attachments`: accessories_01, `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01), `attachments` (accessories_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `2f918057711a9c3c50b8de7a19a0cf2d64f6f4a0e27c1819ad2c40dd16b24192`<br>Diffuse: `a0c5a25e79cf2310f1aa0c1369983bcea7755d1379738084c38798432e774ff1`<br>Attachment: `522e99e28b9ed3ebe20de6df97b0bd3fe7ba6df15c84bc2680304da84b39198a`<br>Normal: `30bc248e87e11537039a73f476f1ccfc769e0c5c86c9dcc4a4d5d52f27163cab` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_lippe_m(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_lippe_m.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `attachments`: accessories_01, `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01), `attachments` (accessories_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `2f918057711a9c3c50b8de7a19a0cf2d64f6f4a0e27c1819ad2c40dd16b24192`<br>Diffuse: `31b504666af7b9d2874f0771a8a103f8c82a6d08a7634149f0db663e204062b1`<br>Attachment: `522e99e28b9ed3ebe20de6df97b0bd3fe7ba6df15c84bc2680304da84b39198a`<br>Normal: `30bc248e87e11537039a73f476f1ccfc769e0c5c86c9dcc4a4d5d52f27163cab` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_ostpreussen_m(`merc`), `1648_thirty_years_of_war@2.0`/soeldner_reg_verdugo_m(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_verdugo_m.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `attachments`: accessories_01, `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01), `attachments` (accessories_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
 
 ---
 
@@ -149,9 +149,9 @@
 | **精準資產 SHA256** | Mesh: `2f918057711a9c3c50b8de7a19a0cf2d64f6f4a0e27c1819ad2c40dd16b24192`<br>Diffuse: `a8784f7462280d4d6d06c4397372dc821512a57e4558dff3603909f72a363400`<br>Attachment: `522e99e28b9ed3ebe20de6df97b0bd3fe7ba6df15c84bc2680304da84b39198a`<br>Normal: `30bc248e87e11537039a73f476f1ccfc769e0c5c86c9dcc4a4d5d52f27163cab` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_vohenstein_m(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_vohenstein_m.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `attachments`: accessories_01, `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01), `attachments` (accessories_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
 
 ---
 
@@ -170,9 +170,9 @@
 | **精準資產 SHA256** | Mesh: `2f918057711a9c3c50b8de7a19a0cf2d64f6f4a0e27c1819ad2c40dd16b24192`<br>Diffuse: `9427766c870538a93d95052325a4cb296a007801577d8a348b65ae643958f1aa`<br>Attachment: `522e99e28b9ed3ebe20de6df97b0bd3fe7ba6df15c84bc2680304da84b39198a`<br>Normal: `30bc248e87e11537039a73f476f1ccfc769e0c5c86c9dcc4a4d5d52f27163cab` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_weimar_m(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_weimar_m.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `attachments`: accessories_01, `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01), `attachments` (accessories_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
 
 ---
 
@@ -191,8 +191,8 @@
 | **精準資產 SHA256** | Mesh: `2f918057711a9c3c50b8de7a19a0cf2d64f6f4a0e27c1819ad2c40dd16b24192`<br>Diffuse: `5f6e60bfa3be4564c546faee89908c4e757163b92c2432ae69ebf257138d8176`<br>Attachment: `522e99e28b9ed3ebe20de6df97b0bd3fe7ba6df15c84bc2680304da84b39198a`<br>Normal: `30bc248e87e11537039a73f476f1ccfc769e0c5c86c9dcc4a4d5d52f27163cab` |
 | **出處** | `1648_thirty_years_of_war@2.0`/soeldner_reg_wolkenstein_m(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_reg_wolkenstein_m.texture` |
-| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `attachments`: accessories_01, `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
+| **素體子網格** | `body`: Padded_body_03 (+2), `collier`: collier, `head`: head_01 (+2), `bag`: bag, `strap`: strap_01 (+2), `hats`: hat_01 (+2), `legs`: Legs_light_01 (+2), `gloves`: gloves_01, `hands`: hands |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01), `primaryactive0` (musket_01), `attachments` (accessories_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/Soeldner_Musketeers_attachments.texture` |
 
 ---

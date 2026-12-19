@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `be24c987ba499858e9b624f95997eb7afbe2f1051311d11ee4311e3bc8a91208`<br>Diffuse: `13ee485983a26b09ae9aab97bb4b8562d79bee957d3088ae6cd8fd6e110ae037`<br>Attachment: `2dfb3db4ab99d21591530803611dafa12784e720020e28ba922ead817c28fa17`<br>Normal: `e6c8457696129d607dedc645ab5da0eb6a63a917ee3973b7de082a592c8ca250` |
 | **出處** | `roc_lma_ix@1.0`/me_levy_spearmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_light_padded_rebels.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_25), `primaryactive1` (long spear_26), `shield0` (arab round simple_70, arab round simple_71, arab round simple_72, arab round simple_73, arab round simple_74)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_mongols_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (long spear_25), `primaryactive1` (long spear_26), `shield0` (arab round simple_70, arab round simple_71, arab round simple_72, arab round simple_73, arab round simple_74)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_mongols_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `be24c987ba499858e9b624f95997eb7afbe2f1051311d11ee4311e3bc8a91208`<br>Diffuse: `f5a5e343c678bfc3f87de3d30da4f19f3102b6c381cb7a311da1563d418ef4f6`<br>Attachment: `da5e86bd53421e9d8d925f71bdcfcd1ae84d3863e198bbfba96afe48ec58b9f1`<br>Normal: `f9c2fb686c8e2763e6350c7dd08ed968d3d936c66abb8ac9e473b9e0278bb406` |
 | **出處** | `rocss_uno@1.0`/me_levy_spearmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_light_padded_rebels.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_25), `primaryactive1` (long spear_26), `shield0` (arab round simple_70, arab round simple_71, arab round simple_72, arab round simple_73, arab round simple_74)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_mongols_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (long spear_25), `primaryactive1` (long spear_26), `shield0` (arab round simple_70, arab round simple_71, arab round simple_72, arab round simple_73, arab round simple_74)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_mongols_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture` |
 
 ---

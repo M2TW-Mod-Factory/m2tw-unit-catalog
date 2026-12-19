@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `abef6241a3e9f240762039d788eab77145e856d0a15d4023d415e987474cc0ac`<br>Diffuse: `a8827c090d13bc63e83236e0b06965ad4433e56a6ff1d5d56bd23a530db29823`<br>Attachment: `60f8f62292094ef154f648389ee370795f4fd852fa7020cae9c73c21c1de6e96`<br>Normal: `62512e165e7434e45f4c8d6a335d33a7291a30a6b06d2d05bc49bfbf773c62fe` |
 | **出處** | `fall_of_constantinople@2.0.13`/teutonic_knights_ug1(`merc`), `fall_of_constantinople@2.0.13`/teutonic_knights_ug1(`slave`), `rocss_m2ex@1.00`/teutonic_knights_ug1(`slave`), `rocss_m2ex@1.00`/teutonic_knights_ug1(`teutonic_order`), `rocss_uno@1.0`/teutonic_knights_ug1(`slave`), `rocss_uno@1.0`/teutonic_knights_ug1(`teutonic_order`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/_units/mercs/textures/teutonic_knights_ug1.texture` |
-| **素體子網格** | `legs`: leg_01, `attachments2`: perchatki_03, `mamuze`: mamuze1, `helmet`: helmet2 (+4), `face`: face1 (+2), `body`: body_1 (+4) |
+| **素體子網格** | `legs`: leg_01, `mamuze`: mamuze1, `helmet`: helmet2 (+4), `face`: face1 (+2), `body`: body_1 (+4) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance-1, lance-2), `attachments3` (sword_nozhna_01), `secondaryactive0` (mace_01, mace_02, mace_03, warhammer_02, warhammer_03)<br>配件貼圖：`unit_models/_units/mercs/attachments/teutonic_knights_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (perchatki_03), `primaryactive0` (lance-1, lance-2), `attachments3` (sword_nozhna_01), `secondaryactive0` (mace_01, mace_02, mace_03, warhammer_02, warhammer_03)<br>配件貼圖：`unit_models/_units/mercs/attachments/teutonic_knights_ug1_att.texture` |
 
 ---

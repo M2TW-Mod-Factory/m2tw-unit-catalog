@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `062f14bab3e64fede7f8145c7aa59e30b978afeb87cdc075dfdebd3c3bcf541f`<br>Diffuse: `b52a8c3d940ba20fc73a4f86dd4c1732af765e6063ac74504ed7ebd96548aab0`<br>Attachment: `9b4d11f3c05f177535d36597d3e081421c0cc2e2ba62e23b6a265132b9a75ee5`<br>Normal: `563af270a418b322586010713e70063a8058aa5402afaf05811b77be49150034` |
 | **出處** | `roc_lma_ix@1.0`/gen_bodyguard_ug1(`milan`), `roc_lma_ix@1.0`/gen_bodyguard_ug1(`slave`), `rocss_m2ex@1.00`/gen_bodyguard_ug1(`milan`), `rocss_m2ex@1.00`/gen_bodyguard_ug1(`slave`), `rocss_m2ex@1.00`/gen_bodyguard_ug1(`venice`), `rocss_uno@1.0`/gen_bodyguard_ug1(`milan`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/_units/genoa/textures/gen_bodyguard.texture` |
-| **素體子網格** | `occhio_l`: occhio_l1, `occhio_r`: occhio_r1, `cercine`: cercine_01 (+2), `faccia`: faccia_01 (+1), `attachments`: baudrier_1 (+1), `hands`: hands_02, `armour`: milanese_armour_04 (+1), `helmet`: helmet1 (+5) |
+| **素體子網格** | `occhio_l`: occhio_l1, `occhio_r`: occhio_r1, `cercine`: cercine_01 (+2), `faccia`: faccia_01 (+1), `hands`: hands_02, `armour`: milanese_armour_04 (+1), `helmet`: helmet1 (+5) |
 | **動作清單** | `MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (voulge_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/genoa/attachments/gen_bodyguard_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (baudrier_1, baudrier_2), `primaryactive0` (voulge_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/genoa/attachments/gen_bodyguard_att.texture` |
 
 ---

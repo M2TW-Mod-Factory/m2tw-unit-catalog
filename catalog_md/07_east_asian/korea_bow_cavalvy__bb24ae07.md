@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `bb24ae07f93dcb7b65416375537c5922300e5b11356f5647973990cb08a98224`<br>Diffuse: `3c85402c57614e963149402bdd4fd914956bfaf775103d20fb6c25d653884a0e`<br>Attachment: `9989d7791ac80971fc37274b1ad0398ddba94c5a83a8a2c390556f1268ff5f40`<br>Normal: `ae9c56fc2a39b7673bb97cd603fc4fc7ff0cdcb2385f73f1d69609843bc40789` |
 | **出處** | `rise_of_tang@1.0`/korea_bow_cavalvy(`saxons`), `rise_of_tang@1.0`/korea_bow_cavalvy(`slave`) |
 | **皮膚路徑** | `unit_models/korea/textures/chaoxian_qingqi.texture` |
-| **素體子網格** | `hnd`: hnd, `lizi`: lizi (+2), `tou`: tou3 (+4), `tui`: tui1, `xuezi`: xuezi, `shenti`: shenti1 (+2), `attachments158`: iq, `jiandai`: jiandai_01 |
+| **素體子網格** | `hnd`: hnd, `lizi`: lizi (+2), `tou`: tou3 (+4), `tui`: tui1, `xuezi`: xuezi, `shenti`: shenti1 (+2), `jiandai`: jiandai_01 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (gongjian)<br>配件貼圖：`unit_models/Korea/textures/korean_weapons.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments158` (iq), `secondaryactive0` (sablia_01), `primaryactive0` (gongjian)<br>配件貼圖：`unit_models/Korea/textures/korean_weapons.texture` |
 
 ---

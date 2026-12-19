@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `7359e9d3556f61a7b00c4c296592fc7038e051faa34f6a325d68c2cd65ecdbf5`<br>Diffuse: `06846243174f8f4a801de846264de407d242bb73e9ec83ded5fbdaef926a57f2`<br>Attachment: `1f536cafe0604f0773eb7b6304956f0dea659c14b3d4def09c314592862c4565`<br>Normal: `382d1f84265bd00d10c4ff4089b292262ac62416bd8c8f752080afcd6fb2c6a3` |
 | **出處** | `fall_of_constantinople@2.0.13`/jinetes_ug1(`byzantium`), `fall_of_constantinople@2.0.13`/jinetes_ug1(`slave`), `fall_of_constantinople@2.0.13`/jinetes_ug1(`trinacria`) |
 | **皮膚路徑** | `unit_models/_units/athens/textures/jinetes_ug1.texture` |
-| **素體子網格** | `head`: Head_01 (+2), `gorgera`: gorgera_01 (+1), `fodero`: fodero_01, `lefthand`: hand, `hands`: hands_01 (+1), `helmet`: Helmet_01 (+5), `straps`: straps06, `scudo`: scudo_01 (+5), `attachments4`: stirrup_01, `attachments3`: Holster_01, `body`: Body_01 (+3) |
+| **素體子網格** | `head`: Head_01 (+2), `gorgera`: gorgera_01 (+1), `lefthand`: hand, `hands`: hands_01 (+1), `helmet`: Helmet_01 (+5), `straps`: straps06, `scudo`: scudo_01 (+5), `body`: Body_01 (+3) |
 | **動作清單** | `MTW2_HR_Javelin` (`attack_mid_centre_1`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack` 等 80 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Javelin_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (Longsword), `primaryactive0` (javelins_01, javelins_02, javelins_03)<br>配件貼圖：`unit_models/_Units/Athens/attachments/jinetes_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (Longsword), `fodero` (fodero_01), `attachments4` (stirrup_01), `attachments3` (Holster_01), `primaryactive0` (javelins_01, javelins_02, javelins_03)<br>配件貼圖：`unit_models/_Units/Athens/attachments/jinetes_ug1_att.texture` |
 
 ---

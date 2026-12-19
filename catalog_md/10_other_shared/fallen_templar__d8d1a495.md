@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `d8d1a495d5980bf1a4d1a708657a8e17f996b92edd30d69cab728ba32f4d9834`<br>Diffuse: `631897c8e227c9ab2a962f7655d50543dd9456dcdd13596875db5fc2dc08b4ea`<br>Attachment: `3635f1394196c6c8cbc4b6b27031fc3a8f58647e773fc25419ba1039af689d75`<br>Normal: `dc934fa60f404a93711f53cd0fa4a2ef52bfc60681763fbb720d42af0744c6d9` |
 | **出處** | `roc_lma_ix@1.0`/fallen_templar(`merc`), `rocss_m2ex@1.00`/fallen_templar(`aragon`), `rocss_m2ex@1.00`/fallen_templar(`denmark`), `rocss_m2ex@1.00`/fallen_templar(`england`), `rocss_m2ex@1.00`/fallen_templar(`france`), `rocss_m2ex@1.00`/fallen_templar(`hre`) ...（共 37 處） |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/fallen_templar_diff.texture` |
-| **素體子網格** | `body`: body_01 (+1), `attachments3`: accessories_01 (+1), `attachments2`: knie_a (+1), `legs`: legs_1, `arms`: arms_01, `head`: head_01 (+1), `helmet`: helma_01 (+1) |
+| **素體子網格** | `body`: body_01 (+1), `legs`: legs_1, `arms`: arms_01, `head`: head_01 (+1), `helmet`: helma_01 (+1) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 71 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 85 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (mace_1, mace_b), `shield0` (kite_shield_2, kite_shield_1), `primaryactive0` (spear_01, spear_02), `equipment0` (swordA, swordB)<br>配件貼圖：`unit_models/_Units/rocm/textures/attach_fallen_templar_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01, accessories_02), `attachments2` (knie_a, knie_b), `secondaryactive0` (mace_1, mace_b), `shield0` (kite_shield_2, kite_shield_1), `primaryactive0` (spear_01, spear_02), `equipment0` (swordA, swordB)<br>配件貼圖：`unit_models/_Units/rocm/textures/attach_fallen_templar_diff.texture` |
 
 ---

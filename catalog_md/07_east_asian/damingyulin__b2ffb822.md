@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `b2ffb822e8731586c98bbd139acf6c46d10d1c18272c4159a6b9359f8b77ba7b`<br>Diffuse: `abf3ce8af136242c7c7cdd7410a636733030bb2ffe205d7133cad6603318ddb0`<br>Attachment: `01201c9f5ad3d17a3779a6cb6a0c4d68400107018e3160ef95f8a67dc9fcb2ae`<br>Normal: `7d902ae3adc5744bac85dc76046d0af1fbae3c28aa517fac6653e238735e0079` |
 | **出處** | `hansoul_totalwar@1.0`/damingyulin(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/daming.texture` |
-| **素體子網格** | `head`: head_01 (+1), `body`: body1, `attachments101`: hat_pole, `attachments102`: flag1 (+2), `tie longshou`: tie longshou_01, `attachments5`: nozhni_01, `tou`: tou, `belt`: belt_02, `attachments7`: flaga_05, `attachments6`: obves |
+| **素體子網格** | `head`: head_01 (+1), `body`: body1, `tie longshou`: tie longshou_01, `tou`: tou, `belt`: belt_02 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sabre), `primaryactive0` (hornbow), `equipment0` (quiver_32)<br>配件貼圖：`unit_models/qing/textures/smwq_archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments101` (hat_pole), `attachments102` (flag1, flag2, flag3), `attachments5` (nozhni_01), `attachments7` (flaga_05), `attachments6` (obves), `secondaryactive0` (sabre), `primaryactive0` (hornbow), `equipment0` (quiver_32)<br>配件貼圖：`unit_models/qing/textures/smwq_archers.texture` |
 
 ---

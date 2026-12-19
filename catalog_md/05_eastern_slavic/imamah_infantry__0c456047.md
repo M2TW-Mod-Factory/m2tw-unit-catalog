@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0c4560473cb7ad03d1d877eacc9260fe801a102dade132127b99442bcb7e5655`<br>Diffuse: `af30600e1efb63772d19d73ac7cbff50e375ff0ecd3a1808e7308d6f4e38ddac`<br>Attachment: `971e8479f315edd467ba7c852406dc2743dc2163acb52646b79550448be33f90`<br>Normal: `e7c77358e9d7b24a9a2f406f42611892516a0ce7d235b8facdf419f89ed5f6e7` |
 | **出處** | `broken_crescent_kingdoms@2.4`/imamah_infantry(`slave`), `broken_crescent_kingdoms@2.4`/imamah_infantry(`yemen`) |
 | **皮膚路徑** | `unit_models/_units/yemen/textures/imamah_infantry_yemen.texture` |
-| **素體子網格** | `legs`: legs_01 (+2), `hands`: hands_01, `body`: body_01 (+2), `attachments1`: scabard (+1), `helmet`: helmet_01 (+3), `baldric`: baldric |
+| **素體子網格** | `legs`: legs_01 (+2), `hands`: hands_01, `body`: body_01 (+2), `helmet`: helmet_01 (+3), `baldric`: baldric |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 156 項)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_1), `secondaryactive1` (sword_2), `primaryactive0` (spear_01, spear_02, spear_03), `shield0` (dropform_01, dropform_02, dropform_03)<br>配件貼圖：`unit_models/_Units/yemen/textures/Final imamah_infantry_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_1), `secondaryactive1` (sword_2), `attachments1` (scabard, scabard_2), `primaryactive0` (spear_01, spear_02, spear_03), `shield0` (dropform_01, dropform_02, dropform_03)<br>配件貼圖：`unit_models/_Units/yemen/textures/Final imamah_infantry_diff.texture` |
 
 ---

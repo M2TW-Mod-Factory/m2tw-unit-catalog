@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `f0aa433f8ce411f5031fe86d8a383949a18e385c726ff5da7e231f90567748d7`<br>Diffuse: `0aefc9deb8bf169ae613f04f32b6db9ebc611d6ed2077560e2e8d16153e46578`<br>Attachment: `58db5e7060219bfba4bdfe2109cfc5655df075547c9fd090b5f768359cbeb9a3`<br>Normal: `92ba547d6ecc4210b7e14d9362620e7e0ecfa74c5361d63e3bd7374d3e796325` |
 | **出處** | `hyrule@4.7`/gerudo_captain(`gerudo`), `hyrule@4.7`/gerudo_captain(`majora`), `hyrule@4.7`/gerudo_captain(`merc`), `hyrule@4.7`/gerudo_captain(`slave`) |
 | **皮膚路徑** | `unit_models/_units/gerudo/textures/ger_main1.texture` |
-| **素體子網格** | `head`: head_01, `pants`: pants_01, `sheath`: sheath_01, `outfit`: outfit_01 |
+| **素體子網格** | `head`: head_01, `pants`: pants_01, `outfit`: outfit_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`sword` (sword_01)<br>配件貼圖：`unit_models/_Units/gerudo/textures/ger_main2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sheath` (sheath_01), `sword` (sword_01)<br>配件貼圖：`unit_models/_Units/gerudo/textures/ger_main2.texture` |
 
 ---

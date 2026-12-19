@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `dd20da27e0ba1ee2a996e592fd8b2a28a45df227911da0d8821299278fc3ccf0`<br>Diffuse: `6620892a573b99a4abd57ebbdd84e358a6a3e0d99aa8fa67e2a9ed5de5601a16`<br>Normal: `7e75b47f2182428e72ed707dfa58ce5714198bbe7a274d081a10ac081c6d9fec` |
 | **出處** | `hansoul_totalwar@1.0`/mount_steppe_armoured_horse(`aztecs`), `hansoul_totalwar@1.0`/mount_steppe_armoured_horse(`byzantium`), `hansoul_totalwar@1.0`/mount_steppe_armoured_horse(`denmark`), `hansoul_totalwar@1.0`/mount_steppe_armoured_horse(`egypt`), `hansoul_totalwar@1.0`/mount_steppe_armoured_horse(`england`), `hansoul_totalwar@1.0`/mount_steppe_armoured_horse(`hre`) ...（共 19 處） |
 | **皮膚路徑** | `unit_models/mounts/horses/textures/horse_saka_armoured.texture` |
-| **素體子網格** | `eyes`: Eyes_01 (+3), `horses`: Horse_02 (+3), `bridles`: Bridles_01 (+3), `nosebands`: Noseband_01, `saddles`: Saddle1 (+3), `headarmour`: HA1 (+3) |
+| **素體子網格** | `eyes`: Eyes_01 (+3), `horses`: Horse_02 (+3), `bridles`: Bridles_01 (+3), `nosebands`: Noseband_01, `headarmour`: HA1 (+3) |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`saddles` (Saddle1, Saddle, Saddle2, Saddle3)<br>配件貼圖：無 |
 
 ---

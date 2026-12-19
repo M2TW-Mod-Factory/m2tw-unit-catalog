@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `a166838b9952916927182ebcbf304d65ae1f9e05af5d66015e627f84baa80122`<br>Diffuse: `9d4f6104ab596dcda9ed850b50791bd3c54aefab2cfeaee2378f9edd47169e7d`<br>Attachment: `520e9ac6939a1bcb074000e1aa42a319f6d4e4d0f4aff878c48e3bebc0caa3f9` |
 | **出處** | `thera@4.0`/aztec_slinger(`aztecs`) |
 | **皮膚路徑** | `unit_models/_units/az_light/textures/mtw2_az_light_padded_aztecs.texture` |
-| **素體子網格** | `body`: Body1, `head`: Head (+5), `arms`: Arm4 (+1), `legs`: Skirt1 (+2), `attachments`: Feet |
+| **素體子網格** | `body`: Body1, `head`: Head (+5), `arms`: Arm4 (+1), `legs`: Skirt1 (+2) |
 | **動作清單** | `MTW2_Slinger` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `run`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Sling_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (macana primary_16, macana primary_17, macana primary_18, macana primary_19), `primaryactive0` (sling_1, sling_2, sling_3, sling_4)<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/AttachmentSets/Final Aztec_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Feet), `secondaryactive0` (macana primary_16, macana primary_17, macana primary_18, macana primary_19), `primaryactive0` (sling_1, sling_2, sling_3, sling_4)<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/AttachmentSets/Final Aztec_slave_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `a166838b9952916927182ebcbf304d65ae1f9e05af5d66015e627f84baa80122`<br>Diffuse: `094739bfe618025b0d33324d30a1b50af4755dc242fc2aae60e1b4b96b752912`<br>Attachment: `138898ab4f0985f081579dcf95c958db5011c727fec29e284df239bbb384d802` |
 | **出處** | `thera@4.0`/aztec_slinger(`merc`), `thera@4.0`/aztec_slinger(`slave`) |
 | **皮膚路徑** | `unit_models/_units/az_light/textures/mtw2_az_light_padded_rebels.texture` |
-| **素體子網格** | `body`: Body1, `head`: Head (+5), `arms`: Arm4 (+1), `legs`: Skirt1 (+2), `attachments`: Feet |
+| **素體子網格** | `body`: Body1, `head`: Head (+5), `arms`: Arm4 (+1), `legs`: Skirt1 (+2) |
 | **動作清單** | `MTW2_Slinger` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `run`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Sling_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (macana primary_16, macana primary_17, macana primary_18, macana primary_19), `primaryactive0` (sling_1, sling_2, sling_3, sling_4)<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/AttachmentSets/Final Aztec_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Feet), `secondaryactive0` (macana primary_16, macana primary_17, macana primary_18, macana primary_19), `primaryactive0` (sling_1, sling_2, sling_3, sling_4)<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/AttachmentSets/Final Aztec_slave_diff.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `a166838b9952916927182ebcbf304d65ae1f9e05af5d66015e627f84baa80122`<br>Diffuse: `8e8f4ab541617e2ea205bbe2040a976ccba0d1bbfa09751dc8372ddf0245f2c1`<br>Attachment: `138898ab4f0985f081579dcf95c958db5011c727fec29e284df239bbb384d802` |
 | **出處** | `thera@4.0`/aztec_slinger(`milan`) |
 | **皮膚路徑** | `unit_models/_units/az_light/textures/mtw2_az_light_padded_kukucl.texture` |
-| **素體子網格** | `body`: Body1, `head`: Head (+5), `arms`: Arm4 (+1), `legs`: Skirt1 (+2), `attachments`: Feet |
+| **素體子網格** | `body`: Body1, `head`: Head (+5), `arms`: Arm4 (+1), `legs`: Skirt1 (+2) |
 | **動作清單** | `MTW2_Slinger` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `run`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Sling_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (macana primary_16, macana primary_17, macana primary_18, macana primary_19), `primaryactive0` (sling_1, sling_2, sling_3, sling_4)<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/AttachmentSets/Final Aztec_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Feet), `secondaryactive0` (macana primary_16, macana primary_17, macana primary_18, macana primary_19), `primaryactive0` (sling_1, sling_2, sling_3, sling_4)<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/AttachmentSets/Final Aztec_slave_diff.texture` |
 
 ---

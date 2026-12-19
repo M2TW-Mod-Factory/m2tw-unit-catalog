@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `7b389813450dafc4008165b7132ef76c73c9d87ca61c0dc7b16aeb60b55f80df`<br>Diffuse: `a1dbde284f990fe27f19e92caa2e1c9bdd2e63801eeee3673db4af72e0347706`<br>Attachment: `d2c01cb14cb89180b3e9c2507e06490d9139f0bccc9fb9d45d57c63d616807dd`<br>Normal: `d697c1e1514d477825badf50e7a9cbb99061bc3619d0fa2808411fd361a22f33` |
 | **出處** | `rise_of_tang@1.0`/rus_senior_militia_ug1(`Song`) |
 | **皮膚路徑** | `unit_models/_units/rus/textures/druzhina_ug1_kiev.texture` |
-| **素體子網格** | `attachments4`: kashelek_01 (+2), `legs`: legs_04 (+3), `hands`: barmica_02 (+1), `head`: face_04 (+3), `body`: body_04 (+3), `helmet`: helmet_01 (+3) |
+| **素體子網格** | `legs`: legs_04 (+3), `hands`: barmica_02 (+1), `head`: face_04 (+3), `body`: body_04 (+3), `helmet`: helmet_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 140 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_02, spear_01), `shield0` (shield_06, shield_03, shield_05, shield_01, shield_04, shield_02)<br>配件貼圖：`unit_models/_Units/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_suz.texture`, `unit_models/_Units/rus/attachments/rus_equipment_advans_nov.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (kashelek_01, sumka_02, sumka_03), `primaryactive0` (spear_02, spear_01), `shield0` (shield_06, shield_03, shield_05, shield_01, shield_04, shield_02)<br>配件貼圖：`unit_models/_Units/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_suz.texture`, `unit_models/_Units/rus/attachments/rus_equipment_advans_nov.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `7b389813450dafc4008165b7132ef76c73c9d87ca61c0dc7b16aeb60b55f80df`<br>Diffuse: `a1dbde284f990fe27f19e92caa2e1c9bdd2e63801eeee3673db4af72e0347706`<br>Attachment: `e255cd7bf98e8d448e2520eca85398b935253ddc085e98b20e7426527a882c2e`<br>Normal: `d697c1e1514d477825badf50e7a9cbb99061bc3619d0fa2808411fd361a22f33` |
 | **出處** | `rise_of_tang@1.0`/rus_senior_militia_ug1(`england`), `rise_of_tang@1.0`/rus_senior_militia_ug1(`hungary`), `rise_of_tang@1.0`/rus_senior_militia_ug1(`poland`), `rise_of_tang@1.0`/rus_senior_militia_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/rus/textures/druzhina_ug1_kiev.texture` |
-| **素體子網格** | `attachments4`: kashelek_01 (+2), `legs`: legs_04 (+3), `hands`: barmica_02 (+1), `head`: face_04 (+3), `body`: body_04 (+3), `helmet`: helmet_01 (+3) |
+| **素體子網格** | `legs`: legs_04 (+3), `hands`: barmica_02 (+1), `head`: face_04 (+3), `body`: body_04 (+3), `helmet`: helmet_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 140 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_02, spear_01), `shield0` (shield_06, shield_03, shield_05, shield_01, shield_04, shield_02)<br>配件貼圖：`unit_models/_Units/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_suz.texture`, `unit_models/_Units/rus/attachments/rus_equipment_advans_nov.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (kashelek_01, sumka_02, sumka_03), `primaryactive0` (spear_02, spear_01), `shield0` (shield_06, shield_03, shield_05, shield_01, shield_04, shield_02)<br>配件貼圖：`unit_models/_Units/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_suz.texture`, `unit_models/_Units/rus/attachments/rus_equipment_advans_nov.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `7b389813450dafc4008165b7132ef76c73c9d87ca61c0dc7b16aeb60b55f80df`<br>Diffuse: `a1dbde284f990fe27f19e92caa2e1c9bdd2e63801eeee3673db4af72e0347706`<br>Attachment: `a598ab95ffce1c23ea8e7f197f0843f7b495deb88f88321a0be35625ba805812`<br>Normal: `d697c1e1514d477825badf50e7a9cbb99061bc3619d0fa2808411fd361a22f33` |
 | **出處** | `rise_of_tang@1.0`/rus_senior_militia_ug1(`mongols`) |
 | **皮膚路徑** | `unit_models/_units/rus/textures/druzhina_ug1_kiev.texture` |
-| **素體子網格** | `attachments4`: kashelek_01 (+2), `legs`: legs_04 (+3), `hands`: barmica_02 (+1), `head`: face_04 (+3), `body`: body_04 (+3), `helmet`: helmet_01 (+3) |
+| **素體子網格** | `legs`: legs_04 (+3), `hands`: barmica_02 (+1), `head`: face_04 (+3), `body`: body_04 (+3), `helmet`: helmet_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 140 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_02, spear_01), `shield0` (shield_06, shield_03, shield_05, shield_01, shield_04, shield_02)<br>配件貼圖：`unit_models/_Units/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_suz.texture`, `unit_models/_Units/rus/attachments/rus_equipment_advans_nov.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (kashelek_01, sumka_02, sumka_03), `primaryactive0` (spear_02, spear_01), `shield0` (shield_06, shield_03, shield_05, shield_01, shield_04, shield_02)<br>配件貼圖：`unit_models/_Units/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_suz.texture`, `unit_models/_Units/rus/attachments/rus_equipment_advans_nov.texture` |
 
 ---
 
@@ -86,8 +86,8 @@
 | **精準資產 SHA256** | Mesh: `7b389813450dafc4008165b7132ef76c73c9d87ca61c0dc7b16aeb60b55f80df`<br>Diffuse: `5845f4bed25af1e132e09804869d6419e60ad7914016f717953b8f0f88208f2b`<br>Attachment: `f5b38eb9dcb9732604c2d0d186aeb69fb9645aa489530c418c0b3b98529e259e`<br>Normal: `d697c1e1514d477825badf50e7a9cbb99061bc3619d0fa2808411fd361a22f33` |
 | **出處** | `rise_of_tang@1.0`/rus_senior_militia_ug1(`russia`), `rise_of_tang@1.0`/rus_senior_militia_ug1(`venice`) |
 | **皮膚路徑** | `unit_models/_units/rus/textures/druzhina_ug1_nov.texture` |
-| **素體子網格** | `attachments4`: kashelek_01 (+2), `legs`: legs_04 (+3), `hands`: barmica_02 (+1), `head`: face_04 (+3), `body`: body_04 (+3), `helmet`: helmet_01 (+3) |
+| **素體子網格** | `legs`: legs_04 (+3), `hands`: barmica_02 (+1), `head`: face_04 (+3), `body`: body_04 (+3), `helmet`: helmet_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 140 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_02, spear_01), `shield0` (shield_06, shield_03, shield_05, shield_01, shield_04, shield_02)<br>配件貼圖：`unit_models/_Units/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_suz.texture`, `unit_models/_Units/rus/attachments/rus_equipment_advans_nov.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (kashelek_01, sumka_02, sumka_03), `primaryactive0` (spear_02, spear_01), `shield0` (shield_06, shield_03, shield_05, shield_01, shield_04, shield_02)<br>配件貼圖：`unit_models/_Units/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_kiy.texture`, `unit_models/rus/attachments/rus_equipment_advans_suz.texture`, `unit_models/_Units/rus/attachments/rus_equipment_advans_nov.texture` |
 
 ---

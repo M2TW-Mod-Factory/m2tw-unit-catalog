@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `e170755885155bc9fd1cf5d5cf2c6191382501b5cb9f626cf9c10214190226e3`<br>Diffuse: `3b1d2d1727678e77ea4f8431af53b7ac0f92768549daff6c5ccc2884730824b2`<br>Attachment: `cdae778b4ceb4cfe1a1b41ace11ecbd14634b12b42e61d94558c5ec1f661f65d`<br>Normal: `87a3fa915205c8b1256688159a908b7b087fec16237bc23473aff7f40cc8c671` |
 | **出處** | `fall_of_constantinople@2.0.13`/bohemian_macemen(`albania`), `fall_of_constantinople@2.0.13`/bohemian_macemen(`athens`), `fall_of_constantinople@2.0.13`/bohemian_macemen(`austria`), `fall_of_constantinople@2.0.13`/bohemian_macemen(`aydin`), `fall_of_constantinople@2.0.13`/bohemian_macemen(`bavaria`), `fall_of_constantinople@2.0.13`/bohemian_macemen(`bohemia`) ...（共 92 處） |
 | **皮膚路徑** | `unit_models/_units/bohemia/textures/bohemian_macemen.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `attachments`: flask_01 (+5), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_01 (+6), `body`: Body_01 (+3) |
+| **素體子網格** | `hands`: hands_01 (+1), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_01 (+6), `body`: Body_01 (+3) |
 | **動作清單** | `MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 198 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Mace_01, Mace_03, Mace_05, Mace_06), `shieldstrap` (shieldstrap_01), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04, pavise_05, pavise_06, pavise_07, pavise_09, pavise_10, pavise_11)<br>配件貼圖：`unit_models/_Units/bohemia/attachments/bohemian_macemen_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `primaryactive0` (Mace_01, Mace_03, Mace_05, Mace_06), `shieldstrap` (shieldstrap_01), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04, pavise_05, pavise_06, pavise_07, pavise_09, pavise_10, pavise_11)<br>配件貼圖：`unit_models/_Units/bohemia/attachments/bohemian_macemen_att.texture` |
 
 ---

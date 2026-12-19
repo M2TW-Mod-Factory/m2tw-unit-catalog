@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `6704a92b5f7c51719fb7176ce6fee11ebf3e94f627a2c1f2f7d48a828642fc45`<br>Diffuse: `499f2b857fd3e87756d862a1eedc7a5e476186bd98d00fda0e96eae316f7cefd`<br>Attachment: `7cc18e72d8fa81248ec617620f3968471a1f81fb44ee484091817dca0ab2a7a2`<br>Normal: `3504e3dbcb408a36f2e11ef2f0bf3e1f73981f00c628fda9bc1a96b415fcc16c` |
 | **出處** | `crpfr@1.0`/heavy_halberdiers_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_rebels.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `attachments`: Satchle, `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
 | **動作清單** | `MTW2_Halberd_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_27), `secondaryactive0` (halberd secondary_28), `primaryactive1` (halberd primary_29), `secondaryactive1` (halberd secondary_30)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_silesia_diff.texture`, `unit_models/AttachmentSets/Final Danish_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (halberd primary_27), `secondaryactive0` (halberd secondary_28), `primaryactive1` (halberd primary_29), `secondaryactive1` (halberd secondary_30)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_silesia_diff.texture`, `unit_models/AttachmentSets/Final Danish_slave_diff.texture` |
 
 ---

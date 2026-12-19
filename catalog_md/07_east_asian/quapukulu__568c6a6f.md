@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `568c6a6fae35acaa45a9c209aa66357fd5209a5b4abe5d7d4af76772cace774c`<br>Diffuse: `8206b7125fb921d8c1fad3bfda19e939a13dd9d0213f9314c6bf3a572653b6ad`<br>Attachment: `f836ef2c6cb076414a91ccfe330c0728adb60dd21242b0c2251f55668b914d38`<br>Normal: `ae2ef5a294b8771d8f70f01d41ed84a3560f66db825b5a64592db45c63a6cb95` |
 | **出處** | `sigh_of_empire@1.0`/quapukulu(`byzantium`), `sigh_of_empire@1.0`/quapukulu(`moors`), `sigh_of_empire@1.0`/quapukulu(`slave`), `sigh_of_empire@1.0`/quapukulu(`turks`) |
 | **皮膚路徑** | `unit_models/_units/lvying/textures/qing_blue_infantry.texture` |
-| **素體子網格** | `head`: face_01 (+5), `foot`: foot_01, `helmet`: Helmet_01 (+1), `body`: body1 (+1), `belt`: belt_02 (+1), `plane`: Plane_01, `attachments5`: nozhni_01, `madeng`: madeng_01, `ling`: ling_01 |
+| **素體子網格** | `head`: face_01 (+5), `foot`: foot_01, `helmet`: Helmet_01 (+1), `body`: body1 (+1), `belt`: belt_02 (+1), `plane`: Plane_01, `madeng`: madeng_01, `ling`: ling_01 |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip.texture` |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `58a2e1d7c8777ed12d94a79aafc202b55ed1d9b464d1d0e611b08e65aeb34a92`<br>Diffuse: `334899d5ea4fb7821ffadf3525cb2dc46347a3766839d3371cf88271f78275b4`<br>Attachment: `d72e83ac81878624e8f2d84f18763a2e4baf77c9a88f490b493620a5fdadda3e`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `rocss_m2ex@1.00`/slav_levies_ug1(`hungary`), `rocss_uno@1.0`/slav_levies_ug1(`hungary`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_hungary.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (short spear_34), `primaryactive1` (short spear_36), `shield0` (viking plain_97, viking plain_98, viking plain_99, viking plain_100)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hungary_diff.texture`, `unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (short spear_34), `primaryactive1` (short spear_36), `shield0` (viking plain_97, viking plain_98, viking plain_99, viking plain_100)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hungary_diff.texture`, `unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `58a2e1d7c8777ed12d94a79aafc202b55ed1d9b464d1d0e611b08e65aeb34a92`<br>Diffuse: `49620999c8fc47bf9e2447ec2fc07e2ad9729fcd34895b95a92b60efb250a88a`<br>Attachment: `02a70f869a0a96ce3d74cb8d6e070ec04a77d6dc20214d8450284e4422f068d5`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `vanilla@m2tw`/slav_levies_ug1(`hungary`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_hungary.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (short spear_34), `primaryactive1` (short spear_36), `shield0` (viking plain_97, viking plain_98, viking plain_99, viking plain_100)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hungary_diff.texture`, `unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (short spear_34), `primaryactive1` (short spear_36), `shield0` (viking plain_97, viking plain_98, viking plain_99, viking plain_100)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hungary_diff.texture`, `unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
 
 ---

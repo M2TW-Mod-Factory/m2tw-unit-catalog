@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `c0539b35ebd3a4326f314b31004cc6da80b6ed8c7cb771dc2bab9987877622ff`<br>Diffuse: `15825552ddded491d99f023a52bbb27eca14ac761e206e0755ff22f5516fdd78`<br>Attachment: `15825552ddded491d99f023a52bbb27eca14ac761e206e0755ff22f5516fdd78`<br>Normal: `462efa36011428e02659e1588c0a854130152acbeb43b1a63474c0624d3cce26` |
 | **出處** | `hansoul_totalwar@1.0`/tieren_zhanma(`poland`), `hansoul_totalwar@1.0`/tieren_zhanma(`slave`) |
 | **皮膚路徑** | `unit_models/zheng/textures/iron_man.texture` |
-| **素體子網格** | `armour`: armour2 (+1), `helmet`: Helmet_01 (+4), `sleeve`: sleeve_02 (+1), `hnd`: hnd, `limbs`: limbs (+2), `foot`: foot_01 (+1), `yaodai`: yaodai2 (+1), `attachments5`: nozhni_01 (+2), `skin`: skin003 (+3) |
+| **素體子網格** | `armour`: armour2 (+1), `helmet`: Helmet_01 (+4), `sleeve`: sleeve_02 (+1), `hnd`: hnd, `limbs`: limbs (+2), `foot`: foot_01 (+1), `yaodai`: yaodai2 (+1), `skin`: skin003 (+3) |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 174 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/zheng/textures/iron_man.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `attachments5` (nozhni_01, nozhni_02, nozhni_03)<br>配件貼圖：`unit_models/zheng/textures/iron_man.texture` |
 
 ---

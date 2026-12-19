@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ef6bf5a188cd3ccc679a0de7652ee100ab954c2e5166c23791134460cd063c35`<br>Diffuse: `38f519de969fba1c62b59190cf9556835b338df74576a774c7632ca70e9dddb7`<br>Attachment: `3652ef25845e61352e0bdd197558404d79426cb0ff2bac7636c648095c10fb21`<br>Normal: `3c6bdb9e66d75610c0dac2d9c80d56d491e1a6338dcd8477d9bfeb508830bfb7` |
 | **出處** | `fall_of_constantinople@2.0.13`/ragusan_mounted_barabants(`ragusa`), `fall_of_constantinople@2.0.13`/ragusan_mounted_barabants(`slave`), `tsardoms@3.0.15`/ragusan_mounted_barabants(`ragusa`), `tsardoms@3.0.15`/ragusan_mounted_barabants(`slave`) |
 | **皮膚路徑** | `unit_models/_units/ragusa/textures/ragusan_barabants.texture` |
-| **素體子網格** | `legs`: Legs_01 (+1), `body`: body_1 (+3), `belt`: belt1, `straps`: straps1, `straps2`: straps, `head`: Head_01 (+1), `helmet`: chapell_kettle (+5), `coif`: coif1, `stirrup`: stirrup1 |
+| **素體子網格** | `legs`: Legs_01 (+1), `body`: body_1 (+3), `belt`: belt1, `straps`: straps1, `straps2`: straps, `head`: Head_01 (+1), `helmet`: chapell_kettle (+5), `coif`: coif1 |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (schiavona), `scabbard` (sword_scabbard), `shield0` (heater1, heater2, heater3, heater4, heater5, oval, oval2, oval3, oval4), `primaryactive0` (Lance_01, Lance_02)<br>配件貼圖：`unit_models/_Units/Ragusa/attachments/ragusan_barabants_ats.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (schiavona), `scabbard` (sword_scabbard), `shield0` (heater1, heater2, heater3, heater4, heater5, oval, oval2, oval3, oval4), `stirrup` (stirrup1), `primaryactive0` (Lance_01, Lance_02)<br>配件貼圖：`unit_models/_Units/Ragusa/attachments/ragusan_barabants_ats.texture` |
 
 ---

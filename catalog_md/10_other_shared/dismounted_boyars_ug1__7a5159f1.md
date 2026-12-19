@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `7a5159f1be3bccd47ab1b089bf840741463fe3ed051dc2380b1cb01fcd5f4fb9`<br>Diffuse: `097b4c26795feafdae3bb10769f84a2149c9009f275407f1be1afb171dfbba84`<br>Attachment: `a8ce521eb9ace815da86083f059fb4d0fa17e2ffc58e6a6d0fcaf1dd7bff3992`<br>Normal: `712dde8a0a9c435418c3a157e93eb11c3992fc8d075fa02ca0d4ad04e18b3ab0` |
 | **出處** | `sship@0.99b3`/dismounted_boyars_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/rus/textures/senior_drugina.texture` |
-| **素體子網格** | `body`: body_01 (+2), `attachments2`: bag_01 (+2), `legs`: leg_01 (+2), `head`: head_03 (+2), `attachments0`: coat_01 (+1), `attachments3`: nojni_02 (+1) |
+| **素體子網格** | `body`: body_01 (+2), `legs`: leg_01 (+2), `head`: head_03 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword_01, sword_02), `equipment0` (nozh_04, nozh_05), `shield0` (kaplevidniy_shit_05, kaplevidniy_shit_06, kaplevidniy_shit_08, kaplevidniy_shit_11, treugolniy_shit_01, treugolniy_shit_02, treugolniy_shit_03, treugolniy_shit_04, treugolniy_shit_05, treugolniy_shit_06)<br>配件貼圖：`unit_models/rus/attachments/rus_equipment_base_reb.texture`, `unit_models/rus/attachments/rus_equipment_advans_nov.texture`, `unit_models/rus/attachments/rus_equipment_advans_kiy.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (bag_01, bag_02, bag_03), `primaryactive0` (sword_01, sword_02), `attachments0` (coat_01, coat_02), `equipment0` (nozh_04, nozh_05), `shield0` (kaplevidniy_shit_05, kaplevidniy_shit_06, kaplevidniy_shit_08, kaplevidniy_shit_11, treugolniy_shit_01, treugolniy_shit_02, treugolniy_shit_03, treugolniy_shit_04, treugolniy_shit_05, treugolniy_shit_06), `attachments3` (nojni_02, nojni_01)<br>配件貼圖：`unit_models/rus/attachments/rus_equipment_base_reb.texture`, `unit_models/rus/attachments/rus_equipment_advans_nov.texture`, `unit_models/rus/attachments/rus_equipment_advans_kiy.texture` |
 
 ---

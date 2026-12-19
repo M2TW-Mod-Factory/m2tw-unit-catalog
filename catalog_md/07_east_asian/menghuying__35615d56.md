@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `35615d56976386dd1794a537c2f2e4af164aa26786294b8ec3e65ba8ea7589bc`<br>Diffuse: `87f16860c047ae24f5ffb39bdaf5900fb78b4e07bc4675a1818fbde92feae68e`<br>Attachment: `57e72f0951bd8bd8be98cdf8d45a61eeb48c82608da601ddc0ec9f2bdaa18757`<br>Normal: `c30dc42dacf291973e265a0a0c0a624912cfd968afc9494185c72fe949852d49` |
 | **出處** | `hansoul_totalwar@1.0`/menghuying(`merc`), `sigh_of_empire@1.0`/dismounted_latinkon(`byzantium`), `sigh_of_empire@1.0`/dismounted_latinkon(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/hupi.texture` |
-| **素體子網格** | `head`: head_04 (+3), `attachments1`: shoulder, `body`: body_01 (+1), `pidai`: pidai_02 (+1), `weiba`: weiba_01, `helmet`: Helmet_01, `legs`: leg_02 (+1), `attachments5`: nozhni_01 |
+| **素體子網格** | `head`: head_04 (+3), `body`: body_01 (+1), `pidai`: pidai_02 (+1), `weiba`: weiba_01, `helmet`: Helmet_01, `legs`: leg_02 (+1) |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_03, shield_02, shield_01)<br>配件貼圖：`unit_models/qing/attachments/wuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder), `attachments5` (nozhni_01), `primaryactive0` (sablia_01), `shield` (shield_03, shield_02, shield_01)<br>配件貼圖：`unit_models/qing/attachments/wuqi.texture` |
 
 ---

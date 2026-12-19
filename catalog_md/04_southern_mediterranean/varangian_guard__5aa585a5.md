@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `5aa585a561814ac86484e464adfebf81c9f21f2fa3a1d1d9c890812349f09d38`<br>Diffuse: `cd7ebe41dbc484da62fc287ad74636170100b475dab7f86a0951be7ef7b718ff`<br>Attachment: `bab3460902d88bff0baa5933689a3ed16e3577dff2ef48605945e1de81f74372`<br>Normal: `623b29f8101fcdcd28e1ac8e9f9b4681a2157573d537689434b81039e87865d6` |
 | **出處** | `fall_of_constantinople@2.0.13`/varangian_guard(`byzantium`), `fall_of_constantinople@2.0.13`/varangian_guard(`kiev`), `fall_of_constantinople@2.0.13`/varangian_guard(`slave`), `tsardoms@3.0.15`/varangian_guard(`achaia`), `tsardoms@3.0.15`/varangian_guard(`albania`), `tsardoms@3.0.15`/varangian_guard(`austria`) ...（共 34 處） |
 | **皮膚路徑** | `unit_models/_units/byzantium/textures/byz_varangian.texture` |
-| **素體子網格** | `legs`: leg_01 (+2), `body`: body_01 (+3), `attachment3`: bag_04 (+1), `attachments1`: neck_02 (+1), `attachments2`: coif_01 (+2), `helmet`: bascinet2 (+3), `head`: head_01 (+2), `strap`: straps |
+| **素體子網格** | `legs`: leg_01 (+2), `body`: body_01 (+3), `attachment3`: bag_04 (+1), `attachments1`: neck_02 (+1), `helmet`: bascinet2 (+3), `head`: head_01 (+2), `strap`: straps |
 | **動作清單** | `MTW2_Slow_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 197 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment` (nogawice), `atachement` (shield1, shield2, shield3, shield4), `primaryactive0` (axe1, axe2, axe3)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_varangian_ats.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment` (nogawice), `attachments2` (coif_01, coif_04, coif_02), `atachement` (shield1, shield2, shield3, shield4), `primaryactive0` (axe1, axe2, axe3)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_varangian_ats.texture` |
 
 ---

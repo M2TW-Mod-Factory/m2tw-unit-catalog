@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `005288d8522a3262c57a3abb7a4419b67b3ad6ecf62e6d066f02d2fc3a3bc392`<br>Diffuse: `6d3f4faf2fb9670f5203d9d788e53f7558be4686ab49087c8786e972e9f0cdb1`<br>Attachment: `a40050be3d72010ce5ca5d0543b9801e9f720a9f6ab3181365e1d1b8e040ee76`<br>Normal: `743068c3df4a3edcb73c90015e4e9dd4e3791c98bd73e6331a5de19a73f77275` |
 | **出處** | `hansoul_totalwar@1.0`/daqingwujiang(`byzantium`), `hansoul_totalwar@1.0`/daqingwujiang(`hre`), `hansoul_totalwar@1.0`/daqingwujiang(`merc`), `hansoul_totalwar@1.0`/daqingwujiang(`milan`), `hansoul_totalwar@1.0`/daqingwujiang(`poland`), `hansoul_totalwar@1.0`/qingjingzq(`byzantium`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/qing/textures/qingshiweizq.texture` |
-| **素體子網格** | `attachments55`: zhuangshi_03, `toukui`: toukui, `limbs`: limbs_01, `body`: body1, `head`: face_01 (+2), `foot`: foot_01 |
+| **素體子網格** | `toukui`: toukui, `limbs`: limbs_01, `body`: body1, `head`: face_01 (+2), `foot`: foot_01 |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/ddpf_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_03), `primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/ddpf_Archers.texture` |
 
 ---

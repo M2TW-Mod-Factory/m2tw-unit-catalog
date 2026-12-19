@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `c7661407e29d6581a28e65f06dfb45ab1c99f5c9d292a64602446ef585e0919f`<br>Diffuse: `b45fec11b6b3c004140595371a635e8733c3e3c003686fa3ff04d4206a50943f`<br>Attachment: `d0f364b4389751f1f07ae0b0c0783e1224bc1c52ff97079e51b99dc40ef23ae1`<br>Normal: `e884246ee15742971ccc91769c2cdbf50337be3e356148f0d8102c5bc5115bc5` |
 | **出處** | `hansoul_totalwar@1.0`/damingyuqian(`merc`), `hansoul_totalwar@1.0`/shiweiqinjun1(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/damingyuqian.texture` |
-| **素體子網格** | `attachments5`: sheath, `attachments55`: stirrup, `handfeet`: handfeet, `head`: head_02 (+3), `hushou`: hushou1 (+3), `helmet`: helmet, `body`: body |
+| **素體子網格** | `handfeet`: handfeet, `head`: head_02 (+3), `hushou`: hushou1 (+3), `helmet`: helmet, `body`: body |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (harlberd, spear), `secondaryactive0` (harlberd1, spear1)<br>配件貼圖：`unit_models/qing/textures/sanya_full_cat_cav_equip1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (sheath), `primaryactive0` (harlberd, spear), `secondaryactive0` (harlberd1, spear1), `attachments55` (stirrup)<br>配件貼圖：`unit_models/qing/textures/sanya_full_cat_cav_equip1.texture` |
 
 ---

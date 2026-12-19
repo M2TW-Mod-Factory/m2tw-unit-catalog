@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `8b998b1219136345dd50e26907bfb25d94158dab4cfcf81401251c91f8592a7a`<br>Diffuse: `5dc202af2134207d7bb86939e56ee73698989292580d2b9defa862691c5f506a`<br>Attachment: `3f46addb8e8feb91fbb6e6a83672e5bc76c1a8b0c0b5eebb53f724adbf6d0eba`<br>Normal: `bd61510244e76d016e8d452c4e1eb0cb4b5838fb47e22302f9fb6ee0cb68621d` |
 | **出處** | `hansoul_totalwar@1.0`/hanhunmingyonghuochong(`merc`), `hansoul_totalwar@1.0`/hanhunmingyonghuochong(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/hanhunminyong.texture` |
-| **素體子網格** | `attachments5`: nozhni_01, `body`: st2 (+2), `head`: tou2 (+2), `hnd`: hnd, `skin`: skin001 (+2), `jiao`: jiao |
+| **素體子網格** | `body`: st2 (+2), `head`: tou2 (+2), `hnd`: hnd, `skin`: skin001 (+2), `jiao`: jiao |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_02), `primaryactive0` (lumichong)<br>配件貼圖：`unit_models/qing/textures/hanhunsanyanwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `secondaryactive0` (sablia_02), `primaryactive0` (lumichong)<br>配件貼圖：`unit_models/qing/textures/hanhunsanyanwuqi.texture` |
 
 ---

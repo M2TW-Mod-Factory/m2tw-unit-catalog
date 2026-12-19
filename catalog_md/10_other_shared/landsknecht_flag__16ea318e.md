@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `16ea318ec1276e4625c580150dbd83f014724dec76e4e54a3c00811fbc5aafa3`<br>Diffuse: `52fe79bd32dc0751e081776480bb9404a921c807518e9e3766dae4c67c86b1b1`<br>Attachment: `52fe79bd32dc0751e081776480bb9404a921c807518e9e3766dae4c67c86b1b1`<br>Normal: `b7d4ace203c16745dad61bcee955322e9c73466f7891d2126aae386604ee564b` |
 | **出處** | `fall_of_constantinople@2.0.13`/landsknecht_flag(`merc`), `fall_of_constantinople@2.0.13`/landsknecht_flag(`slave`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/landsknecht_flag.texture` |
-| **素體子網格** | `boots`: Boots_1, `body`: body1 (+5), `arms`: arms_1 (+8), `legs`: Light_1 (+6), `helm`: Helm_5 (+2), `head`: head_01 (+3), `hands`: Hands_1, `pole`: Pole_01 (+2) |
+| **素體子網格** | `boots`: Boots_1, `body`: body1 (+5), `arms`: arms_1 (+8), `legs`: Light_1 (+6), `helm`: Helm_5 (+2), `head`: head_01 (+3), `hands`: Hands_1 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Sword_01)<br>配件貼圖：`unit_models/_Units/austria/textures/landsknecht_flag.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Sword_01), `pole` (Pole_01, Pole_02, Pole_03)<br>配件貼圖：`unit_models/_Units/austria/textures/landsknecht_flag.texture` |
 
 ---

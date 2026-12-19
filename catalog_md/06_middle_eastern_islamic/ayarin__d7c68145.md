@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `d7c681457eeda335e644b16e00657ac61036a9bb4981262d617343543adce704`<br>Diffuse: `13fc3238bbf0d6853f15985d9d3e790653609b98f87ef71fbc22ab8d9a6b9a23`<br>Attachment: `ee92325854db3b0abd8bf2cb323d30a18e761681c22cdb1e30498fb11ab789c3`<br>Normal: `4269cf5466b96e3cd28c6ea6cab870d815ad936c92f0980b41b456820c11feab` |
 | **出處** | `bellum_crucis@7.0`/ayarin(`timurids`) |
 | **皮膚路徑** | `unit_models/abbassidi/textures/light_infantry.texture` |
-| **素體子網格** | `helmet`: Helmet 06 (+2), `body`: Body (+2), `arms`: Arm (+1), `hands`: hand01, `legs`: Leg (+2), `attachments`: Cylinder03 (+3), `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `capelli`: capelli, `collo`: collo |
+| **素體子網格** | `helmet`: Helmet 06 (+2), `body`: Body (+2), `arms`: Arm (+1), `hands`: hand01, `legs`: Leg (+2), `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `capelli`: capelli, `collo`: collo |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_29, sword primary_28), `shield0` (conical_back_66, conical_back_67, conical_back_68)<br>配件貼圖：`unit_models/AttachmentSets/abbassidi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder03, Box01, Plane02, Plane04), `primaryactive0` (sword primary_29, sword primary_28), `shield0` (conical_back_66, conical_back_67, conical_back_68)<br>配件貼圖：`unit_models/AttachmentSets/abbassidi.texture` |
 
 ---

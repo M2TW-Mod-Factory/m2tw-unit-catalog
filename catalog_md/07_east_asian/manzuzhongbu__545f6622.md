@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `545f66225dd88bd8f090d35153517633b27f0a0ef25e1b1b843274a41760ae23`<br>Diffuse: `38f4ce5b97692b258a5ce5fd62cb6e138df7ffd465988890d9f57ecf2091a143`<br>Attachment: `55fb373fca9d316a015b2be7dab2cfa13b67bc991f3614fb7eded88692d78795`<br>Normal: `3fce87f67d39172c720eab9075d84dac37850136c581fcf05b621407eb8e2508` |
 | **出處** | `hansoul_totalwar@1.0`/manzuzhongbu(`byzantium`), `hansoul_totalwar@1.0`/manzuzhongbu(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/manqinghuandao.texture` |
-| **素體子網格** | `dao`: dao, `toukui`: toukui, `xiezi`: xiezi, `attachments55`: zhuangshi_02, `head`: head_04 (+3), `jianjia_01`: jianjia_01, `body`: body1 |
+| **素體子網格** | `toukui`: toukui, `xiezi`: xiezi, `head`: head_04 (+3), `jianjia_01`: jianjia_01, `body`: body1 |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 153 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qing/textures/lvyingzhongjiajun.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao), `attachments55` (zhuangshi_02)<br>配件貼圖：`unit_models/qing/textures/lvyingzhongjiajun.texture` |
 
 ---

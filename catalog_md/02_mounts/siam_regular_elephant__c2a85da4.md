@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `c2a85da4091520914aa79ae814cfbd71d60f6139073a9b0595eb53291eccd594`<br>Diffuse: `6fa2a7dc9c8c82fd540e39ced93bc21a7893728316420d1df4aa456a6f11beea`<br>Normal: `b520e5d27e5748533fa426a4e90341eaa809e6eac1034f70c6348d1cea52af40` |
 | **出處** | `rise_of_tang@1.0`/siam_regular_elephant(`Japan`), `rise_of_tang@1.0`/siam_regular_elephant(`Jin`), `rise_of_tang@1.0`/siam_regular_elephant(`Qi`), `rise_of_tang@1.0`/siam_regular_elephant(`Song`), `rise_of_tang@1.0`/siam_regular_elephant(`Tibet`), `rise_of_tang@1.0`/siam_regular_elephant(`XiLiao`) ...（共 32 處） |
 | **皮膚路徑** | `unit_models/mounts/elephant/textures/siam_elephant.texture` |
-| **素體子網格** | `attachments1`: tusks_01 (+3), `body`: elephant_01 (+1), `xiangyu`: xiangyu1 (+1) |
+| **素體子網格** | `body`: elephant_01 (+1), `xiangyu`: xiangyu1 (+1) |
 | **動作清單** | `fs_asian_elephant` (`attack_mid_centre_1`, `attack_mid_high_1`, `attack_mid_low_1`, `charge`, `charge_attack`, `default`, `die_backward_1`, `die_forward_1` 等 31 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (tusks_01, tusks_02, tusks_03, tusks_04)<br>配件貼圖：無 |
 
 ---

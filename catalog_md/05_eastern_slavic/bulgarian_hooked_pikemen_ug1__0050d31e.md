@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0050d31e4237e32a1eea0340e46af175e6691450e969ad4bddc6393c36e3ab72`<br>Diffuse: `04604a98a82f52669eac839ab7346390843e167b44282cd7aff16a952d1d0ef7`<br>Attachment: `06cded14d3bb199275a5dfadceebf5627efc71ae0d1ca75bcfaf086122be15c4`<br>Normal: `c09dd5c681952354531fe4e1f16393d7af75069f3a5c386aeaae71822c7a53a9` |
 | **出處** | `fall_of_constantinople@2.0.13`/bulgarian_hooked_pikemen_ug1(`poland`), `fall_of_constantinople@2.0.13`/bulgarian_hooked_pikemen_ug1(`slave`), `roc_lma_ix@1.0`/bulgarian_hooked_pikemen_ug1(`bulgaria`), `roc_lma_ix@1.0`/bulgarian_hooked_pikemen_ug1(`slave`), `rocss_m2ex@1.00`/bulgarian_hooked_pikemen_ug1(`bulgaria`), `rocss_m2ex@1.00`/bulgarian_hooked_pikemen_ug1(`slave`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/_units/bulgaria/textures/bulgarian_hooked_pikemen_ug1.texture` |
-| **素體子網格** | `legs`: leg_01 (+2), `belt`: belt_01, `head`: Head_01 (+3), `attachments`: flask_01 (+5), `attachments2`: bag_01 (+3), `hand`: hands, `body`: Body_01 (+3), `coif`: coif2, `helmet`: Helmet_01 (+4) |
+| **素體子網格** | `legs`: leg_01 (+2), `belt`: belt_01, `head`: Head_01 (+3), `hand`: hands, `body`: Body_01 (+3), `coif`: coif2, `helmet`: Helmet_01 (+4) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (knife_01, knife_02), `primaryactive0` (hooked_pike_01, hooked_pike_02, hooked_pike_03, voulge_01)<br>配件貼圖：`unit_models/_Units/Bulgaria/attachments/bulgarian_spearmen_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (knife_01, knife_02), `attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `attachments2` (bag_01, bag_02, bag_03, bag_04), `primaryactive0` (hooked_pike_01, hooked_pike_02, hooked_pike_03, voulge_01)<br>配件貼圖：`unit_models/_Units/Bulgaria/attachments/bulgarian_spearmen_att.texture` |
 
 ---

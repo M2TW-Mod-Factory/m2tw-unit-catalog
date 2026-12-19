@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `a295c68eeb147e86e9c90457963d00035b779fab49ae8ddea3098854866c7aa4`<br>Diffuse: `7b1a5a88909c6be92f991cdfe57880b0b0cdda512771f69801593b78f83235a3`<br>Attachment: `d1f892f781dd80a130f4e38c9cc26b5b1ae27ebecda0fd4cbdbdd4f5d70d249f`<br>Normal: `64e7e08613beb814b37632cc2627c93f028f9751224563a7692742c82fa7b752` |
 | **出處** | `roc_lma_ix@1.0`/heavy_billmen_ug1(`england`), `roc_lma_ix@1.0`/heavy_billmen_ug3(`england`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_england.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `attachments`: Satchle, `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bill_62), `primaryactive1` (bill_63)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_england_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (bill_62), `primaryactive1` (bill_63)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_england_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `a295c68eeb147e86e9c90457963d00035b779fab49ae8ddea3098854866c7aa4`<br>Diffuse: `a42ff4d9dd7f6a8974b49f27daa69f4a4cbda0259cdd9db198a7b98b365acb57`<br>Attachment: `c31e5460ae35d8ff3fd9bf94708c3590b7093437b6e900d4368b929517e7ddeb`<br>Normal: `3504e3dbcb408a36f2e11ef2f0bf3e1f73981f00c628fda9bc1a96b415fcc16c` |
 | **出處** | `vanilla@m2tw`/heavy_bill_militia_ug1(`england`), `vanilla@m2tw`/heavy_billmen_ug1(`england`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_england.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `attachments`: Satchle, `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+3), `body`: Body 1 (+2), `arms`: Arms 2 (+1), `head`: Head 1 (+5), `legs`: Legs 02 (+2) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bill_62), `primaryactive1` (bill_63)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_england_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (bill_62), `primaryactive1` (bill_63)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_england_diff.texture` |
 
 ---

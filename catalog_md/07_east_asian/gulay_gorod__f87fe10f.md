@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `f87fe10f4683a1da55f92aae00821193d47e1c19e8bc894892d1eeac3df59d55`<br>Diffuse: `3fd0fe9e796c3c2a98817584772e64bfa1316a48ad036f770a59882037e26d56`<br>Attachment: `7193521661f1ed7e0c69c4779c0c2f485f29eb5f528b7f1eebcaac3391c697a2`<br>Normal: `ed85f8803a1cbeaa2578d9bb4442e46865e28b9a12ad22898848269c0af19e66` |
 | **出處** | `sigh_of_empire@1.0`/gulay_gorod(`denmark`), `sigh_of_empire@1.0`/gulay_gorod(`merc`), `sigh_of_empire@1.0`/gulay_gorod(`russia`), `sigh_of_empire@1.0`/gulay_gorod(`slave`) |
 | **皮膚路徑** | `unit_models/_units/russia/textures/russian_arti.texture` |
-| **素體子網格** | `shenti`: shenti, `hnd`: hnd, `junxue`: junxue, `zhifu`: zhifu, `jianzhang`: jianzhang, `zidandai`: zidandai (+1), `attachments55`: zhuangshi_02 (+2), `zidanhe`: zidanhe, `maozi`: maozi, `head`: head2 (+4), `daoqiao`: daoqiao |
+| **素體子網格** | `shenti`: shenti, `hnd`: hnd, `junxue`: junxue, `zhifu`: zhifu, `jianzhang`: jianzhang, `zidandai`: zidandai (+1), `zidanhe`: zidanhe, `maozi`: maozi, `head`: head2 (+4) |
 | **動作清單** | `MTW2_Crew_Ribault` (`crew_left`, `crew_rear`, `crew_rear_to_crew_stand`, `crew_stand_to_push`, `default`, `push`, `push_to_crew_stand`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (madao1), `cannon ball0` (m_cannon_ball_78), `ramrod0` (ramrod)<br>配件貼圖：`unit_models/_Units/russia/Textures/russian_arti2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_02, zhuangshi_04, zhuangshi_03), `primaryactive0` (madao1), `daoqiao` (daoqiao), `cannon ball0` (m_cannon_ball_78), `ramrod0` (ramrod)<br>配件貼圖：`unit_models/_Units/russia/Textures/russian_arti2.texture` |
 
 ---

@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `797f896081f8afe7f0eb30bae381b9c61c99d9287e6566d67e5e127d4f258a9e`<br>Diffuse: `3d2f176aed59dc20820789da92e9edf858a7df42860f53598ff11be92b130e58`<br>Attachment: `fda53c362d7acc63610db412fa3151e87202fa7adf7bce5999d2d483ba460be6`<br>Normal: `4de24075c5b3ad16a1b08ffff39f4a3058485b02094600739108f1737b46c6e8` |
 | **出處** | `thera@4.0`/teutonic_general(`denmark`), `thera@4.0`/teutonic_general(`slave`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/teutonic_general/textures/teutonic_general_rebels.texture` |
-| **素體子網格** | `legs`: legs_01, `attachments`: Cylinder01, `body`: Cloaked_Body_02, `hands`: Plate, `arms`: Arms, `head`: helmet_open_face_02, `helmet`: helm_grate_01 |
+| **素體子網格** | `legs`: legs_01, `body`: Cloaked_Body_02, `hands`: Plate, `arms`: Arms, `head`: helmet_open_face_02, `helmet`: helm_grate_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture`, `unit_models/AttachmentSets/Final General_teutonic_order_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder01), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture`, `unit_models/AttachmentSets/Final General_teutonic_order_diff.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `797f896081f8afe7f0eb30bae381b9c61c99d9287e6566d67e5e127d4f258a9e`<br>Diffuse: `3d2f176aed59dc20820789da92e9edf858a7df42860f53598ff11be92b130e58`<br>Attachment: `9c190b48c3c205fefbdf7c601a56e7be7084e7c7683c847dfc05322ff833580f`<br>Normal: `4de24075c5b3ad16a1b08ffff39f4a3058485b02094600739108f1737b46c6e8` |
 | **出處** | `thera@4.0`/teutonic_general(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/teutonic_general/textures/teutonic_general_mercs.texture` |
-| **素體子網格** | `legs`: legs_01, `attachments`: Cylinder01, `body`: Cloaked_Body_02, `hands`: Plate, `arms`: Arms, `head`: helmet_open_face_02, `helmet`: helm_grate_01 |
+| **素體子網格** | `legs`: legs_01, `body`: Cloaked_Body_02, `hands`: Plate, `arms`: Arms, `head`: helmet_open_face_02, `helmet`: helm_grate_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture`, `unit_models/AttachmentSets/Final General_teutonic_order_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder01), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture`, `unit_models/AttachmentSets/Final General_teutonic_order_diff.texture` |
 
 ---
 
@@ -56,8 +56,8 @@
 | **精準資產 SHA256** | Mesh: `797f896081f8afe7f0eb30bae381b9c61c99d9287e6566d67e5e127d4f258a9e`<br>Diffuse: `2a4c38296e7ee1dfc009220f7bcf5fb7493ae744c9aa989afca804de065b8f93`<br>Attachment: `5db558db5b915fc7a9681db5fe17152731987d69b7cf26888a1fdf6eba35934b`<br>Normal: `4de24075c5b3ad16a1b08ffff39f4a3058485b02094600739108f1737b46c6e8` |
 | **出處** | `thera@4.0`/teutonic_general(`poland`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/teutonic_general/textures/teutonic_general_poland.texture` |
-| **素體子網格** | `legs`: legs_01, `attachments`: Cylinder01, `body`: Cloaked_Body_02, `hands`: Plate, `arms`: Arms, `head`: helmet_open_face_02, `helmet`: helm_grate_01 |
+| **素體子網格** | `legs`: legs_01, `body`: Cloaked_Body_02, `hands`: Plate, `arms`: Arms, `head`: helmet_open_face_02, `helmet`: helm_grate_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture`, `unit_models/AttachmentSets/Final General_teutonic_order_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder01), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture`, `unit_models/AttachmentSets/Final General_teutonic_order_diff.texture` |
 
 ---

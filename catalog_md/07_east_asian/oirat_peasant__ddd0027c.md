@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ddd0027c35881ba3b4a772eedab525bc0747d4efcac138e81992b170ae1c5446`<br>Diffuse: `89e9eb93c4d836934d115a305c798c291ffaf59d9307d032a1646300cc31fce1`<br>Attachment: `5ac986890fd3ee0666499016494f8be262cb8d05c059f099eba5025313d28fab`<br>Normal: `7f3d9a48a0487cb7d506f2f670bc27ae6114c2b623235a0b1771c418cd201b4f` |
 | **出處** | `hansoul_totalwar@1.0`/oirat_peasant(`slave`), `hansoul_totalwar@1.0`/oirat_peasant(`spain`) |
 | **皮膚路徑** | `unit_models/mongols/textures/zhunger_02.texture` |
-| **素體子網格** | `head`: head_01 (+3), `helmet`: shapka_01 (+2), `shou`: shou, `legs`: nogi_01 (+2), `body`: body_01 (+1), `attachments1`: obves_nozh_01 (+1), `attachments3`: sumka_01 (+2), `attachments0`: verevka_01, `attachments5`: nozhni_01 (+1) |
+| **素體子網格** | `head`: head_01 (+3), `helmet`: shapka_01 (+2), `shou`: shou, `legs`: nogi_01 (+2), `body`: body_01 (+1) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02), `low_shield` (low_shield_01, low_shield_02, low_shield_03, low_shield_04, low_shield_05)<br>配件貼圖：`unit_models/mongols/attachments/mongol_equipment_base_ulus_juchi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (obves_nozh_01, obves_nozh_02), `primaryactive0` (sablia_01, sablia_02), `attachments3` (sumka_01, sumka_02, sumka_03), `attachments0` (verevka_01), `attachments5` (nozhni_01, nozhni_02), `low_shield` (low_shield_01, low_shield_02, low_shield_03, low_shield_04, low_shield_05)<br>配件貼圖：`unit_models/mongols/attachments/mongol_equipment_base_ulus_juchi.texture` |
 
 ---

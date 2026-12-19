@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `29e2f8b42d6d7b99641e7b22927bd826106778df78ab4a1c5a5428b7d8ba8419`<br>Diffuse: `455f8435db4dab0017abb4f574de164f51d737529f9e2fa3c687a44f4a8419fd`<br>Attachment: `4fa205f818c25233a75485e23e54fa8ea0a8c8377877db13c510fc63bc725c20`<br>Normal: `bc99ec5ee2cb188544e3ce6bcb7617494e12629330c0d365e13ec0690a4cc3fe` |
 | **出處** | `sship@0.99b3`/nubian_spearmen(`egypt`), `sship@0.99b3`/nubian_spearmen(`merc`) |
 | **皮膚路徑** | `unit_models/kahvi_units/textures/nubian_spearmen.texture` |
-| **素體子網格** | `attachments1`: Attachments1 (+3), `body`: mekko1 (+9), `face`: face1 (+5), `head`: Head1 (+9), `figure`: figure, `atta`: atta |
+| **素體子網格** | `body`: mekko1 (+9), `face`: face1 (+5), `head`: Head1 (+9), `figure`: figure, `atta`: atta |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`minishield` (minishield1, minishield2), `shield0` (shield1, outoshield, roundshield1, roundshield2, roundshield3, outoshield2, shield2, shield3, shield4, shield5)<br>配件貼圖：`unit_models/kahvi_units/textures/nubian_spearmen_atta.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`minishield` (minishield1, minishield2), `shield0` (shield1, outoshield, roundshield1, roundshield2, roundshield3, outoshield2, shield2, shield3, shield4, shield5), `attachments1` (Attachments1, Attachments2, Attachments3, Attachments4)<br>配件貼圖：`unit_models/kahvi_units/textures/nubian_spearmen_atta.texture` |
 
 ---

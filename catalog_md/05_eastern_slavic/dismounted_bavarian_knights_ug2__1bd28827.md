@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `1bd2882735a9e49f4ade82c6d95cd21917ec03d58a61ec92d64d62190c4a3185`<br>Diffuse: `52b8cc46331f64f8158e335ff1f50c0f3df2ab3dbd049e9fb783b4e4cc965e3d`<br>Attachment: `a4e4abc2398138fcf7583bf13e1bf53b286bb4c041d9ff48742505e1388f9889`<br>Normal: `da7886391abe7be4b3e0b2f4edfba2a21a2f1634c32e3ed84772d3ebe9b3382b` |
 | **出處** | `fall_of_constantinople@2.0.13`/dismounted_bavarian_knights_ug2(`croatia`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/lesser_knights.texture` |
-| **素體子網格** | `straps`: straps1, `face`: face1 (+3), `attachments1`: Scabbard_01 (+1), `attachments3`: Holster_01, `legs`: Legs_01, `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5) |
+| **素體子網格** | `straps`: straps1, `face`: face1 (+3), `legs`: Legs_01, `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5) |
 | **動作清單** | `MTW2_Slow_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 198 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1, pavese-2, pavese-3, pavese-4, pavese-5), `passivesword` (Sword_01), `primaryactive0` (Warhammer_01, Mace_02)<br>配件貼圖：`unit_models/_Units/bavaria/attachments/bavarian_knights_ug2_att.texture`, `unit_models/_Units/croatia/attachments/cillian_knights_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1, pavese-2, pavese-3, pavese-4, pavese-5), `attachments1` (Scabbard_01, Scabbard_02), `attachments3` (Holster_01), `passivesword` (Sword_01), `primaryactive0` (Warhammer_01, Mace_02)<br>配件貼圖：`unit_models/_Units/bavaria/attachments/bavarian_knights_ug2_att.texture`, `unit_models/_Units/croatia/attachments/cillian_knights_ug2_att.texture` |
 
 ---

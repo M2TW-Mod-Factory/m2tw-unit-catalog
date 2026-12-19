@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0cd96b551227a0193fbcf5153d2e90147c657854e35b8ece2f1166f792dff5a4`<br>Diffuse: `9fcb655be08ffb6a6fdee01142b40f35bdf325f34b2c61206a89abecc8096f49`<br>Attachment: `a79f3889bb9820fb2e8e8eeabfbd0847ebd198937c8e5c7603d61f551ba3086f`<br>Normal: `3452219dc36c22b15748a94b30c01293270c61c5f2dd747c6f73c1187fcacf97` |
 | **出處** | `bellum_crucis@7.0`/routiers_ug1(`merc`) |
 | **皮膚路徑** | `unit_models/_units/miliziecittadine/textures/routiers.texture` |
-| **素體子網格** | `head`: head_01 (+3), `hands`: hands_01, `arms`: arms_Lmail_02 (+1), `legs`: legs_03 (+1), `body`: L_mail_body_01 (+3), `attachments3`: teeth, `lacci`: Lacci, `helmet`: Helmet 2 (+4), `attachments1`: accessories_01 (+2) |
+| **素體子網格** | `head`: head_01 (+3), `hands`: hands_01, `arms`: arms_Lmail_02 (+1), `legs`: legs_03 (+1), `body`: L_mail_body_01 (+3), `attachments3`: teeth, `lacci`: Lacci, `helmet`: Helmet 2 (+4) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_22, sword primary_23), `shield0` (Orderkite_01, Orderkite_02, Orderkite_05, afghan_round_01 )<br>配件貼圖：`unit_models/AttachmentSets/armi_rout.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_01, accessories_02, accessories_03), `primaryactive0` (sword primary_22, sword primary_23), `shield0` (Orderkite_01, Orderkite_02, Orderkite_05, afghan_round_01 )<br>配件貼圖：`unit_models/AttachmentSets/armi_rout.texture` |
 
 ---

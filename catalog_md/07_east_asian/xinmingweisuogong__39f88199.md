@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `39f881991774d669c64018c771addd6b9542f8271c686911e4685ea183e8f8c2`<br>Diffuse: `366af8b3b6c660d051d875286006a9886c1981071b578479f30db46594cf506e`<br>Attachment: `6aca7164dddc4786085fa77fa7e1bb9b0fe00cd9db9f0274939ef4ba773ee7a4`<br>Normal: `47b46e4fb529f205a82b0a470ea5ec2f470330970ed4418473b4df0b9c7705ba` |
 | **出處** | `hansoul_totalwar@1.0`/xinmingweisuogong(`hanhune`), `hansoul_totalwar@1.0`/xinmingweisuogong(`hre`), `hansoul_totalwar@1.0`/xinmingweisuogong(`merc`), `hansoul_totalwar@1.0`/xinmingweisuogong(`sicily`), `hansoul_totalwar@1.0`/xinmingweisuogong(`slave`), `hansoul_totalwar@1.0`/xinmingweisuogong(`turks`) |
 | **皮膚路徑** | `unit_models/qing/textures/hanhunxinweisuo.texture` |
-| **素體子網格** | `huxiang`: huxiang_01, `helmet`: Helmet_03, `kuiyin`: kuiyin, `xiezi`: xiezi (+1), `lian`: lian1 (+3), `yanjing`: yanjing, `shou`: shou, `kuijia`: kuijia, `attachments5`: nozhni_01 |
+| **素體子網格** | `huxiang`: huxiang_01, `helmet`: Helmet_03, `kuiyin`: kuiyin, `xiezi`: xiezi (+1), `lian`: lian1 (+3), `yanjing`: yanjing, `shou`: shou, `kuijia`: kuijia |
 | **動作清單** | `MTW2_Fast_Longbowman_String` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_33), `bow_case` (bow_case), `secondaryactive0` (sablia_01), `primaryactive0` (hornbow1)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `equipment0` (quiver_33), `bow_case` (bow_case), `secondaryactive0` (sablia_01), `primaryactive0` (hornbow1)<br>配件貼圖：`unit_models/qing/textures/lvyingjingrui.texture` |
 
 ---

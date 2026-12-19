@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `625c09051aeeff7b0ebdd054604923f9e25bc372b1f01543a237f69309c0a964`<br>Diffuse: `57c30f4558a314035c9be79470f72550f03ca1d15b4db4cfa0be9be448d95d08`<br>Attachment: `05b3b3a415f8311cc57a402f12ad543c4a4f8332347b3f35e41ffe1d2dea6d40`<br>Normal: `41de35b987084c3e9c00359be9d3c9bc7413a0385c3502fea8883e499a8a1a74` |
 | **出處** | `sigh_of_empire@1.0`/chuyongbiaoqiang(`slave`), `sigh_of_empire@1.0`/chuyongbiaoqiang(`turks`) |
 | **皮膚路徑** | `unit_models/_units/xiang/textures/chu_yong.texture` |
-| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `attachments22`: daizi_02 (+2), `body`: body3 (+3), `plane`: Plane_01, `helmet`: Helmet_01 (+1), `kilt`: kilt_02 (+1) |
+| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `body`: body3 (+3), `plane`: Plane_01, `helmet`: Helmet_01 (+1), `kilt`: kilt_02 (+1) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Fast_Knifeman` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_04), `shield0` (nj_yuandun _1, nj_yuandun _2, nj_yuandun _3), `primaryactive0` (javelin)<br>配件貼圖：`unit_models/_Units/Xiang/textures/chu_wuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments22` (daizi_02, daizi_01, daizi_03), `secondaryactive0` (sablia_04), `shield0` (nj_yuandun _1, nj_yuandun _2, nj_yuandun _3), `primaryactive0` (javelin)<br>配件貼圖：`unit_models/_Units/Xiang/textures/chu_wuqi.texture` |
 
 ---

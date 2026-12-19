@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `944e6e3318589e40f22815e673053bc2077824f8021d93890c86a5bfd6869119`<br>Diffuse: `6aca7164dddc4786085fa77fa7e1bb9b0fe00cd9db9f0274939ef4ba773ee7a4`<br>Attachment: `60ff1138a89d44968977d4dc452e8de9525f8b0bffa2d3a592749c93e91c4142`<br>Normal: `5a014e9646f5d2140c8ad8c0fd133b91e15a1f124622556078174d7bd59f2473` |
 | **出處** | `hansoul_totalwar@1.0`/lvyingjingruihuoqi(`byzantium`), `hansoul_totalwar@1.0`/lvyingjingruihuoqi(`egypt`), `hansoul_totalwar@1.0`/lvyingjingruihuoqi(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/lvyingjingrui.texture` |
-| **素體子網格** | `attachments5`: nozhni_01, `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
+| **素體子網格** | `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/qing/textures/niaochonghuoqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `secondaryactive0` (sablia_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/qing/textures/niaochonghuoqi.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `944e6e3318589e40f22815e673053bc2077824f8021d93890c86a5bfd6869119`<br>Diffuse: `edc345994872412567f5b9112c6125099a87533d1577d644bbac086167af776a`<br>Attachment: `60ff1138a89d44968977d4dc452e8de9525f8b0bffa2d3a592749c93e91c4142`<br>Normal: `5a014e9646f5d2140c8ad8c0fd133b91e15a1f124622556078174d7bd59f2473` |
 | **出處** | `hansoul_totalwar@1.0`/lvyingjingruihuoqi(`france`), `hansoul_totalwar@1.0`/lvyingjingruihuoqi(`hanhuna`) |
 | **皮膚路徑** | `unit_models/qing/textures/lvyingjingruihong.texture` |
-| **素體子網格** | `attachments5`: nozhni_01, `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
+| **素體子網格** | `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/qing/textures/niaochonghuoqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `secondaryactive0` (sablia_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/qing/textures/niaochonghuoqi.texture` |
 
 ---
 
@@ -56,8 +56,8 @@
 | **精準資產 SHA256** | Mesh: `944e6e3318589e40f22815e673053bc2077824f8021d93890c86a5bfd6869119`<br>Diffuse: `8a6d2fdf2b3127940a266877682fd64cb3cbad91b24c6477b8a23995ed59bedd`<br>Attachment: `60ff1138a89d44968977d4dc452e8de9525f8b0bffa2d3a592749c93e91c4142`<br>Normal: `5a014e9646f5d2140c8ad8c0fd133b91e15a1f124622556078174d7bd59f2473` |
 | **出處** | `hansoul_totalwar@1.0`/lvyingjingruihuoqi(`portugal`) |
 | **皮膚路徑** | `unit_models/qing/textures/lvyingjingruihei.texture` |
-| **素體子網格** | `attachments5`: nozhni_01, `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
+| **素體子網格** | `xiezi`: xiezi, `maozi`: maozi, `shenti`: shenti, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/qing/textures/niaochonghuoqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `secondaryactive0` (sablia_01), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/qing/textures/niaochonghuoqi.texture` |
 
 ---

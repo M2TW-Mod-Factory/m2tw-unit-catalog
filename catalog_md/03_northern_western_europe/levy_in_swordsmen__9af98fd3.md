@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `9af98fd3998d07a676fdb62431ee1c20df44b87f09bef267c04212f1af431617`<br>Diffuse: `b64bc79dc09dff6e157cfbee9872c86f488ab31f9fe7e0e42b2c247f25a6b65d`<br>Attachment: `90ffb6d1d50040ed0331a9e7a7217f68990dcc9e6b5c8fe2cd691d5adc9d39da`<br>Normal: `707e6987aa4d2a31b4a4bd29171f468110461652d7bd987e26396f397a43a21d` |
 | **出處** | `broken_crescent_kingdoms@2.4`/levy_in_swordsmen(`aztecs`), `broken_crescent_kingdoms@2.4`/levy_in_swordsmen(`byzantium`), `broken_crescent_kingdoms@2.4`/levy_in_swordsmen(`denmark`), `broken_crescent_kingdoms@2.4`/levy_in_swordsmen(`egypt`), `broken_crescent_kingdoms@2.4`/levy_in_swordsmen(`england`), `broken_crescent_kingdoms@2.4`/levy_in_swordsmen(`france`) ...（共 72 處） |
 | **皮膚路徑** | `unit_models/_units/levy/textures/levy_in_heavy.texture` |
-| **素體子網格** | `legs`: Leg1, `body`: Body3 (+2), `head`: Head (+5), `attachments`: Feet, `arms`: Arms3 (+1), `helmet`: Helmet 10 (+1), `attachments4`: boss_05 |
+| **素體子網格** | `legs`: Leg1, `body`: Body3 (+2), `head`: Head (+5), `arms`: Arms3 (+1), `helmet`: Helmet 10 (+1) |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_14, scimitar primary_15), `shield0` (viking_round_01, viking_round_02, viking_round_03, viking_round_04, viking_round_05, viking_round_06), `primaryactive1` (scimitar primary_16)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shiel4_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Feet), `primaryactive0` (scimitar primary_14, scimitar primary_15), `shield0` (viking_round_01, viking_round_02, viking_round_03, viking_round_04, viking_round_05, viking_round_06), `attachments4` (boss_05), `primaryactive1` (scimitar primary_16)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shiel4_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `9af98fd3998d07a676fdb62431ee1c20df44b87f09bef267c04212f1af431617`<br>Diffuse: `b64bc79dc09dff6e157cfbee9872c86f488ab31f9fe7e0e42b2c247f25a6b65d`<br>Attachment: `68de976af52939f180fe39dac305768238738f7eaddc12b681f0a4a70e2c9401`<br>Normal: `707e6987aa4d2a31b4a4bd29171f468110461652d7bd987e26396f397a43a21d` |
 | **出處** | `broken_crescent_remastered@1.05`/levy_in_swordsmen(`aztecs`), `broken_crescent_remastered@1.05`/levy_in_swordsmen(`byzantium`), `broken_crescent_remastered@1.05`/levy_in_swordsmen(`denmark`), `broken_crescent_remastered@1.05`/levy_in_swordsmen(`egypt`), `broken_crescent_remastered@1.05`/levy_in_swordsmen(`england`), `broken_crescent_remastered@1.05`/levy_in_swordsmen(`france`) ...（共 24 處） |
 | **皮膚路徑** | `unit_models/_units/levy/textures/levy_in_heavy.texture` |
-| **素體子網格** | `legs`: Leg1, `body`: Body3 (+2), `head`: Head (+5), `attachments`: Feet, `arms`: Arms3 (+1), `helmet`: Helmet 10 (+1), `attachments4`: boss_05 |
+| **素體子網格** | `legs`: Leg1, `body`: Body3 (+2), `head`: Head (+5), `arms`: Arms3 (+1), `helmet`: Helmet 10 (+1) |
 | **動作清單** | `MTW2_Fast_Swordsman`<br>`MTW2_Sword_Primary`<br>`fs_test_shield` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_14, scimitar primary_15), `shield0` (viking_round_01, viking_round_02, viking_round_03, viking_round_04, viking_round_05, viking_round_06), `primaryactive1` (scimitar primary_16)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shiel4_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Feet), `primaryactive0` (scimitar primary_14, scimitar primary_15), `shield0` (viking_round_01, viking_round_02, viking_round_03, viking_round_04, viking_round_05, viking_round_06), `attachments4` (boss_05), `primaryactive1` (scimitar primary_16)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shiel4_diff.texture` |
 
 ---

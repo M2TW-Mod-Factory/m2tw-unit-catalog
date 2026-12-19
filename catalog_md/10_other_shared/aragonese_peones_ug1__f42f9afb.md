@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `f42f9afb731a6d8ada19e076d98cfac85e1715067e8f9a79eebe2a507fdb2c6a`<br>Diffuse: `2b51be895d3e41a286df7502ae3aa203f51c346053bd7a56406827f404b0faad`<br>Attachment: `6b199cf13213982f84965429f29bb6f120c74338e25e6fd0c86157a48f551bc2`<br>Normal: `f275ae9113c0c470eaf20b7c459e12fdad7378809528d20b9c0d8f00c8923be2` |
 | **出處** | `fall_of_constantinople@2.0.13`/aragonese_peones_ug1(`byzantium`), `fall_of_constantinople@2.0.13`/aragonese_peones_ug1(`slave`), `fall_of_constantinople@2.0.13`/aragonese_peones_ug1(`trinacria`) |
 | **皮膚路徑** | `unit_models/_units/athens/textures/peones_ug1.texture` |
-| **素體子網格** | `fodero`: baudrier_1, `strap`: straps, `sword`: arbalest_01, `hands`: Hands_01 (+1), `head`: faccia_01 (+2), `helmet`: Helmet_01 (+6), `body`: Body_01 (+4), `leg`: Leg_01 (+2) |
+| **素體子網格** | `strap`: straps, `sword`: arbalest_01, `hands`: Hands_01 (+1), `head`: faccia_01 (+2), `helmet`: Helmet_01 (+6), `body`: Body_01 (+4), `leg`: Leg_01 (+2) |
 | **動作清單** | `MTW2_2H_Poleaxe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`buckler` (Buckler_01), `primaryactive0` (Ax_01, Ax_03, Ax_04, Ax_05, morningstar, morningstar2)<br>配件貼圖：`unit_models/_Units/Athens/attachments/navaresse_infantry_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`fodero` (baudrier_1), `buckler` (Buckler_01), `primaryactive0` (Ax_01, Ax_03, Ax_04, Ax_05, morningstar, morningstar2)<br>配件貼圖：`unit_models/_Units/Athens/attachments/navaresse_infantry_ug1_att.texture` |
 
 ---

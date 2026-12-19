@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `53dd6744449e4b028e9adde949d20d9bcc9232ef0d5b495fc1a0422c2dc868b6`<br>Diffuse: `dfb0ba1794749cfd9ec384eb806594a243a815c8893c7ec01a13523fbe096600`<br>Attachment: `a2f37b0a13ea84f8bfb691da4b39c82b22f7fb51dd71a889366dd0301127e2dc`<br>Normal: `165e8f3af275d5e9fe6cbeaf7c490a8c5a7ceb17c748fa92484fe9c664abb435` |
 | **出處** | `hansoul_totalwar@1.0`/khitai_noblemen(`Zhungeer`) |
 | **皮膚路徑** | `unit_models/_units/kkhitai/textures/ke_raider.texture` |
-| **素體子網格** | `legs`: nogi_02 (+1), `body`: body_01 (+1), `head`: head_01 (+2), `attachments`: kosi_01, `helmet`: helmet_07 (+1) |
+| **素體子網格** | `legs`: nogi_02 (+1), `body`: body_01 (+1), `head`: head_01 (+2), `helmet`: helmet_07 (+1) |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (khitai_lance)<br>配件貼圖：`unit_models/_Units/kkhitai/textures/kk_raider.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (kosi_01), `primaryactive0` (khitai_lance)<br>配件貼圖：`unit_models/_Units/kkhitai/textures/kk_raider.texture` |
 
 ---

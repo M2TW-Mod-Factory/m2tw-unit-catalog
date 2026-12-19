@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a367783cdddee627123078ee97f4b7db2e66823f42ce63e1344a7a2783e3d9d5`<br>Diffuse: `fa63dc9666d53421ae9ab3cb60e3d886dc8a47a19ec980a14dacbd002d235d87`<br>Attachment: `3be86d85b70b02c87919053e9d16a2666abf8e7e9b7be244157989280fe3a791`<br>Normal: `533ba647dafc3a74cd213540e0171a1fd7cd914b5c5310ab1811bf355194d92d` |
 | **出處** | `hansoul_totalwar@1.0`/mingqibinga(`merc`), `hansoul_totalwar@1.0`/mingqibinga(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/ming_general.texture` |
-| **素體子網格** | `qizi`: qizi1 (+2), `sablia`: sablia_03, `sheath`: sheath_01, `helmet`: Helmet_01 (+1), `limbs`: limbs, `attachments411`: wristHolder, `hnd`: hnd, `body`: Body, `skin`: skin001 (+2), `pijian`: pijian, `armor`: armor, `baodu`: baodu, `leg`: leg1, `attachments55`: zhuangshi_02, `madeng`: madeng_01, `jianjia`: jianjia1, `hutou`: hutou |
+| **素體子網格** | `qizi`: qizi1 (+2), `sablia`: sablia_03, `helmet`: Helmet_01 (+1), `limbs`: limbs, `hnd`: hnd, `body`: Body, `skin`: skin001 (+2), `pijian`: pijian, `armor`: armor, `baodu`: baodu, `leg`: leg1, `madeng`: madeng_01, `jianjia`: jianjia1, `hutou`: hutou |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qing/textures/ming_qizidaA.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sheath` (sheath_01), `attachments411` (wristHolder), `attachments55` (zhuangshi_02)<br>配件貼圖：`unit_models/qing/textures/ming_qizidaA.texture` |
 
 ---

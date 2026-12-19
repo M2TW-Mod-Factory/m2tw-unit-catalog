@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `bb3238ab2a68f1ea4cd0941b42e9cc513e4aa0b33d7470b8384d2d527859aac6`<br>Diffuse: `ea893ce9f9239e6ace6e7c2e5da4efbdf74c60990577f22e51131d6f58c82a44`<br>Attachment: `e7a977693471bb2e552805e2368e43e427a0bf042c5b170c13767d356312633a`<br>Normal: `695c82910bfc68446cfd1f26ca4384912ac3d5c37df35c7ca6ed900f858b52ad` |
 | **出處** | `tsardoms@3.0.15`/english_men_at_arms_ug2(`florence`), `tsardoms@3.0.15`/english_men_at_arms_ug2(`merc`), `tsardoms@3.0.15`/english_men_at_arms_ug2(`papal_states`), `tsardoms@3.0.15`/english_men_at_arms_ug2(`slave`) |
 | **皮膚路徑** | `unit_models/_units/mercs/textures/english_men_at_arms_ug2.texture` |
-| **素體子網格** | `legs`: Legs_01, `attachments4`: Holster_01, `attachments3`: Scabbard_01 (+1), `attachments2`: bag_01 (+2), `body`: Body_01 (+3) |
+| **素體子網格** | `legs`: Legs_01, `body`: Body_01 (+3) |
 | **動作清單** | `MTW2_Aggressive_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`weapons` (Sword_passive_01, Sword_passive_02, Sword_passive_03), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/mercs/attachments/english_men_at_arms_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (Holster_01), `attachments3` (Scabbard_01, Scabbard_02), `attachments2` (bag_01, bag_02, bag_03), `weapons` (Sword_passive_01, Sword_passive_02, Sword_passive_03), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/mercs/attachments/english_men_at_arms_ug2_att.texture` |
 
 ---

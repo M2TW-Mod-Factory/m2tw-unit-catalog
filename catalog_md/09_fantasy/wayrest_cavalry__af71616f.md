@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `af71616ff83d6a01274323ddd82516dc6094f9c2617b0fb58bbff5e0147bac7b`<br>Diffuse: `9a5c6b7ad9180bd3ab1f4d3ea11227a0c36238375993b393ff3708408d03d122`<br>Attachment: `9a5c6b7ad9180bd3ab1f4d3ea11227a0c36238375993b393ff3708408d03d122`<br>Normal: `930a06bcd65b7c2ce58e03c3828def42a2549ff108588e1a6c79b983fdfaa937` |
 | **出處** | `testw@2.02.2`/wayrest_cavalry(`mongols`), `testw@2.02.2`/wayrest_cavalry(`slave`) |
 | **皮膚路徑** | `unit_models/_units/breton/textures/vg_tx.texture` |
-| **素體子網格** | `colchuga`: head_09, `legs`: legs_02 (+1), `body`: L_mail_body_02 (+1), `arms`: ln_gothic_arms_02 (+1), `head`: Tri B_N_Breton_M_Head_01 (+3), `helmet`: helmet_04, `acloakhead`: Cloak02 (+1), `attachments02`: plates2, `chest`: Chest |
+| **素體子網格** | `colchuga`: head_09, `legs`: legs_02 (+1), `body`: L_mail_body_02 (+1), `arms`: ln_gothic_arms_02 (+1), `head`: Tri B_N_Breton_M_Head_01 (+3), `helmet`: helmet_04, `acloakhead`: Cloak02 (+1), `chest`: Chest |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 63 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (heater teutonic knight_01), `secondaryactive0` (sword_01, sword_02, axe_01, axe_02), `primaryactive0` (Tri w_spear_iron 2, Tri W_spear 0)<br>配件貼圖：`unit_models/_Units/breton/textures/vg_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments02` (plates2), `shield0` (heater teutonic knight_01), `secondaryactive0` (sword_01, sword_02, axe_01, axe_02), `primaryactive0` (Tri w_spear_iron 2, Tri W_spear 0)<br>配件貼圖：`unit_models/_Units/breton/textures/vg_tx.texture` |
 
 ---

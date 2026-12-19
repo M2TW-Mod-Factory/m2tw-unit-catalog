@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `1a8cbf9dec7a9bb23e31a4adf98f9418b34e4619fb4f584b3edddfc26665b430`<br>Diffuse: `ceabf3c2a08b0767719765702e415424e2d2bca92b5686fc00e3fb7d7469c73b`<br>Attachment: `936d81255aa7cf12cfc8600ddc34ded5bdf9c36d8f34a5306bb538eb762e1982`<br>Normal: `a7a32f2cc27f7fb276b4ebfbba58cad2ca902359c8300fc012b2ffd6d99bef36` |
 | **出處** | `hansoul_totalwar@1.0`/guanningzhangqiguan(`england`), `hansoul_totalwar@1.0`/guanningzhangqiguan(`merc`), `hansoul_totalwar@1.0`/guanningzhangqiguan(`milan`), `hansoul_totalwar@1.0`/guanningzhangqiguan(`normans`), `hansoul_totalwar@1.0`/guanningzhangqiguan(`papal_states`), `hansoul_totalwar@1.0`/guanningzhangqiguan(`saxons`) ...（共 9 處） |
 | **皮膚路徑** | `unit_models/qing/textures/guanningtieqi.texture` |
-| **素體子網格** | `handfeet`: handfeet, `head`: head_02 (+3), `hushou`: hushou1 (+3), `body`: body, `hat`: hat, `attachments1`: Object05, `attachments101`: hat_pole, `dao`: dao |
+| **素體子網格** | `handfeet`: handfeet, `head`: head_02 (+3), `hushou`: hushou1 (+3), `body`: body, `hat`: hat |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01)<br>配件貼圖：`unit_models/qing/textures/guanningtieqiqizi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Object05), `attachments101` (hat_pole), `dao` (dao), `shield0` (pole01)<br>配件貼圖：`unit_models/qing/textures/guanningtieqiqizi.texture` |
 
 ---

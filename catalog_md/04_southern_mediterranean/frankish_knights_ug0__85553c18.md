@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `85553c18686a15c9df1f247ebc63fee39d12cc91ab5fd2743479cb95e77df618`<br>Diffuse: `511ce3e839e633e44e4441ac69542cc00412903d7d2b5c55a3758b379facc857`<br>Attachment: `511ce3e839e633e44e4441ac69542cc00412903d7d2b5c55a3758b379facc857`<br>Normal: `c67fbf9dad29bd93065434db1c7b4b3c9fcb47a9737a39d51054f678ca763f38` |
 | **出處** | `fall_of_constantinople@2.0.13`/frankish_knights_ug0(`merc`), `fall_of_constantinople@2.0.13`/frankish_knights_ug0(`slave`), `roc_lma_ix@1.0`/frankish_knights_ug0(`merc`), `roc_lma_ix@1.0`/frankish_knights_ug0(`slave`), `rocss_m2ex@1.00`/frankish_knights_ug0(`merc`), `rocss_m2ex@1.00`/frankish_knights_ug0(`slave`) ...（共 28 處） |
 | **皮膚路徑** | `unit_models/_units/knights/textures/frankish_knights_ug0.texture` |
-| **素體子網格** | `stirrup`: stirrup1, `attachments4`: Holster_01, `attachments2`: Scabbard_01 (+1), `coif`: coif_01, `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `body`: Body_01 (+4), `arms`: Arms_01, `limbs`: Limbs_01 (+2) |
+| **素體子網格** | `coif`: coif_01, `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `body`: Body_01 (+4), `arms`: Arms_01, `limbs`: Limbs_01 (+2) |
 | **動作清單** | `MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (shieldstrap_01), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/knights/textures/frankish_knights_ug0.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`stirrup` (stirrup1), `shieldstrap` (shieldstrap_01), `attachments4` (Holster_01), `attachments2` (Scabbard_01, Scabbard_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/knights/textures/frankish_knights_ug0.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `85553c18686a15c9df1f247ebc63fee39d12cc91ab5fd2743479cb95e77df618`<br>Diffuse: `7c9cc3b65e1a4c3b12a5ffde693de10030c62c5789fd7d0e3f9193d6b9e2e42e`<br>Attachment: `7c9cc3b65e1a4c3b12a5ffde693de10030c62c5789fd7d0e3f9193d6b9e2e42e`<br>Normal: `c67fbf9dad29bd93065434db1c7b4b3c9fcb47a9737a39d51054f678ca763f38` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_knights_ug0(`austria`), `roc_lma_ix@1.0`/german_knights_ug0(`hre`), `rocss_m2ex@1.00`/german_knights_ug0(`hre`), `rocss_m2ex@1.00`/german_knights_ug0(`norway`), `rocss_uno@1.0`/german_knights_ug0(`hre`), `rocss_uno@1.0`/german_knights_ug0(`norway`) ...（共 7 處） |
 | **皮膚路徑** | `unit_models/_units/austria/textures/ritter_ug0.texture` |
-| **素體子網格** | `stirrup`: stirrup1, `attachments4`: Holster_01, `attachments2`: Scabbard_01 (+1), `coif`: coif_01, `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `body`: Body_01 (+4), `arms`: Arms_01, `limbs`: Limbs_01 (+2) |
+| **素體子網格** | `coif`: coif_01, `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `body`: Body_01 (+4), `arms`: Arms_01, `limbs`: Limbs_01 (+2) |
 | **動作清單** | `MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (shieldstrap_01), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/ritter_ug0.texture`, `unit_models/_Units/austria/textures/ritter_ug0.texture`, `unit_models/_Units/bavaria/textures/ritter_ug0.texture`, `unit_models/_Units/Ragusa/textures/ragusan_nobles_ug0.texture`, `unit_models/_Units/mercs/textures/german_knights_ug0.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`stirrup` (stirrup1), `shieldstrap` (shieldstrap_01), `attachments4` (Holster_01), `attachments2` (Scabbard_01, Scabbard_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/ritter_ug0.texture`, `unit_models/_Units/austria/textures/ritter_ug0.texture`, `unit_models/_Units/bavaria/textures/ritter_ug0.texture`, `unit_models/_Units/Ragusa/textures/ragusan_nobles_ug0.texture`, `unit_models/_Units/mercs/textures/german_knights_ug0.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `85553c18686a15c9df1f247ebc63fee39d12cc91ab5fd2743479cb95e77df618`<br>Diffuse: `5e786bece6ca793a1a227aeeee51e9e660b6435107cd64d5e57c2e65f7bb20b3`<br>Attachment: `5e786bece6ca793a1a227aeeee51e9e660b6435107cd64d5e57c2e65f7bb20b3`<br>Normal: `c67fbf9dad29bd93065434db1c7b4b3c9fcb47a9737a39d51054f678ca763f38` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_knights_ug0(`bavaria`), `tsardoms@3.0.15`/german_knights_ug0(`bavaria`) |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/ritter_ug0.texture` |
-| **素體子網格** | `stirrup`: stirrup1, `attachments4`: Holster_01, `attachments2`: Scabbard_01 (+1), `coif`: coif_01, `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `body`: Body_01 (+4), `arms`: Arms_01, `limbs`: Limbs_01 (+2) |
+| **素體子網格** | `coif`: coif_01, `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `body`: Body_01 (+4), `arms`: Arms_01, `limbs`: Limbs_01 (+2) |
 | **動作清單** | `MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (shieldstrap_01), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/ritter_ug0.texture`, `unit_models/_Units/austria/textures/ritter_ug0.texture`, `unit_models/_Units/bavaria/textures/ritter_ug0.texture`, `unit_models/_Units/Ragusa/textures/ragusan_nobles_ug0.texture`, `unit_models/_Units/mercs/textures/german_knights_ug0.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`stirrup` (stirrup1), `shieldstrap` (shieldstrap_01), `attachments4` (Holster_01), `attachments2` (Scabbard_01, Scabbard_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/ritter_ug0.texture`, `unit_models/_Units/austria/textures/ritter_ug0.texture`, `unit_models/_Units/bavaria/textures/ritter_ug0.texture`, `unit_models/_Units/Ragusa/textures/ragusan_nobles_ug0.texture`, `unit_models/_Units/mercs/textures/german_knights_ug0.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `85553c18686a15c9df1f247ebc63fee39d12cc91ab5fd2743479cb95e77df618`<br>Diffuse: `00f1dc0d2365b019cf36dd546762697b73d1f8c5b0c26ca0e9b7e906082447a2`<br>Attachment: `00f1dc0d2365b019cf36dd546762697b73d1f8c5b0c26ca0e9b7e906082447a2`<br>Normal: `c67fbf9dad29bd93065434db1c7b4b3c9fcb47a9737a39d51054f678ca763f38` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_knights_ug0(`bohemia`), `tsardoms@3.0.15`/german_knights_ug0(`bohemia`) |
 | **皮膚路徑** | `unit_models/_units/bohemia/textures/ritter_ug0.texture` |
-| **素體子網格** | `stirrup`: stirrup1, `attachments4`: Holster_01, `attachments2`: Scabbard_01 (+1), `coif`: coif_01, `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `body`: Body_01 (+4), `arms`: Arms_01, `limbs`: Limbs_01 (+2) |
+| **素體子網格** | `coif`: coif_01, `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `body`: Body_01 (+4), `arms`: Arms_01, `limbs`: Limbs_01 (+2) |
 | **動作清單** | `MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (shieldstrap_01), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/ritter_ug0.texture`, `unit_models/_Units/austria/textures/ritter_ug0.texture`, `unit_models/_Units/bavaria/textures/ritter_ug0.texture`, `unit_models/_Units/Ragusa/textures/ragusan_nobles_ug0.texture`, `unit_models/_Units/mercs/textures/german_knights_ug0.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`stirrup` (stirrup1), `shieldstrap` (shieldstrap_01), `attachments4` (Holster_01), `attachments2` (Scabbard_01, Scabbard_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/ritter_ug0.texture`, `unit_models/_Units/austria/textures/ritter_ug0.texture`, `unit_models/_Units/bavaria/textures/ritter_ug0.texture`, `unit_models/_Units/Ragusa/textures/ragusan_nobles_ug0.texture`, `unit_models/_Units/mercs/textures/german_knights_ug0.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `85553c18686a15c9df1f247ebc63fee39d12cc91ab5fd2743479cb95e77df618`<br>Diffuse: `6c54cdd680522f2836de9bcb92ab2cf8d6d26298fbce003b343b62e3f27121e2`<br>Attachment: `6c54cdd680522f2836de9bcb92ab2cf8d6d26298fbce003b343b62e3f27121e2`<br>Normal: `c67fbf9dad29bd93065434db1c7b4b3c9fcb47a9737a39d51054f678ca763f38` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_knights_ug0(`merc`), `fall_of_constantinople@2.0.13`/german_knights_ug0(`slave`), `roc_lma_ix@1.0`/german_knights_ug0(`merc`), `roc_lma_ix@1.0`/german_knights_ug0(`slave`), `rocss_m2ex@1.00`/german_knights_ug0(`merc`), `rocss_m2ex@1.00`/german_knights_ug0(`slave`) ...（共 21 處） |
 | **皮膚路徑** | `unit_models/_units/mercs/textures/german_knights_ug0.texture` |
-| **素體子網格** | `stirrup`: stirrup1, `attachments4`: Holster_01, `attachments2`: Scabbard_01 (+1), `coif`: coif_01, `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `body`: Body_01 (+4), `arms`: Arms_01, `limbs`: Limbs_01 (+2) |
+| **素體子網格** | `coif`: coif_01, `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `body`: Body_01 (+4), `arms`: Arms_01, `limbs`: Limbs_01 (+2) |
 | **動作清單** | `MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (shieldstrap_01), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/ritter_ug0.texture`, `unit_models/_Units/austria/textures/ritter_ug0.texture`, `unit_models/_Units/bavaria/textures/ritter_ug0.texture`, `unit_models/_Units/Ragusa/textures/ragusan_nobles_ug0.texture`, `unit_models/_Units/mercs/textures/german_knights_ug0.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`stirrup` (stirrup1), `shieldstrap` (shieldstrap_01), `attachments4` (Holster_01), `attachments2` (Scabbard_01, Scabbard_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/ritter_ug0.texture`, `unit_models/_Units/austria/textures/ritter_ug0.texture`, `unit_models/_Units/bavaria/textures/ritter_ug0.texture`, `unit_models/_Units/Ragusa/textures/ragusan_nobles_ug0.texture`, `unit_models/_Units/mercs/textures/german_knights_ug0.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `85553c18686a15c9df1f247ebc63fee39d12cc91ab5fd2743479cb95e77df618`<br>Diffuse: `f814dd691985f52412458bf1fd2374a32f372942a16d96c7d1ebe09f2a74bb59`<br>Attachment: `f814dd691985f52412458bf1fd2374a32f372942a16d96c7d1ebe09f2a74bb59`<br>Normal: `c67fbf9dad29bd93065434db1c7b4b3c9fcb47a9737a39d51054f678ca763f38` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_knights_ug0(`ragusa`), `tsardoms@3.0.15`/german_knights_ug0(`ragusa`) |
 | **皮膚路徑** | `unit_models/_units/ragusa/textures/ragusan_nobles_ug0.texture` |
-| **素體子網格** | `stirrup`: stirrup1, `attachments4`: Holster_01, `attachments2`: Scabbard_01 (+1), `coif`: coif_01, `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `body`: Body_01 (+4), `arms`: Arms_01, `limbs`: Limbs_01 (+2) |
+| **素體子網格** | `coif`: coif_01, `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `body`: Body_01 (+4), `arms`: Arms_01, `limbs`: Limbs_01 (+2) |
 | **動作清單** | `MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (shieldstrap_01), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/ritter_ug0.texture`, `unit_models/_Units/austria/textures/ritter_ug0.texture`, `unit_models/_Units/bavaria/textures/ritter_ug0.texture`, `unit_models/_Units/Ragusa/textures/ragusan_nobles_ug0.texture`, `unit_models/_Units/mercs/textures/german_knights_ug0.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`stirrup` (stirrup1), `shieldstrap` (shieldstrap_01), `attachments4` (Holster_01), `attachments2` (Scabbard_01, Scabbard_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/bohemia/textures/ritter_ug0.texture`, `unit_models/_Units/austria/textures/ritter_ug0.texture`, `unit_models/_Units/bavaria/textures/ritter_ug0.texture`, `unit_models/_Units/Ragusa/textures/ragusan_nobles_ug0.texture`, `unit_models/_Units/mercs/textures/german_knights_ug0.texture` |
 
 ---
 
@@ -149,8 +149,8 @@
 | **精準資產 SHA256** | Mesh: `85553c18686a15c9df1f247ebc63fee39d12cc91ab5fd2743479cb95e77df618`<br>Diffuse: `f438b1efa604a1a51e6e3fd926f8873ce4231ee36fae782663acaf2245308ebb`<br>Attachment: `f438b1efa604a1a51e6e3fd926f8873ce4231ee36fae782663acaf2245308ebb`<br>Normal: `5336c1772e6e939e322b4111faa049f308a6bd79289b3af23efe168f08a66328` |
 | **出處** | `roc_lma_ix@1.0`/saxon_knights_ug0(`jerusalem`), `roc_lma_ix@1.0`/saxon_knights_ug0(`merc`), `roc_lma_ix@1.0`/saxon_knights_ug0(`slave`), `rocss_m2ex@1.00`/saxon_knights_ug0(`hre`), `rocss_m2ex@1.00`/saxon_knights_ug0(`merc`), `rocss_m2ex@1.00`/saxon_knights_ug0(`slave`) ...（共 9 處） |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/saxon_knights_ug0.texture` |
-| **素體子網格** | `stirrup`: stirrup1, `attachments4`: Holster_01, `attachments2`: Scabbard_01 (+1), `coif`: coif_01, `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `body`: Body_01 (+4), `arms`: Arms_01, `limbs`: Limbs_01 (+2) |
+| **素體子網格** | `coif`: coif_01, `shoulderplates`: plates, `helmet`: Helmet_01 (+5), `body`: Body_01 (+4), `arms`: Arms_01, `limbs`: Limbs_01 (+2) |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (shieldstrap_01), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/rocm/textures/saxon_knights_ug0.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`stirrup` (stirrup1), `shieldstrap` (shieldstrap_01), `attachments4` (Holster_01), `attachments2` (Scabbard_01, Scabbard_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/rocm/textures/saxon_knights_ug0.texture` |
 
 ---

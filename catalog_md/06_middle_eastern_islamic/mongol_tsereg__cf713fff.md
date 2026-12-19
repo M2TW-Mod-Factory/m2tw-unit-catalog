@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `cf713fff0e0f33be5f6ababcb6f896b2a87c365c1fde18fa72c1621f9f34ecb1`<br>Diffuse: `456dcabd765207374ef55d56191af2ad7f3da4af772206d1c0e1ce327529dfa7`<br>Attachment: `1f7118c7093e5d8e45f63bc052e1f58195484db7af984b9ff85c273723109ec8`<br>Normal: `55b04fa53e1c50dc3241d037b783e29a4b6742b1740a01233ad7b9558e8a4522` |
 | **出處** | `bellum_crucis@7.0`/mongol_tsereg(`mongols`) |
 | **皮膚路徑** | `unit_models/_units/mongols/textures/mongol_militiatsereg.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01, `helmet`: hat_01 (+2), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01 (+1), `collo`: collo, `barba`: barba_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `helmet`: hat_01 (+2), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01 (+1), `collo`: collo, `barba`: barba_01 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (short spear_23), `primaryactive1` (short spear_24), `shield0` (small round plain_83, small round plain_84, small round plain_85, small round plain_86, small round plain_87, small round plain_88, small round plain_89, small round plain_90, small round plain_91, small round plain_92)<br>配件貼圖：`unit_models/AttachmentSets/Final Asian_mongols_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (short spear_23), `primaryactive1` (short spear_24), `shield0` (small round plain_83, small round plain_84, small round plain_85, small round plain_86, small round plain_87, small round plain_88, small round plain_89, small round plain_90, small round plain_91, small round plain_92)<br>配件貼圖：`unit_models/AttachmentSets/Final Asian_mongols_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `cf713fff0e0f33be5f6ababcb6f896b2a87c365c1fde18fa72c1621f9f34ecb1`<br>Diffuse: `456dcabd765207374ef55d56191af2ad7f3da4af772206d1c0e1ce327529dfa7`<br>Attachment: `67552e946db654fa0431c152fc2031ade17ca8b4680ef099bd8fc79511451f72`<br>Normal: `55b04fa53e1c50dc3241d037b783e29a4b6742b1740a01233ad7b9558e8a4522` |
 | **出處** | `bellum_crucis@7.0`/mongol_tsereg(`mongols`) |
 | **皮膚路徑** | `unit_models/_units/mongols/textures/mongol_militiatsereg.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01, `helmet`: hat_01 (+2), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01 (+1), `collo`: collo, `barba`: barba_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `helmet`: hat_01 (+2), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01 (+1), `collo`: collo, `barba`: barba_01 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (short spear_23), `primaryactive1` (short spear_24), `shield0` (small round plain_83, small round plain_84, small round plain_85, small round plain_86, small round plain_87, small round plain_88, small round plain_89, small round plain_90, small round plain_91, small round plain_92)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_atabeg_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (short spear_23), `primaryactive1` (short spear_24), `shield0` (small round plain_83, small round plain_84, small round plain_85, small round plain_86, small round plain_87, small round plain_88, small round plain_89, small round plain_90, small round plain_91, small round plain_92)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_atabeg_diff.texture` |
 
 ---

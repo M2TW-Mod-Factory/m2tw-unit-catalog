@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ceabeaf931ad3e3d753af3dffa624a200f0b4a39018d9013f3feddca74a246d7`<br>Diffuse: `f3e43d48f4d08bdeddef2843f257b00a41c0fccb53d45fce4448fc6ec72271c3`<br>Attachment: `d5d7304b6635261b1f2ef85cbe5942e3163ea4db86a156a9a242a405f56aec95`<br>Normal: `3efafe7ce90d3d20df48a69e10cf192b4d916b51aba3f307f16179f3f9616c64` |
 | **出處** | `sigh_of_empire@1.0`/northern_captain(`byzantium`), `sigh_of_empire@1.0`/northern_captain(`denmark`), `sigh_of_empire@1.0`/northern_captain(`france`), `sigh_of_empire@1.0`/northern_captain(`hre`), `sigh_of_empire@1.0`/northern_captain(`hungary`), `sigh_of_empire@1.0`/northern_captain(`merc`) ...（共 19 處） |
 | **皮膚路徑** | `unit_models/_units/huai/textures/huai_officer.texture` |
-| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `body`: body1, `madeng`: madeng_01, `attachments55`: zhuangshi_01 (+1), `limbs`: limbs_02 (+1), `jianjia`: jianjia_01, `helmet`: Helmet_01, `attachments5`: nozhni_01 |
+| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `body`: body1, `madeng`: madeng_01, `limbs`: limbs_02 (+1), `jianjia`: jianjia_01, `helmet`: Helmet_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/_Units/Huai/textures/huai_junwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_01, zhuangshi_04), `attachments5` (nozhni_01), `primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/_Units/Huai/textures/huai_junwuqi.texture` |
 
 ---

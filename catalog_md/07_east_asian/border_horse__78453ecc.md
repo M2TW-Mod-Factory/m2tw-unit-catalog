@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `78453ecca1c0a339c528d7946529f81d52c0af7d0064175fb2473f775df98ee6`<br>Diffuse: `6b8acaa82906d1dc7ed88be0d05fbed0a7fc322e582252beb5e01265b005e677`<br>Attachment: `d72cb9aec886b9681d90a21355fa1f5191eb4ef624a6db8ab516758a7a78d76a`<br>Normal: `dc3ef20ca070ae7bc3b195078850a8bf04a9cda32d47649c2c79aac15a8abeb8` |
 | **出處** | `sigh_of_empire@1.0`/border_horse(`scotland`), `sigh_of_empire@1.0`/border_horse(`slave`), `sigh_of_empire@1.0`/highland_rabble(`merc`), `sigh_of_empire@1.0`/highland_rabble(`scotland`), `sigh_of_empire@1.0`/highland_rabble(`slave`), `thera@4.0`/mounted_sergeants(`merc`) ...（共 9 處） |
 | **皮膚路徑** | `unit_models/_units/nian/textures/nian_warrior.texture` |
-| **素體子網格** | `body1`: Body1 (+1), `limbs`: limbs, `attachments7`: flaga_02 (+1), `attachments5`: nozhni_01, `head`: head_04 (+3), `attachments31`: head_long _hair_01, `helmet`: Helmet_01 |
+| **素體子網格** | `body1`: Body1 (+1), `limbs`: limbs, `head`: head_04 (+3), `attachments31`: head_long _hair_01, `helmet`: Helmet_01 |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round simple_70), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/AttachmentSets/sjiang_c.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments7` (flaga_02, flaga_05), `shield0` (arab round simple_70), `attachments5` (nozhni_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/AttachmentSets/sjiang_c.texture` |
 
 ---

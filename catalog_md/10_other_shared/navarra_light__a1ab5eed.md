@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `a1ab5eed975975332d7412bcdf1a536440434ae0761c1e977303f6c870701d7a`<br>Diffuse: `0312afb855944e636db7c5240007dbc5d885f38a721f7c5353be2df143fa0ace`<br>Attachment: `0312afb855944e636db7c5240007dbc5d885f38a721f7c5353be2df143fa0ace`<br>Normal: `af95b7dc80a9df8b1e848e27bef5d4ec8f450187dffd40b5eb11a0edd40832d2` |
 | **出處** | `bellum_crucis@7.0`/navarra_light(`merc`) |
 | **皮膚路徑** | `unit_models/aragona/textures/navarra_light.texture` |
-| **素體子網格** | `hands`: hands_01, `body`: Padded_body_01 (+3), `legs`: Legs_01 (+1), `attachments3`: accessories_01, `riserva`: riserva, `collo`: collo, `capelli`: capelli, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba |
+| **素體子網格** | `hands`: hands_01, `body`: Padded_body_01 (+3), `legs`: Legs_01 (+1), `riserva`: riserva, `collo`: collo, `capelli`: capelli, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round fancy_01, arab round fancy_02, arab round fancy_03, arab round fancy_04), `primaryactive0` (spear), `secondaryactive0` (coltellaccio)<br>配件貼圖：`unit_models/Aragona/textures/navarra_light.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `shield0` (arab round fancy_01, arab round fancy_02, arab round fancy_03, arab round fancy_04), `primaryactive0` (spear), `secondaryactive0` (coltellaccio)<br>配件貼圖：`unit_models/Aragona/textures/navarra_light.texture` |
 
 ---

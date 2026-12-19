@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `9efb839bbe91a24c4aab19f46f3a5e7eb7acde10dc39000d96704cdbc305d92b`<br>Diffuse: `98cdd39d1ff748c85acb62d5464c121943d07a56a9b73ee1eb0e3db37a3187d3`<br>Attachment: `3089dc2ddea2d0a2a80e717de9daf9a6dd5affeaa7744c3476008482ab51b958`<br>Normal: `6018fe8cd15530c1a0088215d1165652c7e3388483aefe4467562aa946000173` |
 | **出處** | `rocss_m2ex@1.00`/dismounted_arab_cavalry_ug1(`kwarezm`), `rocss_uno@1.0`/dismounted_arab_cavalry_ug1(`kwarezm`) |
 | **皮膚路徑** | `unit_models/_units/me_leather_lamallae_brigadine/textures/me_leather_lamallea_kwarezm.texture` |
-| **素體子網格** | `hands`: hands_02, `arms`: n_arms_04 (+1), `legs`: legs 2 (+2), `attachments`: Plane01, `head`: Head01 (+5), `helmet`: helmet_06, `body`: brigadine_body_05 |
+| **素體子網格** | `hands`: hands_02, `arms`: n_arms_04 (+1), `legs`: legs 2 (+2), `head`: Head01 (+5), `helmet`: helmet_06, `body`: brigadine_body_05 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_25), `primaryactive1` (long spear_26), `shield0` (arab round simple_70, arab round simple_71, arab round simple_72, arab round simple_73, arab round simple_74)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_moors_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Plane01), `primaryactive0` (long spear_25), `primaryactive1` (long spear_26), `shield0` (arab round simple_70, arab round simple_71, arab round simple_72, arab round simple_73, arab round simple_74)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_moors_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `9efb839bbe91a24c4aab19f46f3a5e7eb7acde10dc39000d96704cdbc305d92b`<br>Diffuse: `b182aa2afd86487a583e156b5e6efd630662c282e06e7040b1742576008e7eae`<br>Attachment: `dd653d331f4019d8e0991eb4911be68c3268ae4ab41bcc30c375d302bfb25a84`<br>Normal: `6018fe8cd15530c1a0088215d1165652c7e3388483aefe4467562aa946000173` |
 | **出處** | `rocss_m2ex@1.00`/dismounted_arab_cavalry_ug1(`moors`), `rocss_m2ex@1.00`/dismounted_arab_cavalry_ug1(`slave`), `rocss_uno@1.0`/dismounted_arab_cavalry_ug1(`moors`), `rocss_uno@1.0`/dismounted_arab_cavalry_ug1(`slave`), `vanilla@m2tw`/dismounted_arab_cavalry_ug1(`moors`) |
 | **皮膚路徑** | `unit_models/_units/me_leather_lamallae_brigadine/textures/me_leather_lamallea_moors.texture` |
-| **素體子網格** | `hands`: hands_02, `arms`: n_arms_04 (+1), `legs`: legs 2 (+2), `attachments`: Plane01, `head`: Head01 (+5), `helmet`: helmet_06, `body`: brigadine_body_05 |
+| **素體子網格** | `hands`: hands_02, `arms`: n_arms_04 (+1), `legs`: legs 2 (+2), `head`: Head01 (+5), `helmet`: helmet_06, `body`: brigadine_body_05 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_25), `primaryactive1` (long spear_26), `shield0` (arab round simple_70, arab round simple_71, arab round simple_72, arab round simple_73, arab round simple_74)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_moors_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Plane01), `primaryactive0` (long spear_25), `primaryactive1` (long spear_26), `shield0` (arab round simple_70, arab round simple_71, arab round simple_72, arab round simple_73, arab round simple_74)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_moors_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture` |
 
 ---

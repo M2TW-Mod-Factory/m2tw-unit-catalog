@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `126e873660916e27544c9cfd8f737acc4b73b8da45a653f2e463824c83bdb484`<br>Diffuse: `2a32557ad8ea109b0f9bc8f10ac15cedb3e6dc2acfb1e0f1222c4294eb72b82c`<br>Attachment: `36dce58ccede22d81d434a7d6cffcd81ca39fc5f0e886d2152c527957e81c8f7`<br>Normal: `87a3fa915205c8b1256688159a908b7b087fec16237bc23473aff7f40cc8c671` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_spearmen_ug1(`merc`), `fall_of_constantinople@2.0.13`/german_spearmen_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/german_spearmen_ug1.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `attachments`: flask_01 (+5), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_02 (+5), `body`: Body_01 (+3) |
+| **素體子網格** | `hands`: hands_01 (+1), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_02 (+5), `body`: Body_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02, spear_03, spear_04), `shield0` (Pavise_01, Pavise_02, Pavise_03, Pavise_04, Pavise_05, Pavise_06, Pavise_07, Pavise_08, Pavise_09, Pavise_10, Pavise_11, Pavise_12, Pavise_13)<br>配件貼圖：`unit_models/_Units/bavaria/attachments/german_spearmen_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `primaryactive0` (spear_01, spear_02, spear_03, spear_04), `shield0` (Pavise_01, Pavise_02, Pavise_03, Pavise_04, Pavise_05, Pavise_06, Pavise_07, Pavise_08, Pavise_09, Pavise_10, Pavise_11, Pavise_12, Pavise_13)<br>配件貼圖：`unit_models/_Units/bavaria/attachments/german_spearmen_ug1_att.texture` |
 
 ---

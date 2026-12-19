@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `18ab7a4cd985fdc2e4a0a98b2948af04fa61fd2f148ef16f75d18a21de6f178b`<br>Diffuse: `c9a8ae77c8e5ee0b409a0f1baf2615e40e978c3bcd820cd1491754d7bb9e4c1f`<br>Attachment: `8bf45c088330c2c67a190b86720c56eed9e56ab531d34f5b4a59a0fa430fd53c`<br>Normal: `84a00817d88a780638a0448958f2812df1790d0551fee6938d901232bbd917d0` |
 | **出處** | `rise_of_tang@1.0`/yueguohubengong(`milan`), `rise_of_tang@1.0`/yueguohubengong(`slave`) |
 | **皮膚路徑** | `unit_models/qinfengst/textures/yueguohuben.texture` |
-| **素體子網格** | `body`: body_01 (+2), `foot`: foot_01, `limbs`: limbs_01 (+1), `shou`: shou, `helmet`: helmet_02 (+3), `lizi`: lizi, `face`: face1 (+3), `huxinjing`: huxinjing, `attachments55`: zhuangshi_03, `jiandai`: jiandai (+1), `gongdai`: gongdai, `jianqiao`: jianqiao |
+| **素體子網格** | `body`: body_01 (+2), `foot`: foot_01, `limbs`: limbs_01 (+1), `shou`: shou, `helmet`: helmet_02 (+3), `lizi`: lizi, `face`: face1 (+3), `huxinjing`: huxinjing, `jiandai`: jiandai (+1), `gongdai`: gongdai, `jianqiao`: jianqiao |
 | **動作清單** | `MTW2_Fast_Longbowman_String` (`default`, `run`)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (duandao), `primaryactive0` (gong2)<br>配件貼圖：`unit_models/qinfengST/textures/BSzhongjiabingWQ.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_03), `secondaryactive0` (duandao), `primaryactive0` (gong2)<br>配件貼圖：`unit_models/qinfengST/textures/BSzhongjiabingWQ.texture` |
 
 ---

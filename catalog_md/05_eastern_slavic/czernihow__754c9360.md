@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `754c93604a01f77e57d7ee283401e7f88e5058327b7d0e827c3be2745b394b05`<br>Diffuse: `7436053f8ea9ed86a4bc72640464f08c4d130dbed24b20b2a0d9f1f358510521`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `b54a5f37de95f0a34414a8aa5fd1b002e0c291d2186f1922858427727740be63` |
 | **出處** | `1648_thirty_years_of_war@2.0`/czernihow(`poland`), `1648_thirty_years_of_war@2.0`/czernihow(`slave`) |
 | **皮膚路徑** | `unit_models/_units/speziale/czernihow/textures/czernihow.texture` |
-| **素體子網格** | `body`: as_light_body_01 (+2), `arms`: as_light_arms_01 (+1), `legs`: as_light_legs_01 (+2), `head`: as_light_head_03 (+1), `attachments`: strap_01, `hat`: hat_01 (+1) |
+| **素體子網格** | `body`: as_light_body_01 (+2), `arms`: as_light_arms_01 (+1), `legs`: as_light_legs_01 (+2), `head`: as_light_head_03 (+1), `hat`: hat_01 (+1) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_43, powderbag_44), `primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (strap_01), `equipment20` (powderbag_43, powderbag_44), `primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---

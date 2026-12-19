@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a5dbb72d18b82541b1a045f1a31ecdade014de6c6b9608ce63f75ca217d54eec`<br>Diffuse: `c9a8ae77c8e5ee0b409a0f1baf2615e40e978c3bcd820cd1491754d7bb9e4c1f`<br>Attachment: `8bf45c088330c2c67a190b86720c56eed9e56ab531d34f5b4a59a0fa430fd53c`<br>Normal: `84a00817d88a780638a0448958f2812df1790d0551fee6938d901232bbd917d0` |
 | **出處** | `rise_of_tang@1.0`/yueguohubenjishi(`milan`), `rise_of_tang@1.0`/yueguohubenjishi(`slave`) |
 | **皮膚路徑** | `unit_models/qinfengst/textures/yueguohuben.texture` |
-| **素體子網格** | `body`: body_01 (+2), `foot`: foot_01, `limbs`: limbs_01 (+1), `shou`: shou, `helmet`: helmet_02 (+3), `lizi`: lizi, `face`: face1 (+3), `huxinjing`: huxinjing, `attachments55`: zhuangshi_03 |
+| **素體子網格** | `body`: body_01 (+2), `foot`: foot_01, `limbs`: limbs_01 (+1), `shou`: shou, `helmet`: helmet_02 (+3), `lizi`: lizi, `face`: face1 (+3), `huxinjing`: huxinjing |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 140 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_02, spear_01), `hi_shield` (hi_shield_01, hi_shield_02, hi_shield_03, hi_shield_04, hi_shield_05, hi_shield_06)<br>配件貼圖：`unit_models/qinfengST/textures/BSzhongjiabingWQ.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_02, spear_01), `hi_shield` (hi_shield_01, hi_shield_02, hi_shield_03, hi_shield_04, hi_shield_05, hi_shield_06), `attachments55` (zhuangshi_03)<br>配件貼圖：`unit_models/qinfengST/textures/BSzhongjiabingWQ.texture` |
 
 ---

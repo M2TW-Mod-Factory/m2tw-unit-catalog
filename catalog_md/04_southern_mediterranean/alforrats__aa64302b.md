@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `aa64302bd31a44e395ded56f5e5c66d62abb9197c76d913e4fcb867972035bcc`<br>Diffuse: `ac6c32a8ba29973e3b25cbf50980f59f49368b08bf2b7f7053aec1fa165ecb18`<br>Attachment: `df9cf4aa46d799830d4527418a036095106d7074941750f6a766f66f2aab28ad`<br>Normal: `1a2f938cf8a8cc409eb0923bd88fc6615931a1c0f50265a48195b2881e828e4a` |
 | **出處** | `fall_of_constantinople@2.0.13`/alforrats(`merc`), `fall_of_constantinople@2.0.13`/alforrats(`slave`), `tsardoms@3.0.15`/alforrats(`achaia`), `tsardoms@3.0.15`/alforrats(`albania`), `tsardoms@3.0.15`/alforrats(`byzantium`), `tsardoms@3.0.15`/alforrats(`kantakouzenos`) ...（共 11 處） |
 | **皮膚路徑** | `unit_models/_units/athens/textures/alforrats.texture` |
-| **素體子網格** | `legs`: legs_01 (+1), `body`: body_1 (+3), `helmet`: bascinet1 (+4), `heads`: head1 (+3), `attachments2`: accesories |
+| **素體子網格** | `legs`: legs_01 (+1), `body`: body_1 (+3), `helmet`: bascinet1 (+4), `heads`: head1 (+3) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword), `primaryactive0` (spear), `shield0` (shield3, shield4)<br>配件貼圖：`unit_models/_Units/Athens/attachments/alforrats_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword), `attachments2` (accesories), `primaryactive0` (spear), `shield0` (shield3, shield4)<br>配件貼圖：`unit_models/_Units/Athens/attachments/alforrats_att.texture` |
 
 ---

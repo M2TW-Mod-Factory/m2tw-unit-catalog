@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `961c11d92bf68706ad082689784615eed3536ce48e2aa649c54c46536827315f`<br>Diffuse: `8682ea8bfa77ecc6aaafa01821887f417af721c2d3a8ba6198914a7faa7f985e`<br>Attachment: `8682ea8bfa77ecc6aaafa01821887f417af721c2d3a8ba6198914a7faa7f985e`<br>Normal: `64ac87fc2b8447ee4ddba9dd419f1c95b053829a337258348cee28077e451942` |
 | **出處** | `testw@2.02.2`/dres_raiders(`slave`), `testw@2.02.2`/dres_raiders(`timurids`) |
 | **皮膚路徑** | `unit_models/_units/danmer/textures/dm_tx.texture` |
-| **素體子網格** | `body`: ln_gothic_body_01, `arms`: ln_gothic_arms_03 (+3), `legs`: ln_gothic_legs_03 (+3), `boots`: Boots, `greaves 1`: Chitin_Greaves, `greaves 2`: Chitin_Greaves_01, `pauldron`: Chitin-Plates, `plates`: chitin_plate_armor, `bracers`: Bracers, `belt`: Belt, `scarf`: scarf_01 (+1), `neck`: Object01, `helm_chitin`: Tri A_M_Chitin_Helmet 3, `nozhny`: nozhny (+1) |
+| **素體子網格** | `body`: ln_gothic_body_01, `arms`: ln_gothic_arms_03 (+3), `legs`: ln_gothic_legs_03 (+3), `boots`: Boots, `greaves 1`: Chitin_Greaves, `greaves 2`: Chitin_Greaves_01, `pauldron`: Chitin-Plates, `plates`: chitin_plate_armor, `bracers`: Bracers, `belt`: Belt, `scarf`: scarf_01 (+1), `neck`: Object01, `helm_chitin`: Tri A_M_Chitin_Helmet 3 |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_23, sword primary_30), `shield` (sword_shield, sword_shield1)<br>配件貼圖：`unit_models/_Units/danmer/textures/dm_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_23, sword primary_30), `shield` (sword_shield, sword_shield1), `nozhny` (nozhny, nozhny01)<br>配件貼圖：`unit_models/_Units/danmer/textures/dm_tx.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a9aef20c1cae5582e58a96da0c00bb416b03cf75adf983e03fcd7b2d9a0cbdb6`<br>Diffuse: `5c529efe9ab3dadf25adefc178e5c3f58b0ff849c70a592e87d8b61a62ec843b`<br>Attachment: `5c529efe9ab3dadf25adefc178e5c3f58b0ff849c70a592e87d8b61a62ec843b`<br>Normal: `2ff3f30a7ebe3b0d7473e98dee3eefaa88719f014a22382ad1bfbcc293302732` |
 | **出處** | `bellum_crucis@7.0`/oglan(`emirs`) |
 | **皮膚路徑** | `unit_models/muslims/textures/yuldash.texture` |
-| **素體子網格** | `hands`: Hands01, `arms`: Arms 1 (+2), `body`: Body_04 (+2), `legs`: Legs_06 (+2), `attachments`: Plane01, `lacci`: Lacci, `helmet`: helmet_2 (+1), `head`: Head01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `hands`: Hands01, `arms`: Arms 1 (+2), `body`: Body_04 (+2), `legs`: Legs_06 (+2), `lacci`: Lacci, `helmet`: helmet_2 (+1), `head`: Head01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round fancy_01, arab round fancy_02, arab round fancy_03, arab round fancy_04, arab round fancy_05, arab round fancy_06), `primaryactive0` (long spear_41), `secondaryactive0` (mace secondary_43)<br>配件貼圖：`unit_models/muslims/textures/yuldash.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Plane01), `shield0` (arab round fancy_01, arab round fancy_02, arab round fancy_03, arab round fancy_04, arab round fancy_05, arab round fancy_06), `primaryactive0` (long spear_41), `secondaryactive0` (mace secondary_43)<br>配件貼圖：`unit_models/muslims/textures/yuldash.texture` |
 
 ---

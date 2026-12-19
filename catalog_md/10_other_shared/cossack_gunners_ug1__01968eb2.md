@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `01968eb266ef1e953a1bf304e5dd721cf70ed476b394d48644a78cd2ac769a2a`<br>Diffuse: `98e5ae6cb288629867b8109142a3f8163864b4b2309c7f90df8519f6009345d8`<br>Attachment: `8811fce2db1960d373a3e22bdf855b70d5183dfa84897eef5eefe14a7d0983a1`<br>Normal: `e7eecbf41c90b7f3987d20716274c351d765dec40e1ad90fdfdc8647429f5b74` |
 | **出處** | `roc_lma_ix@1.0`/cossack_gunners_ug1(`merc`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_kievan.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_HR_Arquebus_Medium` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_CR_Sword` (`charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping`, `die_refusing` 等 39 項)<br>`MTW2_HR_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (musket_30), `primaryactive1` (musket_31), `ramrod0` (hand ramrod_42), `equipment20` (powderhorn_46, powderhorn_47)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_russia_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (musket_30), `primaryactive1` (musket_31), `ramrod0` (hand ramrod_42), `equipment20` (powderhorn_46, powderhorn_47)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_russia_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `01968eb266ef1e953a1bf304e5dd721cf70ed476b394d48644a78cd2ac769a2a`<br>Diffuse: `98e5ae6cb288629867b8109142a3f8163864b4b2309c7f90df8519f6009345d8`<br>Attachment: `361dcb21c4130999fd72fe1e3835d0c38fa9c7d66dd07f66bec617a654172369`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `rocss_uno@1.0`/cossack_gunners_ug1(`merc`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_kievan.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_HR_Arquebus_Medium` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1` 等 56 項)<br>`MTW2_CR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (musket_30), `primaryactive1` (musket_31), `ramrod0` (hand ramrod_42), `equipment20` (powderhorn_46, powderhorn_47)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_russia_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (musket_30), `primaryactive1` (musket_31), `ramrod0` (hand ramrod_42), `equipment20` (powderhorn_46, powderhorn_47)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_russia_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `01968eb266ef1e953a1bf304e5dd721cf70ed476b394d48644a78cd2ac769a2a`<br>Diffuse: `98e5ae6cb288629867b8109142a3f8163864b4b2309c7f90df8519f6009345d8` |
 | **出處** | `sship@0.99b3`/cossack_gunners_ug1(`merc`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_kievan.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_HR_Arquebus_Medium` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1` 等 60 項)<br>`MTW2_CR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 101 項)<br>`MTW2_HR_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (musket_30), `primaryactive1` (musket_31), `ramrod0` (hand ramrod_42), `equipment20` (powderhorn_46, powderhorn_47)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_russia_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (musket_30), `primaryactive1` (musket_31), `ramrod0` (hand ramrod_42), `equipment20` (powderhorn_46, powderhorn_47)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_russia_diff.texture` |
 
 ---
 
@@ -86,8 +86,8 @@
 | **精準資產 SHA256** | Mesh: `01968eb266ef1e953a1bf304e5dd721cf70ed476b394d48644a78cd2ac769a2a`<br>Diffuse: `7b90ec694d2b92abafdd21ab322e6f4bb6f75da93c12c251237dc64248d9407f`<br>Normal: `d91bd487244ba2bbab01f8c16a0735080eacca5046f16a2343239e2b261591bf` |
 | **出處** | `sship@0.99b3`/cossack_gunners_ug1(`merc`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_russia.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_HR_Arquebus_Medium` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1` 等 60 項)<br>`MTW2_CR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 101 項)<br>`MTW2_HR_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (musket_30), `primaryactive1` (musket_31), `ramrod0` (hand ramrod_42), `equipment20` (powderhorn_46, powderhorn_47)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_russia_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (musket_30), `primaryactive1` (musket_31), `ramrod0` (hand ramrod_42), `equipment20` (powderhorn_46, powderhorn_47)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_russia_diff.texture` |
 
 ---

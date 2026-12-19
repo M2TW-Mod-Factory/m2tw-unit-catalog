@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `69fff07eea034ec0906a4a71f2b540c1b4197e51e9fc4896d27d5987acee7409`<br>Diffuse: `50361b9dfed7060560734c547fcba78feade1e2a855e28181470f53fd68f4642`<br>Attachment: `50361b9dfed7060560734c547fcba78feade1e2a855e28181470f53fd68f4642`<br>Normal: `e1dc5c2c57ce36892c802d2e30425768fc03a3cc237bfc3bc5ca05b0bf4b0a8a` |
 | **出處** | `testw@2.02.2`/alikr_warriors(`merc`), `testw@2.02.2`/alikr_warriors(`moors`), `testw@2.02.2`/alikr_warriors(`slave`), `testw@2.02.2`/alikr_warriors(`spain`), `testw@2.02.2`/dismounted_alikr_warriors(`merc`), `testw@2.02.2`/dismounted_alikr_warriors(`moors`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/_units/redguard/textures/alwr_tx.texture` |
-| **素體子網格** | `hands`: hands_06, `body`: Body_2_Trim_plain (+1), `attachments`: Sash (+1), `arms`: Arms_3 (+1), `legs`: Legs_03, `head`: B_N_Redguard_M_Neck (+3), `helmet`: scarf_01 (+1), `plash`: Box01 (+1) |
+| **素體子網格** | `hands`: hands_06, `body`: Body_2_Trim_plain (+1), `arms`: Arms_3 (+1), `legs`: Legs_03, `head`: B_N_Redguard_M_Neck (+3), `helmet`: scarf_01 (+1), `plash`: Box01 (+1) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 63 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive` (scimitar primary_38)<br>配件貼圖：`unit_models/_Units/redguard/textures/alwr_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Sash, Sash01), `primaryactive` (scimitar primary_38)<br>配件貼圖：`unit_models/_Units/redguard/textures/alwr_tx.texture` |
 
 ---

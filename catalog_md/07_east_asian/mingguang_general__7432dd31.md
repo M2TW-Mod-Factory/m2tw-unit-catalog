@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `7432dd3148ed4470dbba56125dff1c594d2e05acfddd1834f17e0f9f24845869`<br>Diffuse: `633fd46028e17b08f5f94538fa4ba22c9f01672827065c29ca83cb9df3058104`<br>Attachment: `226136b779014bd65a5fe16c36e6186f37555b61577b3ab740469cf19d8b85bb`<br>Normal: `d6e0feeb3dd0d734a655afa902bfcfbbff90ba926aec875defd624929e002aa8` |
 | **出處** | `hansoul_totalwar@1.0`/mingguang_general(`denmark`), `hansoul_totalwar@1.0`/mingguang_general(`england`), `hansoul_totalwar@1.0`/mingguang_general(`merc`), `hansoul_totalwar@1.0`/mingguang_general(`normans`), `hansoul_totalwar@1.0`/mingguang_general(`papal_states`), `hansoul_totalwar@1.0`/mingguang_general(`russia`) ...（共 9 處） |
 | **皮膚路徑** | `unit_models/qing/textures/xinshenjiying.texture` |
-| **素體子網格** | `dao`: dao, `huxin2`: huxin2, `maozi`: maozi, `kaijia`: kaijia, `weijing`: weijing, `maoying`: maoying, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `huxin`: huxin, `huxin3`: huxin3, `attachments5`: nozhni_01 |
+| **素體子網格** | `huxin2`: huxin2, `maozi`: maozi, `kaijia`: kaijia, `weijing`: weijing, `maoying`: maoying, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `huxin`: huxin, `huxin3`: huxin3 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01)<br>配件貼圖：`unit_models/qing/textures/mingjiangjunjunqizi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao), `attachments5` (nozhni_01), `shield0` (pole01)<br>配件貼圖：`unit_models/qing/textures/mingjiangjunjunqizi.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `d98d57a6769bbbb7469a1e99679fd8c9824d55845cfbdeefc41315cd95e6785b`<br>Diffuse: `09009778dcc2deb9c6e985a966f836e46aa4bf146be2ffe79bb294c5beabece4`<br>Normal: `4e3c00e7cbac5efcecef8fe414c24429f734b04912fa03fb95f22025a6e3c48c` |
 | **出處** | `1648_thirty_years_of_war@2.0`/kamisarden(`france`), `1648_thirty_years_of_war@2.0`/kamisarden(`slave`), `hansoul_totalwar@1.0`/helanhuangjiaweidui(`england`), `hansoul_totalwar@1.0`/helanhuangjiaweidui(`merc`), `hansoul_totalwar@1.0`/helanhuangjiaweidui(`portugal`) |
 | **皮膚路徑** | `unit_models/new_units/_france/kamisarden/textures/kamisarden.texture` |
-| **素體子網格** | `head`: head_01 (+5), `helmet`: helmet02 (+1), `arms`: rn_plate_arms_01, `attachments`: strap_01, `legs`: Legs_Mail_01, `attachments1`: Helmet_accent_02, `body`: rn_plate_body_01 |
+| **素體子網格** | `head`: head_01 (+5), `helmet`: helmet02 (+1), `arms`: rn_plate_arms_01, `legs`: Legs_Mail_01, `body`: rn_plate_body_01 |
 | **動作清單** | `MTW2_Halberd_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (strap_01), `primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47), `attachments1` (Helmet_accent_02)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
 
 ---

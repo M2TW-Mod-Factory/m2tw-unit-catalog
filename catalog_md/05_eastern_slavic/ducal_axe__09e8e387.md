@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `09e8e38778c2d9b7421d6fb7393ba405296dba7a2bf420f51536012b5ba09319`<br>Diffuse: `1d6072c2e37763b0e1bf76cc009bdc2790eee3b30e2fa415361446d1066f228e`<br>Attachment: `c432e2e1d02ad1173fca955ca7a81766c515e1373da441cbcd1a939a561e0548`<br>Normal: `9ea626c096b7fb997909055dd365a92762990e274163dcfa468c05da479f63b0` |
 | **出處** | `dlv_ext@6.2`/ducal_axe(`lit`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/lithuanian_ducal_axe/textures/mtw2_az_body_suit_eagle.texture` |
-| **素體子網格** | `helmet`: russian_helmet_light_01 (+3), `arms`: arms_Lmail_01 (+3), `hands`: hands_01, `head`: head_helmet_long _hair_01 (+3), `body`: L_mail_body_01 (+2), `legs`: legs_02 (+1), `attachments1`: accessories_02 (+2), `attachments3`: teeth |
+| **素體子網格** | `helmet`: russian_helmet_light_01 (+3), `arms`: arms_Lmail_01 (+3), `hands`: hands_01, `head`: head_helmet_long _hair_01 (+3), `body`: L_mail_body_01 (+2), `legs`: legs_02 (+1), `attachments3`: teeth |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 172 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `primaryactive0` (2h axe primary_12, 2h axe primary_14), `primaryactive1` (2h axe primary_15, 2h axe primary_16)<br>配件貼圖：`unit_models/_units/Lithuania/Lithuanian_Ducal_Axe/AttachmentSets/final aztec_aztecs_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `attachments1` (accessories_02, accessories_01, accessories_03), `primaryactive0` (2h axe primary_12, 2h axe primary_14), `primaryactive1` (2h axe primary_15, 2h axe primary_16)<br>配件貼圖：`unit_models/_units/Lithuania/Lithuanian_Ducal_Axe/AttachmentSets/final aztec_aztecs_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `09e8e38778c2d9b7421d6fb7393ba405296dba7a2bf420f51536012b5ba09319`<br>Diffuse: `1e185ced34b8e7b37271f33ebd3c078c2248f7245adb3bd21f87b633dc24dcda`<br>Attachment: `663b5530f9c202a20b58887f3b580b6fc0f9cc1b072200e2e62519cea1d22bac`<br>Normal: `6f857371173c045d310ac647b90eeb098da016a217c7b0e9cf237bb3a897570d` |
 | **出處** | `roc_lma_ix@1.0`/ducal_axe(`lithuania`), `roc_lma_ix@1.0`/ducal_axe(`poland`), `rocss_m2ex@1.00`/ducal_axe(`lithuania`), `rocss_m2ex@1.00`/ducal_axe(`poland`), `rocss_uno@1.0`/ducal_axe(`lithuania`), `rocss_uno@1.0`/ducal_axe(`poland`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/ducal_cavalry/textures/rn_half_5q_plate_aztecs.texture` |
-| **素體子網格** | `helmet`: russian_helmet_light_01 (+3), `arms`: arms_Lmail_01 (+3), `hands`: hands_01, `head`: head_helmet_long _hair_01 (+3), `body`: L_mail_body_01 (+2), `legs`: legs_02 (+1), `attachments1`: accessories_02 (+2), `attachments3`: teeth |
+| **素體子網格** | `helmet`: russian_helmet_light_01 (+3), `arms`: arms_Lmail_01 (+3), `hands`: hands_01, `head`: head_helmet_long _hair_01 (+3), `body`: L_mail_body_01 (+2), `legs`: legs_02 (+1), `attachments3`: teeth |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `primaryactive0` (2h axe primary_12, 2h axe primary_14), `primaryactive1` (2h axe primary_15, 2h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/final aztec_aztecs_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `attachments1` (accessories_02, accessories_01, accessories_03), `primaryactive0` (2h axe primary_12, 2h axe primary_14), `primaryactive1` (2h axe primary_15, 2h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/final aztec_aztecs_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `09e8e38778c2d9b7421d6fb7393ba405296dba7a2bf420f51536012b5ba09319`<br>Diffuse: `940d8e8d591e2c4cb61b7c254448b43f1d2afa72becc8e9f66985efe2bbc4a65`<br>Attachment: `663b5530f9c202a20b58887f3b580b6fc0f9cc1b072200e2e62519cea1d22bac`<br>Normal: `429d727b146ed9305a1b1b0196819fb2cd5b420ca1f14742cb2344d64ddd3024` |
 | **出處** | `roc_lma_ix@1.0`/ducal_axe_ug1(`lithuania`), `roc_lma_ix@1.0`/ducal_axe_ug1(`poland`), `rocss_m2ex@1.00`/ducal_axe_ug1(`lithuania`), `rocss_m2ex@1.00`/ducal_axe_ug1(`poland`), `rocss_uno@1.0`/ducal_axe_ug1(`lithuania`), `rocss_uno@1.0`/ducal_axe_ug1(`poland`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/ducal_cavalry/textures/rn_half_4q_plate_aztecs.texture` |
-| **素體子網格** | `helmet`: russian_helmet_light_01 (+3), `arms`: arms_Lmail_01 (+3), `hands`: hands_01, `head`: head_helmet_long _hair_01 (+3), `body`: L_mail_body_01 (+2), `legs`: legs_02 (+1), `attachments1`: accessories_02 (+2), `attachments3`: teeth |
+| **素體子網格** | `helmet`: russian_helmet_light_01 (+3), `arms`: arms_Lmail_01 (+3), `hands`: hands_01, `head`: head_helmet_long _hair_01 (+3), `body`: L_mail_body_01 (+2), `legs`: legs_02 (+1), `attachments3`: teeth |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `primaryactive0` (2h axe primary_12, 2h axe primary_14), `primaryactive1` (2h axe primary_15, 2h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/final aztec_aztecs_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `attachments1` (accessories_02, accessories_01, accessories_03), `primaryactive0` (2h axe primary_12, 2h axe primary_14), `primaryactive1` (2h axe primary_15, 2h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/final aztec_aztecs_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `09e8e38778c2d9b7421d6fb7393ba405296dba7a2bf420f51536012b5ba09319`<br>Diffuse: `2dc27934b819ec19995dcc3c53e869ca337b8590e2d1b4b959f21f3356f1d85d`<br>Attachment: `663b5530f9c202a20b58887f3b580b6fc0f9cc1b072200e2e62519cea1d22bac`<br>Normal: `311039c08895fc0278b235f21960181e5b9860f804d2fc0d4e3a2f5d9bfac299` |
 | **出處** | `sship@0.99b3`/ducal_axe(`lithuania`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/ducal_cavalry/textures/rn_half_5q_plate_aztecs.texture` |
-| **素體子網格** | `helmet`: russian_helmet_light_01 (+3), `arms`: arms_Lmail_01 (+3), `hands`: hands_01, `head`: head_helmet_long _hair_01 (+3), `body`: L_mail_body_01 (+2), `legs`: legs_02 (+1), `attachments1`: accessories_02 (+2), `attachments3`: teeth |
+| **素體子網格** | `helmet`: russian_helmet_light_01 (+3), `arms`: arms_Lmail_01 (+3), `hands`: hands_01, `head`: head_helmet_long _hair_01 (+3), `body`: L_mail_body_01 (+2), `legs`: legs_02 (+1), `attachments3`: teeth |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 197 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `primaryactive0` (2h axe primary_12, 2h axe primary_14), `primaryactive1` (2h axe primary_15, 2h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/final aztec_aztecs_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `attachments1` (accessories_02, accessories_01, accessories_03), `primaryactive0` (2h axe primary_12, 2h axe primary_14), `primaryactive1` (2h axe primary_15, 2h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/final aztec_aztecs_diff.texture` |
 
 ---
 
@@ -107,8 +107,8 @@
 | **精準資產 SHA256** | Mesh: `09e8e38778c2d9b7421d6fb7393ba405296dba7a2bf420f51536012b5ba09319`<br>Diffuse: `c217f6c09729b57880e50702879f5d0317d2f109cce30c9a58d91293b578f634`<br>Attachment: `663b5530f9c202a20b58887f3b580b6fc0f9cc1b072200e2e62519cea1d22bac`<br>Normal: `341f4187208b31a0cf1e8bbcd6378d40479b29f3b2e3a032b67c95fc2c338ee3` |
 | **出處** | `sship@0.99b3`/ducal_axe_ug1(`lithuania`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/ducal_cavalry/textures/rn_half_4q_plate_aztecs.texture` |
-| **素體子網格** | `helmet`: russian_helmet_light_01 (+3), `arms`: arms_Lmail_01 (+3), `hands`: hands_01, `head`: head_helmet_long _hair_01 (+3), `body`: L_mail_body_01 (+2), `legs`: legs_02 (+1), `attachments1`: accessories_02 (+2), `attachments3`: teeth |
+| **素體子網格** | `helmet`: russian_helmet_light_01 (+3), `arms`: arms_Lmail_01 (+3), `hands`: hands_01, `head`: head_helmet_long _hair_01 (+3), `body`: L_mail_body_01 (+2), `legs`: legs_02 (+1), `attachments3`: teeth |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 197 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `primaryactive0` (2h axe primary_12, 2h axe primary_14), `primaryactive1` (2h axe primary_15, 2h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/final aztec_aztecs_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `attachments1` (accessories_02, accessories_01, accessories_03), `primaryactive0` (2h axe primary_12, 2h axe primary_14), `primaryactive1` (2h axe primary_15, 2h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/final aztec_aztecs_diff.texture` |
 
 ---

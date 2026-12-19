@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `0f0b1c262d4c02cd764cd5f27e67d48d7a7cad153d3712f66d3f2756a679d8d7`<br>Diffuse: `d4067eaa4ef7fed6eff21d32c2e113a2cc06dc24ff4d1803fd813cd22688ea06`<br>Attachment: `d4067eaa4ef7fed6eff21d32c2e113a2cc06dc24ff4d1803fd813cd22688ea06`<br>Normal: `587b18a04a0765baf607ee669623a5761bf16769846acbf1e7690c5b5f724975` |
 | **出處** | `bellum_crucis@7.0`/gran_maestro_alc(`merc`) |
 | **皮膚路徑** | `unit_models/gran_maestri_ordini/textures/gm_alc_diff.texture` |
-| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `attachments2`: knie_a, `fodero`: fodero, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
+| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `primaryactive0` (sword primary_28)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_alc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `attachments2` (knie_a), `primaryactive0` (sword primary_28), `fodero` (fodero)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_alc_diff.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `0f0b1c262d4c02cd764cd5f27e67d48d7a7cad153d3712f66d3f2756a679d8d7`<br>Diffuse: `285a26a796ae965a2f0bf8a095fa2c5935f16f815af00cbde6019263a081548a`<br>Attachment: `285a26a796ae965a2f0bf8a095fa2c5935f16f815af00cbde6019263a081548a`<br>Normal: `587b18a04a0765baf607ee669623a5761bf16769846acbf1e7690c5b5f724975` |
 | **出處** | `bellum_crucis@7.0`/gran_maestro_avz(`merc`) |
 | **皮膚路徑** | `unit_models/gran_maestri_ordini/textures/gm_avz_diff.texture` |
-| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `attachments2`: knie_a, `fodero`: fodero, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
+| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `primaryactive0` (sword primary_28)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_avz_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `attachments2` (knie_a), `primaryactive0` (sword primary_28), `fodero` (fodero)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_avz_diff.texture` |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `0f0b1c262d4c02cd764cd5f27e67d48d7a7cad153d3712f66d3f2756a679d8d7`<br>Diffuse: `a68910edf435525fff98327ceddb6ff7cfd595e1eebf0868a2462ce266d22a44`<br>Attachment: `a68910edf435525fff98327ceddb6ff7cfd595e1eebf0868a2462ce266d22a44`<br>Normal: `587b18a04a0765baf607ee669623a5761bf16769846acbf1e7690c5b5f724975` |
 | **出處** | `bellum_crucis@7.0`/gran_maestro_cal(`merc`) |
 | **皮膚路徑** | `unit_models/gran_maestri_ordini/textures/gm_cal_diff.texture` |
-| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `attachments2`: knie_a, `fodero`: fodero, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
+| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `primaryactive0` (sword primary_28)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_cal_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `attachments2` (knie_a), `primaryactive0` (sword primary_28), `fodero` (fodero)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_cal_diff.texture` |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `0f0b1c262d4c02cd764cd5f27e67d48d7a7cad153d3712f66d3f2756a679d8d7`<br>Diffuse: `9c5016c92ec6d46b84427da12938398e7fa7a298fea2df5c3b7e0b07170f2109`<br>Attachment: `9c5016c92ec6d46b84427da12938398e7fa7a298fea2df5c3b7e0b07170f2109`<br>Normal: `587b18a04a0765baf607ee669623a5761bf16769846acbf1e7690c5b5f724975` |
 | **出處** | `bellum_crucis@7.0`/gran_maestro_laz(`merc`) |
 | **皮膚路徑** | `unit_models/gran_maestri_ordini/textures/gm_laz_diff.texture` |
-| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `attachments2`: knie_a, `fodero`: fodero, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
+| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `primaryactive0` (sword primary_28)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_laz_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `attachments2` (knie_a), `primaryactive0` (sword primary_28), `fodero` (fodero)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_laz_diff.texture` |
 
 ---
 
@@ -92,9 +92,9 @@
 | **精準資產 SHA256** | Mesh: `0f0b1c262d4c02cd764cd5f27e67d48d7a7cad153d3712f66d3f2756a679d8d7`<br>Diffuse: `7c3e729c00d2e2cf1ddf4825cd52041b2fc050752105d1ffd779911d3983c5e8`<br>Attachment: `7c3e729c00d2e2cf1ddf4825cd52041b2fc050752105d1ffd779911d3983c5e8`<br>Normal: `587b18a04a0765baf607ee669623a5761bf16769846acbf1e7690c5b5f724975` |
 | **出處** | `bellum_crucis@7.0`/gran_maestro_mon(`merc`) |
 | **皮膚路徑** | `unit_models/gran_maestri_ordini/textures/gm_mon_diff.texture` |
-| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `attachments2`: knie_a, `fodero`: fodero, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
+| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `primaryactive0` (sword primary_28)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_mon_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `attachments2` (knie_a), `primaryactive0` (sword primary_28), `fodero` (fodero)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_mon_diff.texture` |
 
 ---
 
@@ -110,9 +110,9 @@
 | **精準資產 SHA256** | Mesh: `0f0b1c262d4c02cd764cd5f27e67d48d7a7cad153d3712f66d3f2756a679d8d7`<br>Diffuse: `1c49b29c5cb78ca62b31157d2bcc1bb04fc401833d476f4b1e763919ff8a386f`<br>Attachment: `1c49b29c5cb78ca62b31157d2bcc1bb04fc401833d476f4b1e763919ff8a386f`<br>Normal: `587b18a04a0765baf607ee669623a5761bf16769846acbf1e7690c5b5f724975` |
 | **出處** | `bellum_crucis@7.0`/gran_maestro_psp(`merc`) |
 | **皮膚路徑** | `unit_models/gran_maestri_ordini/textures/gm_psp_diff.texture` |
-| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `attachments2`: knie_a, `fodero`: fodero, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
+| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `primaryactive0` (sword primary_28)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_psp_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `attachments2` (knie_a), `primaryactive0` (sword primary_28), `fodero` (fodero)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_psp_diff.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `0f0b1c262d4c02cd764cd5f27e67d48d7a7cad153d3712f66d3f2756a679d8d7`<br>Diffuse: `364f3000b0fb1c130e7432e8e57c3942a4a7ced59ee422d6ef345dcacaa85dfa`<br>Attachment: `364f3000b0fb1c130e7432e8e57c3942a4a7ced59ee422d6ef345dcacaa85dfa`<br>Normal: `587b18a04a0765baf607ee669623a5761bf16769846acbf1e7690c5b5f724975` |
 | **出處** | `bellum_crucis@7.0`/gran_maestro_sep(`merc`) |
 | **皮膚路徑** | `unit_models/gran_maestri_ordini/textures/gm_sep_diff.texture` |
-| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `attachments2`: knie_a, `fodero`: fodero, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
+| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `primaryactive0` (sword primary_28)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_sep_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `attachments2` (knie_a), `primaryactive0` (sword primary_28), `fodero` (fodero)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_sep_diff.texture` |
 
 ---
 
@@ -146,9 +146,9 @@
 | **精準資產 SHA256** | Mesh: `0f0b1c262d4c02cd764cd5f27e67d48d7a7cad153d3712f66d3f2756a679d8d7`<br>Diffuse: `e61c42b28e804d4678cf4b9697568277bd70db1fd43dc9b6e25e88b3b8e343fa`<br>Attachment: `e61c42b28e804d4678cf4b9697568277bd70db1fd43dc9b6e25e88b3b8e343fa`<br>Normal: `587b18a04a0765baf607ee669623a5761bf16769846acbf1e7690c5b5f724975` |
 | **出處** | `bellum_crucis@7.0`/gran_maestro_snt(`merc`) |
 | **皮膚路徑** | `unit_models/gran_maestri_ordini/textures/gm_snt_diff.texture` |
-| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `attachments2`: knie_a, `fodero`: fodero, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
+| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `primaryactive0` (sword primary_28)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_snt_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `attachments2` (knie_a), `primaryactive0` (sword primary_28), `fodero` (fodero)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_snt_diff.texture` |
 
 ---
 
@@ -164,8 +164,8 @@
 | **精準資產 SHA256** | Mesh: `0f0b1c262d4c02cd764cd5f27e67d48d7a7cad153d3712f66d3f2756a679d8d7`<br>Diffuse: `a683f55fd819f8c24f632d52f713de5100b0eec724136a80111fc551c1ba95b7`<br>Attachment: `a683f55fd819f8c24f632d52f713de5100b0eec724136a80111fc551c1ba95b7`<br>Normal: `587b18a04a0765baf607ee669623a5761bf16769846acbf1e7690c5b5f724975` |
 | **出處** | `bellum_crucis@7.0`/gran_maestro_tem(`merc`) |
 | **皮膚路徑** | `unit_models/gran_maestri_ordini/textures/gm_tem_diff.texture` |
-| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `attachments2`: knie_a, `fodero`: fodero, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
+| **素體子網格** | `head_protection`: head_protection_02, `head`: head_02, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: Body2, `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci, `mantello`: mantello_01, `helm`: ritterbruder helms_40, `catena`: catena |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `primaryactive0` (sword primary_28)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_tem_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_Templ_02), `attachments2` (knie_a), `primaryactive0` (sword primary_28), `fodero` (fodero)<br>配件貼圖：`unit_models/Gran_maestri_ordini/textures/gm_tem_diff.texture` |
 
 ---

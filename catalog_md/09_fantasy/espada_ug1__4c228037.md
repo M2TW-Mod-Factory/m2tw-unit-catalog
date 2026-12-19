@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `4c22803796f6b9fcd2e3bd2d17e2729f9b36d7d2e737df7a7ae8faa3e60b6307`<br>Diffuse: `d0d567ea74dd6117a8f1bb7bae7bfe7530dd770baa3ec6645693f1925a558ed7`<br>Attachment: `67e3ac8aed77bf06449075e9af5e374d4ac61c61c2d3527fff53f9fb0fd0e044`<br>Normal: `0701f338adaf2a11d56a8da718d9ee5d15b91067b81cb763452bbaf79632abcb` |
 | **出處** | `thera@4.0`/espada_ug1(`merc`), `thera@4.0`/espada_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/daci/textures/pole_paded_spearman_armor.texture` |
-| **素體子網格** | `legs`: legs 09 (+2), `head`: head_08 (+6), `arms`: arms_Lmail_01 (+2), `body`: L_mail_body_01 (+2), `hands`: hands_06, `attachments1`: Plane01 (+1), `helmet`: Hat_02 (+5) |
+| **素體子網格** | `legs`: legs 09 (+2), `head`: head_08 (+6), `arms`: arms_Lmail_01 (+2), `body`: L_mail_body_01 (+2), `hands`: hands_06, `helmet`: Hat_02 (+5) |
 | **動作清單** | `MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 191 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `shield0` (lithuanian plain_101, lithuanian plain_102, lithuanian plain_103, lithuanian plain_104, lithuanian plain_105, lithuanian plain_106), `primaryactive0` (sword primary_1)<br>配件貼圖：`unit_models/_units/daci/attachmentsets/baltic_paded_spear_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `attachments1` (Plane01, accessories_01), `shield0` (lithuanian plain_101, lithuanian plain_102, lithuanian plain_103, lithuanian plain_104, lithuanian plain_105, lithuanian plain_106), `primaryactive0` (sword primary_1)<br>配件貼圖：`unit_models/_units/daci/attachmentsets/baltic_paded_spear_diff.texture` |
 
 ---

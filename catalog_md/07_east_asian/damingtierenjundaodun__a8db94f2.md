@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `a8db94f2e03623e674c93057af2494ae513dc3ef7856944e2b76b2c63cdc4c37`<br>Diffuse: `da43a322e88e5c079ca6ccefdf4db1098e648cf0a65c1bd66f93ed619e210704`<br>Attachment: `7c8b1670cae44f2ba641952c0ae0415829cd90adeb0f1e309a192cff9d24be91`<br>Normal: `5b5626c7f7cb2dbdf3e0da868bf19c22a0bb3b913da1623ce73b2b8e4bab6a10` |
 | **出處** | `hansoul_totalwar@1.0`/damingtierenjundaodun(`merc`), `hansoul_totalwar@1.0`/damingtierenjundaodun(`slave`), `hansoul_totalwar@1.0`/tierenweidui(`merc`), `hansoul_totalwar@1.0`/tierenweidui(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/damingtierenjun.texture` |
-| **素體子網格** | `dun01`: dun01, `mianju`: mianju, `hongying`: hongying, `attachments3`: belt1, `kaijia`: kaijia, `shou`: shou, `xuezi`: xuezi, `toukui`: toukui, `head`: face_03 |
+| **素體子網格** | `dun01`: dun01, `mianju`: mianju, `hongying`: hongying, `kaijia`: kaijia, `shou`: shou, `xuezi`: xuezi, `toukui`: toukui, `head`: face_03 |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/damingtierenjun1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (primary weapon), `attachments3` (belt1)<br>配件貼圖：`unit_models/qing/textures/damingtierenjun1.texture` |
 
 ---

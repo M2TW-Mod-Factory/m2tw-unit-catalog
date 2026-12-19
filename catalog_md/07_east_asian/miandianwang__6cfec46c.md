@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `6cfec46c0609ce7b0fed4e5c31f934e5d619e4f01837153f4eef53c99411808f`<br>Diffuse: `1e110ed9bbff88b897cef5dca7637c608303f02a27eabb37dc85b798466f0b78`<br>Attachment: `f836ef2c6cb076414a91ccfe330c0728adb60dd21242b0c2251f55668b914d38`<br>Normal: `04f27bed77a604c41674863b49690413c9d2698b7a66257259f21858c3ed8316` |
 | **出處** | `hansoul_totalwar@1.0`/miandianqibing(`merc`), `hansoul_totalwar@1.0`/miandianqibing(`slave`), `hansoul_totalwar@1.0`/miandianwang(`merc`), `hansoul_totalwar@1.0`/miandianwang(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/miandianwang.texture` |
-| **素體子網格** | `head`: face_03 (+5), `foot`: foot_01, `body`: body3, `plane`: Plane_01, `attachments5`: nozhni_01, `ling`: ling_01, `tou`: tou |
+| **素體子網格** | `head`: face_03 (+5), `foot`: foot_01, `body`: body3, `plane`: Plane_01, `ling`: ling_01, `tou`: tou |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/AZAQ_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/AZAQ_Archers.texture` |
 
 ---

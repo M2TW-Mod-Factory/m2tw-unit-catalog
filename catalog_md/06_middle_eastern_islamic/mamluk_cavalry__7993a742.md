@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `7993a742a6299f4bafd1ed80c831041fbb50894efcb7237fcdf19edd17090aa5`<br>Diffuse: `cf79216b837e3dd263e7f01433bcb9000e761d46463fdd39872361ccaea03c47`<br>Attachment: `8c236dd2a42ab90b6f3727c961d1c52a20b489c21795dc4f0a414561a0cb364e`<br>Normal: `fadf779cd581676d58bfa437ba7fcb14a4446edd590446ce69b15afa2d444eb8` |
 | **出處** | `roc_lma_ix@1.0`/mamluk_cavalry(`egypt`), `roc_lma_ix@1.0`/mamluk_cavalry(`slave`), `rocss_m2ex@1.00`/mamluk_cavalry(`egypt`), `rocss_m2ex@1.00`/mamluk_cavalry(`slave`), `rocss_uno@1.0`/mamluk_cavalry(`egypt`), `rocss_uno@1.0`/mamluk_cavalry(`slave`) ...（共 9 處） |
 | **皮膚路徑** | `unit_models/_units/karamanids/textures/mamluk_cavalry.texture` |
-| **素體子網格** | `helmet`: helmet_01 (+1), `head`: head_01 (+3), `body`: body01 (+2), `boots`: boot01 (+2), `gauntlets`: gauntlets01 (+2), `stirrup`: stirrup1 |
+| **素體子網格** | `helmet`: helmet_01 (+1), `head`: head_01 (+3), `body`: body01 (+2), `boots`: boot01 (+2), `gauntlets`: gauntlets01 (+2) |
 | **動作清單** | `MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 85 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear01, spear02), `shieldbase` (shield_base), `shieldhandle` (shield_handle), `shields` (shield_01, shield_02, shield_03, shield_04), `secondaryactive0` (sword_01), `scabbard` (scabbard_01)<br>配件貼圖：`unit_models/_Units/karamanids/attachments/mamluk_cavalry_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear01, spear02), `shieldbase` (shield_base), `shieldhandle` (shield_handle), `shields` (shield_01, shield_02, shield_03, shield_04), `stirrup` (stirrup1), `secondaryactive0` (sword_01), `scabbard` (scabbard_01)<br>配件貼圖：`unit_models/_Units/karamanids/attachments/mamluk_cavalry_att.texture` |
 
 ---

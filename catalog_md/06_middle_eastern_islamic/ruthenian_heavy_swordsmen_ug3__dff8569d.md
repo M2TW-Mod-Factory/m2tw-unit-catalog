@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `dff8569dee3750d90a03ec705d99df726a49ba801ca81db546c994b06e868e99`<br>Diffuse: `5d34c1c028f3956dc18a90738f5e9f00015663dc5f209cb8bb5f0ab2a3da6fb8`<br>Attachment: `c8f0131987e6deea287999e736633abe986dcd78b24234a4f568459a36257b32`<br>Normal: `c5847a9cd82a04e51030a8082f18eb8de545c7ad557284d6c5b222e39e772b33` |
 | **出處** | `crpfr@1.0`/ruthenian_heavy_swordsmen_ug3(`egypt`) |
 | **皮膚路徑** | `unit_models/_units/ee_bekhtera_heavy_lamellar/textures/ee_bekhtera_heavy_lamellar_turov.texture` |
-| **素體子網格** | `body`: body_01, `legs`: leg armour_01, `arms`: arms_armour-01, `attachments`: armour_plates_01 (+1), `head`: head_mask_02 (+4) |
+| **素體子網格** | `body`: body_01, `legs`: leg armour_01, `arms`: arms_armour-01, `head`: head_mask_02 (+4) |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 208 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (2h sword_50), `primaryactive1` (2h sword_51, 2h sword_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (armour_plates_01, armour_plates_02), `primaryactive0` (2h sword_50), `primaryactive1` (2h sword_51, 2h sword_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_hre_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `dff8569dee3750d90a03ec705d99df726a49ba801ca81db546c994b06e868e99`<br>Diffuse: `daf126093461bcaeba6bc59e3c594583cbf14bf60ad339015c864a9bf4f581c9`<br>Attachment: `c8f0131987e6deea287999e736633abe986dcd78b24234a4f568459a36257b32`<br>Normal: `c5847a9cd82a04e51030a8082f18eb8de545c7ad557284d6c5b222e39e772b33` |
 | **出處** | `crpfr@1.0`/ruthenian_heavy_swordsmen_ug3(`moors`) |
 | **皮膚路徑** | `unit_models/_units/ee_bekhtera_heavy_lamellar/textures/ee_bekhtera_heavy_lamellar_smolensk.texture` |
-| **素體子網格** | `body`: body_01, `legs`: leg armour_01, `arms`: arms_armour-01, `attachments`: armour_plates_01 (+1), `head`: head_mask_02 (+4) |
+| **素體子網格** | `body`: body_01, `legs`: leg armour_01, `arms`: arms_armour-01, `head`: head_mask_02 (+4) |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 208 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (2h sword_50), `primaryactive1` (2h sword_51, 2h sword_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (armour_plates_01, armour_plates_02), `primaryactive0` (2h sword_50), `primaryactive1` (2h sword_51, 2h sword_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_hre_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `dff8569dee3750d90a03ec705d99df726a49ba801ca81db546c994b06e868e99`<br>Diffuse: `d5aefd8e056bc10dcbda7faee2db2f7dea9b450cf4fc82dc8c5e28c26905cf5b`<br>Attachment: `c8f0131987e6deea287999e736633abe986dcd78b24234a4f568459a36257b32`<br>Normal: `c5847a9cd82a04e51030a8082f18eb8de545c7ad557284d6c5b222e39e772b33` |
 | **出處** | `crpfr@1.0`/ruthenian_heavy_swordsmen_ug3(`timurids`) |
 | **皮膚路徑** | `unit_models/_units/ee_bekhtera_heavy_lamellar/textures/ee_bekhtera_heavy_lamellar_galicia.texture` |
-| **素體子網格** | `body`: body_01, `legs`: leg armour_01, `arms`: arms_armour-01, `attachments`: armour_plates_01 (+1), `head`: head_mask_02 (+4) |
+| **素體子網格** | `body`: body_01, `legs`: leg armour_01, `arms`: arms_armour-01, `head`: head_mask_02 (+4) |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 208 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (2h sword_50), `primaryactive1` (2h sword_51, 2h sword_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (armour_plates_01, armour_plates_02), `primaryactive0` (2h sword_50), `primaryactive1` (2h sword_51, 2h sword_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_hre_diff.texture` |
 
 ---
 
@@ -86,8 +86,8 @@
 | **精準資產 SHA256** | Mesh: `dff8569dee3750d90a03ec705d99df726a49ba801ca81db546c994b06e868e99`<br>Diffuse: `9ec1d3ee775aef3e5165fca9ecb607f89f12435823f83183919597dd4d6e4037`<br>Attachment: `c8f0131987e6deea287999e736633abe986dcd78b24234a4f568459a36257b32`<br>Normal: `c5847a9cd82a04e51030a8082f18eb8de545c7ad557284d6c5b222e39e772b33` |
 | **出處** | `crpfr@1.0`/ruthenian_heavy_swordsmen_ug3(`turks`) |
 | **皮膚路徑** | `unit_models/_units/ee_bekhtera_heavy_lamellar/textures/ee_bekhtera_heavy_lamellar_riazan.texture` |
-| **素體子網格** | `body`: body_01, `legs`: leg armour_01, `arms`: arms_armour-01, `attachments`: armour_plates_01 (+1), `head`: head_mask_02 (+4) |
+| **素體子網格** | `body`: body_01, `legs`: leg armour_01, `arms`: arms_armour-01, `head`: head_mask_02 (+4) |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 208 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (2h sword_50), `primaryactive1` (2h sword_51, 2h sword_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (armour_plates_01, armour_plates_02), `primaryactive0` (2h sword_50), `primaryactive1` (2h sword_51, 2h sword_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_hre_diff.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `af4473ec9f9c9b1992f50db4345d8bbae66f8dd54207d95ee6f3bf87fdec1bf3`<br>Diffuse: `39a65876ce0f6b3a677cad66ca9d88a9c07bad3e5288959dadccd3293f040976`<br>Attachment: `7cef36bed51a2b2194f53c4f29d2d0623e906b29fb2dd869129f33b653e6e84c`<br>Normal: `5a831bf7e38013671c50c36add14f5be47b6caf8e205f75c358479a5f03ca2f2` |
 | **出處** | `sigh_of_empire@1.0`/baqilianjun(`byzantium`), `sigh_of_empire@1.0`/baqilianjun(`merc`), `sigh_of_empire@1.0`/baqilianjun(`slave`) |
 | **皮膚路徑** | `unit_models/_units/baqi/textures/lianjun_rifle.texture` |
-| **素體子網格** | `head`: face_01 (+3), `body`: body1 (+1), `maozi`: maozi, `limbs`: limbs (+1), `foot`: foot_02 (+1), `ling`: ling_01, `zhifu`: zhifu, `attachments55`: zhuangshi_01 (+3), `zidanhe`: zidanhe |
+| **素體子網格** | `head`: face_01 (+3), `body`: body1 (+1), `maozi`: maozi, `limbs`: limbs (+1), `foot`: foot_02 (+1), `ling`: ling_01, `zhifu`: zhifu, `zidanhe`: zidanhe |
 | **動作清單** | `MTW2_Fast_Musket_3` (`attack_missile_ready`, `attack_missile_reload`, `attack_missile_reload_extended`, `default`, `run`, `stand_a_idle`)<br>`MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 154 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (snide1), `secondaryactive0` (snide2)<br>配件貼圖：`unit_models/_Units/Huai/textures/wuqiheji.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (snide1), `secondaryactive0` (snide2), `attachments55` (zhuangshi_01, zhuangshi_02, zhuangshi_04, zhuangshi_03)<br>配件貼圖：`unit_models/_Units/Huai/textures/wuqiheji.texture` |
 
 ---

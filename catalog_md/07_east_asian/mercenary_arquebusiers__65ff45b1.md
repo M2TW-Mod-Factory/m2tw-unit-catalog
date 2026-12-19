@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `65ff45b1cc09aecaae01c85cacef563e214250f34b67cbfcffe13e7a866c491c`<br>Diffuse: `61a3cf27eee957ef4438a46632638e07472f4ad0a1b70eed309e377a550030a0`<br>Normal: `8a245b690975667b85078d10e9b891a1e9ee1c969764101eff03c4f5d7e2392d` |
 | **出處** | `hansoul_totalwar@1.0`/mercenary_arquebusiers(`Zhungeer`), `hansoul_totalwar@1.0`/mercenary_arquebusiers(`slave`) |
 | **皮膚路徑** | `unit_models/_units/kkhitai/textures/heavy_sword.texture` |
-| **素體子網格** | `body`: body_04 (+1), `legs`: nogi_01 (+2), `head`: head_01 (+1), `attachments`: kosi_01, `helmet`: helmet_07 (+1), `cape`: Cape_01 (+1) |
+| **素體子網格** | `body`: body_04 (+1), `legs`: nogi_01 (+2), `head`: head_01 (+1), `helmet`: helmet_07 (+1), `cape`: Cape_01 (+1) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 71 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (hi_shield_02, hi_shield_03), `primaryactive0` (spear_04, spear_05), `secondaryactive0` (bulava_01)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (kosi_01), `shield0` (hi_shield_02, hi_shield_03), `primaryactive0` (spear_04, spear_05), `secondaryactive0` (bulava_01)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_merc_diff.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `c948fdd06178340f2b3ec7f3fba671786bd404f0bc793d85a228e91484d0dcce`<br>Diffuse: `5afcbe08455403e7a202b146bf27de080a971bdbf1345471141e7e28195e761c`<br>Attachment: `5afcbe08455403e7a202b146bf27de080a971bdbf1345471141e7e28195e761c`<br>Normal: `caa6d9116b8e5d0a43823dae8c4119c0fdfcf3d6ea0d6d64a8a31f45b67b442d` |
 | **出處** | `bellum_crucis@7.0`/naffatun(`merc`) |
 | **皮膚路徑** | `unit_models/muslims/textures/islam_speciale.texture` |
-| **素體子網格** | `helm`: helm_01 (+1), `turbante`: turbante_01 (+1), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `collo`: collo, `body`: body_01 (+2), `interno`: interno, `hands`: hands_01, `legs`: Legs_01 (+1), `attachments`: Sash_01 (+1), `sacchetto`: sacchetto, `borraccia`: borraccia |
+| **素體子網格** | `helm`: helm_01 (+1), `turbante`: turbante_01 (+1), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `collo`: collo, `body`: body_01 (+2), `interno`: interno, `hands`: hands_01, `legs`: Legs_01 (+1), `sacchetto`: sacchetto, `borraccia`: borraccia |
 | **動作清單** | `MTW2_Fast_Pilum` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (nafta), `secondaryactive0` (scimitar secondary_14)<br>配件貼圖：`unit_models/muslims/textures/islam_speciale.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Sash_01, Sash_02), `primaryactive0` (nafta), `secondaryactive0` (scimitar secondary_14)<br>配件貼圖：`unit_models/muslims/textures/islam_speciale.texture` |
 
 ---

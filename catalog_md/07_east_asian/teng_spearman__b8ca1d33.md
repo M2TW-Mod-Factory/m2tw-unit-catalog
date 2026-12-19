@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `b8ca1d3311c925544c86b4f5d90272cbed91f48e1625c315373f6dc8e381517d`<br>Diffuse: `6dde5469deb23b2f740ce213417d0c7d8faf22b622a975d0a2c9db032d944655`<br>Attachment: `6dde5469deb23b2f740ce213417d0c7d8faf22b622a975d0a2c9db032d944655`<br>Normal: `bbe03b28e28341c8d00ad9d02bacc0d8941d5d619395e12dd9da2e0d45cf3072` |
 | **出處** | `hansoul_totalwar@1.0`/teng_spearman(`poland`), `hansoul_totalwar@1.0`/teng_spearman(`slave`) |
 | **皮膚路徑** | `unit_models/zheng/textures/zheng_regular.texture` |
-| **素體子網格** | `head`: head_4 (+3), `helmet`: Helmet_01, `attachments1`: shoulder, `jia`: jia_02 (+1), `waiyi`: waiyi (+4), `arms`: Arm4, `legs`: leg_01 (+2), `caoxie`: caoxie2, `daizi`: daizi (+2), `toukui`: toukui2 (+2) |
+| **素體子網格** | `head`: head_4 (+3), `helmet`: Helmet_01, `jia`: jia_02 (+1), `waiyi`: waiyi (+4), `arms`: Arm4, `legs`: leg_01 (+2), `caoxie`: caoxie2, `daizi`: daizi (+2), `toukui`: toukui2 (+2) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_01, shield_02, shield_03, shield_04, shield_05, shield_06)<br>配件貼圖：`unit_models/zheng/textures/zheng_regular.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder), `primaryactive0` (sablia_01), `shield` (shield_01, shield_02, shield_03, shield_04, shield_05, shield_06)<br>配件貼圖：`unit_models/zheng/textures/zheng_regular.texture` |
 
 ---

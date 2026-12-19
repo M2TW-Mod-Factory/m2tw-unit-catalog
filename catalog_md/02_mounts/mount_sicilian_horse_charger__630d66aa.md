@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `630d66aac6fccbe85214f35f00b41f3a2c033a33b9551742e4cefae712057cba`<br>Diffuse: `54e5ae55a4d69deec963397caf87a885c7742971a83273366a812edcf5fb7498`<br>Normal: `0583b57267952fc969116a477379243444f38041b6e2d611a24cf56f525c1ddd` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_sicilian_horse_charger(`milan`), `fall_of_constantinople@2.0.13`/mount_sicilian_horse_charger(`slave`), `fall_of_constantinople@2.0.13`/mount_sicilian_horse_charger(`trinacria`), `tsardoms@3.0.15`/mount_sicilian_horse_charger(`milan`), `tsardoms@3.0.15`/mount_sicilian_horse_charger(`slave`), `tsardoms@3.0.15`/mount_sicilian_horse_charger(`trinacria`) |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/sicilian_armoured_horse.texture` |
-| **素體子網格** | `attachments3`: svertok_03 (+2), `attachments2`: sumka_02 (+1), `attachments4`: meshok_02 (+1), `body`: light_horce_06 (+5), `sella`: sella_01 (+1), `attachments`: barded1 (+4), `attachments5`: cause_1 (+1) |
+| **素體子網格** | `body`: light_horce_06 (+5), `sella`: sella_01 (+1) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (flaga_01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (svertok_03, svertok_02, svertok_01), `attachments2` (sumka_02, sumka_01), `primaryactive0` (flaga_01), `attachments4` (meshok_02, meshok_01), `attachments` (barded1, barded2, barded3, barded4, barded5), `attachments5` (cause_1, cause_2)<br>配件貼圖：無 |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `bb3f8d90a3bc86df1b1794272fe59e36b517ecadbc73d76e3bd91c42caf11bc0`<br>Diffuse: `56154d598ad510f83ebf894e15ad5bc49e75cca266887620e51d445b50cf1378`<br>Attachment: `46acac51b8de89329f81b7f4bacd67f0922cee6579fea2d48b0d43280e7b764a`<br>Normal: `fce24969b3a68439894c52c02a7d3c6e77d384287166c113a19168f8fe670631` |
 | **出處** | `hansoul_totalwar@1.0`/chuangjungon(`france`), `hansoul_totalwar@1.0`/chuangjungon(`merc`), `hansoul_totalwar@1.0`/chuangjungon(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/chuangjunbubing.texture` |
-| **素體子網格** | `dao`: dao02, `attachments4`: kolchan_D_O_light_03, `attachments2`: saadak_1, `belt`: belt_01, `hongling`: hongling, `boy`: boy, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui |
+| **素體子網格** | `belt`: belt_01, `hongling`: hongling, `boy`: boy, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui |
 | **動作清單** | `MTW2_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2` 等 115 項)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao02), `secondaryactive0` (sablia_01), `attachments4` (kolchan_D_O_light_03), `attachments2` (saadak_1), `primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
 
 ---

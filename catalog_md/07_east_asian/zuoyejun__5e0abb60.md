@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `5e0abb6013212622a32aae281c5255bb1a846f163f8a85158445cf6d318177fb`<br>Diffuse: `9cdcb83f14cc5b36307b8b96a1c35eae5905933a540f6adbecb1ef13737936a6`<br>Attachment: `54199a69229cf445574d68787ee522883ab0f2dabd444e1ce730dd5d1326fadd`<br>Normal: `0a538c079751656ffb92b4228c371dd8d6ed907c299bcd205f6cd30b2d0473ff` |
 | **出處** | `hansoul_totalwar@1.0`/zuoyejun(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/wujunyings.texture` |
-| **素體子網格** | `legs`: leg_01 (+2), `body`: Body 01 (+1), `head`: head_04 (+2), `attachments6`: obves |
+| **素體子網格** | `legs`: leg_01 (+2), `body`: Body 01 (+1), `head`: head_04 (+2) |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldpassive0` (song_round_02), `shieldactive0` (song_round_01  ), `equipment0` (quiver_32, quiver_33), `secondaryactive0` (meijian_saber), `primaryactive0` (hornbow)<br>配件貼圖：`unit_models/qing/textures/sishi_infantry_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shieldpassive0` (song_round_02), `shieldactive0` (song_round_01  ), `equipment0` (quiver_32, quiver_33), `attachments6` (obves), `secondaryactive0` (meijian_saber), `primaryactive0` (hornbow)<br>配件貼圖：`unit_models/qing/textures/sishi_infantry_equip.texture` |
 
 ---

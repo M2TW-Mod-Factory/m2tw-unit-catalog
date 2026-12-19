@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `adcd53b655076be7644dbb5f0478628c2c72ddf62ce98f9c8b62fdf5a85dafd8`<br>Diffuse: `145843a884750ff4a425291f39895387de2ffc0af1277071715c2fb44e0e7137`<br>Attachment: `9acf5e8f3f5c0d47de9a0011d3f29ae042b16f00b5bd77ec95d053ab6c6a34f2`<br>Normal: `aa8eee996ddff023f01070e168cc06d9cb03bcc4ed26807e5c7cf16f351a5938` |
 | **出處** | `bellum_crucis@7.0`/mounted_crossbowmen(`denmark`) |
 | **皮膚路徑** | `unit_models/_units/csur/textures/figure_diff_danimarca.texture` |
-| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `laccio`: laccio, `head`: head_01 (+2), `helm`: helm_04 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `interno`: interno, `fodero`: fodero, `collo`: collo_01 (+1) |
+| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `laccio`: laccio, `head`: head_01 (+2), `helm`: helm_04 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `interno`: interno, `collo`: collo_01 (+1) |
 | **動作清單** | `MTW2_HR_Crossbow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01, sword_primary_02, sword_primary_03, sword_primary_04), `primaryactive0` (cav crossbow_27, cav crossbow_28), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01, sword_primary_02, sword_primary_03, sword_primary_04), `fodero` (fodero), `primaryactive0` (cav crossbow_27, cav crossbow_28), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `adcd53b655076be7644dbb5f0478628c2c72ddf62ce98f9c8b62fdf5a85dafd8`<br>Diffuse: `734fce321fa337c7e40a8918d0e43454ae531547ca4b3306595fd7e61ca14808`<br>Attachment: `9acf5e8f3f5c0d47de9a0011d3f29ae042b16f00b5bd77ec95d053ab6c6a34f2`<br>Normal: `aa8eee996ddff023f01070e168cc06d9cb03bcc4ed26807e5c7cf16f351a5938` |
 | **出處** | `bellum_crucis@7.0`/mounted_crossbowmen(`hre`) |
 | **皮膚路徑** | `unit_models/_units/csur/textures/figure_diff_impero.texture` |
-| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `laccio`: laccio, `head`: head_01 (+2), `helm`: helm_04 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `interno`: interno, `fodero`: fodero, `collo`: collo_01 (+1) |
+| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `laccio`: laccio, `head`: head_01 (+2), `helm`: helm_04 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `interno`: interno, `collo`: collo_01 (+1) |
 | **動作清單** | `MTW2_HR_Crossbow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01, sword_primary_02, sword_primary_03, sword_primary_04), `primaryactive0` (cav crossbow_27, cav crossbow_28), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01, sword_primary_02, sword_primary_03, sword_primary_04), `fodero` (fodero), `primaryactive0` (cav crossbow_27, cav crossbow_28), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `adcd53b655076be7644dbb5f0478628c2c72ddf62ce98f9c8b62fdf5a85dafd8`<br>Diffuse: `e706481df3627441be8a72d19549fa81ae56bb76a32d2f75dcaac5ee8960d166`<br>Attachment: `9acf5e8f3f5c0d47de9a0011d3f29ae042b16f00b5bd77ec95d053ab6c6a34f2`<br>Normal: `aa8eee996ddff023f01070e168cc06d9cb03bcc4ed26807e5c7cf16f351a5938` |
 | **出處** | `bellum_crucis@7.0`/mounted_crossbowmen(`saxons`) |
 | **皮膚路徑** | `unit_models/_units/csur/textures/figure_diff_norvegia.texture` |
-| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `laccio`: laccio, `head`: head_01 (+2), `helm`: helm_04 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `interno`: interno, `fodero`: fodero, `collo`: collo_01 (+1) |
+| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `laccio`: laccio, `head`: head_01 (+2), `helm`: helm_04 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `interno`: interno, `collo`: collo_01 (+1) |
 | **動作清單** | `MTW2_HR_Crossbow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01, sword_primary_02, sword_primary_03, sword_primary_04), `primaryactive0` (cav crossbow_27, cav crossbow_28), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_primary_01, sword_primary_02, sword_primary_03, sword_primary_04), `fodero` (fodero), `primaryactive0` (cav crossbow_27, cav crossbow_28), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
 
 ---

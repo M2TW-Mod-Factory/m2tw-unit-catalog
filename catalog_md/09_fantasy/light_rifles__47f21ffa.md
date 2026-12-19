@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `47f21ffacb699ab0af9b99c2481b3cd393911bbf0b15fa0e93644d95fd87a141`<br>Diffuse: `5b0f26d76e90f475a83971877b114dd9a7bb717ff0e728a6298727607c5e489d`<br>Normal: `40cd81600278e08307f61f61df006ec1c988765c79782ff55b24905ec339b02a` |
 | **出處** | `thera@4.0`/light_rifles(`hre`) |
 | **皮膚路徑** | `unit_models/_units/rn_light_lmail/textures/rn_light_lmail_faust.texture` |
-| **素體子網格** | `helmet`: hat_01 (+2), `head`: head_01 (+5), `attachments`: strap_01, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01, `legs`: Legs_light_01 (+3) |
+| **素體子網格** | `helmet`: hat_01 (+2), `head`: head_01 (+5), `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01, `legs`: Legs_light_01 (+3) |
 | **動作清單** | `MTW2_Fast_Musket` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `secondaryactive1` (ren sword secondary_13), `primaryactive0` (musket_30), `primaryactive1` (musket_31), `ramrod0` (hand ramrod_42), `equipment20` (powderhorn_46, powderhorn_47)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (strap_01), `secondaryactive0` (ren sword secondary_12), `secondaryactive1` (ren sword secondary_13), `primaryactive0` (musket_30), `primaryactive1` (musket_31), `ramrod0` (hand ramrod_42), `equipment20` (powderhorn_46, powderhorn_47)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_hre_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `47f21ffacb699ab0af9b99c2481b3cd393911bbf0b15fa0e93644d95fd87a141`<br>Diffuse: `0954fad52a0f69a5c6610864f0ed388d7731ac526a388b5d10744691c4f62521`<br>Normal: `40cd81600278e08307f61f61df006ec1c988765c79782ff55b24905ec339b02a` |
 | **出處** | `thera@4.0`/light_rifles(`slave`) |
 | **皮膚路徑** | `unit_models/_units/rn_light_lmail/textures/rn_light_lmail_faust_slave.texture` |
-| **素體子網格** | `helmet`: hat_01 (+2), `head`: head_01 (+5), `attachments`: strap_01, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01, `legs`: Legs_light_01 (+3) |
+| **素體子網格** | `helmet`: hat_01 (+2), `head`: head_01 (+5), `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01, `legs`: Legs_light_01 (+3) |
 | **動作清單** | `MTW2_Fast_Musket` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `secondaryactive1` (ren sword secondary_13), `primaryactive0` (musket_30), `primaryactive1` (musket_31), `ramrod0` (hand ramrod_42), `equipment20` (powderhorn_46, powderhorn_47)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (strap_01), `secondaryactive0` (ren sword secondary_12), `secondaryactive1` (ren sword secondary_13), `primaryactive0` (musket_30), `primaryactive1` (musket_31), `ramrod0` (hand ramrod_42), `equipment20` (powderhorn_46, powderhorn_47)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_hre_diff.texture` |
 
 ---

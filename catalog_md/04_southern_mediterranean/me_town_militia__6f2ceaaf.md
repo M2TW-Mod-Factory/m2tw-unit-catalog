@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `6f2ceaaf861bd0cdd035fef2cb613155975b5ba0c87efa07bdde633a5545ebf4`<br>Diffuse: `1eea0d5a743699f42b0c96439625d45173132e6c0151fb825d25f1bff3216730`<br>Attachment: `91419531e9e42fc700f7882d0ecc304f0be29bd082d3f36fa6304c96b8961e81`<br>Normal: `37ee90555800c268899fbcce2f5f05d659b9084c94aef91916de1707f0d8b5bb` |
 | **出處** | `crpfr@1.0`/me_town_militia(`slave`), `rocss_uno@1.0`/me_town_militia(`slave`), `vanilla@m2tw`/me_town_militia(`slave`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_peasant_variant_rebels.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (short spear_50), `primaryactive1` (short spear_51), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_mongols_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (short spear_50), `primaryactive1` (short spear_51), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_mongols_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_slave_diff.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `92e8aa6dc2f186225bb9697eae601dd9361a28f9728ca18a0b9ffd98c8837717`<br>Diffuse: `9fa3ffec0ffe37170a67e7a17bc5724032e9f713cf4a2f08d1daba513b225148`<br>Attachment: `eb8704dba46af94047ac1e87b7cee44bad64effb768f6f4bdf1939909f0d32ab`<br>Normal: `fc6e82400f8491530feb2cf300de9a68e71d492360b721b9571c15259fe04124` |
 | **出處** | `rise_of_tang@1.0`/bubazi_spearmen(`Jin`), `rise_of_tang@1.0`/bubazi_spearmen(`Qi`), `rise_of_tang@1.0`/bubazi_spearmen(`Song`), `rise_of_tang@1.0`/bubazi_spearmen(`Tibet`), `rise_of_tang@1.0`/bubazi_spearmen(`XiLiao`), `rise_of_tang@1.0`/bubazi_spearmen(`XiXia`) ...（共 30 處） |
 | **皮膚路徑** | `unit_models/_units/xixia/textures/bubazi.texture` |
-| **素體子網格** | `legs`: leg_01 (+2), `body`: body_01 (+3), `attachments0`: turban_01 (+3), `head`: head_01 (+4) |
+| **素體子網格** | `legs`: leg_01 (+2), `body`: body_01 (+3), `head`: head_01 (+4) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 140 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (nozh_02), `equipment1` (flaga_02), `equipment2` (bag_01, bag_03), `shield0` (shield_01, shield_02, shield_03, shield_04), `primaryactive0` (spear_01, spear_02, spear_03)<br>配件貼圖：`unit_models/AttachmentSets/tangut_equip1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (nozh_02), `equipment1` (flaga_02), `attachments0` (turban_01, turban_02, turban_03, turban_04), `equipment2` (bag_01, bag_03), `shield0` (shield_01, shield_02, shield_03, shield_04), `primaryactive0` (spear_01, spear_02, spear_03)<br>配件貼圖：`unit_models/AttachmentSets/tangut_equip1.texture` |
 
 ---

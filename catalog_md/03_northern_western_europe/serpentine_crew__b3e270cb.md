@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `b3e270cb6e2c08d2813fc0a89a4304dc365d7bf19240b9104a540e532d4776b5`<br>Diffuse: `025fe13141b2f75a79e9861714ee02142ed966a51da0cc9184758cb0e25291f0`<br>Attachment: `bcff3de60b7918a0627a834fdabce22777faf8967c0118b847e3439d5fc09e9f`<br>Normal: `9c6faf823bb437c41200d5dc6ad0f23e4bf768fb4e0c0ff512aafbfb0bf9676d` |
 | **出處** | `bellum_crucis@7.0`/serpentine_crew(`barons`), `bellum_crucis@7.0`/serpentine_crew(`denmark`), `bellum_crucis@7.0`/serpentine_crew(`england`), `bellum_crucis@7.0`/serpentine_crew(`france`), `bellum_crucis@7.0`/serpentine_crew(`hre`), `bellum_crucis@7.0`/serpentine_crew(`hungary`) ...（共 12 處） |
 | **皮膚路徑** | `unit_models/_units/assedio/textures/uomo_catapultaeuropa.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `arms`: Arms_01 (+3), `attachments1`: Plane01, `body`: Padded_body_04 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `face`: face_01 (+1) |
+| **素體子網格** | `hands`: hands_01 (+1), `arms`: Arms_01 (+3), `body`: Padded_body_04 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `face`: face_01 (+1) |
 | **動作清單** | `MTW2_Crew_Serpentine` (`crew_left`, `crew_left_cover`, `crew_left_stoke_1`, `crew_left_stoke_2`, `crew_left_stoke_3cycle`, `crew_left_stoke_4`, `crew_left_to_crew_stand`, `crew_rear` 等 22 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`ramrod0` (small ramrod_76), `cannon ball0` (s_cannon_ball_77), `primaryactive0` (knife primary_16, knife primary_17, knife primary_18)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`ramrod0` (small ramrod_76), `cannon ball0` (s_cannon_ball_77), `primaryactive0` (knife primary_16, knife primary_17, knife primary_18), `attachments1` (Plane01)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture` |
 
 ---

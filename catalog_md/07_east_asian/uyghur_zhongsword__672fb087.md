@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `672fb087967f1409cc8d9dcc348588ea0c4f5a06d3424f3e22cf28715f094f32`<br>Diffuse: `81bf3e1244e6540987eb5de6b1dea7045b25a1de1e484432727206dfe1603a3d`<br>Attachment: `dc8bf51f84caef7f10fe840eebd35e28f1ea2d404774bb66d6a8d6d769ad3e0e`<br>Normal: `7c6c2ac85be8aa48f1151cf05a029643c8eebb33e2fc818ff707db68bdae33fd` |
 | **出處** | `hansoul_totalwar@1.0`/uyghur_zhongsword(`Zhungeer`), `hansoul_totalwar@1.0`/uyghur_zhongsword(`slave`) |
 | **皮膚路徑** | `unit_models/qing/chinese.texture` |
-| **素體子網格** | `legs`: nogi_01 (+2), `body`: body_01 (+1), `head`: head_01 (+2), `kosi`: kosi_01 (+1), `helmet`: helmet_04 (+2), `attachments4`: kolchan_D_O_med_01 (+2), `attachments2`: saadak_01 (+3), `gong`: gong |
+| **素體子網格** | `legs`: nogi_01 (+2), `body`: body_01 (+1), `head`: head_01 (+2), `kosi`: kosi_01 (+1), `helmet`: helmet_04 (+2), `gong`: gong |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bulava_01, bulava_02)<br>配件貼圖：`unit_models/qing/niaowuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (kolchan_D_O_med_01, kolchan_D_O_med_02, kolchan_D_O_med_03), `attachments2` (saadak_01, saadak_02, saadak_03, saadak_04), `primaryactive0` (bulava_01, bulava_02)<br>配件貼圖：`unit_models/qing/niaowuqi.texture` |
 
 ---

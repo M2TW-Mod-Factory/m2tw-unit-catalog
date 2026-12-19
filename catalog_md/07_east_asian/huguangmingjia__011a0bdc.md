@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `011a0bdc90e64c880f5125dda4a0e6304fc8eb9cfd39a297374ea3fb809395a3`<br>Diffuse: `f25438ebed729e50886fa14042b6d577307fb2db793d75778ed267dd293998c1`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `99bcf09d69e5e5596e64003f1bfd7a340976319db9aaa48d540845a1309067da` |
 | **出處** | `hansoul_totalwar@1.0`/huguangmingjia(`normans`), `hansoul_totalwar@1.0`/huguangmingjia(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/mingjia1.texture` |
-| **素體子網格** | `boy`: boy, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `attachments5`: nozhni_01 |
+| **素體子網格** | `boy`: boy, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02), `attachments5` (nozhni_01)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `011a0bdc90e64c880f5125dda4a0e6304fc8eb9cfd39a297374ea3fb809395a3`<br>Diffuse: `5604c7740095d9a983e6df859323e72b422fb58a7c4e29d36bd1619ca1559fef`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `4705ad8d03a3e2bd607e7147d24c71db722e324e9c63f169fddcc6dc2b46d550` |
 | **出處** | `hansoul_totalwar@1.0`/huguangmingjia(`saxons`) |
 | **皮膚路徑** | `unit_models/qing/textures/mingjia2.texture` |
-| **素體子網格** | `boy`: boy, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `attachments5`: nozhni_01 |
+| **素體子網格** | `boy`: boy, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01), `shield` (shield_02), `attachments5` (nozhni_01)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
 
 ---

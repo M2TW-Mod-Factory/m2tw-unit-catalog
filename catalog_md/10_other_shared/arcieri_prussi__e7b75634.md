@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `e7b75634cec324cc47eaff07482ceebb9232f1ad4352747defea8e276fdd9658`<br>Diffuse: `1dbe6a75fd6e2236dac75724141ab086d9637db0d6285e7d1c859c2f74488896`<br>Attachment: `1dbe6a75fd6e2236dac75724141ab086d9637db0d6285e7d1c859c2f74488896`<br>Normal: `938247b20a099be20cb801128a87f17e615e849aa91e965eb3f2e79d0af93760` |
 | **出處** | `bellum_crucis@7.0`/arcieri_prussi(`merc`) |
 | **皮膚路徑** | `unit_models/lithuania/textures/prussi.texture` |
-| **素體子網格** | `arms`: arms_Lmail_01 (+1), `legs`: legs_01, `hands`: hands_01, `body`: H_mail_body_01 (+2), `attachments1`: accessories_01, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia, `capelli`: capelli_01 (+2) |
+| **素體子網格** | `arms`: arms_Lmail_01 (+1), `legs`: legs_01, `hands`: hands_01, `body`: H_mail_body_01 (+2), `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia, `capelli`: capelli_01 (+2) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_5, composite bow_6), `equipment0` (side quiver_36, side quiver_37), `secondaryactive0` (sword primary_22, sword primary_23), `shield0` (lithuanian plain back_78, lithuanian plain back_79, lithuanian plain back_80, lithuanian plain back_81, lithuanian plain back_82)<br>配件貼圖：`unit_models/lithuania/textures/prussi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_5, composite bow_6), `equipment0` (side quiver_36, side quiver_37), `attachments1` (accessories_01), `secondaryactive0` (sword primary_22, sword primary_23), `shield0` (lithuanian plain back_78, lithuanian plain back_79, lithuanian plain back_80, lithuanian plain back_81, lithuanian plain back_82)<br>配件貼圖：`unit_models/lithuania/textures/prussi.texture` |
 
 ---

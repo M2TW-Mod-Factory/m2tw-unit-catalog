@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `db1b0ffe43b0dbbbde2cf3f10ab67d856deb3767297f8fb9d08ffbe22651c6fd`<br>Diffuse: `d714059d7a686a5c64903995872d215449771d2884b59a9f748e8f0b9df5b841`<br>Attachment: `d714059d7a686a5c64903995872d215449771d2884b59a9f748e8f0b9df5b841`<br>Normal: `183e3cddba343d2876cacc2517e0985205ecd621b4a7161068f6afefa0d211ed` |
 | **出處** | `bellum_crucis@7.0`/northern_captain_early_campbell(`scotland`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_scozzesi_campbell.texture` |
-| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth, `fodero`: fodero, `helmet`: helmet_01 (+1), `bracciali`: bracciali_01, `arms`: hand_02, `pole01`: pole01 |
+| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth, `helmet`: helmet_01 (+1), `bracciali`: bracciali_01, `arms`: hand_02 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `primaryactive0` (sword primary_22)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_campbell.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `fodero` (fodero), `pole01` (pole01), `primaryactive0` (sword primary_22)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_campbell.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `db1b0ffe43b0dbbbde2cf3f10ab67d856deb3767297f8fb9d08ffbe22651c6fd`<br>Diffuse: `732f61cecc61894ccbd11fa297b750d29cda8ad8de16540b8d2e6d9587cb600b`<br>Attachment: `732f61cecc61894ccbd11fa297b750d29cda8ad8de16540b8d2e6d9587cb600b`<br>Normal: `cb62911382a89f181213d6a132596ffce3a182eb9daec077f50b48f5b5e5601a` |
 | **出處** | `bellum_crucis@7.0`/northern_captain_early_maclachlan(`scotland`), `bellum_crucis@7.0`/northern_captain_early_maclachlan(`slave`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_scozzesi_maclachlan.texture` |
-| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth, `fodero`: fodero, `helmet`: helmet_01 (+1), `bracciali`: bracciali_01, `arms`: hand_02, `pole01`: pole01 |
+| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth, `helmet`: helmet_01 (+1), `bracciali`: bracciali_01, `arms`: hand_02 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `primaryactive0` (sword primary_22)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_maclachlan.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `fodero` (fodero), `pole01` (pole01), `primaryactive0` (sword primary_22)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_maclachlan.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `db1b0ffe43b0dbbbde2cf3f10ab67d856deb3767297f8fb9d08ffbe22651c6fd`<br>Diffuse: `521c4e6ab82f3e12997ae0a1968207e5500f90d1abb978c477f5b39f3d2828fa`<br>Attachment: `521c4e6ab82f3e12997ae0a1968207e5500f90d1abb978c477f5b39f3d2828fa`<br>Normal: `0f8352e3225baac5cd47375e2e302593f28b3d88c42a0097c29e5be9f77bd983` |
 | **出處** | `bellum_crucis@7.0`/northern_captain_early_macleod(`scotland`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_scozzesi_macleod.texture` |
-| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth, `fodero`: fodero, `helmet`: helmet_01 (+1), `bracciali`: bracciali_01, `arms`: hand_02, `pole01`: pole01 |
+| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth, `helmet`: helmet_01 (+1), `bracciali`: bracciali_01, `arms`: hand_02 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `primaryactive0` (sword primary_22)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_macleod.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `fodero` (fodero), `pole01` (pole01), `primaryactive0` (sword primary_22)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_macleod.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `db1b0ffe43b0dbbbde2cf3f10ab67d856deb3767297f8fb9d08ffbe22651c6fd`<br>Diffuse: `757b0e4fa901bb91d3eb2fc57805fcafa208a46cf49aa8fd3656ea9ebabfa81b`<br>Attachment: `757b0e4fa901bb91d3eb2fc57805fcafa208a46cf49aa8fd3656ea9ebabfa81b`<br>Normal: `e97f4a5cd254135e4a9e45894830eb48e795313e1d5c214e1a0eee891ac7bbd3` |
 | **出處** | `bellum_crucis@7.0`/northern_captain_early_macneill(`scotland`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_scozzesi_macneill.texture` |
-| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth, `fodero`: fodero, `helmet`: helmet_01 (+1), `bracciali`: bracciali_01, `arms`: hand_02, `pole01`: pole01 |
+| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth, `helmet`: helmet_01 (+1), `bracciali`: bracciali_01, `arms`: hand_02 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `primaryactive0` (sword primary_22)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_macneill.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `fodero` (fodero), `pole01` (pole01), `primaryactive0` (sword primary_22)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_macneill.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `db1b0ffe43b0dbbbde2cf3f10ab67d856deb3767297f8fb9d08ffbe22651c6fd`<br>Diffuse: `a9ec91836ca2f87acd13c72aac30c7c0718315a7570406ac73ffb0659956217d`<br>Attachment: `a9ec91836ca2f87acd13c72aac30c7c0718315a7570406ac73ffb0659956217d`<br>Normal: `ef70e0e75ce344c1862c1129d7197516e9098078bdfd22fd4ef3207be4b62233` |
 | **出處** | `bellum_crucis@7.0`/northern_captain_early_seaforth(`scotland`), `bellum_crucis@7.0`/northern_captain_early_seaforth(`slave`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_scozzesi_seaforth.texture` |
-| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth, `fodero`: fodero, `helmet`: helmet_01 (+1), `bracciali`: bracciali_01, `arms`: hand_02, `pole01`: pole01 |
+| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth, `helmet`: helmet_01 (+1), `bracciali`: bracciali_01, `arms`: hand_02 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `primaryactive0` (sword primary_22)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_seaforth.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `fodero` (fodero), `pole01` (pole01), `primaryactive0` (sword primary_22)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_seaforth.texture` |
 
 ---
 
@@ -128,8 +128,8 @@
 | **精準資產 SHA256** | Mesh: `db1b0ffe43b0dbbbde2cf3f10ab67d856deb3767297f8fb9d08ffbe22651c6fd`<br>Diffuse: `c5412adbec8c616090a262d05c76c147731c2f42e57e82706052c62f61ea9c67`<br>Attachment: `c5412adbec8c616090a262d05c76c147731c2f42e57e82706052c62f61ea9c67`<br>Normal: `e3d5252d342d6cbebbb784089c0024fda63609e2934ddd5f2c7d9b16ed23a33f` |
 | **出處** | `bellum_crucis@7.0`/northern_captain_early_strathspey(`scotland`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_scozzesi_strathspey.texture` |
-| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth, `fodero`: fodero, `helmet`: helmet_01 (+1), `bracciali`: bracciali_01, `arms`: hand_02, `pole01`: pole01 |
+| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth, `helmet`: helmet_01 (+1), `bracciali`: bracciali_01, `arms`: hand_02 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `primaryactive0` (sword primary_22)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_strathspey.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `fodero` (fodero), `pole01` (pole01), `primaryactive0` (sword primary_22)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_strathspey.texture` |
 
 ---

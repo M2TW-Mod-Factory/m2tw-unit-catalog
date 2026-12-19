@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `8d2cc6ec7f41b204947679b12fba5fbbca5e1d60c233b510c048d49810a96e78`<br>Diffuse: `87e7abfc9c8b4be0ca53aeec0ea7f3c7eb8a8d7a4c29fa485e6af68f51f31c8d`<br>Attachment: `c46c8b9a2bff749e6f54495942c43fa6362c4d6a42ce17fd734a844ed3acb420`<br>Normal: `b340d52ddfab130915251d5aff4180dce578718733a33f15b538b8f372cabe39` |
 | **出處** | `1648_thirty_years_of_war@2.0`/reg_eynatten(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_kuerrassiere_eynatten.texture` |
-| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `buegel`: buegel, `attachments`: strap_01, `body`: Body_03 (+2), `head`: head_01 (+4), `helmet`: Helmet_01 |
+| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `buegel`: buegel, `body`: Body_03 (+2), `head`: head_01 (+4), `helmet`: Helmet_01 |
 | **動作清單** | `MTW2_HR_Pistol` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Pistol_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `attachments` (strap_01), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/attachments.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `8d2cc6ec7f41b204947679b12fba5fbbca5e1d60c233b510c048d49810a96e78`<br>Diffuse: `61dcb2f74a3c67db72324312c35228233362f17d84999e98105d8a0b1072a3cd`<br>Attachment: `c46c8b9a2bff749e6f54495942c43fa6362c4d6a42ce17fd734a844ed3acb420`<br>Normal: `b340d52ddfab130915251d5aff4180dce578718733a33f15b538b8f372cabe39` |
 | **出處** | `1648_thirty_years_of_war@2.0`/reg_lebenstein(`merc`), `hansoul_totalwar@1.0`/oongqibing(`merc`) |
 | **皮膚路徑** | `unit_models/_units/soeldner/textures/soeldner_kuerrassiere_lebenstein.texture` |
-| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `buegel`: buegel, `attachments`: strap_01, `body`: Body_03 (+2), `head`: head_01 (+4), `helmet`: Helmet_01 |
+| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `kragen_metal`: kragen_metal, `arms_plate`: Arms_plate, `buegel`: buegel, `body`: Body_03 (+2), `head`: head_01 (+4), `helmet`: Helmet_01 |
 | **動作清單** | `MTW2_HR_Pistol` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Pistol_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `attachments` (strap_01), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/soeldner/textures/attachments.texture` |
 
 ---

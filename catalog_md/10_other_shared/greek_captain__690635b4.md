@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `690635b4028aa0d29fe0e9e4963c6c5e45f533970fb6a5343a8307af9bdbe50b`<br>Diffuse: `d0164ebe5b9c5a96a7581871041d6d3806316b4238b4a271756189e960e354ee`<br>Attachment: `d0164ebe5b9c5a96a7581871041d6d3806316b4238b4a271756189e960e354ee`<br>Normal: `141781625fdd48a2f9ad110a2daabae0a0bdb6009ce4abb52d128e294610c54a` |
 | **出處** | `bellum_crucis@7.0`/greek_captain(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_greci_armenia.texture` |
-| **素體子網格** | `head`: head_03 (+2), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_02, `lacci`: Lacci, `helmet`: helm_02 (+1), `attachments3`: accessories_01, `mantello`: mantello_03 |
+| **素體子網格** | `head`: head_03 (+2), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_02, `lacci`: Lacci, `helmet`: helm_02 (+1), `mantello`: mantello_03 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_11), `shield0` (oval_28)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_greci_bisanzio.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_greci_georgia.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_greci_ribelli.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_greci_armenia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_11), `shield0` (oval_28), `attachments3` (accessories_01)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_greci_bisanzio.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_greci_georgia.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_greci_ribelli.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_greci_armenia.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `690635b4028aa0d29fe0e9e4963c6c5e45f533970fb6a5343a8307af9bdbe50b`<br>Diffuse: `85225ac273a46256fab739385852370b3e4d7e049e76879d7f68cecbd28f1d53`<br>Attachment: `85225ac273a46256fab739385852370b3e4d7e049e76879d7f68cecbd28f1d53`<br>Normal: `41e88827ac2908ad9bae00cda7e38712e84644189ec33f9d781e62812f66166f` |
 | **出處** | `bellum_crucis@7.0`/capitano_byz(`merc`), `bellum_crucis@7.0`/greek_captain(`slave`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_greci_ribelli.texture` |
-| **素體子網格** | `head`: head_03 (+2), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_02, `lacci`: Lacci, `helmet`: helm_02 (+1), `attachments3`: accessories_01, `mantello`: mantello_03 |
+| **素體子網格** | `head`: head_03 (+2), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_02, `lacci`: Lacci, `helmet`: helm_02 (+1), `mantello`: mantello_03 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_11), `shield0` (oval_28)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_greci_bisanzio.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_greci_georgia.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_greci_ribelli.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_greci_armenia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_11), `shield0` (oval_28), `attachments3` (accessories_01)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_greci_bisanzio.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_greci_georgia.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_greci_ribelli.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_greci_armenia.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `690635b4028aa0d29fe0e9e4963c6c5e45f533970fb6a5343a8307af9bdbe50b`<br>Diffuse: `36db0aade00316b732cebf835c7fb9d520bf8934d16e8ba2c3738c8b94db4d86`<br>Attachment: `36db0aade00316b732cebf835c7fb9d520bf8934d16e8ba2c3738c8b94db4d86`<br>Normal: `1c667c3b5eeed16a5b2f4146967688ae1ac2cfd7a58821e8cca5f80f2f730875` |
 | **出處** | `bellum_crucis@7.0`/greek_captain_albania(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_greci_albania.texture` |
-| **素體子網格** | `head`: head_03 (+2), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_02, `lacci`: Lacci, `helmet`: helm_02 (+1), `attachments3`: accessories_01, `mantello`: mantello_03 |
+| **素體子網格** | `head`: head_03 (+2), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_02, `lacci`: Lacci, `helmet`: helm_02 (+1), `mantello`: mantello_03 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_11), `shield0` (oval_28)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_greci_albania.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_11), `shield0` (oval_28), `attachments3` (accessories_01)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_greci_albania.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `690635b4028aa0d29fe0e9e4963c6c5e45f533970fb6a5343a8307af9bdbe50b`<br>Diffuse: `5b69c91a4ea92987488636e2813875514bf7527e92bc539eaaeab23b6b9736f9`<br>Attachment: `5b69c91a4ea92987488636e2813875514bf7527e92bc539eaaeab23b6b9736f9`<br>Normal: `17055f1831b61462f71d8e3c8f5217460bbc2cba80c6015a6bb026033ee8d66c` |
 | **出處** | `bellum_crucis@7.0`/greek_captain_angelos(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_greci_angelos.texture` |
-| **素體子網格** | `head`: head_03 (+2), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_02, `lacci`: Lacci, `helmet`: helm_02 (+1), `attachments3`: accessories_01, `mantello`: mantello_03 |
+| **素體子網格** | `head`: head_03 (+2), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_02, `lacci`: Lacci, `helmet`: helm_02 (+1), `mantello`: mantello_03 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_11), `shield0` (oval_28)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_greci_angelos.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_11), `shield0` (oval_28), `attachments3` (accessories_01)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_greci_angelos.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `690635b4028aa0d29fe0e9e4963c6c5e45f533970fb6a5343a8307af9bdbe50b`<br>Diffuse: `5ce671d71de34da72342c553fd33eb278452fb2271b4fea42e461349deb1df4a`<br>Attachment: `5ce671d71de34da72342c553fd33eb278452fb2271b4fea42e461349deb1df4a`<br>Normal: `3c0d8a1b5f103dc4c57eed0ae2cc86d1c453a4c175aad283d927c573fcd7daf5` |
 | **出處** | `bellum_crucis@7.0`/greek_captain_rustavi(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_greci_rustavi.texture` |
-| **素體子網格** | `head`: head_03 (+2), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_02, `lacci`: Lacci, `helmet`: helm_02 (+1), `attachments3`: accessories_01, `mantello`: mantello_03 |
+| **素體子網格** | `head`: head_03 (+2), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_02, `lacci`: Lacci, `helmet`: helm_02 (+1), `mantello`: mantello_03 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_11), `shield0` (oval_28)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_greci_rustavi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_11), `shield0` (oval_28), `attachments3` (accessories_01)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_greci_rustavi.texture` |
 
 ---
 
@@ -128,8 +128,8 @@
 | **精準資產 SHA256** | Mesh: `690635b4028aa0d29fe0e9e4963c6c5e45f533970fb6a5343a8307af9bdbe50b`<br>Diffuse: `90c66acf20514d3bcc051972197e646b44704ec945515531dc97d63d54196cca`<br>Attachment: `90c66acf20514d3bcc051972197e646b44704ec945515531dc97d63d54196cca`<br>Normal: `e4af0a4a7c534a38e24257694d460ac604f2d30801628ba7ff4fea2204a16c3c` |
 | **出處** | `bellum_crucis@7.0`/greek_captain_vardar(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_greci_crimea.texture` |
-| **素體子網格** | `head`: head_03 (+2), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_02, `lacci`: Lacci, `helmet`: helm_02 (+1), `attachments3`: accessories_01, `mantello`: mantello_03 |
+| **素體子網格** | `head`: head_03 (+2), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_02, `lacci`: Lacci, `helmet`: helm_02 (+1), `mantello`: mantello_03 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_11), `shield0` (oval_28)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_greci_vardar.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_greci_crimea.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_11), `shield0` (oval_28), `attachments3` (accessories_01)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_greci_vardar.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_greci_crimea.texture` |
 
 ---

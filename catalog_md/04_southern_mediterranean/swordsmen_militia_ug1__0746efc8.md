@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `0746efc89a37d1f67af59741ad75751799eda73f25ea62cc573300b7d94107b9`<br>Diffuse: `c7ab8b3c18001d84ad450a19b69e17fb4cd3a5130c9d2b4dcd5ae96da98b027b`<br>Attachment: `b93624a350a5cc18e6c0a4880f1d9c9f1b2ea46861f2d0f80f413cd5b852b272`<br>Normal: `64e7e08613beb814b37632cc2627c93f028f9751224563a7692742c82fa7b752` |
 | **出處** | `roc_lma_ix@1.0`/swordsmen_militia_ug1(`aragon`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_aragon.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `0746efc89a37d1f67af59741ad75751799eda73f25ea62cc573300b7d94107b9`<br>Diffuse: `11bd80032dcfe037ceef0c93432014048ce5c04499bc13dce96b42b9b7e92c47`<br>Attachment: `098b591f4afd04d518aeae945e455064393246728c8791d7f9921900da0de8e9`<br>Normal: `64e7e08613beb814b37632cc2627c93f028f9751224563a7692742c82fa7b752` |
 | **出處** | `roc_lma_ix@1.0`/swordsmen_militia_ug1(`portugal`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_portugal.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `0746efc89a37d1f67af59741ad75751799eda73f25ea62cc573300b7d94107b9`<br>Diffuse: `f77e11e070fe29dfb6078cc02cca88862982c67648cb73ef8bf0ca38be6d2d87`<br>Attachment: `098b591f4afd04d518aeae945e455064393246728c8791d7f9921900da0de8e9`<br>Normal: `64e7e08613beb814b37632cc2627c93f028f9751224563a7692742c82fa7b752` |
 | **出處** | `roc_lma_ix@1.0`/swordsmen_militia_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_rebels.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `0746efc89a37d1f67af59741ad75751799eda73f25ea62cc573300b7d94107b9`<br>Diffuse: `b8d0b6811f25eeef74e947cfbf10f2743af40839d2d2a3e0aa31e26038069eb4`<br>Attachment: `b93624a350a5cc18e6c0a4880f1d9c9f1b2ea46861f2d0f80f413cd5b852b272`<br>Normal: `64e7e08613beb814b37632cc2627c93f028f9751224563a7692742c82fa7b752` |
 | **出處** | `roc_lma_ix@1.0`/swordsmen_militia_ug1(`spain`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_spain.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `0746efc89a37d1f67af59741ad75751799eda73f25ea62cc573300b7d94107b9`<br>Diffuse: `c7ab8b3c18001d84ad450a19b69e17fb4cd3a5130c9d2b4dcd5ae96da98b027b`<br>Attachment: `2a06ddcfdeb0e80799f560b570e11bf4ea0c3456fe6526950e5cc04d2c80dddf`<br>Normal: `64e7e08613beb814b37632cc2627c93f028f9751224563a7692742c82fa7b752` |
 | **出處** | `rocss_m2ex@1.00`/swordsmen_militia_ug1(`aragon`), `rocss_uno@1.0`/swordsmen_militia_ug1(`aragon`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_aragon.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 201 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `0746efc89a37d1f67af59741ad75751799eda73f25ea62cc573300b7d94107b9`<br>Diffuse: `11bd80032dcfe037ceef0c93432014048ce5c04499bc13dce96b42b9b7e92c47`<br>Attachment: `c06e66a36950d80e7d4d407d69c99b20d607ed5e40de117b074273b549e84395`<br>Normal: `64e7e08613beb814b37632cc2627c93f028f9751224563a7692742c82fa7b752` |
 | **出處** | `rocss_m2ex@1.00`/swordsmen_militia_ug1(`portugal`), `rocss_uno@1.0`/swordsmen_militia_ug1(`portugal`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_portugal.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 201 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
 
 ---
 
@@ -149,9 +149,9 @@
 | **精準資產 SHA256** | Mesh: `0746efc89a37d1f67af59741ad75751799eda73f25ea62cc573300b7d94107b9`<br>Diffuse: `f77e11e070fe29dfb6078cc02cca88862982c67648cb73ef8bf0ca38be6d2d87`<br>Attachment: `c06e66a36950d80e7d4d407d69c99b20d607ed5e40de117b074273b549e84395`<br>Normal: `64e7e08613beb814b37632cc2627c93f028f9751224563a7692742c82fa7b752` |
 | **出處** | `rocss_m2ex@1.00`/swordsmen_militia_ug1(`slave`), `rocss_uno@1.0`/swordsmen_militia_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_rebels.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 201 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
 
 ---
 
@@ -170,8 +170,8 @@
 | **精準資產 SHA256** | Mesh: `0746efc89a37d1f67af59741ad75751799eda73f25ea62cc573300b7d94107b9`<br>Diffuse: `b8d0b6811f25eeef74e947cfbf10f2743af40839d2d2a3e0aa31e26038069eb4`<br>Attachment: `2a06ddcfdeb0e80799f560b570e11bf4ea0c3456fe6526950e5cc04d2c80dddf`<br>Normal: `64e7e08613beb814b37632cc2627c93f028f9751224563a7692742c82fa7b752` |
 | **出處** | `rocss_m2ex@1.00`/swordsmen_militia_ug1(`spain`), `rocss_uno@1.0`/swordsmen_militia_ug1(`spain`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_spain.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 201 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (sword primary_22, sword primary_23, sword primary_24), `primaryactive1` (sword primary_28, sword primary_29, sword primary_30), `shield0` (metal buckler_54, metal buckler_55, metal buckler_56, metal buckler_57)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
 
 ---

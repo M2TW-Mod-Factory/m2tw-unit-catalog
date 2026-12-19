@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ab0c9523a781cd4261f810fad69f6a18977e27ecd53fd9a2a326a2a64e07311a`<br>Diffuse: `994a0b34ffb5ffcf964a0ce4b181b731faaf6bbd3d6db35e857780ace21eef0d`<br>Attachment: `4c84efd8de2ec336741151d2d805564e69240f37889d252a096f078813d2c973`<br>Normal: `35cbfe87b4f5037dc8093ad166e090e148d87cfb6b1a02bd989fa5b88de163a1` |
 | **出處** | `sship@0.99b3`/mourtatoi_froura_captain(`byzantium`), `sship@0.99b3`/mourtatoi_froura_captain(`merc`), `sship@0.99b3`/mourtatoi_froura_captain(`slave`) |
 | **皮膚路徑** | `unit_models/nikoz/textures/nikossaiz_mourtatoi_captain.texture` |
-| **素體子網格** | `helmet`: helmet04 (+6), `head`: head05 (+4), `attachments0`: barmica04 (+2), `legs`: leg04 (+3), `body`: body03 (+1), `attachments2`: sumka03 (+1), `attachments1`: sumka01 (+1), `attachments4`: nojni01 |
+| **素體子網格** | `helmet`: helmet04 (+6), `head`: head05 (+4), `legs`: leg04 (+3), `body`: body03 (+1) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword02, sword01), `shield0` (midle_shield_04, midle_shield_07, midle_shield_08, midle_shield_11, midle_shield_12, midle_shield_13)<br>配件貼圖：`unit_models/nikoz/textures/nikossaiz_mourtatoi_captain_attach.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments0` (barmica04, barmica01, barmica03), `attachments2` (sumka03, sumka02), `attachments1` (sumka01, sumka04), `attachments4` (nojni01), `primaryactive0` (sword02, sword01), `shield0` (midle_shield_04, midle_shield_07, midle_shield_08, midle_shield_11, midle_shield_12, midle_shield_13)<br>配件貼圖：`unit_models/nikoz/textures/nikossaiz_mourtatoi_captain_attach.texture` |
 
 ---

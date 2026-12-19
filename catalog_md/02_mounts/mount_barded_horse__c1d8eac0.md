@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `c1d8eac085f9bd2c3fc619425d5c3b99fdb485345121b52d0aa8f0aaa0e7d44f`<br>Diffuse: `2cbce987462850b0d69796813b04cbd9b363acf4133b2cb5fb17c877b21a4fa2`<br>Normal: `82505e524c3267768db4f4f83f29d2f28b5e33b9af5fcc16086850f3f6d52f17` |
 | **出處** | `hansoul_totalwar@1.0`/mount_barded_horse(`scotland`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/horse_barding_scotland.texture` |
-| **素體子網格** | `hands`: saddle, `body`: horse_body_01 (+2), `head`: head_cloth_01 (+1), `arms`: body_cloth_02, `legs`: body_cloth_back_02, `attachments3`: helmet_point, `attachments4`: Federn |
+| **素體子網格** | `body`: horse_body_01 (+2), `head`: head_cloth_01 (+1), `arms`: body_cloth_02, `legs`: body_cloth_back_02 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`hands` (saddle), `attachments3` (helmet_point), `attachments4` (Federn)<br>配件貼圖：無 |
 
 ---
 
@@ -38,8 +38,8 @@
 | **精準資產 SHA256** | Mesh: `c1d8eac085f9bd2c3fc619425d5c3b99fdb485345121b52d0aa8f0aaa0e7d44f`<br>Diffuse: `a2349f19be851315310c1aebf0dd451cad7427fbdb95a6c2ac71dbc131623ca1`<br>Normal: `82505e524c3267768db4f4f83f29d2f28b5e33b9af5fcc16086850f3f6d52f17` |
 | **出處** | `hansoul_totalwar@1.0`/mount_barded_horse(`sicily`) |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/horse_barding_sicily.texture` |
-| **素體子網格** | `hands`: saddle, `body`: horse_body_01 (+2), `head`: head_cloth_01 (+1), `arms`: body_cloth_02, `legs`: body_cloth_back_02, `attachments3`: helmet_point, `attachments4`: Federn |
+| **素體子網格** | `body`: horse_body_01 (+2), `head`: head_cloth_01 (+1), `arms`: body_cloth_02, `legs`: body_cloth_back_02 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`hands` (saddle), `attachments3` (helmet_point), `attachments4` (Federn)<br>配件貼圖：無 |
 
 ---

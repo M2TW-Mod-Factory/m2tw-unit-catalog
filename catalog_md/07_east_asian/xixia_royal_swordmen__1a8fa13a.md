@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `1a8fa13a6ac100a6ff78c6db6dfe09307894245814f9a1958a0eb1e86087e4de`<br>Diffuse: `eedf19ddcef66bdb0a53ff9ce27bd1342039bb138eb80788e1a9f976a107a8aa`<br>Attachment: `f52f32b621a5019f78979eb9f440ef58f88705be597904ead0a96ba455b5ab4e`<br>Normal: `925db57eb4d914999364bee2018dd162bf8905408a1fad98e7429cd2a4deadf3` |
 | **出處** | `rise_of_tang@1.0`/xixia_royal_swordmen(`Japan`), `rise_of_tang@1.0`/xixia_royal_swordmen(`Jin`), `rise_of_tang@1.0`/xixia_royal_swordmen(`Qi`), `rise_of_tang@1.0`/xixia_royal_swordmen(`Song`), `rise_of_tang@1.0`/xixia_royal_swordmen(`Tibet`), `rise_of_tang@1.0`/xixia_royal_swordmen(`XiLiao`) ...（共 32 處） |
 | **皮膚路徑** | `unit_models/units/xixia/textures/xixia_royal_cav.texture` |
-| **素體子網格** | `attachments5`: nozhni_01 (+2), `body`: body, `helmet`: helmet_01, `head`: head_04 (+1) |
+| **素體子網格** | `body`: body, `helmet`: helmet_01, `head`: head_04 (+1) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`sword` (sword), `shield` (Shield)<br>配件貼圖：`unit_models/Units/Xixia/attachments/jibing_atta.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sword` (sword), `attachments5` (nozhni_01, nozhni_02, nozhni_03), `shield` (Shield)<br>配件貼圖：`unit_models/Units/Xixia/attachments/jibing_atta.texture` |
 
 ---

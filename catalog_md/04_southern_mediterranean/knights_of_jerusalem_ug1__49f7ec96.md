@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `49f7ec9611800494d3ead9c034d5762109985e5ed89f7d92f1b7d5f391b5326c`<br>Diffuse: `0252b2a8b8ad521eb5540e00952616c426cda320a81cf262e18d5f1718e91413`<br>Attachment: `857f909f42bd554434f56c4679006cf148ba67b3447b465ebdd44279ab4465e6`<br>Normal: `d66f0ab9844f48d918b3cf93dffb85d9c13f07f21193a26064e7d659808c64c4` |
 | **出處** | `sship@0.99b3`/knights_of_jerusalem_ug1(`jerusalem`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_holysep.texture` |
-| **素體子網格** | `attachments3`: accessories_02, `haubert`: haubert_01 (+4), `helmet`: cap_02 (+5), `belt`: belt_01, `sangle`: sangle_02, `attachments1`: capeA (+1) |
+| **素體子網格** | `haubert`: haubert_01 (+4), `helmet`: cap_02 (+5), `belt`: belt_01, `sangle`: sangle_02 |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 71 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 101 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldactive0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_05, kite_shield_05), `secondaryactive0` (sword_01, sword_02, axe_01), `shieldpassive0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_05, kite_shield_06), `primaryactive0` (spear_01, spear_02, spear_03, spear_04)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_holysep.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_02), `shieldactive0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_05, kite_shield_05), `secondaryactive0` (sword_01, sword_02, axe_01), `attachments1` (capeA, capeB), `shieldpassive0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_05, kite_shield_06), `primaryactive0` (spear_01, spear_02, spear_03, spear_04)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_holysep.texture` |
 
 ---

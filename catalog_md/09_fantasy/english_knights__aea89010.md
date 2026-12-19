@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `aea890102ad1577a4daad59aae753a72ee3969c875cfe66fe91100d2d49af12c`<br>Diffuse: `e02e2cc2058ea3d7cd02c43eea79b414cf1f88b58f0c271ca481de2cecebf4ae`<br>Attachment: `0fd5a009d98ef481706f9e33b45026f6aaa21ef665b05a51dfb9000d783fdec2`<br>Normal: `b24c6a87bdfebe951a0f2aeb8b6393edc0c18f172e8e81f69df3e421189e2127` |
 | **出處** | `thera@4.0`/english_knights(`moors`), `thera@4.0`/english_knights(`slave`) |
 | **皮膚路徑** | `unit_models/_units/rhun/textures/rhun_cataphra_diff.texture` |
-| **素體子網格** | `body`: Body 03, `arms`: Arms 02, `legs`: Legs 03, `helmet`: primary_weapon02 (+2), `attachments`: Object04, `head`: head_11 |
+| **素體子網格** | `body`: Body 03, `arms`: Arms 02, `legs`: Legs 03, `helmet`: primary_weapon02 (+2), `head`: head_11 |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 71 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment` (Box02), `secondaryactive0` (primary_weapon01), `primaryactive0` (Cylinder02, Cylinder03, Cylinder01, Cylinder04)<br>配件貼圖：`unit_models/_Units/rhun/textures/rhun_cataequi_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment` (Box02), `secondaryactive0` (primary_weapon01), `attachments` (Object04), `primaryactive0` (Cylinder02, Cylinder03, Cylinder01, Cylinder04)<br>配件貼圖：`unit_models/_Units/rhun/textures/rhun_cataequi_diff.texture` |
 
 ---

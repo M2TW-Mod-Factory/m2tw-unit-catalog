@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `f9546476faec47ff8863ad2488d8c568839cc8573f0b26e46d9867bc12425b31`<br>Diffuse: `975bb6c41c7fb5d2b0109729595dc6b8fabd48454310b0d999ce75909283e7f6`<br>Attachment: `7c85003caecbfaf50065013c411a9a3cb89877046a848a71769ae95d89118767`<br>Normal: `9d597afaa855d7bb415d9f66318b0720e51ac7b01012c8319b5402f113a985a4` |
 | **出處** | `fall_of_constantinople@2.0.13`/burg_spearmen(`bohemia`) |
 | **皮膚路徑** | `unit_models/_units/bohemia/textures/burg_militia_ug0.texture` |
-| **素體子網格** | `legs`: legs-1 (+2), `helmet`: kettle4 (+7), `head`: head_02 (+6), `body`: body_2 (+2), `shoes`: shoes1, `neck`: neck1, `straps`: straps1 (+1), `attachments`: flask_01 (+5), `bag`: bag1 (+1), `hands`: hands1 |
+| **素體子網格** | `legs`: legs-1 (+2), `helmet`: kettle4 (+7), `head`: head_02 (+6), `body`: body_2 (+2), `shoes`: shoes1, `neck`: neck1, `straps`: straps1 (+1), `bag`: bag1 (+1), `hands`: hands1 |
 | **動作清單** | `MTW2_Fast_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04)<br>配件貼圖：`unit_models/_Units/austria/attachments/burg_militia_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04)<br>配件貼圖：`unit_models/_Units/austria/attachments/burg_militia_att.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `f9546476faec47ff8863ad2488d8c568839cc8573f0b26e46d9867bc12425b31`<br>Diffuse: `1de43d9de9c7fe08b7c2a2c5619189d6fb659ad08f5a4a2d6653a7e8bc3d7f8a`<br>Attachment: `7c85003caecbfaf50065013c411a9a3cb89877046a848a71769ae95d89118767`<br>Normal: `9d597afaa855d7bb415d9f66318b0720e51ac7b01012c8319b5402f113a985a4` |
 | **出處** | `fall_of_constantinople@2.0.13`/burg_spearmen(`albania`), `fall_of_constantinople@2.0.13`/burg_spearmen(`athens`), `fall_of_constantinople@2.0.13`/burg_spearmen(`austria`), `fall_of_constantinople@2.0.13`/burg_spearmen(`aydin`), `fall_of_constantinople@2.0.13`/burg_spearmen(`bosnia`), `fall_of_constantinople@2.0.13`/burg_spearmen(`byzantium`) ...（共 28 處） |
 | **皮膚路徑** | `unit_models/_units/austria/textures/burg_militia_ug0.texture` |
-| **素體子網格** | `legs`: legs-1 (+2), `helmet`: kettle4 (+7), `head`: head_02 (+6), `body`: body_2 (+2), `shoes`: shoes1, `neck`: neck1, `straps`: straps1 (+1), `attachments`: flask_01 (+5), `bag`: bag1 (+1), `hands`: hands1 |
+| **素體子網格** | `legs`: legs-1 (+2), `helmet`: kettle4 (+7), `head`: head_02 (+6), `body`: body_2 (+2), `shoes`: shoes1, `neck`: neck1, `straps`: straps1 (+1), `bag`: bag1 (+1), `hands`: hands1 |
 | **動作清單** | `MTW2_Fast_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04)<br>配件貼圖：`unit_models/_Units/austria/attachments/burg_militia_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04)<br>配件貼圖：`unit_models/_Units/austria/attachments/burg_militia_att.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `f9546476faec47ff8863ad2488d8c568839cc8573f0b26e46d9867bc12425b31`<br>Diffuse: `d484a8cff4dd85206bfc396180e16f5580c48441b896835b84f314182feed92a`<br>Attachment: `7c85003caecbfaf50065013c411a9a3cb89877046a848a71769ae95d89118767`<br>Normal: `9d597afaa855d7bb415d9f66318b0720e51ac7b01012c8319b5402f113a985a4` |
 | **出處** | `fall_of_constantinople@2.0.13`/burg_spearmen(`bavaria`), `fall_of_constantinople@2.0.13`/burg_spearmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/burg_militia_ug0.texture` |
-| **素體子網格** | `legs`: legs-1 (+2), `helmet`: kettle4 (+7), `head`: head_02 (+6), `body`: body_2 (+2), `shoes`: shoes1, `neck`: neck1, `straps`: straps1 (+1), `attachments`: flask_01 (+5), `bag`: bag1 (+1), `hands`: hands1 |
+| **素體子網格** | `legs`: legs-1 (+2), `helmet`: kettle4 (+7), `head`: head_02 (+6), `body`: body_2 (+2), `shoes`: shoes1, `neck`: neck1, `straps`: straps1 (+1), `bag`: bag1 (+1), `hands`: hands1 |
 | **動作清單** | `MTW2_Fast_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04)<br>配件貼圖：`unit_models/_Units/austria/attachments/burg_militia_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04)<br>配件貼圖：`unit_models/_Units/austria/attachments/burg_militia_att.texture` |
 
 ---
 
@@ -86,8 +86,8 @@
 | **精準資產 SHA256** | Mesh: `f9546476faec47ff8863ad2488d8c568839cc8573f0b26e46d9867bc12425b31`<br>Diffuse: `1de43d9de9c7fe08b7c2a2c5619189d6fb659ad08f5a4a2d6653a7e8bc3d7f8a`<br>Attachment: `4aa7a482072e5db9a94d6ddce90768882974f428694ad3650147892159d52e1a`<br>Normal: `9d597afaa855d7bb415d9f66318b0720e51ac7b01012c8319b5402f113a985a4` |
 | **出處** | `fall_of_constantinople@2.0.13`/burg_spearmen_ug1(`albania`), `fall_of_constantinople@2.0.13`/burg_spearmen_ug1(`athens`), `fall_of_constantinople@2.0.13`/burg_spearmen_ug1(`aydin`), `fall_of_constantinople@2.0.13`/burg_spearmen_ug1(`bosnia`), `fall_of_constantinople@2.0.13`/burg_spearmen_ug1(`byzantium`), `fall_of_constantinople@2.0.13`/burg_spearmen_ug1(`ferrara`) ...（共 22 處） |
 | **皮膚路徑** | `unit_models/_units/austria/textures/burg_militia_ug0.texture` |
-| **素體子網格** | `legs`: legs-1 (+2), `helmet`: kettle4 (+7), `head`: head_02 (+6), `body`: body_2 (+2), `shoes`: shoes1, `neck`: neck1, `straps`: straps1 (+1), `attachments`: flask_01 (+5), `bag`: bag1 (+1), `hands`: hands1 |
+| **素體子網格** | `legs`: legs-1 (+2), `helmet`: kettle4 (+7), `head`: head_02 (+6), `body`: body_2 (+2), `shoes`: shoes1, `neck`: neck1, `straps`: straps1 (+1), `bag`: bag1 (+1), `hands`: hands1 |
 | **動作清單** | `MTW2_Fast_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04)<br>配件貼圖：`unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/poland/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bohemia/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/wurttemberg/attachments/burg_militia_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04)<br>配件貼圖：`unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/poland/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bohemia/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/wurttemberg/attachments/burg_militia_ug1_att.texture` |
 
 ---

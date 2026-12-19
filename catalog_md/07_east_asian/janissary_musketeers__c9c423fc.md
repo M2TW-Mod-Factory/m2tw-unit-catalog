@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `c9c423fc2bdec32e9aa35469b0809e109d2053d6a4238424ab3589baf1646948`<br>Diffuse: `6f8660a6dfa60c7856ca1438baf7c1e8f2d0bfbafc6357c7c6591f7885a6fec6`<br>Attachment: `3d4fdbd634079a680a023a07376cf10fd963e52d21d36bc2f45029d48a4c251f`<br>Normal: `0f29f947424b4ae5386200e56b5013c4baf0bd44bb18497c9b6396e6cda8545e` |
 | **出處** | `sigh_of_empire@1.0`/janissary_musketeers(`byzantium`) |
 | **皮膚路徑** | `unit_models/_units/lvying/textures/chao_lvying_infantry.texture` |
-| **素體子網格** | `head`: face_01 (+1), `foot`: foot_01, `attachments22`: daizi_02 (+2), `helmet`: Helmet_01, `body`: body2 (+1), `attachments3`: belt, `attachments110`: flask_01, `huoyaohe`: huoyaohe_01 |
+| **素體子網格** | `head`: face_01 (+1), `foot`: foot_01, `helmet`: Helmet_01, `body`: body2 (+1), `huoyaohe`: huoyaohe_01 |
 | **動作清單** | `MTW2_Fast_Arquebus_3` (`attack_missile_ready`, `attack_missile_reload`, `attack_missile_reload_extended`, `default`, `run`, `stand_a_idle`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`ramrod0` (hand ramrod_57), `primaryactive0` (musket_01), `secondaryactive0` (musket_02, musket_03, musket_04)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_egypt_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments22` (daizi_02, daizi_01, daizi_03), `attachments3` (belt), `ramrod0` (hand ramrod_57), `primaryactive0` (musket_01), `attachments110` (flask_01), `secondaryactive0` (musket_02, musket_03, musket_04)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_egypt_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `c9c423fc2bdec32e9aa35469b0809e109d2053d6a4238424ab3589baf1646948`<br>Diffuse: `fa2222da0339fe419297b1513da812dbcba29485e46a18b4675c657ce85eb50f`<br>Attachment: `3d4fdbd634079a680a023a07376cf10fd963e52d21d36bc2f45029d48a4c251f`<br>Normal: `0f29f947424b4ae5386200e56b5013c4baf0bd44bb18497c9b6396e6cda8545e` |
 | **出處** | `sigh_of_empire@1.0`/janissary_musketeers(`mongols`), `sigh_of_empire@1.0`/janissary_musketeers(`moors`) |
 | **皮膚路徑** | `unit_models/_units/lvying/textures/qing_lvying_infantry_red.texture` |
-| **素體子網格** | `head`: face_01 (+1), `foot`: foot_01, `attachments22`: daizi_02 (+2), `helmet`: Helmet_01, `body`: body2 (+1), `attachments3`: belt, `attachments110`: flask_01, `huoyaohe`: huoyaohe_01 |
+| **素體子網格** | `head`: face_01 (+1), `foot`: foot_01, `helmet`: Helmet_01, `body`: body2 (+1), `huoyaohe`: huoyaohe_01 |
 | **動作清單** | `MTW2_Fast_Arquebus_3` (`attack_missile_ready`, `attack_missile_reload`, `attack_missile_reload_extended`, `default`, `run`, `stand_a_idle`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`ramrod0` (hand ramrod_57), `primaryactive0` (musket_01), `secondaryactive0` (musket_02, musket_03, musket_04)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_egypt_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments22` (daizi_02, daizi_01, daizi_03), `attachments3` (belt), `ramrod0` (hand ramrod_57), `primaryactive0` (musket_01), `attachments110` (flask_01), `secondaryactive0` (musket_02, musket_03, musket_04)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_egypt_diff.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `c9c423fc2bdec32e9aa35469b0809e109d2053d6a4238424ab3589baf1646948`<br>Diffuse: `3cdb88a91f9c1c7bc5f48e4109225a94ad85114338f7a97914fec53e0de95df6`<br>Attachment: `3d4fdbd634079a680a023a07376cf10fd963e52d21d36bc2f45029d48a4c251f`<br>Normal: `0f29f947424b4ae5386200e56b5013c4baf0bd44bb18497c9b6396e6cda8545e` |
 | **出處** | `sigh_of_empire@1.0`/janissary_musketeers(`slave`), `sigh_of_empire@1.0`/janissary_musketeers(`turks`) |
 | **皮膚路徑** | `unit_models/_units/lvying/textures/qing_lvying_infantry.texture` |
-| **素體子網格** | `head`: face_01 (+1), `foot`: foot_01, `attachments22`: daizi_02 (+2), `helmet`: Helmet_01, `body`: body2 (+1), `attachments3`: belt, `attachments110`: flask_01, `huoyaohe`: huoyaohe_01 |
+| **素體子網格** | `head`: face_01 (+1), `foot`: foot_01, `helmet`: Helmet_01, `body`: body2 (+1), `huoyaohe`: huoyaohe_01 |
 | **動作清單** | `MTW2_Fast_Arquebus_3` (`attack_missile_ready`, `attack_missile_reload`, `attack_missile_reload_extended`, `default`, `run`, `stand_a_idle`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`ramrod0` (hand ramrod_57), `primaryactive0` (musket_01), `secondaryactive0` (musket_02, musket_03, musket_04)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_egypt_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments22` (daizi_02, daizi_01, daizi_03), `attachments3` (belt), `ramrod0` (hand ramrod_57), `primaryactive0` (musket_01), `attachments110` (flask_01), `secondaryactive0` (musket_02, musket_03, musket_04)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_egypt_diff.texture` |
 
 ---

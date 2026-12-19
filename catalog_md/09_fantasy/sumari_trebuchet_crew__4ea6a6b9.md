@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `4ea6a6b9945c1e3fae27a5e978dbf03e10cdf5bd513a13e6707f0e52cc032245`<br>Diffuse: `8c46c3400242fd80fab5d6f19d9c06b7084649eaaccf5b6db1799c85f4fb25b7`<br>Attachment: `ba2220642c9b0f7e50619c331511d5ba05920445446baf1c15dfba815c83d0b7`<br>Normal: `1b9973fdf53b98e2108b14997505627ccdce5482cf1539ff0dc69e4971a7fb2f` |
 | **出處** | `thera@4.0`/sumari_trebuchet_crew(`merc`), `thera@4.0`/sumari_trebuchet_crew(`slave`) |
 | **皮膚路徑** | `unit_models/_units/mongols/textures/mon_01.texture` |
-| **素體子網格** | `body`: body_04 (+3), `head`: head_01 (+3), `helmet`: shapka_01 (+3), `legs`: nogi_01 (+2), `attachments1`: obves_nozh_01 (+1), `attachments3`: sumka_01 (+2), `attachments0`: verevka_01 |
+| **素體子網格** | `body`: body_04 (+3), `head`: head_01 (+3), `helmet`: shapka_01 (+3), `legs`: nogi_01 (+2) |
 | **動作清單** | `MTW2_Elephant_Rockett_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `die_to_back_right_1`, `elephant_crew_fire`, `elephant_crew_idle`, `elephant_crew_reload` 等 19 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02)<br>配件貼圖：`unit_models/_Units/mongols/attachments/mongol_equipment_base_ulus_juchi.texture`, `unit_models/_Units/mongols/attachments/mongol_equipment_base_slave.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (obves_nozh_01, obves_nozh_02), `primaryactive0` (sablia_01, sablia_02), `attachments3` (sumka_01, sumka_02, sumka_03), `attachments0` (verevka_01)<br>配件貼圖：`unit_models/_Units/mongols/attachments/mongol_equipment_base_ulus_juchi.texture`, `unit_models/_Units/mongols/attachments/mongol_equipment_base_slave.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `4ea6a6b9945c1e3fae27a5e978dbf03e10cdf5bd513a13e6707f0e52cc032245`<br>Diffuse: `8c46c3400242fd80fab5d6f19d9c06b7084649eaaccf5b6db1799c85f4fb25b7`<br>Attachment: `5ac986890fd3ee0666499016494f8be262cb8d05c059f099eba5025313d28fab`<br>Normal: `1b9973fdf53b98e2108b14997505627ccdce5482cf1539ff0dc69e4971a7fb2f` |
 | **出處** | `thera@4.0`/sumari_trebuchet_crew(`mongols`) |
 | **皮膚路徑** | `unit_models/_units/mongols/textures/mon_01.texture` |
-| **素體子網格** | `body`: body_04 (+3), `head`: head_01 (+3), `helmet`: shapka_01 (+3), `legs`: nogi_01 (+2), `attachments1`: obves_nozh_01 (+1), `attachments3`: sumka_01 (+2), `attachments0`: verevka_01 |
+| **素體子網格** | `body`: body_04 (+3), `head`: head_01 (+3), `helmet`: shapka_01 (+3), `legs`: nogi_01 (+2) |
 | **動作清單** | `MTW2_Elephant_Rockett_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `die_to_back_right_1`, `elephant_crew_fire`, `elephant_crew_idle`, `elephant_crew_reload` 等 19 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02)<br>配件貼圖：`unit_models/_Units/mongols/attachments/mongol_equipment_base_ulus_juchi.texture`, `unit_models/_Units/mongols/attachments/mongol_equipment_base_slave.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (obves_nozh_01, obves_nozh_02), `primaryactive0` (sablia_01, sablia_02), `attachments3` (sumka_01, sumka_02, sumka_03), `attachments0` (verevka_01)<br>配件貼圖：`unit_models/_Units/mongols/attachments/mongol_equipment_base_ulus_juchi.texture`, `unit_models/_Units/mongols/attachments/mongol_equipment_base_slave.texture` |
 
 ---

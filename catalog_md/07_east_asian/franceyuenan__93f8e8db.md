@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `93f8e8dbd28b2b1e25529146f642a45c8b38cea1ee03e6fb9e7f0e86fdb77c3b`<br>Diffuse: `4a3fab3d82b34d89a1d5882f907c6683c0412cf4900b7a0d8c20cae09e636781`<br>Attachment: `4a3fab3d82b34d89a1d5882f907c6683c0412cf4900b7a0d8c20cae09e636781`<br>Normal: `7d2d1dd9deecdd30523c354de5759137c3585d9d43d473fd29a1604ff5a42fa7` |
 | **出處** | `sigh_of_empire@1.0`/franceyuenan(`england`), `sigh_of_empire@1.0`/franceyuenan(`france`), `sigh_of_empire@1.0`/franceyuenan(`merc`), `sigh_of_empire@1.0`/franceyuenan(`slave`) |
 | **皮膚路徑** | `unit_models/_units/fra/textures/frayuenanbing.texture` |
-| **素體子網格** | `heads`: head4 (+3), `toufa`: toufa, `douli`: douli, `kouzi`: kouzi, `limbs`: limbs1, `attachments55`: zhuangshi_02 (+2), `kuzi`: kuzi, `foot`: foot, `yaojin`: yaojin, `cidao`: cidao, `zhifu`: zhifu |
+| **素體子網格** | `heads`: head4 (+3), `toufa`: toufa, `douli`: douli, `kouzi`: kouzi, `limbs`: limbs1, `kuzi`: kuzi, `foot`: foot, `yaojin`: yaojin, `cidao`: cidao, `zhifu`: zhifu |
 | **動作清單** | `MTW2_Fast_Arquebus_3` (`attack_missile_ready`, `attack_missile_reload`, `attack_missile_reload_extended`, `default`, `run`, `stand_a_idle`)<br>`MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 206 項)<br>`MTW2_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (suifaqiang1), `secondaryactive0` (suifaqiang2)<br>配件貼圖：`unit_models/_Units/fra/textures/frayuenanbing.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_02, zhuangshi_04, zhuangshi_03), `primaryactive0` (suifaqiang1), `secondaryactive0` (suifaqiang2)<br>配件貼圖：`unit_models/_Units/fra/textures/frayuenanbing.texture` |
 
 ---

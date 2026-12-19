@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `9ed7a6ce876ab6d3fefc4481f7ec425aa0d0930d2967ba9f2524cd1ed1f8a9ae`<br>Diffuse: `e127eac183cda489ef10171f4a6008f5d9224e1f306b7d314d6ad5af532b707c`<br>Attachment: `d4a1dcc593eb86a543a1ff174d0ca1beb8a749d1f8f9b17c7814dd157bad351d`<br>Normal: `8e45bd294adac2565124fdc038e947c5b4a8cc38cb4a86f322f2f72e48127a87` |
 | **出處** | `dlv_ext@6.2`/siphonatores_ug1(`byzantium`) |
 | **皮膚路徑** | `unit_models/_units/byzantine_roster/textures/siphonatores.texture` |
-| **素體子網格** | `hands`: Hands01 (+1), `arms`: Arms 1 (+2), `body`: Body_04 (+1), `legs`: Legs_06 (+2), `head`: Head_09, `helmet`: helmet_1, `attachments`: plume |
+| **素體子網格** | `hands`: Hands01 (+1), `arms`: Arms 1 (+2), `body`: Body_04 (+1), `legs`: Legs_06 (+2), `head`: Head_09, `helmet`: helmet_1 |
 | **動作清單** | `MTW2_Flamethrower` (`advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `combat_jog_to_ready`, `default`, `die_backward_1` 等 49 項)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (Longsword_02, Longsword_01, Longsword_03), `primaryactive0` (flamethrower primary_63)<br>配件貼圖：`unit_models/_Units/byzantine_roster/AttachmentSets/Final Greek_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (plume), `secondaryactive0` (Longsword_02, Longsword_01, Longsword_03), `primaryactive0` (flamethrower primary_63)<br>配件貼圖：`unit_models/_Units/byzantine_roster/AttachmentSets/Final Greek_merc_diff.texture` |
 
 ---

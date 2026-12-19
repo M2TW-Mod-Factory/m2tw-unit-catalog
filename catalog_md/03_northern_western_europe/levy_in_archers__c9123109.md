@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `c9123109a7b51c1173ac79962594bcdf2e2cad1dc76b660403c646361792cb75`<br>Diffuse: `b64bc79dc09dff6e157cfbee9872c86f488ab31f9fe7e0e42b2c247f25a6b65d`<br>Attachment: `5b35a781d8369b55015de789d15fbf921bcaa9fad63777707e18c801c76c5fc5`<br>Normal: `707e6987aa4d2a31b4a4bd29171f468110461652d7bd987e26396f397a43a21d` |
 | **出處** | `broken_crescent_kingdoms@2.4`/levy_in_archers(`aztecs`), `broken_crescent_kingdoms@2.4`/levy_in_archers(`byzantium`), `broken_crescent_kingdoms@2.4`/levy_in_archers(`denmark`), `broken_crescent_kingdoms@2.4`/levy_in_archers(`egypt`), `broken_crescent_kingdoms@2.4`/levy_in_archers(`england`), `broken_crescent_kingdoms@2.4`/levy_in_archers(`france`) ...（共 126 處） |
 | **皮膚路徑** | `unit_models/_units/levy/textures/levy_in_heavy.texture` |
-| **素體子網格** | `legs`: Leg1, `body`: Body3 (+2), `head`: Head (+5), `attachments`: Feet (+3), `arms`: Arms3, `helmet`: turbin_01 (+4) |
+| **素體子網格** | `legs`: Leg1, `body`: Body3 (+2), `head`: Head (+5), `arms`: Arms3, `helmet`: turbin_01 (+4) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (longbow_47), `primaryactive1` (longbow_48), `secondaryactive0` (1h axe secondary_17, 1h axe secondary_18), `secondaryactive1` (1h axe secondary_19), `equipment0` (quiver_67, quiver_68, quiver_69)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shiel3_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Feet, Sash_01, Sash_02, Sash_03), `primaryactive0` (longbow_47), `primaryactive1` (longbow_48), `secondaryactive0` (1h axe secondary_17, 1h axe secondary_18), `secondaryactive1` (1h axe secondary_19), `equipment0` (quiver_67, quiver_68, quiver_69)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shiel3_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `c9123109a7b51c1173ac79962594bcdf2e2cad1dc76b660403c646361792cb75`<br>Diffuse: `b64bc79dc09dff6e157cfbee9872c86f488ab31f9fe7e0e42b2c247f25a6b65d`<br>Attachment: `c31447da571f6ec45a44eb1de77ecf36f9a0ff8d2c2e62a89d97d23495ed9c13`<br>Normal: `707e6987aa4d2a31b4a4bd29171f468110461652d7bd987e26396f397a43a21d` |
 | **出處** | `broken_crescent_kingdoms@2.4`/levy_in_elephant_archers(`aztecs`), `broken_crescent_kingdoms@2.4`/levy_in_elephant_archers(`byzantium`), `broken_crescent_kingdoms@2.4`/levy_in_elephant_archers(`denmark`), `broken_crescent_kingdoms@2.4`/levy_in_elephant_archers(`egypt`), `broken_crescent_kingdoms@2.4`/levy_in_elephant_archers(`england`), `broken_crescent_kingdoms@2.4`/levy_in_elephant_archers(`france`) ...（共 120 處） |
 | **皮膚路徑** | `unit_models/_units/levy/textures/levy_in_heavy.texture` |
-| **素體子網格** | `legs`: Leg1, `body`: Body3 (+2), `head`: Head (+5), `attachments`: Feet (+3), `arms`: Arms3, `helmet`: turbin_01 (+4) |
+| **素體子網格** | `legs`: Leg1, `body`: Body3 (+2), `head`: Head (+5), `arms`: Arms3, `helmet`: turbin_01 (+4) |
 | **動作清單** | `MTW2_Elephant_Archer` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (longbow_47), `primaryactive1` (longbow_48), `secondaryactive0` (1h axe secondary_17, 1h axe secondary_18), `secondaryactive1` (1h axe secondary_19), `equipment0` (quiver_67, quiver_68, quiver_69)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shield_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Feet, Sash_01, Sash_02, Sash_03), `primaryactive0` (longbow_47), `primaryactive1` (longbow_48), `secondaryactive0` (1h axe secondary_17, 1h axe secondary_18), `secondaryactive1` (1h axe secondary_19), `equipment0` (quiver_67, quiver_68, quiver_69)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shield_diff.texture` |
 
 ---

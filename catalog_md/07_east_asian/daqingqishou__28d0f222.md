@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `28d0f22273a8730b08c053e4ace33a41931a4a3b6e4a6ecf64795f22cbe3e8fb`<br>Diffuse: `54dd001f017736c153c51007e6f83fa1fbe0d76c9fee5cb80af9956e2279ea24`<br>Attachment: `0bf0d7ed3fc87a2592bf4b3062c4579c400a30bc15dd9deb93922607371542d6`<br>Normal: `03c650e2e74d7ff3e95dbe47ad9be2644c6adb9f8fef4553a93647b94ed52f4d` |
 | **出處** | `hansoul_totalwar@1.0`/daqingqishou(`byzantium`), `hansoul_totalwar@1.0`/daqingqishou(`hre`), `hansoul_totalwar@1.0`/daqingqishou(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/baciya.texture` |
-| **素體子網格** | `bi`: bi, `head`: face_01 (+2), `foot`: foot_01, `body`: body1, `attachments55`: zhuangshi_01, `limbs`: limbs_01, `helmet`: heavy_helmet_03 |
+| **素體子網格** | `bi`: bi, `head`: face_01 (+2), `foot`: foot_01, `body`: body1, `limbs`: limbs_01, `helmet`: heavy_helmet_03 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole04, pole01), `primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/daqingqizi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole04, pole01), `primaryactive0` (sablia_01), `attachments55` (zhuangshi_01)<br>配件貼圖：`unit_models/qing/textures/daqingqizi.texture` |
 
 ---

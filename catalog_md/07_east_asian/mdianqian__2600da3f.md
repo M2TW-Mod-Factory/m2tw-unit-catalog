@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `2600da3fda301eb589bcbc9cfe33337fab5e0d33db0bb523b6a9ee953827d372`<br>Diffuse: `c4fde80e2626a01b11a21cf85dc2e7a628d628458c368130ad0b9ed0a316e463`<br>Attachment: `6d504792afbff8d68e73dde7c3ca3ba21cdffc1465fe8929ab2cbc2e9661226f`<br>Normal: `e0475eaede0a001c1c75f187fce8350b48ab1aefa261a12b3afc4cc5c3d0c558` |
 | **出處** | `hansoul_totalwar@1.0`/mdianqian(`merc`), `hansoul_totalwar@1.0`/mdianqian(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/ming_zongjia.texture` |
-| **素體子網格** | `dun`: dun, `dao`: dao, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi, `toukui`: toukui, `huxing`: huxing, `hujian`: hujian |
+| **素體子網格** | `dun`: dun, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi, `toukui`: toukui, `huxing`: huxing, `hujian`: hujian |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qing/textures/mingdunpai.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao)<br>配件貼圖：`unit_models/qing/textures/mingdunpai.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `2600da3fda301eb589bcbc9cfe33337fab5e0d33db0bb523b6a9ee953827d372`<br>Diffuse: `c4fde80e2626a01b11a21cf85dc2e7a628d628458c368130ad0b9ed0a316e463`<br>Attachment: `655ba395726555ecf3c94c0d857a705f1b42ca5f4a9cb6a68ad3cc2c8473e842`<br>Normal: `e0475eaede0a001c1c75f187fce8350b48ab1aefa261a12b3afc4cc5c3d0c558` |
 | **出處** | `hansoul_totalwar@1.0`/mdianqian(`papal_states`), `hansoul_totalwar@1.0`/mdianqian(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/ming_zongjia.texture` |
-| **素體子網格** | `dun`: dun, `dao`: dao, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi, `toukui`: toukui, `huxing`: huxing, `hujian`: hujian |
+| **素體子網格** | `dun`: dun, `head`: face_01 (+2), `shou`: shou, `kuijia`: kuijia, `xiezi`: xiezi, `toukui`: toukui, `huxing`: huxing, `hujian`: hujian |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qing/textures/ming_wuqidao.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao)<br>配件貼圖：`unit_models/qing/textures/ming_wuqidao.texture` |
 
 ---

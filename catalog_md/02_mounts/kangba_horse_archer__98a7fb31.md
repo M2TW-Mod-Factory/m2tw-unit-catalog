@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `98a7fb31fa994323106d09c844b272bed913a368d53f8c7a822780824703c206`<br>Diffuse: `72b05cf342db60c75f7fb0595aeab079f9dde1b694cfbc7dbcda5e5e38afb055`<br>Attachment: `3d7b5f06922f2ab636e28f374504b6f61b892a8a7be0b4b27dd56719ea08bcc3`<br>Normal: `8c55b77d7e873bb19735bbc4e7a65f74e414666cf22fb66c009f0455b56a3c97` |
 | **出處** | `rise_of_tang@1.0`/kangba_horse_archer(`Tibet`), `rise_of_tang@1.0`/kangba_horse_archer(`slave`) |
 | **皮膚路徑** | `unit_models/tibet/textures/kangba.texture` |
-| **素體子網格** | `face`: face1 (+3), `toufa`: toufa_03 (+2), `body`: body_01 (+2), `hands`: hand_01, `arms`: arms_01 (+2), `legs`: leg_01 (+1), `attachments2`: tegez_01 (+2), `attachments3`: hat_01 (+1) |
+| **素體子網格** | `face`: face1 (+3), `toufa`: toufa_03 (+2), `body`: body_01 (+2), `hands`: hand_01, `arms`: arms_01 (+2), `legs`: leg_01 (+1) |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments0` (knife_01, knife_02), `secondaryactive0` (sword_active01, sword_active02), `primaryactive0` (bow_active01, bow_active02)<br>配件貼圖：`unit_models/tibet/attachments/tibet_basic_shields3.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments0` (knife_01, knife_02), `attachments2` (tegez_01, tegez_02, tegez_03), `secondaryactive0` (sword_active01, sword_active02), `primaryactive0` (bow_active01, bow_active02), `attachments3` (hat_01, hat_02)<br>配件貼圖：`unit_models/tibet/attachments/tibet_basic_shields3.texture` |
 
 ---

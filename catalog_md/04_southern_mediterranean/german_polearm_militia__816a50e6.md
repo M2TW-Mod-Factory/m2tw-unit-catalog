@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `816a50e6637a4a813e335edb612e5a00c17fc281e79ceea8659bab2830ba24b2`<br>Diffuse: `a1f5eb7030ac8604fa366a83818b8521ab103374cc68168a90d214b6ab8370c9`<br>Attachment: `06aca8fc26a15ac8a14269a81dffc76049fe4713244b8e98ead9ae0710a0c8fd`<br>Normal: `e7cf9121cbb5f2e4eebade4998c5c878af178b219e9cbb34d1a20d1a6d98d069` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_polearm_militia(`merc`), `fall_of_constantinople@2.0.13`/german_polearm_militia(`slave`), `tsardoms@3.0.15`/german_polearm_militia(`austria`), `tsardoms@3.0.15`/german_polearm_militia(`bavaria`), `tsardoms@3.0.15`/german_polearm_militia(`bohemia`), `tsardoms@3.0.15`/german_polearm_militia(`merc`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/german_polearm_militia.texture` |
-| **素體子網格** | `head`: head 1 (+2), `bott`: Bott_01 (+1), `shos`: shos_02 (+2), `hands`: hands1, `attachments`: flask_01 (+5), `attachments2`: bag_01 (+3), `body`: Body_01 (+3), `helm`: Helm_01 (+5) |
+| **素體子網格** | `head`: head 1 (+2), `bott`: Bott_01 (+1), `shos`: shos_02 (+2), `hands`: hands1, `body`: Body_01 (+3), `helm`: Helm_01 (+5) |
 | **動作清單** | `MTW2_Halberd_Primary` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 239 項)<br>`MTW2_Halberd_Secondary` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (glaive_01, glaive_02, glaive_03, glaive_04)<br>配件貼圖：`unit_models/_Units/bavaria/attachments/german_spearmen_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `attachments2` (bag_01, bag_02, bag_03, bag_04), `primaryactive0` (glaive_01, glaive_02, glaive_03, glaive_04)<br>配件貼圖：`unit_models/_Units/bavaria/attachments/german_spearmen_att.texture` |
 
 ---

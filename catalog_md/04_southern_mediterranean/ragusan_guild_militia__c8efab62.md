@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `c8efab6212b8efc56241f797232a15d67a0b629b2dddfc80dbe117f4132c815f`<br>Diffuse: `144a9ac5d30fa98f5ad500cb25453b46c311fbf9da3107e4c20f6e3eb463afbe`<br>Attachment: `1de091c7e8b24db4d72468dd3ca3b65cfcbbefad4429fee6c1b0372876a772f0`<br>Normal: `d8e5167dc9340ca12cee7b9c20fc9886b0cd592455275fd03c63f0f49cff751f` |
 | **出處** | `tsardoms@3.0.15`/ragusan_guild_militia(`achaia`), `tsardoms@3.0.15`/ragusan_guild_militia(`albania`), `tsardoms@3.0.15`/ragusan_guild_militia(`austria`), `tsardoms@3.0.15`/ragusan_guild_militia(`aydin`), `tsardoms@3.0.15`/ragusan_guild_militia(`bavaria`), `tsardoms@3.0.15`/ragusan_guild_militia(`bohemia`) ...（共 32 處） |
 | **皮膚路徑** | `unit_models/_units/ragusa/textures/ragusan_guild_militia.texture` |
-| **素體子網格** | `hands`: hand_01, `legs`: legs_1 (+1), `attachments9`: straps1, `body`: body1 (+2), `head`: Head01 (+3), `helmet`: Hat_01 |
+| **素體子網格** | `hands`: hand_01, `legs`: legs_1 (+1), `body`: body1 (+2), `head`: Head01 (+3), `helmet`: Hat_01 |
 | **動作清單** | `MTW2_Fast_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02), `shield0` (shield, shield5, shield1, shield4, shield3, shield2)<br>配件貼圖：`unit_models/_Units/Ragusa/attachments/ragusan_guild_militia_ats.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02), `attachments9` (straps1), `shield0` (shield, shield5, shield1, shield4, shield3, shield2)<br>配件貼圖：`unit_models/_Units/Ragusa/attachments/ragusan_guild_militia_ats.texture` |
 
 ---

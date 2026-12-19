@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `89f46784662fa2f4a4ef78e6fa5408366e24c9cb10aeec882de7f0d35d2f1599`<br>Diffuse: `f0539c2c005267a1eb8a0103b654c48083c3edc4888eea40b934047978ecb890`<br>Attachment: `e10ffdaeea5ff92025aa31ab6c64b07167ae499aaba169cdddd2d83d558e332a`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `crpfr@1.0`/ee_crossbow_militia(`papal_states`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_polock.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_Fast_Crossbow` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (crossbow_25), `primaryactive1` (crossbow_26), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_novgorod_diff.texture`, `unit_models/AttachmentSets/Final European CB Gun_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (crossbow_25), `primaryactive1` (crossbow_26), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_novgorod_diff.texture`, `unit_models/AttachmentSets/Final European CB Gun_slave_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `89f46784662fa2f4a4ef78e6fa5408366e24c9cb10aeec882de7f0d35d2f1599`<br>Diffuse: `eb6d64f16ab106f86716425fc818ab82981fa739dff4c58702b9a755841d3e4c`<br>Attachment: `d9a742967ce37f0eba8b3be0a4ac47a124a18746d90a1f8d3d7b8875abe876c5`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `crpfr@1.0`/ee_crossbow_militia(`slave`), `rocss_uno@1.0`/ee_crossbow_militia(`slave`), `vanilla@m2tw`/ee_crossbow_militia(`slave`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_rebels.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_Fast_Crossbow` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (crossbow_25), `primaryactive1` (crossbow_26), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_novgorod_diff.texture`, `unit_models/AttachmentSets/Final European CB Gun_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (crossbow_25), `primaryactive1` (crossbow_26), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_novgorod_diff.texture`, `unit_models/AttachmentSets/Final European CB Gun_slave_diff.texture` |
 
 ---

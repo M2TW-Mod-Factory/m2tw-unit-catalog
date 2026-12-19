@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `66450db39b371eb8fd3225b5b5ef622ad12d63cba2d06021b5a1da323c6435aa`<br>Diffuse: `c213ee24ff595b0fc293564e71d98eec3960f9e3d7cdfeddb9a519e63e7059ef`<br>Attachment: `dacb70f504cebcc518db5fe49f536f2c2b00dc8bd11d7bfcc55faeffb50c0fc0`<br>Normal: `dcd4edc5fb98ea5ce298de1cc4df5bd3b785ca7e9c5a34e251c6932a069c6b5b` |
 | **出處** | `fall_of_constantinople@2.0.13`/latin_crossbowmen(`merc`), `fall_of_constantinople@2.0.13`/latin_crossbowmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/knights/textures/latin_crossbowmen.texture` |
-| **素體子網格** | `legs`: legs_01 (+1), `body`: body_1 (+3), `attachments8`: lent01, `head`: head03 (+3), `helmet`: kettle_3 (+5), `attachments54`: ovratnik, `attachments111`: cb |
+| **素體子網格** | `legs`: legs_01 (+1), `body`: body_1 (+3), `head`: head03 (+3), `helmet`: kettle_3 (+5) |
 | **動作清單** | `MTW2_Fast_Crossbow` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 146 項)<br>`MTW2_Fast_Knifeman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 185 項)<br>`MTW2_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment1` (satchle), `equipment20` (powderbag_43), `secondaryactive0` (sword), `primaryactive0` (crossbow)<br>配件貼圖：`unit_models/_Units/Knights/attachments/latin_crossbowmen_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment1` (satchle), `equipment20` (powderbag_43), `attachments8` (lent01), `attachments54` (ovratnik), `attachments111` (cb), `secondaryactive0` (sword), `primaryactive0` (crossbow)<br>配件貼圖：`unit_models/_Units/Knights/attachments/latin_crossbowmen_att.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `66450db39b371eb8fd3225b5b5ef622ad12d63cba2d06021b5a1da323c6435aa`<br>Diffuse: `c213ee24ff595b0fc293564e71d98eec3960f9e3d7cdfeddb9a519e63e7059ef`<br>Attachment: `a14a4fd876db32a8dc2ac9d6430a7e347c92ed6c394ebb63e432e3374dd58d5c`<br>Normal: `dcd4edc5fb98ea5ce298de1cc4df5bd3b785ca7e9c5a34e251c6932a069c6b5b` |
 | **出處** | `roc_lma_ix@1.0`/latin_crossbowmen(`byzantium`), `roc_lma_ix@1.0`/latin_crossbowmen(`slave`), `rocss_m2ex@1.00`/latin_crossbowmen(`byzantium`), `rocss_m2ex@1.00`/latin_crossbowmen(`slave`), `rocss_uno@1.0`/latin_crossbowmen(`byzantium`), `rocss_uno@1.0`/latin_crossbowmen(`slave`) ...（共 26 處） |
 | **皮膚路徑** | `unit_models/_units/knights/textures/latin_crossbowmen.texture` |
-| **素體子網格** | `legs`: legs_01 (+1), `body`: body_1 (+3), `attachments8`: lent01, `head`: head03 (+3), `helmet`: kettle_3 (+5), `attachments54`: ovratnik, `attachments111`: cb |
+| **素體子網格** | `legs`: legs_01 (+1), `body`: body_1 (+3), `head`: head03 (+3), `helmet`: kettle_3 (+5) |
 | **動作清單** | `MTW2_Fast_Crossbow` (`default`, `run`)<br>`MTW2_Fast_Knifeman` (`default`, `run`)<br>`MTW2_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment1` (satchle), `equipment20` (powderbag_43), `secondaryactive0` (sword), `primaryactive0` (crossbow)<br>配件貼圖：`unit_models/_Units/Knights/attachments/latin_crossbowmen_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment1` (satchle), `equipment20` (powderbag_43), `attachments8` (lent01), `attachments54` (ovratnik), `attachments111` (cb), `secondaryactive0` (sword), `primaryactive0` (crossbow)<br>配件貼圖：`unit_models/_Units/Knights/attachments/latin_crossbowmen_att.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `7e7bb50aa620c6d018d520a63e5600564ef9d13023d2f7a7feac74e033d42e3a`<br>Diffuse: `9de4d0c273c42547e67cd8b90deb8f8e730dc0da909e9228b756d11ffb75c8cc`<br>Attachment: `cd66e1eddb8a8023390415d72122958f4272e745c7f637c5eba578452fd8abf1`<br>Normal: `e2e92347673f6868c802b94780130ac4141766e862ad2e8f3f4c03d2291b75c9` |
 | **出處** | `hansoul_totalwar@1.0`/korea_bow_infantry(`russia`), `hansoul_totalwar@1.0`/korea_bow_infantry(`slave`) |
 | **皮膚路徑** | `unit_models/korea/textures/korea_infantry.texture` |
-| **素體子網格** | `head`: head_01 (+3), `toufa`: toufa, `toujing`: toujing_01, `attachments1`: shoulder, `body`: body_03 (+1), `mao`: mao_01, `leg`: leg_02 (+1), `attachments5`: nozhni_01, `yaodai`: yaodai_01, `jiandai`: jiandai_01, `waiyi`: waiyi_01 |
+| **素體子網格** | `head`: head_01 (+3), `toufa`: toufa, `toujing`: toujing_01, `body`: body_03 (+1), `mao`: mao_01, `leg`: leg_02 (+1), `yaodai`: yaodai_01, `jiandai`: jiandai_01, `waiyi`: waiyi_01 |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder), `attachments5` (nozhni_01), `secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
 
 ---

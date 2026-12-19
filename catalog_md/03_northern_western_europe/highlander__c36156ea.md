@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `c36156eac1467ef3686e82a3a6379e7fc16d650ae1fb591cd08e7f2beb24fbb8`<br>Diffuse: `e8a36422f1717a16d739520ca6de5218034d167d32424e795318cabbbca927d3`<br>Attachment: `bca714e59cfeb28a370f20e14b4ecb1ca4183e4ea5ea960071b1859c48c343de`<br>Normal: `17e6e238e94e454c80769d3f1a7f6fe3efa69b658d6685383b6c78cfcfeba08d` |
 | **出處** | `1648_thirty_years_of_war@2.0`/highlander(`england`), `1648_thirty_years_of_war@2.0`/highlander(`slave`) |
 | **皮膚路徑** | `unit_models/new_units/_sweden/highlander/textures/highlander.texture` |
-| **素體子網格** | `helmet`: hat_01 (+12), `attachments2`: tartan_strap_01 (+1), `body`: Body_03 (+2), `legs`: barefoot_legs (+2), `kilt`: kilt (+11), `arms`: arms (+2), `hands`: hands, `teeth`: teeth, `decap_chestpart`: decap_chestpart, `decap_headpart`: decap_headpart, `head`: head (+15) |
+| **素體子網格** | `helmet`: hat_01 (+12), `body`: Body_03 (+2), `legs`: barefoot_legs (+2), `kilt`: kilt (+11), `arms`: arms (+2), `hands`: hands, `teeth`: teeth, `decap_chestpart`: decap_chestpart, `decap_headpart`: decap_headpart, `head`: head (+15) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_33, quiver_35), `secondaryactive0` (knife), `primaryactive0` (bow)<br>配件貼圖：`unit_models/_Units/speziale/kijowskie/textures/kjowski_tartaren.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (tartan_strap_01, tartan_strap_02), `equipment0` (quiver_33, quiver_35), `secondaryactive0` (knife), `primaryactive0` (bow)<br>配件貼圖：`unit_models/_Units/speziale/kijowskie/textures/kjowski_tartaren.texture` |
 
 ---

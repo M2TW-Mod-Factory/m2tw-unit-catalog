@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `f7a2b3cda323b1e0ccdef7933bea3d151b838d8f837a2fa2fe39499b34972a8e`<br>Diffuse: `f20bf7d43c1ac9434527ae670fc5ae425649eac7851ff1440bfe4fa0999764bc`<br>Normal: `69aa62d0c4666eed39a1164afc4f04c7586df1cdf8b10012febba03fa327d250` |
 | **出處** | `hansoul_totalwar@1.0`/junier_elephant(`normans`), `hansoul_totalwar@1.0`/junier_elephant(`slave`), `rise_of_tang@1.0`/junier_elephant(`Jin`), `rise_of_tang@1.0`/junier_elephant(`Qi`), `rise_of_tang@1.0`/junier_elephant(`Song`), `rise_of_tang@1.0`/junier_elephant(`Tibet`) ...（共 32 處） |
 | **皮膚路徑** | `unit_models/mounts/elephant/textures/junier_elephant.texture` |
-| **素體子網格** | `attachments1`: tusks_01 (+3), `body`: elephant_01 (+1), `kuang`: kuang (+1) |
+| **素體子網格** | `body`: elephant_01 (+1), `kuang`: kuang (+1) |
 | **動作清單** | `fs_asian_elephant` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (tusks_01, tusks_02, tusks_03, tusks_04)<br>配件貼圖：無 |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `74192ea2c91cb0d0aad31fdd87d97bb8d1d7d534039666e77e14e367f49ced47`<br>Diffuse: `3f611d3f5aaa273130a400d9c479fd7b7953cb0fee7c61f6227216f6722a452a`<br>Attachment: `724bb4ac80fc9466f004a4c20abb0d6e2490ecb65e65708e10c8b054e2f5369d`<br>Normal: `a40f0a8c05cfc210f2c1b7843c96d28983ee94fe5e9772b6d5130f32cec5cddd` |
 | **出處** | `vanilla@m2tw`/sudanese_tribesmen(`merc`) |
 | **皮膚路徑** | `unit_models/_units/me_nubian_padded/textures/me_nubian_mercs.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01, `head`: head_01 (+4), `hands`: hands_01, `legs`: legs_01, `attachments1`: accessories_01 (+1) |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01, `head`: head_01 (+4), `hands`: hands_01, `legs`: legs_01 |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_1), `primaryactive1` (sword primary_3, sword primary_4, sword primary_5), `shield0` (small round plain_83, small round plain_84, small round plain_85, small round plain_86, small round plain_87, small round plain_88, small round plain_89, small round plain_90, small round plain_91, small round plain_92)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_01, accessories_02), `primaryactive0` (sword primary_1), `primaryactive1` (sword primary_3, sword primary_4, sword primary_5), `shield0` (small round plain_83, small round plain_84, small round plain_85, small round plain_86, small round plain_87, small round plain_88, small round plain_89, small round plain_90, small round plain_91, small round plain_92)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_merc_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `74192ea2c91cb0d0aad31fdd87d97bb8d1d7d534039666e77e14e367f49ced47`<br>Diffuse: `ef56f8dac194946ae5b2130ede436a6e358ab4ef279181a06505a52f3804687a`<br>Attachment: `da5e86bd53421e9d8d925f71bdcfcd1ae84d3863e198bbfba96afe48ec58b9f1`<br>Normal: `a40f0a8c05cfc210f2c1b7843c96d28983ee94fe5e9772b6d5130f32cec5cddd` |
 | **出處** | `vanilla@m2tw`/sudanese_tribesmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/me_nubian_padded/textures/me_nubian_rebels.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01, `head`: head_01 (+4), `hands`: hands_01, `legs`: legs_01, `attachments1`: accessories_01 (+1) |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01, `head`: head_01 (+4), `hands`: hands_01, `legs`: legs_01 |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_1), `primaryactive1` (sword primary_3, sword primary_4, sword primary_5), `shield0` (small round plain_83, small round plain_84, small round plain_85, small round plain_86, small round plain_87, small round plain_88, small round plain_89, small round plain_90, small round plain_91, small round plain_92)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_01, accessories_02), `primaryactive0` (sword primary_1), `primaryactive1` (sword primary_3, sword primary_4, sword primary_5), `shield0` (small round plain_83, small round plain_84, small round plain_85, small round plain_86, small round plain_87, small round plain_88, small round plain_89, small round plain_90, small round plain_91, small round plain_92)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_slave_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_merc_diff.texture` |
 
 ---

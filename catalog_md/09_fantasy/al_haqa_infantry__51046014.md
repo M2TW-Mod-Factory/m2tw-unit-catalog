@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `5104601440e8233cd9e707346aa5c2c297943e2878ff01bc869835c4292bc07e`<br>Diffuse: `a1e7c9fdff1c9e19d93af7dba9c5498f01513d3e41ee7fbf9b2b104cabdb9eb9`<br>Attachment: `26521e6991715dedf6e030b08713c5ff2301b2c194fbb71e518d7273f7d9ab1d`<br>Normal: `4b51eca6e4643d8ffd78238642503351efc421fa3881ad5bd415d51355ac2ee0` |
 | **出處** | `thera@4.0`/al_haqa_infantry(`merc`) |
 | **皮膚路徑** | `unit_models/_units/me_light_mail_heavy_mail/textures/mtw2_me_light_mail_barka.texture` |
-| **素體子網格** | `legs`: legs 2 (+2), `body`: Body 03 (+2), `attachments`: Cylinder06 (+1), `arms`: Arms03 (+2), `head`: head 2 (+4), `helmet`: Helmet 03 (+1), `hands`: hands_04 |
+| **素體子網格** | `legs`: legs 2 (+2), `body`: Body 03 (+2), `arms`: Arms03 (+2), `head`: head 2 (+4), `helmet`: Helmet 03 (+1), `hands`: hands_04 |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (scimitar primary_11, scimitar primary_12, scimitar primary_15), `shield0` (arab round regular_79)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_barka_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder06, Cylinder07), `primaryactive0` (scimitar primary_11, scimitar primary_12, scimitar primary_15), `shield0` (arab round regular_79)<br>配件貼圖：`unit_models/AttachmentSets/final middle eastern_barka_diff.texture` |
 
 ---

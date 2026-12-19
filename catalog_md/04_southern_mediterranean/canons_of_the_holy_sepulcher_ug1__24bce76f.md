@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `24bce76fbb0d503ac9cf616511e6bed91d7007fb5324a9d5bb9be452068d7956`<br>Diffuse: `0252b2a8b8ad521eb5540e00952616c426cda320a81cf262e18d5f1718e91413`<br>Attachment: `857f909f42bd554434f56c4679006cf148ba67b3447b465ebdd44279ab4465e6`<br>Normal: `d66f0ab9844f48d918b3cf93dffb85d9c13f07f21193a26064e7d659808c64c4` |
 | **出處** | `sship@0.99b3`/canons_of_the_holy_sepulcher_ug1(`jerusalem`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_holysep.texture` |
-| **素體子網格** | `attachments`: accessories_02, `helmet`: cap_01 (+8), `sangle`: sangle_01 (+1), `belt`: belt_01, `face`: face_01 (+4), `courroies`: courroies_01, `haubert`: haubert_01 (+4) |
+| **素體子網格** | `helmet`: cap_01 (+8), `sangle`: sangle_01 (+1), `belt`: belt_01, `face`: face_01 (+4), `courroies`: courroies_01, `haubert`: haubert_01 (+4) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword_01, sword_02, sword_03)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_holysep.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (accessories_02), `primaryactive0` (sword_01, sword_02, sword_03)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_holysep.texture` |
 
 ---

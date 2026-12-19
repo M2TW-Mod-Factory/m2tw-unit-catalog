@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0e67aa9579a005a4478064e08f1a1768647279dc0ec12becca24efbe99389b67`<br>Diffuse: `439b10ecd240149a036a2265af094c84d5e91fbac429cc6b1cf7dea4819a10f3`<br>Attachment: `439b10ecd240149a036a2265af094c84d5e91fbac429cc6b1cf7dea4819a10f3`<br>Normal: `56507efce212ed1c72730436a59d05e18b7f53e86ea9456ebd1a0a7fb444ba81` |
 | **出處** | `testw@2.02.2`/crowned_warriors_halberd(`slave`), `testw@2.02.2`/crowned_warriors_halberd(`spain`) |
 | **皮膚路徑** | `unit_models/_units/redguard/textures/cbws_tx.texture` |
-| **素體子網格** | `hands`: hands_06, `body`: Body_2_Trim_plain (+1), `attachments`: Sash (+1), `arms`: Arms_3 (+1), `legs`: Legs_03, `head`: B_N_Redguard_M_Neck (+3), `helmet`: scarf_01 (+1), `plash`: Box01 (+1), `conyhelmet`: Helmet01 (+1) |
+| **素體子網格** | `hands`: hands_06, `body`: Body_2_Trim_plain (+1), `arms`: Arms_3 (+1), `legs`: Legs_03, `head`: B_N_Redguard_M_Neck (+3), `helmet`: scarf_01 (+1), `plash`: Box01 (+1), `conyhelmet`: Helmet01 (+1) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 213 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`halberd` (Halberd)<br>配件貼圖：`unit_models/_Units/redguard/textures/cbws_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Sash, Sash01), `halberd` (Halberd)<br>配件貼圖：`unit_models/_Units/redguard/textures/cbws_tx.texture` |
 
 ---

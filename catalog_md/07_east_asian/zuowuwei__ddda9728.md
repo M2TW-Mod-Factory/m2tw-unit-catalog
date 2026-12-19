@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ddda97286cef7082465c74df2fdce9b0d0f9327c848402d774ca9dd63e11297c`<br>Diffuse: `21cd678850b84de44107761aa0e498d25614e3100c2d124cf1433b741f525535`<br>Attachment: `3f8846a7ec274e321105053efc0d8450dce98e7ebf974f2e692346918907aae3`<br>Normal: `438090b2138eda470e7e5530680895398bcdc94a3db506a04397f4a6adb2fa93` |
 | **出處** | `hansoul_totalwar@1.0`/zuowuwei(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/zuowuwei.texture` |
-| **素體子網格** | `helmet`: helmet, `attachments02`: pao_du1 (+2), `body`: Body, `attachments03`: arm3 (+2), `attachments5`: sheath, `attachments05`: hu_tui1, `attachments04`: pi_bo1, `attachments01`: weiJin2, `head`: head_02 (+3) |
+| **素體子網格** | `helmet`: helmet, `body`: Body, `head`: head_02 (+3) |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (han_sabre), `shield0` (song_round_01)<br>配件貼圖：`unit_models/qing/textures/damingwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments02` (pao_du1, pao_du2, pao_du3), `attachments03` (arm3, arm2, arm1), `primaryactive0` (han_sabre), `attachments5` (sheath), `shield0` (song_round_01), `attachments05` (hu_tui1), `attachments04` (pi_bo1), `attachments01` (weiJin2)<br>配件貼圖：`unit_models/qing/textures/damingwuqi.texture` |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `45ee61fb63d49fb48113a142cc22f17d9ef8e19b23a4d09bb3fa733b449bc112`<br>Diffuse: `705b9735f2722894463d6bb5caefa3745884aa1a63a0b75b7b4655cf2b02b8dd`<br>Attachment: `0e94d03cc3e197c4682b93c1787629da14940f690fdcec51e63d9f76908d510c`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `crpfr@1.0`/woodsmen_ug1(`normans`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_pereyeslav.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (2h axe primary_40, 2h axe primary_41), `primaryactive1` (2h axe primary_42, 2h axe primary_43)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_turov_diff.texture`, `unit_models/AttachmentSets/Final European Light_czernihov_diff.texture`, `unit_models/AttachmentSets/Final European Light_galicia_diff.texture`, `unit_models/AttachmentSets/Final European Light_smolensk_diff.texture`, `unit_models/AttachmentSets/Final European Light_riazan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (2h axe primary_40, 2h axe primary_41), `primaryactive1` (2h axe primary_42, 2h axe primary_43)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_turov_diff.texture`, `unit_models/AttachmentSets/Final European Light_czernihov_diff.texture`, `unit_models/AttachmentSets/Final European Light_galicia_diff.texture`, `unit_models/AttachmentSets/Final European Light_smolensk_diff.texture`, `unit_models/AttachmentSets/Final European Light_riazan_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `45ee61fb63d49fb48113a142cc22f17d9ef8e19b23a4d09bb3fa733b449bc112`<br>Diffuse: `39b55e5e19b8646c6450af89c9a57b5d48606f4bbfe163ed0b5f028ec651a3bb`<br>Attachment: `10c6a91e556f92da663b2758086ecabe85ce06429f1c07220416145bce6167ed`<br>Normal: `150ca5a1631563a96cae6087667168c334bfaaaf10e3cde6ae963acb73f55179` |
 | **出處** | `crpfr@1.0`/woodsmen_ug1(`saxons`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_vladimir.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (2h axe primary_40, 2h axe primary_41), `primaryactive1` (2h axe primary_42, 2h axe primary_43)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_turov_diff.texture`, `unit_models/AttachmentSets/Final European Light_czernihov_diff.texture`, `unit_models/AttachmentSets/Final European Light_galicia_diff.texture`, `unit_models/AttachmentSets/Final European Light_smolensk_diff.texture`, `unit_models/AttachmentSets/Final European Light_riazan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (2h axe primary_40, 2h axe primary_41), `primaryactive1` (2h axe primary_42, 2h axe primary_43)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_turov_diff.texture`, `unit_models/AttachmentSets/Final European Light_czernihov_diff.texture`, `unit_models/AttachmentSets/Final European Light_galicia_diff.texture`, `unit_models/AttachmentSets/Final European Light_smolensk_diff.texture`, `unit_models/AttachmentSets/Final European Light_riazan_diff.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `45ee61fb63d49fb48113a142cc22f17d9ef8e19b23a4d09bb3fa733b449bc112`<br>Diffuse: `e18aa0e5ed4e18757b26a9c16eb32de4330d7fa0370b923152b8ab8ce69ba7bb`<br>Attachment: `bf5bf322bd6e01839c8eb2b09c31a3bec6905c4630d09ef7b020fabaf54eea5c`<br>Normal: `9d9806025ddd76edc332a11d6a10bf0e7490c9d6acbbbe47c28f39944de64351` |
 | **出處** | `rocss_uno@1.0`/armenian_light_axemen(`aztecs`), `rocss_uno@1.0`/armenian_light_axemen(`byzantium`), `rocss_uno@1.0`/armenian_light_axemen(`denmark`), `rocss_uno@1.0`/armenian_light_axemen(`egypt`), `rocss_uno@1.0`/armenian_light_axemen(`england`), `rocss_uno@1.0`/armenian_light_axemen(`france`) ...（共 24 處） |
 | **皮膚路徑** | `unit_models/_units/armenia/textures/mtw2_ee_peasant_armenia.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `head`: head_08 (+6), `hands`: hands_01, `helmet`: Hat (+1) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 187 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (2h axe primary_40, 2h axe primary_41), `primaryactive1` (2h axe primary_42, 2h axe primary_43)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_poland_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (2h axe primary_40, 2h axe primary_41), `primaryactive1` (2h axe primary_42, 2h axe primary_43)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_poland_diff.texture` |
 
 ---

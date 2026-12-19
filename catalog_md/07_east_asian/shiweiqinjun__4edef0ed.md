@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `4edef0ed10172f3c3f1a8d620c6af7138ac74aea0c00572a9097a7b55adf305d`<br>Diffuse: `d005b4959260b2d90f8e965241e20b0f8fdad2737dd5ad1a51413a848b95bb25`<br>Attachment: `f4b03aa326b413cabb94c80d42cb8204207713d4b003f0d4cf10e6f29c8f7ecd`<br>Normal: `91cffa74829bab207b5d959e2aaba0b2da17d1b64a033ed1a2ef8b1ffdc12a1e` |
 | **出處** | `hansoul_totalwar@1.0`/shiweiqinjun(`merc`), `hansoul_totalwar@1.0`/shiweiqinjun3(`merc`), `hansoul_totalwar@1.0`/wenguanweidui(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/mxlw_archers.texture` |
-| **素體子網格** | `attachments4`: kolchan_D_O_med_03, `attachments2`: saadak_01 (+3), `attachments5`: nozhni_01, `legs`: as_light_legs_01, `body`: as_light_body_01 (+3), `attachments3`: belt2, `head`: head_01 (+3), `shiping`: shiping, `tarisznya`: Plane01 (+1), `yijian`: yijian, `helmet`: Hat_01 (+1), `pifeng`: pifeng_01 (+2) |
+| **素體子網格** | `legs`: as_light_legs_01, `body`: as_light_body_01 (+3), `head`: head_01 (+3), `shiping`: shiping, `tarisznya`: Plane01 (+1), `yijian`: yijian, `helmet`: Hat_01 (+1), `pifeng`: pifeng_01 (+2) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/RBGG_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (kolchan_D_O_med_03), `attachments2` (saadak_01, saadak_02, saadak_03, saadak_04), `attachments5` (nozhni_01), `primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01), `attachments3` (belt2)<br>配件貼圖：`unit_models/qing/textures/RBGG_Archers.texture` |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `0dce19dcc8d63df251f93fbe6fd55d72acfebc2a77c05774d0e9cf420638b089`<br>Diffuse: `37263dc3ea3da3b9272506aafb81bcda4c31efd82d7f45c269e0db996b94b782`<br>Attachment: `bab05400d01cdd83630926899a57365536518a993d8d3a8ecee28e8ffd5a8156`<br>Normal: `6018fe8cd15530c1a0088215d1165652c7e3388483aefe4467562aa946000173` |
 | **出處** | `rocss_uno@1.0`/tabardariyya(`egypt`), `vanilla@m2tw`/tabardariyya(`egypt`) |
 | **皮膚路徑** | `unit_models/_units/me_leather_lamallae_brigadine/textures/me_leather_lamallea_egypt.texture` |
-| **素體子網格** | `hands`: hands_02, `arms`: n_arms_04 (+2), `body`: brigadine_body_04 (+2), `helmet`: helmet_06 (+1), `attachments`: Plane01 (+3), `head`: Head04 (+2), `legs`: legs 04 (+2) |
+| **素體子網格** | `hands`: hands_02, `arms`: n_arms_04 (+2), `body`: brigadine_body_04 (+2), `helmet`: helmet_06 (+1), `head`: Head04 (+2), `legs`: legs 04 (+2) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 187 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (2h axe primary_31, 2h axe primary_32), `primaryactive1` (2h axe primary_33, 2h axe primary_34)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Plane01, Object01, Object02, Object03), `primaryactive0` (2h axe primary_31, 2h axe primary_32), `primaryactive1` (2h axe primary_33, 2h axe primary_34)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `0dce19dcc8d63df251f93fbe6fd55d72acfebc2a77c05774d0e9cf420638b089`<br>Diffuse: `831fb9ad7ba0e7156b5d220370bdfb498606f373f08e5cb31493b868e0f49c3c`<br>Attachment: `bab05400d01cdd83630926899a57365536518a993d8d3a8ecee28e8ffd5a8156`<br>Normal: `6018fe8cd15530c1a0088215d1165652c7e3388483aefe4467562aa946000173` |
 | **出處** | `rocss_uno@1.0`/tabardariyya(`egypt`) |
 | **皮膚路徑** | `unit_models/_units/egypt/textures/me_leather_lamallea_egypt.texture` |
-| **素體子網格** | `hands`: hands_02, `arms`: n_arms_04 (+2), `body`: brigadine_body_04 (+2), `helmet`: helmet_06 (+1), `attachments`: Plane01 (+3), `head`: Head04 (+2), `legs`: legs 04 (+2) |
+| **素體子網格** | `hands`: hands_02, `arms`: n_arms_04 (+2), `body`: brigadine_body_04 (+2), `helmet`: helmet_06 (+1), `head`: Head04 (+2), `legs`: legs 04 (+2) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 187 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (2h axe primary_31, 2h axe primary_32), `primaryactive1` (2h axe primary_33, 2h axe primary_34)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Plane01, Object01, Object02, Object03), `primaryactive0` (2h axe primary_31, 2h axe primary_32), `primaryactive1` (2h axe primary_33, 2h axe primary_34)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture` |
 
 ---

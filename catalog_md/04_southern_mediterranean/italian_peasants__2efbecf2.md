@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `2efbecf283d2f6e372353ac5f8672309392c0c544c08c89b26523e71b1c5952a`<br>Diffuse: `f00e0319307d5852f8a69ff4ca721a61b608cb89a9bcd2ce56028e74e59cc193`<br>Attachment: `05b742f28f9b6bdb2fb351cac0c5b269c72b357ffdd95091c454e0debf19dd73`<br>Normal: `0c40871b2c2b92bcbdbd200ca81697364562b5be0e8f4ea2ab8117d40c62cde4` |
 | **出處** | `fall_of_constantinople@2.0.13`/italian_peasants(`merc`), `fall_of_constantinople@2.0.13`/italian_peasants(`slave`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/italian_peasants.texture` |
-| **素體子網格** | `hands`: Hand_01, `belt`: Belt_01 (+2), `body`: body_01 (+4), `shoes`: Shoes_01, `legs`: Leg_01 (+1), `head`: Head_01 (+3), `attachments5`: sumka_03 (+1) |
+| **素體子網格** | `hands`: Hand_01, `belt`: Belt_01 (+2), `body`: body_01 (+4), `shoes`: Shoes_01, `legs`: Leg_01 (+1), `head`: Head_01 (+3) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 197 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bill_04, forest_bill_01, bill_03)<br>配件貼圖：`unit_models/_Units/italians/attachments/italian_peasants_ronco_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (sumka_03, kashel_01), `primaryactive0` (bill_04, forest_bill_01, bill_03)<br>配件貼圖：`unit_models/_Units/italians/attachments/italian_peasants_ronco_att.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `2efbecf283d2f6e372353ac5f8672309392c0c544c08c89b26523e71b1c5952a`<br>Diffuse: `f00e0319307d5852f8a69ff4ca721a61b608cb89a9bcd2ce56028e74e59cc193`<br>Attachment: `010e9bc915ebe13be210454138b987aaa96a6dab6dd0fe9362d6c013b21f82e9`<br>Normal: `0c40871b2c2b92bcbdbd200ca81697364562b5be0e8f4ea2ab8117d40c62cde4` |
 | **出處** | `fall_of_constantinople@2.0.13`/peasants(`slave`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/italian_peasants.texture` |
-| **素體子網格** | `hands`: Hand_01, `belt`: Belt_01 (+2), `body`: body_01 (+4), `shoes`: Shoes_01, `legs`: Leg_01 (+1), `head`: Head_01 (+3), `attachments5`: sumka_03 (+1) |
+| **素體子網格** | `hands`: Hand_01, `belt`: Belt_01 (+2), `body`: body_01 (+4), `shoes`: Shoes_01, `legs`: Leg_01 (+1), `head`: Head_01 (+3) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 197 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bill_04, forest_bill_01, bill_03)<br>配件貼圖：`unit_models/_Units/italians/attachments/italian_peasants_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (sumka_03, kashel_01), `primaryactive0` (bill_04, forest_bill_01, bill_03)<br>配件貼圖：`unit_models/_Units/italians/attachments/italian_peasants_att.texture` |
 
 ---

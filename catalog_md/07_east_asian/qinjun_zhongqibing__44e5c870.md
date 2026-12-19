@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `44e5c870db4945d46f8f06a7193cfcea8633620fb434c58b06450194596201e9`<br>Diffuse: `8f6451403546cbd8ad6423413b77d72d1dbcfacfe05a8c5f83396315d6679b8f`<br>Attachment: `ffcdfc533639c624e0093af8bad7f581be6e4d0e38e5f180967ad60ec4df8a87`<br>Normal: `b105269aa48be56c02847329b10aac34f651cc18fe57e534edfceff6fdb5231c` |
 | **出處** | `hansoul_totalwar@1.0`/qinjun_zhongqibing(`merc`), `hansoul_totalwar@1.0`/qinjun_zhongqibing(`slave`) |
 | **皮膚路徑** | `unit_models/zuoliangyu/textures/jianghan_zhongqi.texture` |
-| **素體子網格** | `madeng`: madeng_01, `weijin`: weijin, `sheath`: sheath_01 (+1), `attachments55`: zhuangshi_02, `band`: band3 (+1), `hnd`: hnd, `skin`: skin001 (+2), `jianjia`: jianjia1, `hutou`: hutou, `jia`: jia_02, `huxiang`: huxiang, `legs`: leg_02, `jiao`: jiao, `armour`: armour2, `helmet`: Helmet_01 |
+| **素體子網格** | `madeng`: madeng_01, `weijin`: weijin, `band`: band3 (+1), `hnd`: hnd, `skin`: skin001 (+2), `jianjia`: jianjia1, `hutou`: hutou, `jia`: jia_02, `huxiang`: huxiang, `legs`: leg_02, `jiao`: jiao, `armour`: armour2, `helmet`: Helmet_01 |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia), `primaryactive0` (spear_02)<br>配件貼圖：`unit_models/zuoliangyu/attachments/ngbb_archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sheath` (sheath_01, sheath_01), `attachments55` (zhuangshi_02), `secondaryactive0` (sablia), `primaryactive0` (spear_02)<br>配件貼圖：`unit_models/zuoliangyu/attachments/ngbb_archers.texture` |
 
 ---

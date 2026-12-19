@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `3cc0ded062ad6d3b79697bc3bea1e3d5f4a786d56109589e078cd008b7dd66ad`<br>Diffuse: `3d520ca943587f014dd73d900a558b3ee290a65e70d9ec52c5765e25e2215450`<br>Attachment: `3d520ca943587f014dd73d900a558b3ee290a65e70d9ec52c5765e25e2215450`<br>Normal: `107f95a4390ae69e884485f68fdd2f45e56a1b0c25239b5788c55c1034ba5b64` |
 | **出處** | `bellum_crucis@7.0`/royal_mamluks(`egypt`), `bellum_crucis@7.0`/royal_mamluks(`slave`) |
 | **皮膚路徑** | `unit_models/muslims/textures/royal_mamluks.texture` |
-| **素體子網格** | `helmet`: helmet_07 (+2), `protezione`: protezione1, `attachments0`: knight, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `hands`: hands_01, `body`: Body1 (+2), `legs`: legs_01, `attachments3`: accessories_01, `lacci`: Lacci |
+| **素體子網格** | `helmet`: helmet_07 (+2), `protezione`: protezione1, `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `hands`: hands_01, `body`: Body1 (+2), `legs`: legs_01, `lacci`: Lacci |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_25), `secondaryactive0` (scimitarra1, scimitarra2, mazza1, mazza2), `shield0` (arab round fancy_01, arab round fancy_02, arab round fancy_03, arab round fancy_04)<br>配件貼圖：`unit_models/muslims/textures/royal_mamluks.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments0` (knight), `primaryactive0` (long spear_25), `secondaryactive0` (scimitarra1, scimitarra2, mazza1, mazza2), `attachments3` (accessories_01), `shield0` (arab round fancy_01, arab round fancy_02, arab round fancy_03, arab round fancy_04)<br>配件貼圖：`unit_models/muslims/textures/royal_mamluks.texture` |
 
 ---

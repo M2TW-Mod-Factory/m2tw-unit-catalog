@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `1b1853332606a96d902bc6c2b554cb0fa1f56a404a47a6cab3e7f73b83589522`<br>Diffuse: `496cbc5dd640d4e1edac0bc23a23f53ef5f6cc09bdb355d78c1ab56f95082cf8`<br>Attachment: `243cc67ffba4214c3bc84e9ca15b7b04ef4636fdca841e968e2feb6ebe536184`<br>Normal: `0fbfadcf9ef60c4e42157b937e9a71d98c4884c79d6336e6436bc3a7d5cc2f0b` |
 | **出處** | `thera@4.0`/hospitaller_gunners(`merc`), `thera@4.0`/hospitaller_gunners(`slave`), `thera@4.0`/polish_knights_ug1(`slave`), `thera@4.0`/polish_knights_ug1(`venice`) |
 | **皮膚路徑** | `unit_models/_units/daci/textures/roman1.texture` |
-| **素體子網格** | `attachments`: attach, `legs`: Leg1 (+2), `cape`: pelliccia_lupo1 (+1), `arms`: arms1, `body`: bodyQ (+1), `head`: head_35_4med (+5) |
+| **素體子網格** | `legs`: Leg1 (+2), `cape`: pelliccia_lupo1 (+1), `arms`: arms1, `body`: bodyQ (+1), `head`: head_35_4med (+5) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (gladio3), `shield` (scuto1, scuto2, scuto3, scuto5, scuto51), `primaryactive0` (pilum3)<br>配件貼圖：`unit_models/_units/daci/attachmentsets/Weapons2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (attach), `secondaryactive0` (gladio3), `shield` (scuto1, scuto2, scuto3, scuto5, scuto51), `primaryactive0` (pilum3)<br>配件貼圖：`unit_models/_units/daci/attachmentsets/Weapons2.texture` |
 
 ---

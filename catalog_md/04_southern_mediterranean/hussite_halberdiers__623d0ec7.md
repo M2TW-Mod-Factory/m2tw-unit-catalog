@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `623d0ec7dbedc54206cea8bcc34234ac1a16618b4c13f07c7684894f69a4fb72`<br>Diffuse: `a66eaa27521fbf314080a4dc5a7026b1a7c9d345401fd5709fe5a2d3283290c4`<br>Attachment: `b87ec7aa7df84378e75646125f9c85421f5c73cdac0e04c264457bd1eb79c2e3`<br>Normal: `e38490f9b8d7af356ec950cac493f3bfe46835698464dafaa486ffd199f6d612` |
 | **出處** | `fall_of_constantinople@2.0.13`/hussite_halberdiers(`bohemia`), `fall_of_constantinople@2.0.13`/hussite_halberdiers(`merc`), `fall_of_constantinople@2.0.13`/hussite_halberdiers(`slave`), `rocss_m2ex@1.00`/hussite_halberdiers(`merc`), `rocss_m2ex@1.00`/hussite_halberdiers(`slave`), `rocss_uno@1.0`/hussite_halberdiers(`merc`) ...（共 14 處） |
 | **皮膚路徑** | `unit_models/_units/mercs/textures/hussite_flailmen.texture` |
-| **素體子網格** | `head`: head 1 (+2), `b`: B_01 (+3), `hands`: hands1 (+1), `legs`: legs1 (+2), `attachments`: bag_01 (+2), `body`: Body_01 (+3), `helmet`: helmet1 (+3) |
+| **素體子網格** | `head`: head 1 (+2), `b`: B_01 (+3), `hands`: hands1 (+1), `legs`: legs1 (+2), `body`: Body_01 (+3), `helmet`: helmet1 (+3) |
 | **動作清單** | `MTW2_Halberd_Primary` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 239 項)<br>`MTW2_Halberd_Secondary` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (scabbard_01, scabbard_02), `primaryactive0` (bill, morningstar, voulge_01, voulge_02, voulge_03)<br>配件貼圖：`unit_models/_Units/mercs/attachments/hussite_halberdiers_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (bag_01, bag_02, bag_03), `scabbard` (scabbard_01, scabbard_02), `primaryactive0` (bill, morningstar, voulge_01, voulge_02, voulge_03)<br>配件貼圖：`unit_models/_Units/mercs/attachments/hussite_halberdiers_att.texture` |
 
 ---

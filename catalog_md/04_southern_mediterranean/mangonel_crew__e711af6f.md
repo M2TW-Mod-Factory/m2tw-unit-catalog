@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `e711af6f44d09e7299e95b3b0803b7d4064ccb77e23f5aa2f5a137ddaf79d8ad`<br>Diffuse: `bb2f80654bb68457ce5e35ea2098ef5ef01e2d57960cb044425775b917da3530`<br>Attachment: `bcff3de60b7918a0627a834fdabce22777faf8967c0118b847e3439d5fc09e9f`<br>Normal: `bbbb65d35d1b8fe95aadae2ada293f15dbc89f3e59ebca61503fa2c2e4a155a3` |
 | **出處** | `bellum_crucis@7.0`/ballista_crew(`aztecs`), `bellum_crucis@7.0`/ballista_crew(`byzantium`), `bellum_crucis@7.0`/mangonel_crew(`aztecs`), `bellum_crucis@7.0`/mangonel_crew(`byzantium`) |
 | **皮膚路徑** | `unit_models/_units/assedio/textures/uomo_catapultagreco.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `arms`: Arms_01 (+3), `attachments1`: Plane01, `body`: Padded_body_04 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `face`: face_01 (+1) |
+| **素體子網格** | `hands`: hands_01 (+1), `arms`: Arms_01 (+3), `body`: Padded_body_04 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `face`: face_01 (+1) |
 | **動作清單** | `MTW2_Mangonel` (`crew_left`, `crew_left_stoke_1`, `crew_left_stoke_2`, `crew_left_stoke_3cycle`, `crew_left_to_crew_stand`, `crew_rear`, `crew_rear_fire_commence`, `crew_rear_fire_idle` 等 17 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (knife primary_16, knife primary_17, knife primary_18), `ballista arrow0` (ballista arrow_86)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (knife primary_16, knife primary_17, knife primary_18), `attachments1` (Plane01), `ballista arrow0` (ballista arrow_86)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `e711af6f44d09e7299e95b3b0803b7d4064ccb77e23f5aa2f5a137ddaf79d8ad`<br>Diffuse: `331134001bc924d5cb5d86ec82dafd04ee1915503fbb97bcefa27498d2841ae9`<br>Attachment: `bcff3de60b7918a0627a834fdabce22777faf8967c0118b847e3439d5fc09e9f`<br>Normal: `b57475f1699cb36f0a94e9f81a571660835d2cfc31c6ab9ff333611cb70f4243` |
 | **出處** | `bellum_crucis@7.0`/ballista_crew(`aragon`), `bellum_crucis@7.0`/ballista_crew(`merc`), `bellum_crucis@7.0`/ballista_crew(`normans`), `bellum_crucis@7.0`/ballista_crew(`papal_states`), `bellum_crucis@7.0`/ballista_crew(`pisa`), `bellum_crucis@7.0`/ballista_crew(`portugal`) ...（共 18 處） |
 | **皮膚路徑** | `unit_models/_units/assedio/textures/uomo_catapultasudeuropa.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `arms`: Arms_01 (+3), `attachments1`: Plane01, `body`: Padded_body_04 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `face`: face_01 (+1) |
+| **素體子網格** | `hands`: hands_01 (+1), `arms`: Arms_01 (+3), `body`: Padded_body_04 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `face`: face_01 (+1) |
 | **動作清單** | `MTW2_Mangonel` (`crew_left`, `crew_left_stoke_1`, `crew_left_stoke_2`, `crew_left_stoke_3cycle`, `crew_left_to_crew_stand`, `crew_rear`, `crew_rear_fire_commence`, `crew_rear_fire_idle` 等 17 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (knife primary_16, knife primary_17, knife primary_18), `ballista arrow0` (ballista arrow_86)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (knife primary_16, knife primary_17, knife primary_18), `attachments1` (Plane01), `ballista arrow0` (ballista arrow_86)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture` |
 
 ---

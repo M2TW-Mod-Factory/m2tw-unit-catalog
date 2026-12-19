@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `3e4cf270f4ffbf027754b3ed521d4b58e316f1af1f996b7ce83658004e5bd92d`<br>Diffuse: `50a9b50fcb92a2b46589fdc8cf1abca838e8d6741306394e82cd162d0cf2a885`<br>Normal: `cf46df34d75e16de54dedf9e33e4b245da2085c62572e66d543cb987a2833ecd` |
 | **出處** | `rise_of_tang@1.0`/song_light_horse(`Song`), `rise_of_tang@1.0`/song_light_horse(`milan`), `rise_of_tang@1.0`/song_light_horse(`papal_states`), `rise_of_tang@1.0`/song_light_horse(`portugal`), `rise_of_tang@1.0`/song_light_horse(`sicily`), `rise_of_tang@1.0`/song_light_horse(`slave`) ...（共 30 處） |
 | **皮膚路徑** | `unit_models/mounts/ming_horse/textures/song_horse_light.texture` |
-| **素體子網格** | `body`: Horse_big_02 (+2), `attachments1`: flaga_01, `arms`: sedlo_01, `attachments30`: obves_02 (+2) |
+| **素體子網格** | `body`: Horse_big_02 (+2), `arms`: sedlo_01 |
 | **動作清單** | `fs_horse` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (flaga_01), `attachments30` (obves_02, obves_03, obves_04)<br>配件貼圖：無 |
 
 ---
 
@@ -38,8 +38,8 @@
 | **精準資產 SHA256** | Mesh: `3e4cf270f4ffbf027754b3ed521d4b58e316f1af1f996b7ce83658004e5bd92d`<br>Diffuse: `4492633341eef66dc7c4084e5707fae3177f0067bdf1ae147bb7100ceba2aae8`<br>Normal: `4df7b5c02b5c44aca43502a137067562af38efc733ca7409dab6aeae36374d0b` |
 | **出處** | `sigh_of_empire@1.0`/mount_barded_horse(`aztecs`), `sigh_of_empire@1.0`/mount_barded_horse(`byzantium`), `sigh_of_empire@1.0`/mount_barded_horse(`denmark`), `sigh_of_empire@1.0`/mount_barded_horse(`egypt`), `sigh_of_empire@1.0`/mount_barded_horse(`england`), `sigh_of_empire@1.0`/mount_barded_horse(`france`) ...（共 24 處） |
 | **皮膚路徑** | `unit_models/mounts/ming_horse/textures/song_horse.texture` |
-| **素體子網格** | `body`: Horse_big_02 (+2), `attachments1`: flaga_01, `arms`: sedlo_01, `attachments30`: obves_02 (+2) |
+| **素體子網格** | `body`: Horse_big_02 (+2), `arms`: sedlo_01 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (flaga_01), `attachments30` (obves_02, obves_03, obves_04)<br>配件貼圖：無 |
 
 ---

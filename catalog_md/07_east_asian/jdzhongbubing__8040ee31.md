@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `8040ee31093d1b4d5a5f094bc52cdd5f9b54a7d465add213a4529361efc84648`<br>Diffuse: `85b8de81dd50464cb8b870b3b1bdda1cf8384d3f8310e87f94ad2bcd7775e386`<br>Attachment: `5fe93c27672726ae9c3737b79c8ba3c6f7f7036ac8a07023aef260110089c9be`<br>Normal: `d6c41e98bc2239ee699c44ebd7d4d5a5f8fc3618f48506aeeeaa0947c6a514b5` |
 | **出處** | `rise_of_tang@1.0`/jdzhongbubing(`Song`) |
 | **皮膚路徑** | `unit_models/sanguo/textures/jzzhongjiabingpj.texture` |
-| **素體子網格** | `shou`: shou, `xiezi`: xiezi, `face`: face_02 (+3), `daoqiao`: daoqiao, `maozi`: maozi, `shenti`: shenti, `pifen`: pifen, `dao4`: dao4, `daoqiao1`: daoqiao1 |
+| **素體子網格** | `shou`: shou, `xiezi`: xiezi, `face`: face_02 (+3), `maozi`: maozi, `shenti`: shenti, `pifen`: pifen |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (dao3)<br>配件貼圖：`unit_models/attachmentsets/JDzhongjiabin1WQ.texture`, `unit_models/attachmentsets/JDzhongjiabingWQ.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`daoqiao` (daoqiao), `primaryactive0` (dao3), `dao4` (dao4), `daoqiao1` (daoqiao1)<br>配件貼圖：`unit_models/attachmentsets/JDzhongjiabin1WQ.texture`, `unit_models/attachmentsets/JDzhongjiabingWQ.texture` |
 
 ---
 
@@ -38,8 +38,8 @@
 | **精準資產 SHA256** | Mesh: `8040ee31093d1b4d5a5f094bc52cdd5f9b54a7d465add213a4529361efc84648`<br>Diffuse: `85b8de81dd50464cb8b870b3b1bdda1cf8384d3f8310e87f94ad2bcd7775e386` |
 | **出處** | `rise_of_tang@1.0`/jdzhongbubing(`slave`) |
 | **皮膚路徑** | `unit_models/sanguo/textures/jzzhongjiabingpj.texture` |
-| **素體子網格** | `shou`: shou, `xiezi`: xiezi, `face`: face_02 (+3), `daoqiao`: daoqiao, `maozi`: maozi, `shenti`: shenti, `pifen`: pifen, `dao4`: dao4, `daoqiao1`: daoqiao1 |
+| **素體子網格** | `shou`: shou, `xiezi`: xiezi, `face`: face_02 (+3), `maozi`: maozi, `shenti`: shenti, `pifen`: pifen |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (dao3)<br>配件貼圖：`unit_models/attachmentsets/JDzhongjiabin1WQ.texture`, `unit_models/attachmentsets/JDzhongjiabingWQ.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`daoqiao` (daoqiao), `primaryactive0` (dao3), `dao4` (dao4), `daoqiao1` (daoqiao1)<br>配件貼圖：`unit_models/attachmentsets/JDzhongjiabin1WQ.texture`, `unit_models/attachmentsets/JDzhongjiabingWQ.texture` |
 
 ---

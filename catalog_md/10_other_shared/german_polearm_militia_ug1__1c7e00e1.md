@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `1c7e00e1fca6469bb6038741832b6f35313133eeb6c04b839561562e02511b2e`<br>Diffuse: `0640a04a400ad0fdb4a04db5034caa86439f1a1a42b03a9ff8cff6a79f35036f`<br>Attachment: `9a462e70de8a937135e97c069be2da89a64b5c6e94d123bb34d8d65499e0cb0d`<br>Normal: `a14ccb114781e10a4d7b9784e92a81ec2180b6933766b7875535ccf8f20582d5` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_polearm_militia_ug1(`merc`), `fall_of_constantinople@2.0.13`/german_polearm_militia_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/german_polearm_militia_ug1.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_02 (+5), `body`: Body_01 (+3), `attachments2`: bag_01 (+3) |
+| **素體子網格** | `hands`: hands_01 (+1), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_02 (+5), `body`: Body_01 (+3) |
 | **動作清單** | `MTW2_Halberd_Primary` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 239 項)<br>`MTW2_Halberd_Secondary` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (Pavise_01, Pavise_02, Pavise_03, Pavise_04, Pavise_05, Pavise_06, Pavise_07, Pavise_08), `primaryactive0` (voulge_03, voulge_05, glaive_01, glaive_02, glaive_03, glaive_04)<br>配件貼圖：`unit_models/_Units/bavaria/attachments/german_polearm_militia_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (Pavise_01, Pavise_02, Pavise_03, Pavise_04, Pavise_05, Pavise_06, Pavise_07, Pavise_08), `primaryactive0` (voulge_03, voulge_05, glaive_01, glaive_02, glaive_03, glaive_04), `attachments2` (bag_01, bag_02, bag_03, bag_04)<br>配件貼圖：`unit_models/_Units/bavaria/attachments/german_polearm_militia_att.texture` |
 
 ---

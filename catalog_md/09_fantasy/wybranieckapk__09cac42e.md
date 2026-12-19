@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `09cac42ef2a24fff477f06e92ec41fe8d997db04fec49866f8dcddf3e5d3bcd1`<br>Diffuse: `1b1ed3cf8dbf333892749206252bf415099bfe241866f679db858736d4ad6ef9`<br>Normal: `7f676a9d328ba81e786a62babfa5800bfaba372f5a22bd9a658735c06e54ea49` |
 | **出處** | `thera@4.0`/wybranieckapk(`antioch`) |
 | **皮膚路徑** | `unit_models/_units/poland/textures/wybraniecka.texture` |
-| **素體子網格** | `body`: as_light_fancy_body_02, `head`: head_14 (+6), `arms`: Arms09, `helmet`: Hat_1 (+2), `hands`: hands_06, `legs`: Legs 1, `attachments3`: field_sign01 |
+| **素體子網格** | `body`: as_light_fancy_body_02, `head`: head_14 (+6), `arms`: Arms09, `helmet`: Hat_1 (+2), `hands`: hands_06, `legs`: Legs 1 |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_poland_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (field_sign01), `primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_poland_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `09cac42ef2a24fff477f06e92ec41fe8d997db04fec49866f8dcddf3e5d3bcd1`<br>Diffuse: `dbe1a1afdd261dbfdb9ffbd699799f26e191312e5dd9684dabd77e330cdc28de`<br>Normal: `7f676a9d328ba81e786a62babfa5800bfaba372f5a22bd9a658735c06e54ea49` |
 | **出處** | `thera@4.0`/wybranieckapk(`slave`) |
 | **皮膚路徑** | `unit_models/_units/poland/textures/wybraniecka_slave.texture` |
-| **素體子網格** | `body`: as_light_fancy_body_02, `head`: head_14 (+6), `arms`: Arms09, `helmet`: Hat_1 (+2), `hands`: hands_06, `legs`: Legs 1, `attachments3`: field_sign01 |
+| **素體子網格** | `body`: as_light_fancy_body_02, `head`: head_14 (+6), `arms`: Arms09, `helmet`: Hat_1 (+2), `hands`: hands_06, `legs`: Legs 1 |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_poland_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (field_sign01), `primaryactive0` (pike_0)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_poland_diff.texture` |
 
 ---

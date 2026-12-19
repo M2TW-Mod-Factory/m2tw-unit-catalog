@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `17614149871ed4a7433a686812e0089b6e604e9726e4ce8e54783aa12f5f3f77`<br>Diffuse: `52b8cc46331f64f8158e335ff1f50c0f3df2ab3dbd049e9fb783b4e4cc965e3d`<br>Attachment: `268fb06ac6df87cd7f327f86dab965063f056c2071f17a4cfdfa02c359cace62`<br>Normal: `da7886391abe7be4b3e0b2f4edfba2a21a2f1634c32e3ed84772d3ebe9b3382b` |
 | **出處** | `fall_of_constantinople@2.0.13`/lesser_knights(`austria`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/lesser_knights.texture` |
-| **素體子網格** | `face`: face1 (+3), `attachments4`: stirrup_01, `attachments1`: Scabbard_01 (+1), `attachments3`: Holster_01, `legs`: Legs_01 (+2), `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5), `straps`: straps1, `targa`: targa-1 (+4) |
+| **素體子網格** | `face`: face1 (+3), `legs`: Legs_01 (+2), `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5), `straps`: straps1, `targa`: targa-1 (+4) |
 | **動作清單** | `MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`passivesword` (Sword_01), `secondaryactive0` (Warhammer_01, Mace_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/hungary/attachments/lesser_knights_att.texture`, `unit_models/_Units/austria/attachments/lesser_knights_att.texture`, `unit_models/_Units/croatia/attachments/lesser_knights_att.texture`, `unit_models/_Units/bohemia/attachments/lesser_knights_att.texture`, `unit_models/_Units/poland/attachments/lesser_knights_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (stirrup_01), `attachments1` (Scabbard_01, Scabbard_02), `attachments3` (Holster_01), `passivesword` (Sword_01), `secondaryactive0` (Warhammer_01, Mace_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/hungary/attachments/lesser_knights_att.texture`, `unit_models/_Units/austria/attachments/lesser_knights_att.texture`, `unit_models/_Units/croatia/attachments/lesser_knights_att.texture`, `unit_models/_Units/bohemia/attachments/lesser_knights_att.texture`, `unit_models/_Units/poland/attachments/lesser_knights_att.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `17614149871ed4a7433a686812e0089b6e604e9726e4ce8e54783aa12f5f3f77`<br>Diffuse: `52b8cc46331f64f8158e335ff1f50c0f3df2ab3dbd049e9fb783b4e4cc965e3d`<br>Attachment: `002958c95a77c9376d33509ec9cd960466186477cee27e35c7cdbcc2e04cc271`<br>Normal: `da7886391abe7be4b3e0b2f4edfba2a21a2f1634c32e3ed84772d3ebe9b3382b` |
 | **出處** | `fall_of_constantinople@2.0.13`/lesser_knights(`bavaria`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/lesser_knights.texture` |
-| **素體子網格** | `face`: face1 (+3), `attachments4`: stirrup_01, `attachments1`: Scabbard_01 (+1), `attachments3`: Holster_01, `legs`: Legs_01 (+2), `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5), `straps`: straps1, `targa`: targa-1 (+4) |
+| **素體子網格** | `face`: face1 (+3), `legs`: Legs_01 (+2), `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5), `straps`: straps1, `targa`: targa-1 (+4) |
 | **動作清單** | `MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`passivesword` (Sword_01), `secondaryactive0` (Warhammer_01, Mace_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/hungary/attachments/lesser_knights_att.texture`, `unit_models/_Units/austria/attachments/lesser_knights_att.texture`, `unit_models/_Units/croatia/attachments/lesser_knights_att.texture`, `unit_models/_Units/bohemia/attachments/lesser_knights_att.texture`, `unit_models/_Units/poland/attachments/lesser_knights_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (stirrup_01), `attachments1` (Scabbard_01, Scabbard_02), `attachments3` (Holster_01), `passivesword` (Sword_01), `secondaryactive0` (Warhammer_01, Mace_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/hungary/attachments/lesser_knights_att.texture`, `unit_models/_Units/austria/attachments/lesser_knights_att.texture`, `unit_models/_Units/croatia/attachments/lesser_knights_att.texture`, `unit_models/_Units/bohemia/attachments/lesser_knights_att.texture`, `unit_models/_Units/poland/attachments/lesser_knights_att.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `17614149871ed4a7433a686812e0089b6e604e9726e4ce8e54783aa12f5f3f77`<br>Diffuse: `52b8cc46331f64f8158e335ff1f50c0f3df2ab3dbd049e9fb783b4e4cc965e3d`<br>Attachment: `52ac7d88d6e1843bc2aed2038a183b6354310e1f53d5551a44b4ad070b71fd19`<br>Normal: `da7886391abe7be4b3e0b2f4edfba2a21a2f1634c32e3ed84772d3ebe9b3382b` |
 | **出處** | `fall_of_constantinople@2.0.13`/lesser_knights(`bohemia`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/lesser_knights.texture` |
-| **素體子網格** | `face`: face1 (+3), `attachments4`: stirrup_01, `attachments1`: Scabbard_01 (+1), `attachments3`: Holster_01, `legs`: Legs_01 (+2), `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5), `straps`: straps1, `targa`: targa-1 (+4) |
+| **素體子網格** | `face`: face1 (+3), `legs`: Legs_01 (+2), `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5), `straps`: straps1, `targa`: targa-1 (+4) |
 | **動作清單** | `MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`passivesword` (Sword_01), `secondaryactive0` (Warhammer_01, Mace_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/hungary/attachments/lesser_knights_att.texture`, `unit_models/_Units/austria/attachments/lesser_knights_att.texture`, `unit_models/_Units/croatia/attachments/lesser_knights_att.texture`, `unit_models/_Units/bohemia/attachments/lesser_knights_att.texture`, `unit_models/_Units/poland/attachments/lesser_knights_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (stirrup_01), `attachments1` (Scabbard_01, Scabbard_02), `attachments3` (Holster_01), `passivesword` (Sword_01), `secondaryactive0` (Warhammer_01, Mace_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/hungary/attachments/lesser_knights_att.texture`, `unit_models/_Units/austria/attachments/lesser_knights_att.texture`, `unit_models/_Units/croatia/attachments/lesser_knights_att.texture`, `unit_models/_Units/bohemia/attachments/lesser_knights_att.texture`, `unit_models/_Units/poland/attachments/lesser_knights_att.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `17614149871ed4a7433a686812e0089b6e604e9726e4ce8e54783aa12f5f3f77`<br>Diffuse: `52b8cc46331f64f8158e335ff1f50c0f3df2ab3dbd049e9fb783b4e4cc965e3d`<br>Attachment: `9e7af8769d066eb286a6325101b9e2e0254ddc7766fbf28d2468d7d297d65530`<br>Normal: `da7886391abe7be4b3e0b2f4edfba2a21a2f1634c32e3ed84772d3ebe9b3382b` |
 | **出處** | `fall_of_constantinople@2.0.13`/lesser_knights(`merc`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/lesser_knights.texture` |
-| **素體子網格** | `face`: face1 (+3), `attachments4`: stirrup_01, `attachments1`: Scabbard_01 (+1), `attachments3`: Holster_01, `legs`: Legs_01 (+2), `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5), `straps`: straps1, `targa`: targa-1 (+4) |
+| **素體子網格** | `face`: face1 (+3), `legs`: Legs_01 (+2), `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5), `straps`: straps1, `targa`: targa-1 (+4) |
 | **動作清單** | `MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`passivesword` (Sword_01), `secondaryactive0` (Warhammer_01, Mace_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/hungary/attachments/lesser_knights_att.texture`, `unit_models/_Units/austria/attachments/lesser_knights_att.texture`, `unit_models/_Units/croatia/attachments/lesser_knights_att.texture`, `unit_models/_Units/bohemia/attachments/lesser_knights_att.texture`, `unit_models/_Units/poland/attachments/lesser_knights_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (stirrup_01), `attachments1` (Scabbard_01, Scabbard_02), `attachments3` (Holster_01), `passivesword` (Sword_01), `secondaryactive0` (Warhammer_01, Mace_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/hungary/attachments/lesser_knights_att.texture`, `unit_models/_Units/austria/attachments/lesser_knights_att.texture`, `unit_models/_Units/croatia/attachments/lesser_knights_att.texture`, `unit_models/_Units/bohemia/attachments/lesser_knights_att.texture`, `unit_models/_Units/poland/attachments/lesser_knights_att.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `17614149871ed4a7433a686812e0089b6e604e9726e4ce8e54783aa12f5f3f77`<br>Diffuse: `52b8cc46331f64f8158e335ff1f50c0f3df2ab3dbd049e9fb783b4e4cc965e3d`<br>Attachment: `0c121021f0be2a55e6c3be8bf7c55127dff843403ba07ce0e2553a3e7646a442`<br>Normal: `da7886391abe7be4b3e0b2f4edfba2a21a2f1634c32e3ed84772d3ebe9b3382b` |
 | **出處** | `fall_of_constantinople@2.0.13`/lesser_knights(`slave`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/lesser_knights.texture` |
-| **素體子網格** | `face`: face1 (+3), `attachments4`: stirrup_01, `attachments1`: Scabbard_01 (+1), `attachments3`: Holster_01, `legs`: Legs_01 (+2), `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5), `straps`: straps1, `targa`: targa-1 (+4) |
+| **素體子網格** | `face`: face1 (+3), `legs`: Legs_01 (+2), `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5), `straps`: straps1, `targa`: targa-1 (+4) |
 | **動作清單** | `MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`passivesword` (Sword_01), `secondaryactive0` (Warhammer_01, Mace_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/hungary/attachments/lesser_knights_att.texture`, `unit_models/_Units/austria/attachments/lesser_knights_att.texture`, `unit_models/_Units/croatia/attachments/lesser_knights_att.texture`, `unit_models/_Units/bohemia/attachments/lesser_knights_att.texture`, `unit_models/_Units/poland/attachments/lesser_knights_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (stirrup_01), `attachments1` (Scabbard_01, Scabbard_02), `attachments3` (Holster_01), `passivesword` (Sword_01), `secondaryactive0` (Warhammer_01, Mace_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/hungary/attachments/lesser_knights_att.texture`, `unit_models/_Units/austria/attachments/lesser_knights_att.texture`, `unit_models/_Units/croatia/attachments/lesser_knights_att.texture`, `unit_models/_Units/bohemia/attachments/lesser_knights_att.texture`, `unit_models/_Units/poland/attachments/lesser_knights_att.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `17614149871ed4a7433a686812e0089b6e604e9726e4ce8e54783aa12f5f3f77`<br>Diffuse: `52b8cc46331f64f8158e335ff1f50c0f3df2ab3dbd049e9fb783b4e4cc965e3d`<br>Normal: `da7886391abe7be4b3e0b2f4edfba2a21a2f1634c32e3ed84772d3ebe9b3382b` |
 | **出處** | `fall_of_constantinople@2.0.13`/lesser_knights(`switzerland`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/lesser_knights.texture` |
-| **素體子網格** | `face`: face1 (+3), `attachments4`: stirrup_01, `attachments1`: Scabbard_01 (+1), `attachments3`: Holster_01, `legs`: Legs_01 (+2), `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5), `straps`: straps1, `targa`: targa-1 (+4) |
+| **素體子網格** | `face`: face1 (+3), `legs`: Legs_01 (+2), `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5), `straps`: straps1, `targa`: targa-1 (+4) |
 | **動作清單** | `MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`passivesword` (Sword_01), `secondaryactive0` (Warhammer_01, Mace_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/hungary/attachments/lesser_knights_att.texture`, `unit_models/_Units/austria/attachments/lesser_knights_att.texture`, `unit_models/_Units/croatia/attachments/lesser_knights_att.texture`, `unit_models/_Units/bohemia/attachments/lesser_knights_att.texture`, `unit_models/_Units/poland/attachments/lesser_knights_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (stirrup_01), `attachments1` (Scabbard_01, Scabbard_02), `attachments3` (Holster_01), `passivesword` (Sword_01), `secondaryactive0` (Warhammer_01, Mace_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/hungary/attachments/lesser_knights_att.texture`, `unit_models/_Units/austria/attachments/lesser_knights_att.texture`, `unit_models/_Units/croatia/attachments/lesser_knights_att.texture`, `unit_models/_Units/bohemia/attachments/lesser_knights_att.texture`, `unit_models/_Units/poland/attachments/lesser_knights_att.texture` |
 
 ---
 
@@ -149,8 +149,8 @@
 | **精準資產 SHA256** | Mesh: `17614149871ed4a7433a686812e0089b6e604e9726e4ce8e54783aa12f5f3f77`<br>Diffuse: `52b8cc46331f64f8158e335ff1f50c0f3df2ab3dbd049e9fb783b4e4cc965e3d`<br>Attachment: `de29490374af7786add75fd535378b5c5100055e006b66d987c3b28857fdef44`<br>Normal: `da7886391abe7be4b3e0b2f4edfba2a21a2f1634c32e3ed84772d3ebe9b3382b` |
 | **出處** | `fall_of_constantinople@2.0.13`/lesser_knights(`wurttemberg`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/lesser_knights.texture` |
-| **素體子網格** | `face`: face1 (+3), `attachments4`: stirrup_01, `attachments1`: Scabbard_01 (+1), `attachments3`: Holster_01, `legs`: Legs_01 (+2), `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5), `straps`: straps1, `targa`: targa-1 (+4) |
+| **素體子網格** | `face`: face1 (+3), `legs`: Legs_01 (+2), `hands`: Hands_01, `body`: Body_01 (+3), `helmet`: Sallet_01 (+5), `straps`: straps1, `targa`: targa-1 (+4) |
 | **動作清單** | `MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`passivesword` (Sword_01), `secondaryactive0` (Warhammer_01, Mace_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/hungary/attachments/lesser_knights_att.texture`, `unit_models/_Units/austria/attachments/lesser_knights_att.texture`, `unit_models/_Units/croatia/attachments/lesser_knights_att.texture`, `unit_models/_Units/bohemia/attachments/lesser_knights_att.texture`, `unit_models/_Units/poland/attachments/lesser_knights_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (stirrup_01), `attachments1` (Scabbard_01, Scabbard_02), `attachments3` (Holster_01), `passivesword` (Sword_01), `secondaryactive0` (Warhammer_01, Mace_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04)<br>配件貼圖：`unit_models/_Units/hungary/attachments/lesser_knights_att.texture`, `unit_models/_Units/austria/attachments/lesser_knights_att.texture`, `unit_models/_Units/croatia/attachments/lesser_knights_att.texture`, `unit_models/_Units/bohemia/attachments/lesser_knights_att.texture`, `unit_models/_Units/poland/attachments/lesser_knights_att.texture` |
 
 ---

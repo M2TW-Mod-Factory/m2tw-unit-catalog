@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `30e0e2576207e74cfd0a407af065a7fa44114af04fb01a6862d6e909b7e5430f`<br>Diffuse: `01eeff9e96e0db7951b291f30085aea864785f84a4dd1f299d2c294a914fc4d3`<br>Normal: `2099475ca8f912bdf510a152e9ec406bc9e92413e7eb4aede7a365368258803b` |
 | **出處** | `hyrule@11.0`/zaleen(`zora`) |
 | **皮膚路徑** | `unit_models/_units/zora/textures/zor_main2.texture` |
-| **素體子網格** | `arms`: fins_01, `body`: body_01, `head`: face_01, `helmet`: helm_01, `legs`: outfit_01, `attachments`: chest_01 |
+| **素體子網格** | `arms`: fins_01, `body`: body_01, `head`: face_01, `helmet`: helm_01, `legs`: outfit_01 |
 | **動作清單** | `MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 191 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_aztecs_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (chest_01)<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_aztecs_diff.texture` |
 
 ---

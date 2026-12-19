@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `611440fc4568e03d188f473f7d419bd27e01f90ecbefd35b6d4a41d927e132fe`<br>Diffuse: `081740759970d753c117b5f2337daeef82e72b388ec302c48b11911d6f41730a`<br>Attachment: `c6c801dc81374a1bace447d9402107171743e75cbaf67f6d5b0a64f4f5feeace`<br>Normal: `8782d4acd25b9107a6b6df50f1497d7b1f05db7c4b70b8a2c892f2d40b34c981` |
 | **出處** | `roc_lma_ix@1.0`/burg_spearmen_ug2(`austria`), `rocss_m2ex@1.00`/burg_spearmen_ug2(`austria`), `rocss_uno@1.0`/burg_spearmen_ug2(`austria`), `tsardoms@3.0.15`/burg_spearmen_ug2(`austria`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/burg_militia_ug1.texture` |
-| **素體子網格** | `body`: body_med (+2), `legs`: legs-1 (+2), `helmet`: kettle4 (+5), `head`: head_02 (+3), `straps`: straps1, `attachments`: flask_01 (+5), `bag`: bag1 (+1), `hands`: hands1 |
+| **素體子網格** | `body`: body_med (+2), `legs`: legs-1 (+2), `helmet`: kettle4 (+5), `head`: head_02 (+3), `straps`: straps1, `bag`: bag1 (+1), `hands`: hands1 |
 | **動作清單** | `MTW2_Fast_Spear` (`default`, `run`)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04)<br>配件貼圖：`unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bohemia/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/austria/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/swiss/attachments/burg_militia_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04)<br>配件貼圖：`unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bohemia/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/austria/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/swiss/attachments/burg_militia_ug1_att.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `611440fc4568e03d188f473f7d419bd27e01f90ecbefd35b6d4a41d927e132fe`<br>Diffuse: `081740759970d753c117b5f2337daeef82e72b388ec302c48b11911d6f41730a`<br>Attachment: `114d1c436473deaba082980f6ae8279c198d517bfd39368a1458f17d62a3053f`<br>Normal: `8782d4acd25b9107a6b6df50f1497d7b1f05db7c4b70b8a2c892f2d40b34c981` |
 | **出處** | `roc_lma_ix@1.0`/burg_spearmen_ug2(`bohemia`), `rocss_m2ex@1.00`/burg_spearmen_ug2(`bohemia`), `rocss_uno@1.0`/burg_spearmen_ug2(`bohemia`), `tsardoms@3.0.15`/burg_spearmen_ug2(`bohemia`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/burg_militia_ug1.texture` |
-| **素體子網格** | `body`: body_med (+2), `legs`: legs-1 (+2), `helmet`: kettle4 (+5), `head`: head_02 (+3), `straps`: straps1, `attachments`: flask_01 (+5), `bag`: bag1 (+1), `hands`: hands1 |
+| **素體子網格** | `body`: body_med (+2), `legs`: legs-1 (+2), `helmet`: kettle4 (+5), `head`: head_02 (+3), `straps`: straps1, `bag`: bag1 (+1), `hands`: hands1 |
 | **動作清單** | `MTW2_Fast_Spear` (`default`, `run`)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04)<br>配件貼圖：`unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bohemia/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/austria/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/swiss/attachments/burg_militia_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04)<br>配件貼圖：`unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bohemia/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/austria/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/swiss/attachments/burg_militia_ug1_att.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `611440fc4568e03d188f473f7d419bd27e01f90ecbefd35b6d4a41d927e132fe`<br>Diffuse: `081740759970d753c117b5f2337daeef82e72b388ec302c48b11911d6f41730a`<br>Attachment: `f0127a1bb98cb06ae11ff7655d31cb5cb57b04e71d73f030481a01949ba26477`<br>Normal: `8782d4acd25b9107a6b6df50f1497d7b1f05db7c4b70b8a2c892f2d40b34c981` |
 | **出處** | `roc_lma_ix@1.0`/burg_spearmen_ug2(`switzerland`), `rocss_m2ex@1.00`/burg_spearmen_ug2(`switzerland`), `rocss_uno@1.0`/burg_spearmen_ug2(`switzerland`), `tsardoms@3.0.15`/burg_spearmen_ug2(`switzerland`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/burg_militia_ug1.texture` |
-| **素體子網格** | `body`: body_med (+2), `legs`: legs-1 (+2), `helmet`: kettle4 (+5), `head`: head_02 (+3), `straps`: straps1, `attachments`: flask_01 (+5), `bag`: bag1 (+1), `hands`: hands1 |
+| **素體子網格** | `body`: body_med (+2), `legs`: legs-1 (+2), `helmet`: kettle4 (+5), `head`: head_02 (+3), `straps`: straps1, `bag`: bag1 (+1), `hands`: hands1 |
 | **動作清單** | `MTW2_Fast_Spear` (`default`, `run`)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04)<br>配件貼圖：`unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bohemia/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/austria/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/swiss/attachments/burg_militia_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_03), `primaryactive1` (light_spear_02), `attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `shield0` (pavise_01, pavise_02, pavise_03, pavise_04)<br>配件貼圖：`unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/bohemia/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/austria/attachments/burg_militia_ug1_att.texture`, `unit_models/_Units/swiss/attachments/burg_militia_ug1_att.texture` |
 
 ---

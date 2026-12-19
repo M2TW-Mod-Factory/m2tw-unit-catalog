@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0977c1ca094867703081ac7cf45f69c71f79f79824c9c5968d74e05b0c2f1bea`<br>Diffuse: `b0e5f8f25be0741bee5850cbc7b3a9222731031c6d6066c2b299c81df2975980`<br>Attachment: `dd2d83256cffc5b28e7ca5ebc8e06069043dc77611e5c4f2b5537daf15a18c66`<br>Normal: `b96ff57d148eeef4b81562b8c8d8247d917e1d99120a5609c8cce0b5bd87b4f7` |
 | **出處** | `crpfr@1.0`/adv_dismounted_french_archers(`teutonic_order`) |
 | **皮膚路徑** | `unit_models/_units/ln_brigandine_heavy/textures/ln_ brigandine_france.texture` |
-| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `attachments1`: accesories, `legs`: legs_03 (+1), `hands`: hands_02 |
+| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `legs`: legs_03 (+1), `hands`: hands_02 |
 | **動作清單** | `MTW2_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 147 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (quiver), `primaryactive0` (longbow_23), `primaryactive1` (longbow_24), `secondaryactive0` (ren sword secondary_27), `secondaryactive1` (ren sword secondary_28)<br>配件貼圖：`unit_models/AttachmentSets/Final Adv Fra_teutonic_order_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (quiver), `attachments1` (accesories), `primaryactive0` (longbow_23), `primaryactive1` (longbow_24), `secondaryactive0` (ren sword secondary_27), `secondaryactive1` (ren sword secondary_28)<br>配件貼圖：`unit_models/AttachmentSets/Final Adv Fra_teutonic_order_diff.texture` |
 
 ---

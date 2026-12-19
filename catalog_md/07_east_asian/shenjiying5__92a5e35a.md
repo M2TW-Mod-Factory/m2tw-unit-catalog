@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `92a5e35aeca0c4db9077b5d27a1af86be83ce36a3c6c5473ac3a2f8601606cce`<br>Diffuse: `b45fec11b6b3c004140595371a635e8733c3e3c003686fa3ff04d4206a50943f`<br>Attachment: `56949c4b3e7b0eb52a7bacfdcf75dc361cd7a0ddce6c726fb4d2c7a385a35ecc`<br>Normal: `e884246ee15742971ccc91769c2cdbf50337be3e356148f0d8102c5bc5115bc5` |
 | **出處** | `hansoul_totalwar@1.0`/shenjiying5(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/damingyuqian.texture` |
-| **素體子網格** | `attachments5`: sheath, `handfeet`: handfeet, `head`: head_02 (+3), `hushou`: hushou1 (+3), `helmet`: helmet, `body`: body, `attachments1`: Object05 |
+| **素體子網格** | `handfeet`: handfeet, `head`: head_02 (+3), `hushou`: hushou1 (+3), `helmet`: helmet, `body`: body |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 153 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (guandao1), `primaryactive0` (Fusil_01)<br>配件貼圖：`unit_models/qing/textures/daminghuoqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (guandao1), `attachments5` (sheath), `attachments1` (Object05), `primaryactive0` (Fusil_01)<br>配件貼圖：`unit_models/qing/textures/daminghuoqi.texture` |
 
 ---

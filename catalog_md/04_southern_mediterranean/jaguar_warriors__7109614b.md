@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `7109614bbe6a0dc4f482ca2fda002abf2bd763be3d185cfe8103b20fbb4a9a7b`<br>Diffuse: `ccb4a9abb21ee9f34feea9c3694b3faf81c1b5506bb1457b0ab4f8ff87071aa1`<br>Attachment: `f38b6648a4c279643304715e5dd617c268b2562a27439647af6605fc7433fd85`<br>Normal: `7740cd381915a990d15fff212cccdeae175d056f5f43cff5b772709ec99a08fa` |
 | **出處** | `roc_lma_ix@1.0`/jaguar_warriors(`slave`), `rocss_uno@1.0`/jaguar_warriors(`slave`) |
 | **皮膚路徑** | `unit_models/_units/az_body_suit/textures/mtw2_az_body_suit_jaguar.texture` |
-| **素體子網格** | `helmet`: russian_helmet_light_01 (+3), `arms`: arms_Lmail_01 (+3), `hands`: hands_01, `head`: head_helmet_long _hair_01 (+3), `body`: L_mail_body_01 (+2), `legs`: legs_02 (+1), `attachments1`: accessories_01 |
+| **素體子網格** | `helmet`: russian_helmet_light_01 (+3), `arms`: arms_Lmail_01 (+3), `hands`: hands_01, `head`: head_helmet_long _hair_01 (+3), `body`: L_mail_body_01 (+2), `legs`: legs_02 (+1) |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52, viking patterned_53), `primaryactive0` (javelin_32), `primaryactive1` (javelin_33), `secondaryactive0` (1h axe primary_12, 1h axe primary_14), `secondaryactive1` (1h axe primary_16, 1h axe primary_15)<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/AttachmentSets/Final Aztec_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife, Sash), `attachments1` (accessories_01), `shield0` (viking patterned_49, viking patterned_50, viking patterned_51, viking patterned_52, viking patterned_53), `primaryactive0` (javelin_32), `primaryactive1` (javelin_33), `secondaryactive0` (1h axe primary_12, 1h axe primary_14), `secondaryactive1` (1h axe primary_16, 1h axe primary_15)<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/AttachmentSets/Final Aztec_slave_diff.texture` |
 
 ---

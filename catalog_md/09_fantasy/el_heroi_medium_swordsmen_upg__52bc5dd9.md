@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `52bc5dd9fb8a8efc806a31142c11664b9a2efaebcc73e79f738c134ed8fb3271`<br>Diffuse: `08ec4570b170b2372ee1931c451812d69eb2e3e948dc4b901a7f11f921c9499a`<br>Attachment: `26cff7660177adc70b79b034ea3f087119d3fdf1b868afe4e93b26f4e6ea010f`<br>Normal: `bdbc9a09d4c9414529e602c14711f2bca1fe824cdd051e9747b9f2daeb379e47` |
 | **出處** | `thera@4.0`/el_heroi_medium_swordsmen_upg(`portugal`) |
 | **皮膚路徑** | `unit_models/_units/elheroi/new_textures/el_heroi_hmail.texture` |
-| **素體子網格** | `helmet`: helmet_01 (+2), `body`: body_01 (+2), `legs`: Legs_02 (+1), `attachments1`: shoulderguard_01 (+2) |
+| **素體子網格** | `helmet`: helmet_01 (+2), `body`: body_01 (+2), `legs`: Legs_02 (+1) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (teardrop_01, teardrop_02, teardrop_03, teardrop_04, teardrop_05, teardrop_06, teardrop_07), `primaryactive0` (sabre_1), `primaryactive1` (sabre_2), `equipment0` (cape_1, cape_2, cape_3)<br>配件貼圖：`unit_models/AttachmentSets/Final Hispan_hispa_diff.texture`, `unit_models/AttachmentSets/Final Hispan_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (teardrop_01, teardrop_02, teardrop_03, teardrop_04, teardrop_05, teardrop_06, teardrop_07), `primaryactive0` (sabre_1), `primaryactive1` (sabre_2), `equipment0` (cape_1, cape_2, cape_3), `attachments1` (shoulderguard_01, shoulderguard_02, shoulderguard_03)<br>配件貼圖：`unit_models/AttachmentSets/Final Hispan_hispa_diff.texture`, `unit_models/AttachmentSets/Final Hispan_slave_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `52bc5dd9fb8a8efc806a31142c11664b9a2efaebcc73e79f738c134ed8fb3271`<br>Diffuse: `da01478abad76da93c8bda6e2f56a2ece9aab2804fdf560351971b43b0674ef7`<br>Attachment: `511c624537c10b81562ec0bccd01a7d5ba641d4b086c692638b968441753e235`<br>Normal: `bdbc9a09d4c9414529e602c14711f2bca1fe824cdd051e9747b9f2daeb379e47` |
 | **出處** | `thera@4.0`/el_heroi_medium_swordsmen_upg(`merc`), `thera@4.0`/el_heroi_medium_swordsmen_upg(`slave`) |
 | **皮膚路徑** | `unit_models/_units/elheroi/new_textures/el_heroi_hmail_reb.texture` |
-| **素體子網格** | `helmet`: helmet_01 (+2), `body`: body_01 (+2), `legs`: Legs_02 (+1), `attachments1`: shoulderguard_01 (+2) |
+| **素體子網格** | `helmet`: helmet_01 (+2), `body`: body_01 (+2), `legs`: Legs_02 (+1) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (teardrop_01, teardrop_02, teardrop_03, teardrop_04, teardrop_05, teardrop_06, teardrop_07), `primaryactive0` (sabre_1), `primaryactive1` (sabre_2), `equipment0` (cape_1, cape_2, cape_3)<br>配件貼圖：`unit_models/AttachmentSets/Final Hispan_hispa_diff.texture`, `unit_models/AttachmentSets/Final Hispan_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (teardrop_01, teardrop_02, teardrop_03, teardrop_04, teardrop_05, teardrop_06, teardrop_07), `primaryactive0` (sabre_1), `primaryactive1` (sabre_2), `equipment0` (cape_1, cape_2, cape_3), `attachments1` (shoulderguard_01, shoulderguard_02, shoulderguard_03)<br>配件貼圖：`unit_models/AttachmentSets/Final Hispan_hispa_diff.texture`, `unit_models/AttachmentSets/Final Hispan_slave_diff.texture` |
 
 ---

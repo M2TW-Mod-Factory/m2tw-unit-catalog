@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `a2eb67ed00a95e9520ea7954fa70a0fa7cd402313fafcf62294ef2776e138327`<br>Diffuse: `4e6b4d4c63026f7a004cee1d83072e77a20709cce37ef42b486b9e08a2b6d0a3`<br>Attachment: `45fdc83fd3a765859e221bc2716658683596249bda3df1de37cdef3f6d6cf114`<br>Normal: `4dcb0ffa473ff4a73d8af31ede9c45fecaa7b9889c93929a7532d67d45f83bd4` |
 | **出處** | `hansoul_totalwar@1.0`/hanren_infantry(`merc`), `hansoul_totalwar@1.0`/hanren_infantry(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/liaohanjun.texture` |
-| **素體子網格** | `skin`: skin002 (+3), `hairshortblack`: hairShortBlack, `pijian`: pijian2 (+3), `limbs`: limbs1 (+1), `shenti`: shenti1 (+1), `putou`: putou, `yuandun`: yuandun (+1), `attachments5`: nozhni_01 |
+| **素體子網格** | `skin`: skin002 (+3), `hairshortblack`: hairShortBlack, `pijian`: pijian2 (+3), `limbs`: limbs1 (+1), `shenti`: shenti1 (+1), `putou`: putou, `yuandun`: yuandun (+1) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (dao)<br>配件貼圖：`unit_models/qing/textures/qianjun_weapon.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (dao)<br>配件貼圖：`unit_models/qing/textures/qianjun_weapon.texture` |
 
 ---

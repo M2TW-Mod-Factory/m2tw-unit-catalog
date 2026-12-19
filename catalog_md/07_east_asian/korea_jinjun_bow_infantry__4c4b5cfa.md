@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `4c4b5cfad109fd120f9008be758e280380fb75594f43dba8af6a79c7b2b52466`<br>Diffuse: `ba22db3bd2e8da870a268cc78e64b78d81fda3b2a6a4e84afd8f3fde2ef334c6`<br>Attachment: `cd66e1eddb8a8023390415d72122958f4272e745c7f637c5eba578452fd8abf1`<br>Normal: `db50bacebb9766292fa4c74a7bd759bd4143a738f8e275a76f39621dac868032` |
 | **出處** | `hansoul_totalwar@1.0`/korea_jinjun_bow_infantry(`russia`), `hansoul_totalwar@1.0`/korea_jinjun_bow_infantry(`slave`) |
 | **皮膚路徑** | `unit_models/korea/textures/korea_jinjun_infantry.texture` |
-| **素體子網格** | `head`: head_01 (+3), `toufa`: toufa, `legs`: leg_01 (+1), `foot`: foot_01, `yaodai`: yaodai_02 (+1), `toujing`: toujing_01, `attachments1`: shoulder, `jia`: jia_02, `body`: body_04 (+3), `jianjia`: jianjia_02, `helmet`: helmet_02 (+3), `huxiang`: huxiang_01, `attachments55`: zhuangshi_01 (+4), `attachments22`: daizi_02 (+2), `attachments5`: nozhni_01, `jiandai`: jiandai_01, `attachments15`: iq |
+| **素體子網格** | `head`: head_01 (+3), `toufa`: toufa, `legs`: leg_01 (+1), `foot`: foot_01, `yaodai`: yaodai_02 (+1), `toujing`: toujing_01, `jia`: jia_02, `body`: body_04 (+3), `jianjia`: jianjia_02, `helmet`: helmet_02 (+3), `huxiang`: huxiang_01, `jiandai`: jiandai_01 |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder), `attachments55` (zhuangshi_01, zhuangshi_02, zhuangshi_04, zhuangshi_03, zhuangshi_06), `attachments22` (daizi_02, daizi_01, daizi_03), `attachments5` (nozhni_01), `secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow), `attachments15` (iq)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
 
 ---

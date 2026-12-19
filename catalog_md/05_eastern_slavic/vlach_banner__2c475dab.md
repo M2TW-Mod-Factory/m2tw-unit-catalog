@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `2c475dab61b0c38ca1da610378150f21aa10daf16f7fb04e34800637d9da40ff`<br>Diffuse: `079fa087b6930db40ea28d37ece457a1cb792493fb4e8c22a1fee6b4ecd014e1`<br>Attachment: `3b5e7ea1ff4cd513b115674085ed46128f0dd8cd33b98275d514270d59a5eca7`<br>Normal: `8e2b6019a3d2d69fbc5238e7ca43cce4b2fe9728dc5a8dc1262d76d0c8fa61d8` |
 | **出處** | `fall_of_constantinople@2.0.13`/vlach_banner(`slave`), `fall_of_constantinople@2.0.13`/vlach_banner(`wallachia`) |
 | **皮膚路徑** | `unit_models/_units/moldova/textures/curteni.texture` |
-| **素體子網格** | `head`: head01 (+2), `shou`: shou1, `body`: body_03 (+3), `banner`: Banner_1 (+3) |
+| **素體子網格** | `head`: head01 (+2), `shou`: shou1, `body`: body_03 (+3) |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword_secondary_1)<br>配件貼圖：`unit_models/_Units/moldova/attachmentsets/moldova_banner.texture`, `unit_models/_Units/wallachia/attachments/wallachia_banner.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword_secondary_1), `banner` (Banner_1, Banner_2, Banner_3, Banner_4)<br>配件貼圖：`unit_models/_Units/moldova/attachmentsets/moldova_banner.texture`, `unit_models/_Units/wallachia/attachments/wallachia_banner.texture` |
 
 ---

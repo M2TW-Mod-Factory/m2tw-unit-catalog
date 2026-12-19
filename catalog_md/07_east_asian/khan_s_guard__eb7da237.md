@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `eb7da237f5cd429cb46f7011c043a35cf427abb5663265e6458c7cc859007e69`<br>Diffuse: `7b6df2b9164420b8fd099b77c5dbc4904a9ac319a734f391aee19897abc3f80d`<br>Attachment: `0e03bb8d63c70712ba930a0a7235bcefe7ff074c439b3229973fa43f9bef14bf`<br>Normal: `7e55221a202fcc2ba0a5a354b2c35a5f904aadff714ae2fbe6946471dc6e961e` |
 | **出處** | `sigh_of_empire@1.0`/khan's_guard(`mongols`), `sigh_of_empire@1.0`/khan's_guard(`slave`) |
 | **皮膚路徑** | `unit_models/_units/mongols/textures/mongol_mid.texture` |
-| **素體子網格** | `foot`: foot_01, `limbs`: limbs_02 (+1), `madeng`: madeng_01, `attachments55`: zhuangshi_01 (+3), `body`: body1 (+3), `head`: face_02 (+3), `gebo`: gebo1 (+2), `attachments3`: sumka_01 (+2), `attachments4`: verevka_01 |
+| **素體子網格** | `foot`: foot_01, `limbs`: limbs_02 (+1), `madeng`: madeng_01, `body`: body1 (+3), `head`: face_02 (+3), `gebo`: gebo1 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (bulava_01, bulava_02, bulava_03, bulava_04), `dun` (low_shield_02, low_shield_04, low_shield_05, low_shield_07, low_shield_08, low_shield_09), `primaryactive0` (spear_01, spear_02, spear_03, spear_04)<br>配件貼圖：`unit_models/_Units/mongols/textures/mongol_midwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_01, zhuangshi_02, zhuangshi_03, zhuangshi_04), `secondaryactive0` (bulava_01, bulava_02, bulava_03, bulava_04), `dun` (low_shield_02, low_shield_04, low_shield_05, low_shield_07, low_shield_08, low_shield_09), `primaryactive0` (spear_01, spear_02, spear_03, spear_04), `attachments3` (sumka_01, sumka_02, sumka_03), `attachments4` (verevka_01)<br>配件貼圖：`unit_models/_Units/mongols/textures/mongol_midwuqi.texture` |
 
 ---

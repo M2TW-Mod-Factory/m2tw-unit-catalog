@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `8969616cf3e5ab06bece43b0b9afc0593608e160511934224849b961209e66a1`<br>Diffuse: `057845ac747c748ddeaee36485b289333e563cc157bcd5b9981a3319b5d412d0`<br>Attachment: `8a3dd968c69f081a853eaa5e372962140684ea7680cae433d06830cd7657a08b`<br>Normal: `ae0cd12e16bcc27f4ead3bebdfb22a02a1dbb45e5e02d060793cc49b872a5fcc` |
 | **出處** | `fall_of_constantinople@2.0.13`/paramonai_pezoi_guards_ug1(`byzantium`), `fall_of_constantinople@2.0.13`/paramonai_pezoi_guards_ug1(`kiev`), `fall_of_constantinople@2.0.13`/paramonai_pezoi_guards_ug1(`slave`), `roc_lma_ix@1.0`/paramonai_pezoi_guards_ug1(`byzantium`), `roc_lma_ix@1.0`/paramonai_pezoi_guards_ug1(`kantakouzenos`), `roc_lma_ix@1.0`/paramonai_pezoi_guards_ug1(`slave`) ...（共 15 處） |
 | **皮膚路徑** | `unit_models/_units/byzantium/textures/byz_paraminai.texture` |
-| **素體子網格** | `body`: body_01 (+3), `head`: head_01 (+2), `attachments2`: barmica_01, `helmet`: bascinet3 (+2), `legs`: leg_01 |
+| **素體子網格** | `body`: body_01 (+3), `head`: head_01 (+2), `helmet`: bascinet3 (+2), `legs`: leg_01 |
 | **動作清單** | `MTW2_Slow_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 198 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment2` (bag_03, bag_02), `primaryactive0` (sword_02, sword_01, bulava_03, bulava_01, bulava_04), `shield0` (Shield_01, Shield_02, Shield_03, Shield_04, Shield_05, Shield_06), `shieldstrap` (strap)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_paraminai_ats_ug1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment2` (bag_03, bag_02), `attachments2` (barmica_01), `primaryactive0` (sword_02, sword_01, bulava_03, bulava_01, bulava_04), `shield0` (Shield_01, Shield_02, Shield_03, Shield_04, Shield_05, Shield_06), `shieldstrap` (strap)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_paraminai_ats_ug1.texture` |
 
 ---

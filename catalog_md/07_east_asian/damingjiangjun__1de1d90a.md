@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `1de1d90aa7cdf9f54343104a7b018305d5306dee963311ae843c70d31e1e4763`<br>Diffuse: `4e7781236ca43d2d7335b5c716a0ed00f545287d0e8e8972c4e747b230684471`<br>Attachment: `67b74b2f05ec07577b02aeef28c5168b7a248c47ebea851effe63326052591f7`<br>Normal: `4daa05b70275d341695eb2d6e6de803f6ffccd389e1dcc5c274e7c6958bcea38` |
 | **出處** | `hansoul_totalwar@1.0`/damingjiangjun(`aragon`), `hansoul_totalwar@1.0`/damingjiangjun(`byzantium`), `hansoul_totalwar@1.0`/damingjiangjun(`denmark`), `hansoul_totalwar@1.0`/damingjiangjun(`emirs`), `hansoul_totalwar@1.0`/damingjiangjun(`england`), `hansoul_totalwar@1.0`/damingjiangjun(`france`) ...（共 27 處） |
 | **皮膚路徑** | `unit_models/qing/textures/daminghuangdi.texture` |
-| **素體子網格** | `pifeng`: pifeng1, `tou`: tou, `attachments5`: sheath, `head`: head_01, `hushou`: hushou2, `body`: body3 |
+| **素體子網格** | `pifeng`: pifeng1, `tou`: tou, `head`: head_01, `hushou`: hushou2, `body`: body3 |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (han_sabre)<br>配件貼圖：`unit_models/qing/textures/mingwudao.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (han_sabre), `attachments5` (sheath)<br>配件貼圖：`unit_models/qing/textures/mingwudao.texture` |
 
 ---

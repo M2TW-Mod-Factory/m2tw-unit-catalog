@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `cc744bbda8aabed186ec1f1efbd8f33f95ad7e961fd461e88a63e0b1e695e9f7`<br>Diffuse: `ea36852b0321e697a53d4c4db162077589b27ca8e5278dbf32a8c43f761dea76`<br>Attachment: `6fc71e26a117b5d6ce6db3f2bdf164dbabdd572dba1164533e0385930154be51`<br>Normal: `f416ebc9d89d11e115ee63fa62f114445dfe5780fcf9529488c9d58b6d0d9589` |
 | **出處** | `fall_of_constantinople@2.0.13`/boieri_ug0(`moldova`), `roc_lma_ix@1.0`/boieri_ug0(`lithuania`), `rocss_m2ex@1.00`/boieri_ug0(`lithuania`), `rocss_uno@1.0`/boieri_ug0(`lithuania`), `tsardoms@3.0.15`/boieri_ug0(`moldova`) |
 | **皮膚路徑** | `unit_models/_units/moldova/textures/boieri_ug0.texture` |
-| **素體子網格** | `legs`: Legs_01, `upperlegs`: Upperlegs_01 (+1), `stirrup`: stirrup1, `attachments4`: Holster_01, `attachments3`: Holster_02, `attachments2`: Scabbard_01 (+1), `hands`: Visby_Gauntlets_01 (+1), `arms`: Arms_01, `body`: Body_01 (+3), `helmet`: Helmet_01 (+11) |
+| **素體子網格** | `legs`: Legs_01, `upperlegs`: Upperlegs_01 (+1), `hands`: Visby_Gauntlets_01 (+1), `arms`: Arms_01, `body`: Body_01 (+3), `helmet`: Helmet_01 (+11) |
 | **動作清單** | `MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/Wallachia/textures/wallachian_heavy_horse_archers.texture`, `unit_models/_Units/moldova/textures/moldovan_heavy_horse_archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`stirrup` (stirrup1), `attachments4` (Holster_01), `attachments3` (Holster_02), `attachments2` (Scabbard_01, Scabbard_02), `primaryactive0` (Lance_01, Lance_02, Lance_03, Lance_04), `secondaryactive0` (Sword_01, Sword_02, Sword_03)<br>配件貼圖：`unit_models/_Units/Wallachia/textures/wallachian_heavy_horse_archers.texture`, `unit_models/_Units/moldova/textures/moldovan_heavy_horse_archers.texture` |
 
 ---

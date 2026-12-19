@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `2972aef9069448af8acad5401650ebc7cf07d96c7ace3e426df2e219dec76de9`<br>Diffuse: `704ad547c1dec703878b7d937b7543cd797e89a1d63de541ce78adf0fd2b4617`<br>Attachment: `87ce2e715abd35a10e7a0d302a37065f9a80722268142d525a22330d81af6f84`<br>Normal: `3a2151fc3435496b526860d586d9507dd3c931231093e550795170a2d3d0f7b0` |
 | **出處** | `rocss_uno@1.0`/stradiots_ug1(`venice`), `vanilla@m2tw`/stradiots_ug1(`venice`) |
 | **皮膚路徑** | `unit_models/_units/lb_plain_fancy/textures/lb_plain_fancy_venice.texture` |
-| **素體子網格** | `attachments2`: extra_sleeve (+2), `arms`: arms_01 (+1), `legs`: legs_01 (+1), `body`: body_01 (+2), `attachments1`: hat_01, `head`: head_01 (+4), `hands`: hands_01 |
+| **素體子網格** | `arms`: arms_01 (+1), `legs`: legs_01 (+1), `body`: body_01 (+2), `head`: head_01 (+4), `hands`: hands_01 |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 77 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (mace secondary_23, mace secondary_24), `secondaryactive1` (mace secondary_25, mace secondary_26), `primaryactive0` (cav spear_27)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_venice_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (extra_sleeve, extra_sleeve01, extra_sleeve02), `attachments1` (hat_01), `secondaryactive0` (mace secondary_23, mace secondary_24), `secondaryactive1` (mace secondary_25, mace secondary_26), `primaryactive0` (cav spear_27)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_venice_diff.texture` |
 
 ---

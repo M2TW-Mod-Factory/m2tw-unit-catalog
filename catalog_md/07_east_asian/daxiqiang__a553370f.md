@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a553370fa3c0a91bd15d8d74b32b894801f0180c0587f87a818f7b848f9d7dde`<br>Diffuse: `e063886c345cb459ed1f20587998c3830d782f5c7ab2fdfe191667992f8e3044`<br>Attachment: `0ff4d985fd2fd6d6d3ffc82e5124794e7dd1cd6853999e1369dae8eb6af2cc07`<br>Normal: `600a19aa562855a76a8bb6d3feed01d949b77577cdb1e848dbf4b975a660ad17` |
 | **出處** | `hansoul_totalwar@1.0`/daxiqiang(`normans`), `hansoul_totalwar@1.0`/daxiqiang(`slave`), `hansoul_totalwar@1.0`/daxiqiang(`spain`), `hansoul_totalwar@1.0`/daxiruiqi(`normans`), `hansoul_totalwar@1.0`/daxiruiqi(`slave`), `hansoul_totalwar@1.0`/daxiruiqi(`spain`) |
 | **皮膚路徑** | `unit_models/qing/textures/daxijun.texture` |
-| **素體子網格** | `body`: Body2, `feet`: feet, `attachments2`: flaga_03, `head`: head_04 (+2), `helmet`: Helmet_01 |
+| **素體子網格** | `body`: Body2, `feet`: feet, `head`: head_04 (+2), `helmet`: Helmet_01 |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 206 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`spear` (spear1, spear2)<br>配件貼圖：`unit_models/qing/textures/song_goulianqiang.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`spear` (spear1, spear2), `attachments2` (flaga_03)<br>配件貼圖：`unit_models/qing/textures/song_goulianqiang.texture` |
 
 ---

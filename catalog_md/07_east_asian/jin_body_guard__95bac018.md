@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `95bac0182a8164b58182f9501dc88e4bb3ee8e221fcfff8a960415230f764f45`<br>Diffuse: `1670b32c3223490ea56114602254ba6be8bde6a7e16fffb70e078af566a1bcee`<br>Attachment: `53faa75df8bfaa90443ebd91957267febb6ff34547bb9738f1520a6f92896254`<br>Normal: `e0a393d36e1ac7671f9bbf2f34199122353632db2565f9b838748a4a0287125f` |
 | **出處** | `rise_of_tang@1.0`/jin_body_guard(`Jin`), `rise_of_tang@1.0`/jin_body_guard(`slave`) |
 | **皮膚路徑** | `unit_models/_units/song/textures/jin_body_guard.texture` |
-| **素體子網格** | `legs`: nogi_01 (+2), `body`: body1, `arm`: arm1 (+2), `head`: head_01 (+3), `paodu`: paodu2 (+1), `fur`: fur01 (+2), `helmet`: helmet, `attachments50`: stirrup |
+| **素體子網格** | `legs`: nogi_01 (+2), `body`: body1, `arm`: arm1 (+2), `head`: head_01 (+3), `paodu`: paodu2 (+1), `fur`: fur01 (+2), `helmet`: helmet |
 | **動作清單** | `MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 93 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/captain.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments50` (stirrup)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/captain.texture` |
 
 ---

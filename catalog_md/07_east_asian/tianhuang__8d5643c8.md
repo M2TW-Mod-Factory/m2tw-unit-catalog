@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `8d5643c86ff003580ef9ee65d81b0dec1b2c40838a222947d9a70fff18d8eab7`<br>Diffuse: `a919ab78672c0be9e484b76c8a7054ddc88ec8c526e7a7ce52685db3a9fcd0b1`<br>Attachment: `7ad320f775033eb4bcd2ac003aeee1155af21ef8c34f5342d26b89d2d0e03b81`<br>Normal: `441443b1ee92e06c0dfca33c48ada1661ee179b68c698c7e882dcec691b19547` |
 | **出處** | `sigh_of_empire@1.0`/tianhuang(`aztecs`), `sigh_of_empire@1.0`/tianhuang(`merc`), `sigh_of_empire@1.0`/tianhuang(`sicily`), `sigh_of_empire@1.0`/tianhuang(`spain`) |
 | **皮膚路徑** | `unit_models/_units/jp/textures/jap_thqb.texture` |
-| **素體子網格** | `maozi`: maozi, `jianzhang`: jianzhang, `limbs`: limbs1, `attachments55`: zhuangshi_02 (+2), `yaodai`: yaodai, `kouzi`: kouzi, `yiling`: yiling, `junxue`: junxue, `zhifu`: zhifu, `head`: head_01 (+4), `zidanhe`: zidanhe, `daoqiao`: daoqiao |
+| **素體子網格** | `maozi`: maozi, `jianzhang`: jianzhang, `limbs`: limbs1, `yaodai`: yaodai, `kouzi`: kouzi, `yiling`: yiling, `junxue`: junxue, `zhifu`: zhifu, `head`: head_01 (+4), `zidanhe`: zidanhe |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (madao1)<br>配件貼圖：`unit_models/_Units/jp/textures/jap_navewuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_02, zhuangshi_04, zhuangshi_03), `daoqiao` (daoqiao), `primaryactive0` (madao1)<br>配件貼圖：`unit_models/_Units/jp/textures/jap_navewuqi.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `8d5643c86ff003580ef9ee65d81b0dec1b2c40838a222947d9a70fff18d8eab7`<br>Diffuse: `a919ab78672c0be9e484b76c8a7054ddc88ec8c526e7a7ce52685db3a9fcd0b1`<br>Attachment: `4b6f280fc51cfd05c55c18fcb8c18f49cfbeec148227cb4f451f525d0a39ad8a`<br>Normal: `441443b1ee92e06c0dfca33c48ada1661ee179b68c698c7e882dcec691b19547` |
 | **出處** | `sigh_of_empire@1.0`/tianhuang(`aztecs`) |
 | **皮膚路徑** | `unit_models/_units/jp/textures/jap_thqb.texture` |
-| **素體子網格** | `maozi`: maozi, `jianzhang`: jianzhang, `limbs`: limbs1, `attachments55`: zhuangshi_02 (+2), `yaodai`: yaodai, `kouzi`: kouzi, `yiling`: yiling, `junxue`: junxue, `zhifu`: zhifu, `head`: head_01 (+4), `zidanhe`: zidanhe, `daoqiao`: daoqiao |
+| **素體子網格** | `maozi`: maozi, `jianzhang`: jianzhang, `limbs`: limbs1, `yaodai`: yaodai, `kouzi`: kouzi, `yiling`: yiling, `junxue`: junxue, `zhifu`: zhifu, `head`: head_01 (+4), `zidanhe`: zidanhe |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (madao1)<br>配件貼圖：`unit_models/_Units/jp/textures/cab_wuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_02, zhuangshi_04, zhuangshi_03), `daoqiao` (daoqiao), `primaryactive0` (madao1)<br>配件貼圖：`unit_models/_Units/jp/textures/cab_wuqi.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `8d5643c86ff003580ef9ee65d81b0dec1b2c40838a222947d9a70fff18d8eab7`<br>Diffuse: `e028e18116b1bd73bb17b0d3d2471ae04e8796be868335f1f059a374cb8ae05b`<br>Attachment: `7ad320f775033eb4bcd2ac003aeee1155af21ef8c34f5342d26b89d2d0e03b81`<br>Normal: `e6a3d5935ba1e742de289626f27761a8efa9102862c24e99104133b98354c441` |
 | **出處** | `sigh_of_empire@1.0`/tianhuang(`slave`) |
 | **皮膚路徑** | `unit_models/_units/jp/textures/jap_kabn.texture` |
-| **素體子網格** | `maozi`: maozi, `jianzhang`: jianzhang, `limbs`: limbs1, `attachments55`: zhuangshi_02 (+2), `yaodai`: yaodai, `kouzi`: kouzi, `yiling`: yiling, `junxue`: junxue, `zhifu`: zhifu, `head`: head_01 (+4), `zidanhe`: zidanhe, `daoqiao`: daoqiao |
+| **素體子網格** | `maozi`: maozi, `jianzhang`: jianzhang, `limbs`: limbs1, `yaodai`: yaodai, `kouzi`: kouzi, `yiling`: yiling, `junxue`: junxue, `zhifu`: zhifu, `head`: head_01 (+4), `zidanhe`: zidanhe |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (madao1)<br>配件貼圖：`unit_models/_Units/jp/textures/jap_navewuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_02, zhuangshi_04, zhuangshi_03), `daoqiao` (daoqiao), `primaryactive0` (madao1)<br>配件貼圖：`unit_models/_Units/jp/textures/jap_navewuqi.texture` |
 
 ---
 
@@ -86,8 +86,8 @@
 | **精準資產 SHA256** | Mesh: `8d5643c86ff003580ef9ee65d81b0dec1b2c40838a222947d9a70fff18d8eab7`<br>Diffuse: `e028e18116b1bd73bb17b0d3d2471ae04e8796be868335f1f059a374cb8ae05b`<br>Attachment: `4b6f280fc51cfd05c55c18fcb8c18f49cfbeec148227cb4f451f525d0a39ad8a`<br>Normal: `e6a3d5935ba1e742de289626f27761a8efa9102862c24e99104133b98354c441` |
 | **出處** | `sigh_of_empire@1.0`/tianhuang(`slave`) |
 | **皮膚路徑** | `unit_models/_units/jp/textures/jap_kabn.texture` |
-| **素體子網格** | `maozi`: maozi, `jianzhang`: jianzhang, `limbs`: limbs1, `attachments55`: zhuangshi_02 (+2), `yaodai`: yaodai, `kouzi`: kouzi, `yiling`: yiling, `junxue`: junxue, `zhifu`: zhifu, `head`: head_01 (+4), `zidanhe`: zidanhe, `daoqiao`: daoqiao |
+| **素體子網格** | `maozi`: maozi, `jianzhang`: jianzhang, `limbs`: limbs1, `yaodai`: yaodai, `kouzi`: kouzi, `yiling`: yiling, `junxue`: junxue, `zhifu`: zhifu, `head`: head_01 (+4), `zidanhe`: zidanhe |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (madao1)<br>配件貼圖：`unit_models/_Units/jp/textures/cab_wuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_02, zhuangshi_04, zhuangshi_03), `daoqiao` (daoqiao), `primaryactive0` (madao1)<br>配件貼圖：`unit_models/_Units/jp/textures/cab_wuqi.texture` |
 
 ---

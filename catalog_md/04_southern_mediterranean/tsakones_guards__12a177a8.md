@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `12a177a83e5f8b3d9f7a519fb7d1893884b0e124b49120886db5c88f44c9c2c3`<br>Diffuse: `99148e070e4b229de5f31261617637b4e533c3aff9ce4f4c0f96c86681ed5305`<br>Attachment: `3257142ecb004a79a3f32d1cd4bfcddea84ab80df834e80c335e75f7bcc71832`<br>Normal: `f6ab3cdeba2373f5d68b1601c97d24dddc4cf365b026a717d10c250e9d8fd9ec` |
 | **出處** | `fall_of_constantinople@2.0.13`/tsakones_guards(`athens`), `fall_of_constantinople@2.0.13`/tsakones_guards(`byzantium`), `fall_of_constantinople@2.0.13`/tsakones_guards(`slave`), `fall_of_constantinople@2.0.13`/tsakones_guards(`venice`) |
 | **皮膚路徑** | `unit_models/_units/byzantium/textures/byz_tsakones_ug1.texture` |
-| **素體子網格** | `hands`: hands1, `head`: Head_01 (+3), `helmet`: kettle_1 (+3), `attachments2`: straps1, `body`: Body_3 (+3), `legs`: legs_02 (+2), `barmica`: barmica1 |
+| **素體子網格** | `hands`: hands1, `head`: Head_01 (+3), `helmet`: kettle_1 (+3), `body`: Body_3 (+3), `legs`: legs_02 (+2), `barmica`: barmica1 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword1, sword), `shield0` (shield1, shield2, shield3, shield4, shield5, shield6)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_tsakones_att_ug1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (straps1), `primaryactive0` (sword1, sword), `shield0` (shield1, shield2, shield3, shield4, shield5, shield6)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_tsakones_att_ug1.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `12a177a83e5f8b3d9f7a519fb7d1893884b0e124b49120886db5c88f44c9c2c3`<br>Diffuse: `99148e070e4b229de5f31261617637b4e533c3aff9ce4f4c0f96c86681ed5305`<br>Attachment: `0ec0b8a1c6deea898073c0e35d85c8be7a340a55bb46bbee5e505d4d9baf7453`<br>Normal: `f6ab3cdeba2373f5d68b1601c97d24dddc4cf365b026a717d10c250e9d8fd9ec` |
 | **出處** | `tsardoms@3.0.15`/tsakones_guards_ug1(`byzantium`) |
 | **皮膚路徑** | `unit_models/_units/byzantium/textures/byz_tsakones_ug1.texture` |
-| **素體子網格** | `hands`: hands1, `head`: Head_01 (+3), `helmet`: kettle_1 (+3), `attachments2`: straps1, `body`: Body_3 (+3), `legs`: legs_02 (+2), `barmica`: barmica1 |
+| **素體子網格** | `hands`: hands1, `head`: Head_01 (+3), `helmet`: kettle_1 (+3), `body`: Body_3 (+3), `legs`: legs_02 (+2), `barmica`: barmica1 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword1, sword), `shield0` (shield1, shield2, shield3, shield4, shield5, shield6)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_tsakones_att.texture`, `unit_models/_Units/Byzantium/attachments/reg_tsakones_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (straps1), `primaryactive0` (sword1, sword), `shield0` (shield1, shield2, shield3, shield4, shield5, shield6)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_tsakones_att.texture`, `unit_models/_Units/Byzantium/attachments/reg_tsakones_att.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0c626f54d8cbdf7bd3b60f8066538b06f85e567bd55f46bf5212a15601dbd7c1`<br>Diffuse: `8e2407d833a1a2481b2bebe22ff3b6c2cb225480d4479bc57a17485b5fb6264c`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `f7ec4475a3ff2ed89077383616bd12a51a59fd9c6312927d06be5fb4330e5e2a` |
 | **出處** | `1648_thirty_years_of_war@2.0`/gaidheal(`england`), `1648_thirty_years_of_war@2.0`/gaidheal(`slave`) |
 | **皮膚路徑** | `unit_models/_units/speziale/gaidheal/textures/gaidheal.texture` |
-| **素體子網格** | `body`: Body_01 (+2), `legs`: Legs_01 (+2), `hands`: gloves_01, `spring`: spring, `helmet`: Helmet_02 (+1), `head`: head_01 (+4), `attachments`: strap_01 |
+| **素體子網格** | `body`: Body_01 (+2), `legs`: Legs_01 (+2), `hands`: gloves_01, `spring`: spring, `helmet`: Helmet_02 (+1), `head`: head_01 (+4) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0), `sword_case` (sword_case)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_0), `sword_case` (sword_case), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---

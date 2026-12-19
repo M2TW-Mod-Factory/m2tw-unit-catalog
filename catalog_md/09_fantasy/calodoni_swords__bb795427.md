@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `bb795427603576fc444bdfd716e11575d6352d2b51d8082c0580dbfbeca4b788`<br>Diffuse: `11e22198fae5e9272d2bf91c40c770ca8d700b11ff561f69c0bf50b7f5d51878`<br>Attachment: `c2358fcc756b26560e9cc83279b5148aaacfcb4726ff6f4b9dee7b478b30ac20`<br>Normal: `3cdeb869d52b40c6160ad5ab246ac16c7e23751e924eb7d0bac784cbf05c911f` |
 | **出處** | `thera@4.0`/calodoni_swords(`merc`) |
 | **皮膚路徑** | `unit_models/_units/anglo-saxon/textures/calodoni_swords.texture` |
-| **素體子網格** | `body`: Body, `arms`: Arm (+1), `attachments`: Fee, `legs`: Leg, `attachments3`: teet, `head`: head_long _hair_0 (+1), `torc`: torc_01 |
+| **素體子網格** | `body`: Body, `arms`: Arm (+1), `legs`: Leg, `head`: head_long _hair_0 (+1), `torc`: torc_01 |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword_02, sword_01), `scabbard` (scabbard_01), `shield0` (Shield_01, Shield_03, Shield_02, Shield_05, Shield_04, Shield_11, Shield_12, Shield_13, Shield_14)<br>配件貼圖：`unit_models/_Units/anglo-saxon/textures/att_calodoni_swords.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Fee), `attachments3` (teet), `primaryactive0` (sword_02, sword_01), `scabbard` (scabbard_01), `shield0` (Shield_01, Shield_03, Shield_02, Shield_05, Shield_04, Shield_11, Shield_12, Shield_13, Shield_14)<br>配件貼圖：`unit_models/_Units/anglo-saxon/textures/att_calodoni_swords.texture` |
 
 ---

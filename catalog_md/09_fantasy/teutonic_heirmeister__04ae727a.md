@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `04ae727adf85efb5393c030aefed5d7236458e809b1e464f32cc2b447bbb9ed3`<br>Diffuse: `3aa5df5dd2895a5bf26a8063ba9716c341a7aeb82498e2b67bd96c590890d568`<br>Attachment: `5db558db5b915fc7a9681db5fe17152731987d69b7cf26888a1fdf6eba35934b`<br>Normal: `c893291816ca7e3f2a1c4e2cd959f2bc26531db28d947e05350a91369679183b` |
 | **出處** | `thera@4.0`/teutonic_heirmeister(`england`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/teutonic_grand_master/textures/teutonic_heirx_england.texture` |
-| **素體子網格** | `body`: Body, `attachments`: Cape_Short, `arms`: Shoulders, `legs`: Legs, `head`: Head |
+| **素體子網格** | `body`: Body, `arms`: Shoulders, `legs`: Legs, `head`: Head |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_teutonic_order_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cape_Short), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_teutonic_order_diff.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `04ae727adf85efb5393c030aefed5d7236458e809b1e464f32cc2b447bbb9ed3`<br>Diffuse: `8c6135b86c28cd610126b6c24d4a2f7b2525590ad5ec2ae3c2b719b04624fb93`<br>Attachment: `5db558db5b915fc7a9681db5fe17152731987d69b7cf26888a1fdf6eba35934b`<br>Normal: `c893291816ca7e3f2a1c4e2cd959f2bc26531db28d947e05350a91369679183b` |
 | **出處** | `thera@4.0`/teutonic_heirmeister(`france`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/teutonic_grand_master/textures/teutonic_heirx_france.texture` |
-| **素體子網格** | `body`: Body, `attachments`: Cape_Short, `arms`: Shoulders, `legs`: Legs, `head`: Head |
+| **素體子網格** | `body`: Body, `arms`: Shoulders, `legs`: Legs, `head`: Head |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_teutonic_order_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cape_Short), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_teutonic_order_diff.texture` |
 
 ---
 
@@ -56,8 +56,8 @@
 | **精準資產 SHA256** | Mesh: `04ae727adf85efb5393c030aefed5d7236458e809b1e464f32cc2b447bbb9ed3`<br>Diffuse: `797c6cebbb6c584850d995a5adfab2d4d8965077c9fcf0d5450ae56ff125cde9`<br>Attachment: `5db558db5b915fc7a9681db5fe17152731987d69b7cf26888a1fdf6eba35934b`<br>Normal: `c893291816ca7e3f2a1c4e2cd959f2bc26531db28d947e05350a91369679183b` |
 | **出處** | `thera@4.0`/teutonic_heirmeister(`poland`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/teutonic_grand_master/textures/teutonic_heirx_poland.texture` |
-| **素體子網格** | `body`: Body, `attachments`: Cape_Short, `arms`: Shoulders, `legs`: Legs, `head`: Head |
+| **素體子網格** | `body`: Body, `arms`: Shoulders, `legs`: Legs, `head`: Head |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_teutonic_order_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cape_Short), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_teutonic_order_diff.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `668c2589c3370582fa68684f66a435a1f9fde6c65497f69bb49dc4e9ac4280fb`<br>Diffuse: `fa00ef76a3768294d5a9ffc3bd666c33c7ecb01bb54409390336049f46ce5f30`<br>Attachment: `61b5652b13d97cea600ddacef367d5fb6988812e1c275e4ca47d9a811abd91e2`<br>Normal: `eae0f6133aacb45d95679abcaea1a6348c179f1b944de4dded6f954b46716820` |
 | **出處** | `rocss_m2ex@1.00`/bulgarian_guards_ug2(`bulgaria`), `rocss_m2ex@1.00`/bulgarian_guards_ug2(`byzantium`), `rocss_m2ex@1.00`/bulgarian_guards_ug2(`slave`), `rocss_m2ex@1.00`/bulgarian_guards_ug2(`turks`), `rocss_uno@1.0`/bulgarian_guards_ug2(`bulgaria`), `rocss_uno@1.0`/bulgarian_guards_ug2(`byzantium`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/bulgarian_armor_upg.texture` |
-| **素體子網格** | `body`: Body 3 (+1), `attachments`: Attachment-mail (+1), `legs`: legs_02, `head`: Helmet_02 (+9), `arms`: Arms_01 (+2), `belt`: belt3, `cloak`: mantello_01 (+2) |
+| **素體子網格** | `body`: Body 3 (+1), `legs`: legs_02, `head`: Helmet_02 (+9), `arms`: Arms_01 (+2), `belt`: belt3, `cloak`: mantello_01 (+2) |
 | **動作清單** | `MTW2_Halberd_Primary` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 233 項)<br>`MTW2_Halberd_Secondary` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 213 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd4, halberd3, halberd2, halberd1)<br>配件貼圖：`unit_models/_Units/rocm/textures/bulgarian_armor_upg_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Attachment-mail, Attachment-tasset), `primaryactive0` (halberd4, halberd3, halberd2, halberd1)<br>配件貼圖：`unit_models/_Units/rocm/textures/bulgarian_armor_upg_att.texture` |
 
 ---

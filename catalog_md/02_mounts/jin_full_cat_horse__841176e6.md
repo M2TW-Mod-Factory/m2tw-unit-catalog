@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `841176e61c7e44f9888bf401eea429e4f1dfc556f67fee6435e62127dffa2555`<br>Diffuse: `795fb9ac3bc918e26807abd75df5a6277ce43b6eab934bdd902bd57ceb08ecbe`<br>Normal: `b82f5267d93297cbac166f9fcfb8c31989c129e1a735fbce3c41383f50d1b90d` |
 | **出處** | `rise_of_tang@1.0`/jin_full_cat_horse(`Japan`), `rise_of_tang@1.0`/jin_full_cat_horse(`Jin`), `rise_of_tang@1.0`/jin_full_cat_horse(`Qi`), `rise_of_tang@1.0`/jin_full_cat_horse(`Song`), `rise_of_tang@1.0`/jin_full_cat_horse(`Tibet`), `rise_of_tang@1.0`/jin_full_cat_horse(`XiLiao`) ...（共 32 處） |
 | **皮膚路徑** | `unit_models/mounts/ming_horse/textures/jin_full_cat_horse.texture` |
-| **素體子網格** | `body`: ME_Armoured_Horse_01, `attachments`: Object |
+| **素體子網格** | `body`: ME_Armoured_Horse_01 |
 | **動作清單** | `fs_heavy_horse` (`charge`, `run`, `stand_a_to_charge`, `walk_to_run`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Object)<br>配件貼圖：無 |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `e14b4088395fa0b4d03859c6006ab9e161bc37e1cdb30cf28c60dd9d6543c6ae`<br>Diffuse: `8cc925e503840fa7ce4a20b311c89e485bbc1274e23d91c7dae74b182c98b45c`<br>Attachment: `134f77009307f7230f43158906423c8aafb020e0ba08dd038b360a7f257bf11b`<br>Normal: `d67174f33708931832a3d307258bd9cfb8dae0255db80bfb069a64947f990df0` |
 | **出處** | `fall_of_constantinople@2.0.13`/dienstleute_infantry_ug1(`austria`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/dienstleute_infantry_ug1.texture` |
-| **素體子網格** | `hands`: Hands_01 (+1), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_01 (+6), `knee_plates`: knee_plates1, `shoulderplates`: addition2, `attachments4`: holster_01, `body`: Body_01 (+3) |
+| **素體子網格** | `hands`: Hands_01 (+1), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_01 (+6), `knee_plates`: knee_plates1, `shoulderplates`: addition2, `body`: Body_01 (+3) |
 | **動作清單** | `MTW2_2H_Poleaxe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_01, Ax_02, Ax_03, Ax_04, Ax_05), `scabbard` (Scabbard_01, Scabbard_02), `sword` (sword1, sword2)<br>配件貼圖：`unit_models/_Units/austria/attachments/dienstleute_infantry_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_01, Ax_02, Ax_03, Ax_04, Ax_05), `attachments4` (holster_01), `scabbard` (Scabbard_01, Scabbard_02), `sword` (sword1, sword2)<br>配件貼圖：`unit_models/_Units/austria/attachments/dienstleute_infantry_ug1_att.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `e14b4088395fa0b4d03859c6006ab9e161bc37e1cdb30cf28c60dd9d6543c6ae`<br>Diffuse: `39956e598dabaec946d00c11f401db95ebbffe9ff86ddc445f2cb623bb3f8f55`<br>Attachment: `134f77009307f7230f43158906423c8aafb020e0ba08dd038b360a7f257bf11b`<br>Normal: `d67174f33708931832a3d307258bd9cfb8dae0255db80bfb069a64947f990df0` |
 | **出處** | `fall_of_constantinople@2.0.13`/dienstleute_infantry_ug1(`bavaria`) |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/dienstleute_infantry_ug1.texture` |
-| **素體子網格** | `hands`: Hands_01 (+1), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_01 (+6), `knee_plates`: knee_plates1, `shoulderplates`: addition2, `attachments4`: holster_01, `body`: Body_01 (+3) |
+| **素體子網格** | `hands`: Hands_01 (+1), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_01 (+6), `knee_plates`: knee_plates1, `shoulderplates`: addition2, `body`: Body_01 (+3) |
 | **動作清單** | `MTW2_2H_Poleaxe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_01, Ax_02, Ax_03, Ax_04, Ax_05), `scabbard` (Scabbard_01, Scabbard_02), `sword` (sword1, sword2)<br>配件貼圖：`unit_models/_Units/austria/attachments/dienstleute_infantry_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_01, Ax_02, Ax_03, Ax_04, Ax_05), `attachments4` (holster_01), `scabbard` (Scabbard_01, Scabbard_02), `sword` (sword1, sword2)<br>配件貼圖：`unit_models/_Units/austria/attachments/dienstleute_infantry_ug1_att.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `e14b4088395fa0b4d03859c6006ab9e161bc37e1cdb30cf28c60dd9d6543c6ae`<br>Diffuse: `e59cd75a40ef5a2b590f56e28485a36431caf74602f0cd12a015b068405d898b`<br>Attachment: `134f77009307f7230f43158906423c8aafb020e0ba08dd038b360a7f257bf11b`<br>Normal: `d67174f33708931832a3d307258bd9cfb8dae0255db80bfb069a64947f990df0` |
 | **出處** | `fall_of_constantinople@2.0.13`/dienstleute_infantry_ug1(`bohemia`) |
 | **皮膚路徑** | `unit_models/_units/bohemia/textures/dienstleute_infantry_ug1.texture` |
-| **素體子網格** | `hands`: Hands_01 (+1), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_01 (+6), `knee_plates`: knee_plates1, `shoulderplates`: addition2, `attachments4`: holster_01, `body`: Body_01 (+3) |
+| **素體子網格** | `hands`: Hands_01 (+1), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_01 (+6), `knee_plates`: knee_plates1, `shoulderplates`: addition2, `body`: Body_01 (+3) |
 | **動作清單** | `MTW2_2H_Poleaxe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_01, Ax_02, Ax_03, Ax_04, Ax_05), `scabbard` (Scabbard_01, Scabbard_02), `sword` (sword1, sword2)<br>配件貼圖：`unit_models/_Units/austria/attachments/dienstleute_infantry_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_01, Ax_02, Ax_03, Ax_04, Ax_05), `attachments4` (holster_01), `scabbard` (Scabbard_01, Scabbard_02), `sword` (sword1, sword2)<br>配件貼圖：`unit_models/_Units/austria/attachments/dienstleute_infantry_ug1_att.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `e14b4088395fa0b4d03859c6006ab9e161bc37e1cdb30cf28c60dd9d6543c6ae`<br>Diffuse: `4be6e398477243dfe1261e8a1a303d9b52f1b366d024812bccd6a36fe17ab46a`<br>Attachment: `134f77009307f7230f43158906423c8aafb020e0ba08dd038b360a7f257bf11b`<br>Normal: `d67174f33708931832a3d307258bd9cfb8dae0255db80bfb069a64947f990df0` |
 | **出處** | `fall_of_constantinople@2.0.13`/dienstleute_infantry_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/slave/textures/dienstleute_infantry_ug1.texture` |
-| **素體子網格** | `hands`: Hands_01 (+1), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_01 (+6), `knee_plates`: knee_plates1, `shoulderplates`: addition2, `attachments4`: holster_01, `body`: Body_01 (+3) |
+| **素體子網格** | `hands`: Hands_01 (+1), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_01 (+6), `knee_plates`: knee_plates1, `shoulderplates`: addition2, `body`: Body_01 (+3) |
 | **動作清單** | `MTW2_2H_Poleaxe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_01, Ax_02, Ax_03, Ax_04, Ax_05), `scabbard` (Scabbard_01, Scabbard_02), `sword` (sword1, sword2)<br>配件貼圖：`unit_models/_Units/austria/attachments/dienstleute_infantry_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_01, Ax_02, Ax_03, Ax_04, Ax_05), `attachments4` (holster_01), `scabbard` (Scabbard_01, Scabbard_02), `sword` (sword1, sword2)<br>配件貼圖：`unit_models/_Units/austria/attachments/dienstleute_infantry_ug1_att.texture` |
 
 ---
 
@@ -107,8 +107,8 @@
 | **精準資產 SHA256** | Mesh: `e14b4088395fa0b4d03859c6006ab9e161bc37e1cdb30cf28c60dd9d6543c6ae`<br>Diffuse: `f454ccb03c43c48ca9d23624b943b72256f91932f2b1618d6239610fffb04ea5`<br>Attachment: `134f77009307f7230f43158906423c8aafb020e0ba08dd038b360a7f257bf11b`<br>Normal: `d67174f33708931832a3d307258bd9cfb8dae0255db80bfb069a64947f990df0` |
 | **出處** | `fall_of_constantinople@2.0.13`/dienstleute_infantry_ug1(`wurttemberg`) |
 | **皮膚路徑** | `unit_models/_units/wurttemberg/textures/dienstleute_infantry_ug1.texture` |
-| **素體子網格** | `hands`: Hands_01 (+1), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_01 (+6), `knee_plates`: knee_plates1, `shoulderplates`: addition2, `attachments4`: holster_01, `body`: Body_01 (+3) |
+| **素體子網格** | `hands`: Hands_01 (+1), `head`: face_01 (+4), `legs`: Legs_01 (+2), `bevor`: Bevor1, `helmet`: Helmet_01 (+6), `knee_plates`: knee_plates1, `shoulderplates`: addition2, `body`: Body_01 (+3) |
 | **動作清單** | `MTW2_2H_Poleaxe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_01, Ax_02, Ax_03, Ax_04, Ax_05), `scabbard` (Scabbard_01, Scabbard_02), `sword` (sword1, sword2)<br>配件貼圖：`unit_models/_Units/austria/attachments/dienstleute_infantry_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_01, Ax_02, Ax_03, Ax_04, Ax_05), `attachments4` (holster_01), `scabbard` (Scabbard_01, Scabbard_02), `sword` (sword1, sword2)<br>配件貼圖：`unit_models/_Units/austria/attachments/dienstleute_infantry_ug1_att.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `cff148fffc1265a4deb2efa452aedd5255e62f35d749d7db60f1437fe3446e31`<br>Diffuse: `aac6d2dcaf773e6d819794b4c5f692e678f7fdc776ac3543ce0ca4d67c2888b8`<br>Attachment: `7d7676cbadf6aec82ab436f652affa758fcb9b5d8cbc1227495a7f747334ed00`<br>Normal: `2e18410ce416096b19cbd0730d12802ff2fbf6250c4c91b557e35b8bef666bc2` |
 | **出處** | `tsardoms@3.0.15`/dalmatian_halberdiers_ug1(`bosnia`), `tsardoms@3.0.15`/dalmatian_halberdiers_ug1(`croatia`), `tsardoms@3.0.15`/dalmatian_halberdiers_ug1(`ragusa`), `tsardoms@3.0.15`/dalmatian_halberdiers_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/ragusa/textures/dalmatian_halberdiers_ug1.texture` |
-| **素體子網格** | `attachments8`: belt, `bag`: bag1, `accesories`: accesories1, `helmet`: helmet2 (+6), `head`: face_01 (+3), `legs`: n_legs_02, `body`: Body3 (+4), `coif`: coif, `sword`: Falchion_02 (+1), `arms`: Arms |
+| **素體子網格** | `bag`: bag1, `helmet`: helmet2 (+6), `head`: face_01 (+3), `legs`: n_legs_02, `body`: Body3 (+4), `coif`: coif, `sword`: Falchion_02 (+1), `arms`: Arms |
 | **動作清單** | `MTW2_Halberd_Primary` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 239 項)<br>`MTW2_Halberd_Secondary` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bill4, bill2, bill1, bill6)<br>配件貼圖：`unit_models/_Units/Ragusa/attachments/dalmatian_halberdiers_ug1_ats.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments8` (belt), `accesories` (accesories1), `primaryactive0` (bill4, bill2, bill1, bill6)<br>配件貼圖：`unit_models/_Units/Ragusa/attachments/dalmatian_halberdiers_ug1_ats.texture` |
 
 ---

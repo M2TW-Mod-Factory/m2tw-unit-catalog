@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a43f6fbcfda6eaef90df4e38240f7edbcbdc743457d7f348b59bcbcfc9690726`<br>Diffuse: `4b84e257c6f8b198d97b4bb6f0c15282b2f937249a035aa6b334c124fd1e224f`<br>Attachment: `2bd69bdb450282dc527d5f73219ee0fa34858564c10a4a77bb512d750a7c2efa`<br>Normal: `4dd27198f51d755a4158963bb87ae591b1c1ca6024993253d965e7e593c8c240` |
 | **出處** | `hansoul_totalwar@1.0`/hqbb_archers(`merc`), `hansoul_totalwar@1.0`/xicq_archers(`merc`) |
 | **皮膚路徑** | `unit_models/qing/textures/royalist_halberdier.texture` |
-| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_01 (+2), `body`: Body_01 (+2), `hands`: gloves_01 (+1), `attachments5`: shoulder_guards_01, `attachments1`: strap_01 (+2), `helmet`: morion_01 (+2), `attachments2`: arm_strap_01, `attachments3`: leg_guards_01 |
+| **素體子網格** | `head`: head_01 (+5), `legs`: Legs_01 (+2), `body`: Body_01 (+2), `hands`: gloves_01 (+1), `helmet`: morion_01 (+2) |
 | **動作清單** | `MTW2_mao`<br>`MTW2_mao_primary` |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (sword_basic_01, sword_basic_02), `primaryactive0` (bill_hook_01, bill_hook_02, spear_01, spear_02), `secondaryactive0` (bill_hook_sec_01, bill_hook_sec_02, spear_sec_01, spear_sec_02)<br>配件貼圖：`unit_models/qing/textures/infantry_components.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (sword_basic_01, sword_basic_02), `attachments5` (shoulder_guards_01), `attachments1` (strap_01, strap_02, strap_03), `primaryactive0` (bill_hook_01, bill_hook_02, spear_01, spear_02), `attachments2` (arm_strap_01), `attachments3` (leg_guards_01), `secondaryactive0` (bill_hook_sec_01, bill_hook_sec_02, spear_sec_01, spear_sec_02)<br>配件貼圖：`unit_models/qing/textures/infantry_components.texture` |
 
 ---

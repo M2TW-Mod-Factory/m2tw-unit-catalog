@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `612a968cafb16c98428d65a359eee22ed7922ae258691368910bb7921516f9f5`<br>Diffuse: `24236cb20ad5ac9b8ac54764a5c00764a4fa47ac40ea27ad9f7e17b2f2c914bf`<br>Attachment: `a40050be3d72010ce5ca5d0543b9801e9f720a9f6ab3181365e1d1b8e040ee76`<br>Normal: `b83a2071ce2c594b9544b2543bc44a64cd91e124f1076f5b0550d1cad098f9c6` |
 | **出處** | `sigh_of_empire@1.0`/highland_nobles(`merc`), `sigh_of_empire@1.0`/highland_nobles(`scotland`), `sigh_of_empire@1.0`/highland_nobles(`slave`) |
 | **皮膚路徑** | `unit_models/_units/nian/textures/nian_zhanma.texture` |
-| **素體子網格** | `helmet`: Helmet_01, `legs`: leg_04 (+2), `attachments100`: belt01 (+1), `jiao`: jiao_01 (+1), `body`: Body2 (+2), `head`: head_04 (+3), `attachments31`: head_long _hair_01 |
+| **素體子網格** | `helmet`: Helmet_01, `legs`: leg_04 (+2), `jiao`: jiao_01 (+1), `body`: Body2 (+2), `head`: head_04 (+3), `attachments31`: head_long _hair_01 |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 175 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/AttachmentSets/sjiang_e.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments100` (belt01, belt02), `primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/AttachmentSets/sjiang_e.texture` |
 
 ---

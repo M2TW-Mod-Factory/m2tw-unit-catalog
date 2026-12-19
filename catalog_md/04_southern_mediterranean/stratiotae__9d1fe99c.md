@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `9d1fe99c6a8dd2990357c202a8228dfd37705ab452e74dd3735cbf6adb7f8554`<br>Diffuse: `bbf8590b0ed0ebfb5f4765932a5eacd4f2bacd1fad3cd8c10f0579b441a4ed7c`<br>Attachment: `d4b6a2f0ca9758dc0d3dce2337c0dc29a73cf09a6b856877219b6b7cf9f8d1ef`<br>Normal: `fd5eb79338fbe7a226a823d1b5766ff33cb1763dfa4c5d02e2a4313509ca7ce2` |
 | **出處** | `sship@0.99b3`/stratiotae(`byzantium`), `sship@0.99b3`/stratiotae(`serbia`), `sship@0.99b3`/stratiotae(`slave`) |
 | **皮膚路徑** | `unit_models/nikoz/textures/nikossaiz_stratiotes.texture` |
-| **素體子網格** | `helmet`: helmet04 (+1), `head`: head05 (+4), `attachments0`: barmica04 (+3), `legs`: leg04 (+3), `body`: body04 (+3) |
+| **素體子網格** | `helmet`: helmet04 (+1), `head`: head05 (+4), `legs`: leg04 (+3), `body`: body04 (+3) |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 101 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (teardrop_1, teardrop_2, teardrop_3, teardrop_4, teardrop_5), `secondaryactive0` (sword_01), `primaryactive0` (spear_01, spear_02)<br>配件貼圖：`unit_models/nikoz/textures/nikossaiz_stratiotes_attach.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments0` (barmica04, barmica01, barmica02, barmica03), `shield0` (teardrop_1, teardrop_2, teardrop_3, teardrop_4, teardrop_5), `secondaryactive0` (sword_01), `primaryactive0` (spear_01, spear_02)<br>配件貼圖：`unit_models/nikoz/textures/nikossaiz_stratiotes_attach.texture` |
 
 ---

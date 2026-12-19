@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `bf4908100e5403f839d15a7bb966d929c3d605c4fd8f43b7e20dba8a0b13665b`<br>Diffuse: `3dcd8e7a5f968f2a7339d90500a102696686705d61e7662a31d8b7ec30a1d785`<br>Attachment: `1d643f4aefd607566bb65d88bf071b0f9b0b825dd04cf4a29843db0b612a83eb`<br>Normal: `9cb6f668c1cf126c83ba4360b4e0916a9935c8615beab848f79c2e122b509b4b` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_gunners_ug1(`croatia`) |
 | **皮膚路徑** | `unit_models/_units/croatia/textures/german_gunners_ug1.texture` |
-| **素體子網格** | `attachments4`: holster_01, `attachments2`: bag_01 (+2), `attachment1`: bag_04, `head`: face_01 (+4), `gloves`: Gloves_01 (+1), `helmet`: Helmet_04 (+4), `legs`: legs2 (+1), `body`: body_01 (+3), `barmica`: barmica_01 (+3), `armour`: breastplate |
+| **素體子網格** | `attachment1`: bag_04, `head`: face_01 (+4), `gloves`: Gloves_01 (+1), `helmet`: Helmet_04 (+4), `legs`: legs2 (+1), `body`: body_01 (+3), `barmica`: barmica_01 (+3), `armour`: breastplate |
 | **動作清單** | `MTW2_Handgun` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 190 項)<br>`MTW2_Non_Shield_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Handgun_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (Scabbard_01, Scabbard_02), `primaryactive0` (handgun1, handgun2, hookedgun3), `secondaryactive0` (Falchion_01, Falchion_02)<br>配件貼圖：`unit_models/_Units/austria/attachments/austrian_pavise_crossbow_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (holster_01), `scabbard` (Scabbard_01, Scabbard_02), `attachments2` (bag_01, bag_02, bag_03), `primaryactive0` (handgun1, handgun2, hookedgun3), `secondaryactive0` (Falchion_01, Falchion_02)<br>配件貼圖：`unit_models/_Units/austria/attachments/austrian_pavise_crossbow_ug1_att.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `bf4908100e5403f839d15a7bb966d929c3d605c4fd8f43b7e20dba8a0b13665b`<br>Diffuse: `d95ddcfd94ede12950182d7501738bc719f632688be0d988a2445fa0832ebf36`<br>Attachment: `1d643f4aefd607566bb65d88bf071b0f9b0b825dd04cf4a29843db0b612a83eb`<br>Normal: `9cb6f668c1cf126c83ba4360b4e0916a9935c8615beab848f79c2e122b509b4b` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_gunners_ug1(`poland`) |
 | **皮膚路徑** | `unit_models/_units/poland/textures/german_gunners_ug1.texture` |
-| **素體子網格** | `attachments4`: holster_01, `attachments2`: bag_01 (+2), `attachment1`: bag_04, `head`: face_01 (+4), `gloves`: Gloves_01 (+1), `helmet`: Helmet_04 (+4), `legs`: legs2 (+1), `body`: body_01 (+3), `barmica`: barmica_01 (+3), `armour`: breastplate |
+| **素體子網格** | `attachment1`: bag_04, `head`: face_01 (+4), `gloves`: Gloves_01 (+1), `helmet`: Helmet_04 (+4), `legs`: legs2 (+1), `body`: body_01 (+3), `barmica`: barmica_01 (+3), `armour`: breastplate |
 | **動作清單** | `MTW2_Handgun` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 190 項)<br>`MTW2_Non_Shield_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Handgun_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (Scabbard_01, Scabbard_02), `primaryactive0` (handgun1, handgun2, hookedgun3), `secondaryactive0` (Falchion_01, Falchion_02)<br>配件貼圖：`unit_models/_Units/austria/attachments/austrian_pavise_crossbow_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (holster_01), `scabbard` (Scabbard_01, Scabbard_02), `attachments2` (bag_01, bag_02, bag_03), `primaryactive0` (handgun1, handgun2, hookedgun3), `secondaryactive0` (Falchion_01, Falchion_02)<br>配件貼圖：`unit_models/_Units/austria/attachments/austrian_pavise_crossbow_ug1_att.texture` |
 
 ---

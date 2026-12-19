@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `0923f47080e4d88247dbe2110e9ea37fefd3275138f5995658451fb4439edb41`<br>Diffuse: `8842f995dcf15bb844f2820794d1da3352f5be70ebaf2273e7d047205b794b0e`<br>Attachment: `0ec0b8a1c6deea898073c0e35d85c8be7a340a55bb46bbee5e505d4d9baf7453`<br>Normal: `ede2afd9904645f71ee06c104ade058a95e81a51bfa0ed3c35729dd560d2f0c3` |
 | **出處** | `roc_lma_ix@1.0`/tsakones_guards(`byzantium`), `rocss_m2ex@1.00`/tsakones_guards(`bulgaria`), `rocss_m2ex@1.00`/tsakones_guards(`byzantium`), `rocss_m2ex@1.00`/tsakones_guards(`cumans`), `rocss_m2ex@1.00`/tsakones_guards(`egypt`), `rocss_m2ex@1.00`/tsakones_guards(`hungary`) ...（共 18 處） |
 | **皮膚路徑** | `unit_models/_units/byzantium/textures/byz_tsakones.texture` |
-| **素體子網格** | `hands`: hands, `head`: Head_01 (+3), `helmet`: helmet_02 (+4), `attachments2`: straps1, `body`: Body_3 (+3), `legs`: legs_02 (+2), `barmica`: barmica |
+| **素體子網格** | `hands`: hands, `head`: Head_01 (+3), `helmet`: helmet_02 (+4), `body`: Body_3 (+3), `legs`: legs_02 (+2), `barmica`: barmica |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword1, sword), `shield0` (shield1, shield2, shield3, shield4, shield5, shield6)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_tsakones_att.texture`, `unit_models/_Units/Byzantium/attachments/reg_tsakones_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (straps1), `primaryactive0` (sword1, sword), `shield0` (shield1, shield2, shield3, shield4, shield5, shield6)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_tsakones_att.texture`, `unit_models/_Units/Byzantium/attachments/reg_tsakones_att.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `0923f47080e4d88247dbe2110e9ea37fefd3275138f5995658451fb4439edb41`<br>Diffuse: `e9e5d72c0b930f9f7a85d1e8d672f4ef751132a637f99a298a0afa891c9f385e`<br>Attachment: `667905f84cc144314abb743c0fda8ca2b52bee7b62c7bbdb6749ffdbba013fe9`<br>Normal: `ede2afd9904645f71ee06c104ade058a95e81a51bfa0ed3c35729dd560d2f0c3` |
 | **出處** | `roc_lma_ix@1.0`/tsakones_guards(`slave`), `rocss_m2ex@1.00`/tsakones_guards(`slave`), `rocss_uno@1.0`/tsakones_guards(`slave`), `tsardoms@3.0.15`/tsakones_guards(`kantakouzenos`), `tsardoms@3.0.15`/tsakones_guards(`slave`) |
 | **皮膚路徑** | `unit_models/_units/byzantium/textures/reg_tsakones.texture` |
-| **素體子網格** | `hands`: hands, `head`: Head_01 (+3), `helmet`: helmet_02 (+4), `attachments2`: straps1, `body`: Body_3 (+3), `legs`: legs_02 (+2), `barmica`: barmica |
+| **素體子網格** | `hands`: hands, `head`: Head_01 (+3), `helmet`: helmet_02 (+4), `body`: Body_3 (+3), `legs`: legs_02 (+2), `barmica`: barmica |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword1, sword), `shield0` (shield1, shield2, shield3, shield4, shield5, shield6)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_tsakones_att.texture`, `unit_models/_Units/Byzantium/attachments/reg_tsakones_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (straps1), `primaryactive0` (sword1, sword), `shield0` (shield1, shield2, shield3, shield4, shield5, shield6)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_tsakones_att.texture`, `unit_models/_Units/Byzantium/attachments/reg_tsakones_att.texture` |
 
 ---

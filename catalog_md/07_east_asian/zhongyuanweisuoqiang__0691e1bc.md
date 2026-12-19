@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0691e1bc66f36238d647fd1429a106054a51b79270715caa7daa306971a33b3c`<br>Diffuse: `17614d1d9edbff342b9753eab0e48fa94f7894df5dac8f9ab6e3247081601232`<br>Attachment: `c89ad2f92962359819c7b326266405ee48102b606d70793153f25fb4069ae778`<br>Normal: `8c9cc3bfb706b02acf9621c5910f1b70fbef3787c74de1eca2b336b6dca9225b` |
 | **出處** | `hansoul_totalwar@1.0`/zhongyuanweisuoqiang(`merc`), `hansoul_totalwar@1.0`/zhongyuanweisuoqiang(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/zhongyuanweisuo.texture` |
-| **素體子網格** | `sheath`: sheath_01, `bijian`: bijian, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `huxin`: huxin, `toukui`: toukui, `touying`: touying |
+| **素體子網格** | `bijian`: bijian, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `huxin`: huxin, `toukui`: toukui, `touying`: touying |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield_02), `primaryactive0` (spear_02)<br>配件貼圖：`unit_models/ming/attachments/xinshiwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield_02), `sheath` (sheath_01), `primaryactive0` (spear_02)<br>配件貼圖：`unit_models/ming/attachments/xinshiwuqi.texture` |
 
 ---

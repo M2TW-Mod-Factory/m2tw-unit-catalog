@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a8e2166ecbee8ddd23b0c2f530284c2b61d22acb0a45cf7ada3ee2339137a81f`<br>Diffuse: `71e7201e332f744296d8fd6609c733ce84bfb7d1c8b113aa0fda6a548a63da3f`<br>Attachment: `89d3e74af29238e5d38061db4a4836b854e4803fbf11af305ed89340031ca09e`<br>Normal: `bd3c8be4a2ee48c761a9d0f073a8ac975752cbeaad74fb3d3152c37a4a83bd24` |
 | **出處** | `1648_thirty_years_of_war@2.0`/smalander(`england`), `1648_thirty_years_of_war@2.0`/smalander(`slave`) |
 | **皮膚路徑** | `unit_models/_units/speziale/smalander/textures/smalander.texture` |
-| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `arms_plate`: Arms_plate, `buegel`: buegel, `attachments`: strap_01, `body`: Body_03 (+2), `head`: head_01 (+4), `helmet`: Helmet_02, `kragen_metal`: kragen_metal |
+| **素體子網格** | `legs`: Legs_light_01 (+2), `hands`: gloves_01, `stiefel`: Stiefel (+2), `arms_plate`: Arms_plate, `buegel`: buegel, `body`: Body_03 (+2), `head`: head_01 (+4), `helmet`: Helmet_02, `kragen_metal`: kragen_metal |
 | **動作清單** | `MTW2_HR_Pistol` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Pistol_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/speziale/Smalander/textures/attachments.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`elbow` (elbow), `sword` (sword_base), `attachments` (strap_01), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/_Units/speziale/Smalander/textures/attachments.texture` |
 
 ---

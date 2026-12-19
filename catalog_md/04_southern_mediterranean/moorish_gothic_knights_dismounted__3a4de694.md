@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `3a4de6941016c62abccfc26088ab402397ad3b94ed74edb91607bb226037957f`<br>Diffuse: `24a149f2bbf28298d7d9ceb768d4a39508f4eed8d963bbde1fa973d22c97351a`<br>Attachment: `1188ec6d0b1d635f86f948fe250387175df6d407695e4c95b2c39756f9fb4944`<br>Normal: `301d61b36df1176fe012a1b6034f8517d742d7d50b1655a0d10d3610f95a6c88` |
 | **出處** | `rocss_uno@1.0`/moorish_gothic_knights_dismounted(`aragon`), `rocss_uno@1.0`/moorish_gothic_knights_dismounted(`moors`) |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/moor_knight.texture` |
-| **素體子網格** | `legs`: Legs_01 (+1), `helmet`: Helmet_01 (+9), `body`: Body_01 (+2), `head`: head_015 (+6), `hands`: hands_01, `cloak`: cloak_03 (+2), `attachments1`: wrist_guards_01 |
+| **素體子網格** | `legs`: Legs_01 (+1), `helmet`: Helmet_01 (+9), `body`: Body_01 (+2), `head`: head_015 (+6), `hands`: hands_01, `cloak`: cloak_03 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (shield_07, shield_060, shield_06, shield_04, shield_030, shield_03, shield_020, shield_02, shield_01), `primaryactive0` (mace_01, Hammer_01)<br>配件貼圖：`unit_models/_Units/rocm/textures/moor_knight_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (shield_07, shield_060, shield_06, shield_04, shield_030, shield_03, shield_020, shield_02, shield_01), `attachments1` (wrist_guards_01), `primaryactive0` (mace_01, Hammer_01)<br>配件貼圖：`unit_models/_Units/rocm/textures/moor_knight_att.texture` |
 
 ---

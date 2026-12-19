@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `3764e5ae9a15902c8011ac07bb252416938617577061312bdb35d952caea4b62`<br>Diffuse: `37bf4cfbb98f220cc03f7e29ac52a3ab96d539d80022bce9baeae1686933c5ee`<br>Normal: `042c60d256677cd451bd441f37b727b8337f78c629fad7354536b03234d55a91` |
 | **出處** | `thera@4.0`/mount_elephant(`egypt`), `thera@4.0`/mount_elephant(`hungary`), `thera@4.0`/mount_elephant(`merc`), `thera@4.0`/mount_elephant(`mongols`), `thera@4.0`/mount_elephant(`slave`), `thera@4.0`/mount_elephant(`timurids`) |
 | **皮膚路徑** | `unit_models/mounts/elephant/textures/elephant.texture` |
-| **素體子網格** | `body`: Elephant_01 (+2), `attachments1`: Strapping_01 (+1), `attachments2`: Detailing_01 |
+| **素體子網格** | `body`: Elephant_01 (+2) |
 | **動作清單** | `fs_african_elephant` (`attack_mid_centre_1`, `attack_mid_high_1`, `attack_mid_low_1`, `charge`, `charge_attack`, `default`, `die_backward_1`, `die_forward_1` 等 31 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Strapping_01, Strapping_02), `attachments2` (Detailing_01)<br>配件貼圖：無 |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `3764e5ae9a15902c8011ac07bb252416938617577061312bdb35d952caea4b62`<br>Diffuse: `4ebdf63133fad254c5ee48df67d49bd9a54f4c25140840a3d3f04433e0914595`<br>Normal: `042c60d256677cd451bd441f37b727b8337f78c629fad7354536b03234d55a91` |
 | **出處** | `thera@4.0`/mount_elephant(`moors`), `thera@4.0`/mount_elephant(`turks`) |
 | **皮膚路徑** | `unit_models/mounts/elephant/textures/elephant_tahar.texture` |
-| **素體子網格** | `body`: Elephant_01 (+2), `attachments1`: Strapping_01 (+1), `attachments2`: Detailing_01 |
+| **素體子網格** | `body`: Elephant_01 (+2) |
 | **動作清單** | `fs_african_elephant` (`attack_mid_centre_1`, `attack_mid_high_1`, `attack_mid_low_1`, `charge`, `charge_attack`, `default`, `die_backward_1`, `die_forward_1` 等 31 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Strapping_01, Strapping_02), `attachments2` (Detailing_01)<br>配件貼圖：無 |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `3764e5ae9a15902c8011ac07bb252416938617577061312bdb35d952caea4b62`<br>Diffuse: `73ec115f612bfde101fb5dafea0822273230acc8b5bc0b6ce220c119ffcf78d2`<br>Normal: `7a0971f19e7e788b7bdc685b08a79713f776dd01a09b76597d7df65dd79cb6de` |
 | **出處** | `thera@4.0`/mount_elephant1(`egypt`), `thera@4.0`/mount_elephant1(`hungary`), `thera@4.0`/mount_elephant1(`moors`), `thera@4.0`/mount_elephant1(`slave`), `thera@4.0`/mount_elephant1(`timurids`), `thera@4.0`/mount_elephant1(`turks`) |
 | **皮膚路徑** | `unit_models/mounts/elephant/textures/elephantt1.texture` |
-| **素體子網格** | `body`: Elephant_01 (+2), `attachments1`: Strapping_01 (+1), `attachments2`: Detailing_01 |
+| **素體子網格** | `body`: Elephant_01 (+2) |
 | **動作清單** | `fs_african_elephant` (`attack_mid_centre_1`, `attack_mid_high_1`, `attack_mid_low_1`, `charge`, `charge_attack`, `default`, `die_backward_1`, `die_forward_1` 等 31 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Strapping_01, Strapping_02), `attachments2` (Detailing_01)<br>配件貼圖：無 |
 
 ---
 
@@ -74,8 +74,8 @@
 | **精準資產 SHA256** | Mesh: `3764e5ae9a15902c8011ac07bb252416938617577061312bdb35d952caea4b62`<br>Diffuse: `049321051f2e17fdcf58df4b58dc19ca45c49a4bbad986ccd36ea46b700e825c`<br>Normal: `ec9a531e2858d44e406f47c673946f648d035432ed28367e4a21cbb931a251ac` |
 | **出處** | `thera@4.0`/mount_elephant1(`merc`), `thera@4.0`/mount_elephant1(`mongols`) |
 | **皮膚路徑** | `unit_models/mounts/elephant/textures/elephantt2.texture` |
-| **素體子網格** | `body`: Elephant_01 (+2), `attachments1`: Strapping_01 (+1), `attachments2`: Detailing_01 |
+| **素體子網格** | `body`: Elephant_01 (+2) |
 | **動作清單** | `fs_african_elephant` (`attack_mid_centre_1`, `attack_mid_high_1`, `attack_mid_low_1`, `charge`, `charge_attack`, `default`, `die_backward_1`, `die_forward_1` 等 31 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Strapping_01, Strapping_02), `attachments2` (Detailing_01)<br>配件貼圖：無 |
 
 ---

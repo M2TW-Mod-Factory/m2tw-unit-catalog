@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `ef80c9cc823e30a98dd9db584f492323fb533ac053ddea78c8bee8d9bcacb55c`<br>Diffuse: `c7da7bacdab118b7f31c576a44f0eeefb582a546aa74859e425ecfa719fc3342`<br>Attachment: `f0e36cb9e8707f8d9008ae8a840bf31a559d3d1142448c8d8d062e7178c1386d`<br>Normal: `ebcca3d415d38605c19edfe7d2dc0134cce5eb4b718b4943ed424fa05fbe8cf6` |
 | **出處** | `fall_of_constantinople@2.0.13`/bidenhander(`austria`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/bidenhander.texture` |
-| **素體子網格** | `head`: face_01 (+2), `attachments2`: perchatki_03, `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
+| **素體子網格** | `head`: face_01 (+2), `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
 | **動作清單** | `MTW2_2HSwordsman_Aggressive` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (perchatki_03), `primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `ef80c9cc823e30a98dd9db584f492323fb533ac053ddea78c8bee8d9bcacb55c`<br>Diffuse: `90bc254f89d0cd7f9c4f25655ad3c8af6572d3b6a4d98d3eff979f59b11f6af7`<br>Attachment: `f0e36cb9e8707f8d9008ae8a840bf31a559d3d1142448c8d8d062e7178c1386d`<br>Normal: `ebcca3d415d38605c19edfe7d2dc0134cce5eb4b718b4943ed424fa05fbe8cf6` |
 | **出處** | `fall_of_constantinople@2.0.13`/bidenhander(`bavaria`) |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/bidenhander.texture` |
-| **素體子網格** | `head`: face_01 (+2), `attachments2`: perchatki_03, `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
+| **素體子網格** | `head`: face_01 (+2), `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
 | **動作清單** | `MTW2_2HSwordsman_Aggressive` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (perchatki_03), `primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `ef80c9cc823e30a98dd9db584f492323fb533ac053ddea78c8bee8d9bcacb55c`<br>Diffuse: `10fe69c9166afe5e473e8013f854284b6b268621dd40c5f59481df86449fe9c7`<br>Attachment: `f0e36cb9e8707f8d9008ae8a840bf31a559d3d1142448c8d8d062e7178c1386d`<br>Normal: `ebcca3d415d38605c19edfe7d2dc0134cce5eb4b718b4943ed424fa05fbe8cf6` |
 | **出處** | `fall_of_constantinople@2.0.13`/bidenhander(`bohemia`) |
 | **皮膚路徑** | `unit_models/_units/bohemia/textures/bidenhander.texture` |
-| **素體子網格** | `head`: face_01 (+2), `attachments2`: perchatki_03, `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
+| **素體子網格** | `head`: face_01 (+2), `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
 | **動作清單** | `MTW2_2HSwordsman_Aggressive` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (perchatki_03), `primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `ef80c9cc823e30a98dd9db584f492323fb533ac053ddea78c8bee8d9bcacb55c`<br>Diffuse: `152cc8915382258029359b255d08d5b4e3fb6f0abfa599015a0c3c1903b32c63`<br>Attachment: `f0e36cb9e8707f8d9008ae8a840bf31a559d3d1142448c8d8d062e7178c1386d`<br>Normal: `ebcca3d415d38605c19edfe7d2dc0134cce5eb4b718b4943ed424fa05fbe8cf6` |
 | **出處** | `fall_of_constantinople@2.0.13`/bidenhander(`slave`) |
 | **皮膚路徑** | `unit_models/_units/slave/textures/bidenhander.texture` |
-| **素體子網格** | `head`: face_01 (+2), `attachments2`: perchatki_03, `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
+| **素體子網格** | `head`: face_01 (+2), `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
 | **動作清單** | `MTW2_2HSwordsman_Aggressive` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (perchatki_03), `primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `ef80c9cc823e30a98dd9db584f492323fb533ac053ddea78c8bee8d9bcacb55c`<br>Diffuse: `9b12fe670670d8332432e60af8e44dc88673c472ecbc6999b3a3d9dde07e4355`<br>Attachment: `f0e36cb9e8707f8d9008ae8a840bf31a559d3d1142448c8d8d062e7178c1386d`<br>Normal: `ebcca3d415d38605c19edfe7d2dc0134cce5eb4b718b4943ed424fa05fbe8cf6` |
 | **出處** | `fall_of_constantinople@2.0.13`/bidenhander(`switzerland`) |
 | **皮膚路徑** | `unit_models/_units/swiss/textures/bidenhander.texture` |
-| **素體子網格** | `head`: face_01 (+2), `attachments2`: perchatki_03, `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
+| **素體子網格** | `head`: face_01 (+2), `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
 | **動作清單** | `MTW2_2HSwordsman_Aggressive` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (perchatki_03), `primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `ef80c9cc823e30a98dd9db584f492323fb533ac053ddea78c8bee8d9bcacb55c`<br>Diffuse: `152cc8915382258029359b255d08d5b4e3fb6f0abfa599015a0c3c1903b32c63`<br>Attachment: `51df2acfc8f1243a8fa3389badc1e9c9d8ae927bf533fc2db8c9de2065a86d45`<br>Normal: `ebcca3d415d38605c19edfe7d2dc0134cce5eb4b718b4943ed424fa05fbe8cf6` |
 | **出處** | `roc_lma_ix@1.0`/bidenhander(`slave`), `rocss_m2ex@1.00`/bidenhander(`slave`), `rocss_uno@1.0`/bidenhander(`slave`), `tsardoms@3.0.15`/bidenhander(`slave`) |
 | **皮膚路徑** | `unit_models/_units/slave/textures/bidenhander.texture` |
-| **素體子網格** | `head`: face_01 (+2), `attachments2`: perchatki_03, `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
+| **素體子網格** | `head`: face_01 (+2), `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
 | **動作清單** | `MTW2_2HSwordsman_Aggressive` (`default`, `shuffle_forward`)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (perchatki_03), `primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
 
 ---
 
@@ -149,9 +149,9 @@
 | **精準資產 SHA256** | Mesh: `ef80c9cc823e30a98dd9db584f492323fb533ac053ddea78c8bee8d9bcacb55c`<br>Diffuse: `10fe69c9166afe5e473e8013f854284b6b268621dd40c5f59481df86449fe9c7`<br>Attachment: `51df2acfc8f1243a8fa3389badc1e9c9d8ae927bf533fc2db8c9de2065a86d45`<br>Normal: `ebcca3d415d38605c19edfe7d2dc0134cce5eb4b718b4943ed424fa05fbe8cf6` |
 | **出處** | `tsardoms@3.0.15`/bidenhander(`bohemia`) |
 | **皮膚路徑** | `unit_models/_units/bohemia/textures/bidenhander.texture` |
-| **素體子網格** | `head`: face_01 (+2), `attachments2`: perchatki_03, `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
+| **素體子網格** | `head`: face_01 (+2), `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
 | **動作清單** | `MTW2_2HSwordsman_Aggressive` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (perchatki_03), `primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
 
 ---
 
@@ -170,8 +170,8 @@
 | **精準資產 SHA256** | Mesh: `ef80c9cc823e30a98dd9db584f492323fb533ac053ddea78c8bee8d9bcacb55c`<br>Diffuse: `9b12fe670670d8332432e60af8e44dc88673c472ecbc6999b3a3d9dde07e4355`<br>Attachment: `51df2acfc8f1243a8fa3389badc1e9c9d8ae927bf533fc2db8c9de2065a86d45`<br>Normal: `ebcca3d415d38605c19edfe7d2dc0134cce5eb4b718b4943ed424fa05fbe8cf6` |
 | **出處** | `tsardoms@3.0.15`/bidenhander(`switzerland`) |
 | **皮膚路徑** | `unit_models/_units/swiss/textures/bidenhander.texture` |
-| **素體子網格** | `head`: face_01 (+2), `attachments2`: perchatki_03, `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
+| **素體子網格** | `head`: face_01 (+2), `helmet`: kettle4 (+5), `body`: body_01 (+2), `bag`: bag1, `legs`: legs-1 (+2) |
 | **動作清單** | `MTW2_2HSwordsman_Aggressive` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (perchatki_03), `primaryactive0` (Ax_06, Ax_07, Ax_08)<br>配件貼圖：`unit_models/_Units/swiss/attachments/bidenhander_att.texture` |
 
 ---

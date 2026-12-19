@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `76e05a84abb58d45bbb71fc82bf0be013566a01108dc1c4031eb43f957eb7401`<br>Diffuse: `4bc2b0a4a8f9723f259c3672bd22455a0d88aef771f4bebe2ed5b704ef274abc`<br>Attachment: `fbcaade922f35ba7b0efcffc4d8744314036bf83713fc62f7b278f8545f8b7a6`<br>Normal: `fd71f7664826dc46cb795eb9f0c1e84cb3551f56742329bdd7b537614a796f28` |
 | **出處** | `rocss_m2ex@1.00`/late_demi_lancers_upg(`milan`), `rocss_uno@1.0`/late_demi_lancers_upg(`milan`) |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/demi_lancer_green.texture` |
-| **素體子網格** | `body`: kirasa_02 (+3), `legs`: legs_01 (+3), `helmet`: Helmet_6 (+12), `attachments`: arms_accent_02 (+1), `occhio_r`: occhio_r2, `occhio_l`: occhio_l1, `faccia`: faccia_03 (+2), `armss`: armss_1 |
+| **素體子網格** | `body`: kirasa_02 (+3), `legs`: legs_01 (+3), `helmet`: Helmet_6 (+12), `occhio_r`: occhio_r2, `occhio_l`: occhio_l1, `faccia`: faccia_03 (+2), `armss`: armss_1 |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Non_Shield_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (Sword_03, Sword_02, Sword_01, Sword_04), `primaryactive0` (heavy lance_1, heavy lance_5, heavy lance_2, heavy lance_3, heavy lance_4, heavy lance_6)<br>配件貼圖：`unit_models/_Units/rocm/textures/demi_lancer_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (arms_accent_02, arms_accent_04), `secondaryactive0` (Sword_03, Sword_02, Sword_01, Sword_04), `primaryactive0` (heavy lance_1, heavy lance_5, heavy lance_2, heavy lance_3, heavy lance_4, heavy lance_6)<br>配件貼圖：`unit_models/_Units/rocm/textures/demi_lancer_att.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `76e05a84abb58d45bbb71fc82bf0be013566a01108dc1c4031eb43f957eb7401`<br>Diffuse: `358b6bc42d95b493caea48d84f85cf4191a38162769f62feb49a42b6839aea1a`<br>Attachment: `fbcaade922f35ba7b0efcffc4d8744314036bf83713fc62f7b278f8545f8b7a6`<br>Normal: `fd71f7664826dc46cb795eb9f0c1e84cb3551f56742329bdd7b537614a796f28` |
 | **出處** | `rocss_m2ex@1.00`/late_demi_lancers_upg(`jerusalem`), `rocss_m2ex@1.00`/late_demi_lancers_upg(`papal_states`), `rocss_m2ex@1.00`/late_demi_lancers_upg(`poland`), `rocss_uno@1.0`/late_demi_lancers_upg(`jerusalem`), `rocss_uno@1.0`/late_demi_lancers_upg(`papal_states`), `rocss_uno@1.0`/late_demi_lancers_upg(`poland`) |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/demi_lancer_white.texture` |
-| **素體子網格** | `body`: kirasa_02 (+3), `legs`: legs_01 (+3), `helmet`: Helmet_6 (+12), `attachments`: arms_accent_02 (+1), `occhio_r`: occhio_r2, `occhio_l`: occhio_l1, `faccia`: faccia_03 (+2), `armss`: armss_1 |
+| **素體子網格** | `body`: kirasa_02 (+3), `legs`: legs_01 (+3), `helmet`: Helmet_6 (+12), `occhio_r`: occhio_r2, `occhio_l`: occhio_l1, `faccia`: faccia_03 (+2), `armss`: armss_1 |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Non_Shield_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (Sword_03, Sword_02, Sword_01, Sword_04), `primaryactive0` (heavy lance_1, heavy lance_5, heavy lance_2, heavy lance_3, heavy lance_4, heavy lance_6)<br>配件貼圖：`unit_models/_Units/rocm/textures/demi_lancer_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (arms_accent_02, arms_accent_04), `secondaryactive0` (Sword_03, Sword_02, Sword_01, Sword_04), `primaryactive0` (heavy lance_1, heavy lance_5, heavy lance_2, heavy lance_3, heavy lance_4, heavy lance_6)<br>配件貼圖：`unit_models/_Units/rocm/textures/demi_lancer_att.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `76e05a84abb58d45bbb71fc82bf0be013566a01108dc1c4031eb43f957eb7401`<br>Diffuse: `04253a3d3f12aab37c0592b28346c4801a4b1c310a71d25c3df82949be49405f`<br>Attachment: `fbcaade922f35ba7b0efcffc4d8744314036bf83713fc62f7b278f8545f8b7a6`<br>Normal: `fd71f7664826dc46cb795eb9f0c1e84cb3551f56742329bdd7b537614a796f28` |
 | **出處** | `rocss_m2ex@1.00`/late_demi_lancers_upg(`sicily`), `rocss_m2ex@1.00`/late_demi_lancers_upg(`teutonic_order`), `rocss_uno@1.0`/late_demi_lancers_upg(`sicily`), `rocss_uno@1.0`/late_demi_lancers_upg(`teutonic_order`) |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/demi_lancer_grey.texture` |
-| **素體子網格** | `body`: kirasa_02 (+3), `legs`: legs_01 (+3), `helmet`: Helmet_6 (+12), `attachments`: arms_accent_02 (+1), `occhio_r`: occhio_r2, `occhio_l`: occhio_l1, `faccia`: faccia_03 (+2), `armss`: armss_1 |
+| **素體子網格** | `body`: kirasa_02 (+3), `legs`: legs_01 (+3), `helmet`: Helmet_6 (+12), `occhio_r`: occhio_r2, `occhio_l`: occhio_l1, `faccia`: faccia_03 (+2), `armss`: armss_1 |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Non_Shield_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (Sword_03, Sword_02, Sword_01, Sword_04), `primaryactive0` (heavy lance_1, heavy lance_5, heavy lance_2, heavy lance_3, heavy lance_4, heavy lance_6)<br>配件貼圖：`unit_models/_Units/rocm/textures/demi_lancer_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (arms_accent_02, arms_accent_04), `secondaryactive0` (Sword_03, Sword_02, Sword_01, Sword_04), `primaryactive0` (heavy lance_1, heavy lance_5, heavy lance_2, heavy lance_3, heavy lance_4, heavy lance_6)<br>配件貼圖：`unit_models/_Units/rocm/textures/demi_lancer_att.texture` |
 
 ---

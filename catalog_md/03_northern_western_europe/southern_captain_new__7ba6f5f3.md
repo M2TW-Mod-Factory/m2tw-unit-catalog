@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `7ba6f5f3995c258363397fe29e28d9e65e1a85c78980c52a80c961948d6f5164`<br>Diffuse: `a2934ab71b09e64f84abc3e98a028aca028ffa8a0ce8801dba3d88f579ab987f`<br>Attachment: `fc01f3b967879522fd0c89e81901b3f150c9948eea7a29a4fc18f02e8a898208`<br>Normal: `90997c766885a7a64bf4ff2ddac47f3f93945cb06f089eefb56303ad9e139807` |
 | **出處** | `rocss_m2ex@1.00`/southern_captain_new(`england`), `rocss_uno@1.0`/southern_captain_new(`england`) |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/northern_european_leader.texture` |
-| **素體子網格** | `attachments1`: Scabbard_01 (+1), `attachments3`: Holster_01, `hands`: Hands_01, `body`: Body_01 (+4), `limbs`: Limbs_01 (+1), `legs`: Legs_01 (+3), `helmet`: Helmet_02 (+9), `b`: B_03 (+2), `head`: head 1 |
+| **素體子網格** | `hands`: Hands_01, `body`: Body_01 (+4), `limbs`: Limbs_01 (+1), `legs`: Legs_01 (+3), `helmet`: Helmet_02 (+9), `b`: B_03 (+2), `head`: head 1 |
 | **動作清單** | `MTW2_Non_Shield_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 201 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_Elephant_Crew` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 197 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Sword_01, Sword_02)<br>配件貼圖：`unit_models/_Units/rocm/textures/northern_european_leader_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Scabbard_01, Scabbard_02), `attachments3` (Holster_01), `primaryactive0` (Sword_01, Sword_02)<br>配件貼圖：`unit_models/_Units/rocm/textures/northern_european_leader_att.texture` |
 
 ---

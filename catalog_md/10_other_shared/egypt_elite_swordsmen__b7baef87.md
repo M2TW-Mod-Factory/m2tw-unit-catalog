@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `b7baef8771824de2135e119cecee654e6341ee403393fb74d62cf5eb2d2d8ccd`<br>Diffuse: `c4c82ae3d89fdbc3d2003a39985fe3da1f59d43f815d0d4066a89925f2265f98`<br>Attachment: `7227918a36d3547fc3a679b8d725d79db41694dfb58d31b6aaa9c660fb060731`<br>Normal: `999c01115b50d83e845b28b29ccf29af5be2061ef4f5491c1a7d28ed7d8607d6` |
 | **出處** | `rocss_uno@1.0`/egypt_elite_swordsmen(`egypt`), `rocss_uno@1.0`/egypt_elite_swordsmen(`kwarezm`), `rocss_uno@1.0`/egypt_elite_swordsmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/egypt_elite.texture` |
-| **素體子網格** | `helm`: helm_01 (+6), `aventail`: aventail_01, `head`: head_01 (+4), `body`: body_01 (+2), `belt`: belt_01, `bracers`: bracers_01 (+2), `hands`: hands_01, `greaves`: greaves_01, `legs`: leg_01, `attachments4`: obves, `shoulderpl`: shoulderpl_01 (+2) |
+| **素體子網格** | `helm`: helm_01 (+6), `aventail`: aventail_01, `head`: head_01 (+4), `body`: body_01 (+2), `belt`: belt_01, `bracers`: bracers_01 (+2), `hands`: hands_01, `greaves`: greaves_01, `legs`: leg_01, `shoulderpl`: shoulderpl_01 (+2) |
 | **動作清單** | `MTW2_Slow_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 194 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`mask` (mask_01), `sidearm` (axe_01, axe_02), `primaryactive0` (saber_01), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05, shield_06, shield_08, shield_09, shield_07, shield_10)<br>配件貼圖：`unit_models/_Units/rocm/textures/egypt_elite_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`mask` (mask_01), `sidearm` (axe_01, axe_02), `primaryactive0` (saber_01), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05, shield_06, shield_08, shield_09, shield_07, shield_10), `attachments4` (obves)<br>配件貼圖：`unit_models/_Units/rocm/textures/egypt_elite_att.texture` |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `f2569d025a609045c86ca06d05e408b004bd7e3286babcd0dfb314dfa8fb9b3a`<br>Diffuse: `9d4f6104ab596dcda9ed850b50791bd3c54aefab2cfeaee2378f9edd47169e7d`<br>Attachment: `741355fa2d8a0c073b2087394fa3669191f49af86e7e67e7034ec6145c9e6ea9` |
 | **出處** | `thera@4.0`/hive_thrower(`aztecs`) |
 | **皮膚路徑** | `unit_models/_units/az_light/textures/mtw2_az_light_padded_aztecs.texture` |
-| **素體子網格** | `body`: Body1, `head`: Head (+5), `arms`: Arm4 (+1), `legs`: Skirt1 (+2), `attachments`: Feet |
+| **素體子網格** | `body`: Body1, `head`: Head (+5), `arms`: Arm4 (+1), `legs`: Skirt1 (+2) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (tomahawk secondary_1), `primaryactive0` (beehive_13)<br>配件貼圖：`unit_models/AttachmentSets/Final Native_slave_diff.texture`, `unit_models/AttachmentSets/Final Native_merc_diff.texture`, `unit_models/AttachmentSets/Final Native_mayans_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Feet), `secondaryactive0` (tomahawk secondary_1), `primaryactive0` (beehive_13)<br>配件貼圖：`unit_models/AttachmentSets/Final Native_slave_diff.texture`, `unit_models/AttachmentSets/Final Native_merc_diff.texture`, `unit_models/AttachmentSets/Final Native_mayans_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `f2569d025a609045c86ca06d05e408b004bd7e3286babcd0dfb314dfa8fb9b3a`<br>Diffuse: `094739bfe618025b0d33324d30a1b50af4755dc242fc2aae60e1b4b96b752912`<br>Attachment: `d31c88d43000d1528ffee840a7326f8081d11d77376d6b3d3c486aaa6beb434a` |
 | **出處** | `thera@4.0`/hive_thrower(`milan`) |
 | **皮膚路徑** | `unit_models/_units/az_light/textures/mtw2_az_light_padded_rebels.texture` |
-| **素體子網格** | `body`: Body1, `head`: Head (+5), `arms`: Arm4 (+1), `legs`: Skirt1 (+2), `attachments`: Feet |
+| **素體子網格** | `body`: Body1, `head`: Head (+5), `arms`: Arm4 (+1), `legs`: Skirt1 (+2) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (tomahawk secondary_1), `primaryactive0` (beehive_13)<br>配件貼圖：`unit_models/AttachmentSets/Final Native_slave_diff.texture`, `unit_models/AttachmentSets/Final Native_merc_diff.texture`, `unit_models/AttachmentSets/Final Native_mayans_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Feet), `secondaryactive0` (tomahawk secondary_1), `primaryactive0` (beehive_13)<br>配件貼圖：`unit_models/AttachmentSets/Final Native_slave_diff.texture`, `unit_models/AttachmentSets/Final Native_merc_diff.texture`, `unit_models/AttachmentSets/Final Native_mayans_diff.texture` |
 
 ---

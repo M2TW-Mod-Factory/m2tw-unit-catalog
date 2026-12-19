@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `bbad7ba6e5bf7b4eca8595723dbcdb9a30de0bb6c0ce798f1efddc41692370cc`<br>Diffuse: `86b4bb868cf38ba630d4b494b55acbe56e4edd451595088bbbbf8b5510957886`<br>Attachment: `da17a109154911203a8b2b220dd1d57af481b074fa79968af87b44a97c70b69b`<br>Normal: `40198224aa3a87dd51705e949b65c5fd72b6e63e1c1fee562e29d84cae76eedf` |
 | **出處** | `hansoul_totalwar@1.0`/duoze(`merc`), `hansoul_totalwar@1.0`/duoze(`slave`), `hansoul_totalwar@1.0`/manzuzhengbaiqi(`merc`), `hansoul_totalwar@1.0`/manzuzhengbaiqi(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/manqingxiangbaiqi.texture` |
-| **素體子網格** | `dun`: dun, `daoqiao`: daoqiao, `dao`: dao, `hnd`: hnd, `head`: head_01 (+3), `toukui`: toukui, `shenti`: shenti, `xiezi`: xiezi, `huxing`: huxing |
+| **素體子網格** | `dun`: dun, `hnd`: hnd, `head`: head_01 (+3), `toukui`: toukui, `shenti`: shenti, `xiezi`: xiezi, `huxing`: huxing |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qing/textures/qingdao.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`daoqiao` (daoqiao), `dao` (dao)<br>配件貼圖：`unit_models/qing/textures/qingdao.texture` |
 
 ---

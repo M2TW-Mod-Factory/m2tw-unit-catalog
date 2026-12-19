@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `b914ea7522f7218330803dec87d60de9ff714f35c473ee7c883c785c84df3987`<br>Diffuse: `9efc8a4152626153d72e9b4f4d1653fc5617571ba5d95a442913cecb4081e492`<br>Attachment: `9efc8a4152626153d72e9b4f4d1653fc5617571ba5d95a442913cecb4081e492`<br>Normal: `a3934019f04d862f78d4d0d0de3c8708a6797e7d56ef76addb79cf671f34206d` |
 | **出處** | `bellum_crucis@7.0`/polotsk_royal_standard_bearer(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_reali_russi_polotsk.texture` |
-| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `attachments3`: naruch_01, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01 (+1), `mantello`: mantello_01, `helmet`: Helmet 04 |
+| **素體子網格** | `hands`: hand_01, `protezione`: protezione, `arms`: hand_02, `body`: russ_General , `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01 (+1), `mantello`: mantello_01, `helmet`: Helmet 04 |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (pole01), `primaryactive0` (sword primary_28)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_reali_russi_polotsk.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (naruch_01), `shield0` (pole01), `primaryactive0` (sword primary_28)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_reali_russi_polotsk.texture` |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `c3a840d2c10b34c54a58b703df1467993cef6d7c8f64c8a9c7d6047ff85448f0`<br>Diffuse: `d3be13ed2f290d77743d05bb78913b7d0f002cf01bea96427433019074081609`<br>Attachment: `52b70b5363198b99632b39ad4ec9b9d1353e7c873b9f48b585e0135f0764f733`<br>Normal: `2549d4da16b2acc4b6823dc2e849f14a99bf92f1a6dbef21a4faf53e7183ba70` |
 | **出處** | `fall_of_constantinople@2.0.13`/swiss_captain(`merc`), `fall_of_constantinople@2.0.13`/swiss_captain(`slave`), `fall_of_constantinople@2.0.13`/swiss_captain(`switzerland`), `tsardoms@3.0.15`/swiss_captain(`merc`), `tsardoms@3.0.15`/swiss_captain(`slave`), `tsardoms@3.0.15`/swiss_captain(`switzerland`) ...（共 9 處） |
 | **皮膚路徑** | `unit_models/_units/swiss/textures/swiss_captain.texture` |
-| **素體子網格** | `shou`: shou1, `belt`: belt1, `shoe`: shoe1, `attachments`: scabbard_2, `armour`: milanese_armour_03, `schiniere`: schiniere_01, `head`: head4, `helmet`: hat, `body`: body_02 |
+| **素體子網格** | `shou`: shou1, `belt`: belt1, `shoe`: shoe1, `armour`: milanese_armour_03, `schiniere`: schiniere_01, `head`: head4, `helmet`: hat, `body`: body_02 |
 | **動作清單** | `MTW2_Fast_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 198 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_Elephant_Crew` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 199 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Longsword_01), `shield` (shield-5)<br>配件貼圖：`unit_models/_Units/swiss/attachments/swiss_captain_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (scabbard_2), `primaryactive0` (Longsword_01), `shield` (shield-5)<br>配件貼圖：`unit_models/_Units/swiss/attachments/swiss_captain_att.texture` |
 
 ---

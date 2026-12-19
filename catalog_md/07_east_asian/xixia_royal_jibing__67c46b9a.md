@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `67c46b9a47fc048055bc58cddcfc4309a728724b23dcb337d5d6880e7340a8b9`<br>Diffuse: `d5f6f417d9c5e6cfbc54a160e7229ed9369c577255c364e463b469516162ba42`<br>Attachment: `686e65c85b5330b99055f0ca2fdc5dbfc01b7c7321a8d679b4bc6630b81e36b9`<br>Normal: `b9908deb2b9012c4a9afa5e975f3950fde9f09eb8215b8b6615cb0a820a54c7f` |
 | **出處** | `rise_of_tang@1.0`/xixia_royal_jibing(`XiXia`), `rise_of_tang@1.0`/xixia_royal_jibing(`slave`) |
 | **皮膚路徑** | `unit_models/units/xixia/textures/nu1.texture` |
-| **素體子網格** | `head`: face_01 (+2), `attachments5`: nozhni_01, `body`: body_01, `legs`: leg_02, `attachments103`: hongying, `attachments101`: helmet |
+| **素體子網格** | `head`: face_01 (+2), `body`: body_01, `legs`: leg_02 |
 | **動作清單** | `MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_b_slashlr_fail`, `eager_attack_centre_mid_b_slashlr_fatality`, `eager_attack_centre_mid_b_slashlr_success`, `eager_attack_centre_mid_b_slashlr_victim`, `eager_attack_centre_mid_b_stab_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (sablia_01, sablia_02)<br>配件貼圖：`unit_models/Units/Xixia/attachments/fthj.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `secondaryactive0` (sablia_01), `attachments103` (hongying), `primaryactive0` (sablia_01, sablia_02), `attachments101` (helmet)<br>配件貼圖：`unit_models/Units/Xixia/attachments/fthj.texture` |
 
 ---

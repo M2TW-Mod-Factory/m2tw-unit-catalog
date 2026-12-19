@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `2b43ccea2a204ab4ad21ecb5e42dd68c274fe91b89958d20bc8af153d60b043c`<br>Diffuse: `4eeb71ef60ea0d206eade2458b1704731b299516e51c2cab749f17cc2baff5cf`<br>Attachment: `4eeb71ef60ea0d206eade2458b1704731b299516e51c2cab749f17cc2baff5cf`<br>Normal: `eb0a1eff69e3bb83e48bbef4527266a5718a161d8fd05ee0da0d12fcaae01759` |
 | **出處** | `tsardoms@3.0.15`/kavallairoi_lancers_ug1(`byzantium`), `tsardoms@3.0.15`/kavallairoi_lancers_ug1(`kantakouzenos`), `tsardoms@3.0.15`/kavallairoi_lancers_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/byzantium/textures/byz_kavallairoi_ug2.texture` |
-| **素體子網格** | `armour`: milanese_armour_01 (+6), `attachments4`: stirrup_01, `belt`: Belt_01, `fodero`: fodero_01 (+2), `head`: Head_01 (+3) |
+| **素體子網格** | `armour`: milanese_armour_01 (+6), `belt`: Belt_01, `head`: Head_01 (+3) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02, spear_03, spear_04), `secondaryactive0` (Longsword), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_kavallairoi_ug2_ats.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (stirrup_01), `fodero` (fodero_01, fodero_02, fodero_03), `primaryactive0` (spear_01, spear_02, spear_03, spear_04), `secondaryactive0` (Longsword), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_kavallairoi_ug2_ats.texture` |
 
 ---

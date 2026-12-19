@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `efa4f6c1915838496160e9ffea4b5c085e259c96137087b65d4ee4d0b6ddc13f`<br>Diffuse: `a645fc21f49892d5ab7d8a034902815e28c683407cdf9e678be1837a49576fef`<br>Attachment: `709954fd53ff690a88219afc70745fe12838b3dccddd346e0da2d05248b2a28d`<br>Normal: `7cc0ad0aadec3b5cff1f8684b97c63ffe7cda11c706ad1f084c01a429318921d` |
 | **出處** | `rise_of_tang@1.0`/mon_han_spear(`mongols`), `rise_of_tang@1.0`/mon_han_spear(`papal_states`), `rise_of_tang@1.0`/mon_han_spear(`slave`) |
 | **皮膚路徑** | `unit_models/mongols/textures/mengguqianjun.texture` |
-| **素體子網格** | `limbs`: limbs1 (+1), `shenti`: shenti1 (+1), `head`: head_04 (+5), `maozi`: maozi1 (+1), `attachments0`: verevka_01 (+1) |
+| **素體子網格** | `limbs`: limbs1 (+1), `shenti`: shenti1 (+1), `head`: head_04 (+5), `maozi`: maozi1 (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 140 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_03, spear_04, spear_05, spear_06, spear_07, spear_01, spear_02), `shield0` (kv_shit_01, kv_shit_02, kv_shit_04)<br>配件貼圖：`unit_models/mongols/attachments/qianjunwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments0` (verevka_01, verevka_02), `primaryactive0` (spear_03, spear_04, spear_05, spear_06, spear_07, spear_01, spear_02), `shield0` (kv_shit_01, kv_shit_02, kv_shit_04)<br>配件貼圖：`unit_models/mongols/attachments/qianjunwuqi.texture` |
 
 ---

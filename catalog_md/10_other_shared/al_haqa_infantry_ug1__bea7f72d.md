@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `bea7f72d7af604c7a96c3b38ae71ca9c34ab4c12c2910f4fa687ef6876ea252c`<br>Diffuse: `73e187f3b6218f31cd4ea1e42418dde7a99c76ecc547f7f7d89dfa7026c3649e`<br>Attachment: `38814840d59a5fc339a31ae6bd438bb412890e67823cf94022327a534d3745dd`<br>Normal: `4c8749ed3f73b2aac2e8be28bba7ebfa3ba245256edebe2cf28f37c8c3f02b34` |
 | **出處** | `sship@0.99b3`/al_haqa_infantry_ug1(`zengid`) |
 | **皮膚路徑** | `unit_models/_units/khwarezm/textures/saracen_zengi_m_1.texture` |
-| **素體子網格** | `hands`: hands_01, `body`: body_01 (+3), `head`: head_01 (+8), `legs`: legs_01 (+3), `attachments`: accessories_01 (+1), `sash`: Sash_01 (+1) |
+| **素體子網格** | `hands`: hands_01, `body`: body_01 (+3), `head`: head_01 (+8), `legs`: legs_01 (+3), `sash`: Sash_01 (+1) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword_01, sword_02, sword_03, club_01), `shield0` (roundarab_5, roundarab_6, afghan_round_01, afghan_round_02, afghan_round_03)<br>配件貼圖：`unit_models/_Units/khwarezm/textures/saracen_shields_moors.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (accessories_01, accessories_02), `primaryactive0` (sword_01, sword_02, sword_03, club_01), `shield0` (roundarab_5, roundarab_6, afghan_round_01, afghan_round_02, afghan_round_03)<br>配件貼圖：`unit_models/_Units/khwarezm/textures/saracen_shields_moors.texture` |
 
 ---

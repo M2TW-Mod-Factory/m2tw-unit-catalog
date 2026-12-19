@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `179e8d26d7cbb4f9121151d80c25f242ef7cbcdc69e6c8ccb77230f6fc5cd9bd`<br>Diffuse: `8394ab5f55e4379b336fa160dac53fa5c399d4b889ce1b13bec7a5abe8cf0eb5`<br>Normal: `461e97d2902a0583a285f0b1e28f499016ca6d269ecede9b28b1bc68677a9ff7` |
 | **出處** | `sship@0.99b3`/arbalesters(`merc`) |
 | **皮膚路徑** | `unit_models/_units/ln_brigandine_heavy/textures/ln_ brigandine_mercs.texture` |
-| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `attachments1`: accesories, `legs`: legs_03 (+1), `hands`: hands_02 |
+| **素體子網格** | `body`: brigadine_body_01 (+5), `arms`: arms_01 (+3), `head`: head_01 (+5), `legs`: legs_03 (+1), `hands`: hands_02 |
 | **動作清單** | `MTW2_Crossbow_String` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (crossbow_25), `primaryactive1` (crossbow_26), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_france_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accesories), `primaryactive0` (crossbow_25), `primaryactive1` (crossbow_26), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_france_diff.texture` |
 
 ---

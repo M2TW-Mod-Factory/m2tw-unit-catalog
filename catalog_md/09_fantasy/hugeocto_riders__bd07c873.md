@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `bd07c873435979536c6c9ce25dfdd5493d69a7293593d1cbcd0327583a674324`<br>Diffuse: `df3b7f7aac6084cf19826df750206b25e9da9af30b4d66ebeb85549ba53b8ccc`<br>Normal: `7a286d7f483dbcdf88a4aabb437b76a629c82b2b482dd3d66cdd780c4f7ebc1d` |
 | **出處** | `hyrule@11.0`/hugeocto_riders(`majora`) |
 | **皮膚路徑** | `unit_models/_units/majora/textures/maj_zor1.texture` |
-| **素體子網格** | `attachments`: outfit_01, `body`: body_01, `head`: head_01, `legs`: dress_01, `arms`: belt_02, `helmet`: shoulders_01 |
+| **素體子網格** | `body`: body_01, `head`: head_01, `legs`: dress_01, `arms`: belt_02, `helmet`: shoulders_01 |
 | **動作清單** | `MTW2_Elephant_Crew_Zora` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項)<br>`MTW2_Zora_Mage_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_aztecs_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (outfit_01)<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_aztecs_diff.texture` |
 
 ---
 
@@ -38,8 +38,8 @@
 | **精準資產 SHA256** | Mesh: `bd07c873435979536c6c9ce25dfdd5493d69a7293593d1cbcd0327583a674324`<br>Diffuse: `09b135603d5513764da711760f112d36067e023ce0fb989e3ad6f5c07b2a6927`<br>Normal: `c96277d144b84ab73fc1d9d43e67fd045de4098cd3eb9771ebe8b2b50d2c631c` |
 | **出處** | `hyrule@11.0`/hugeocto_riders(`zora`) |
 | **皮膚路徑** | `unit_models/_units/zora/textures/zor_main1.texture` |
-| **素體子網格** | `attachments`: outfit_01, `body`: body_01, `head`: head_01, `legs`: dress_01, `arms`: belt_02, `helmet`: shoulders_01 |
+| **素體子網格** | `body`: body_01, `head`: head_01, `legs`: dress_01, `arms`: belt_02, `helmet`: shoulders_01 |
 | **動作清單** | `MTW2_Elephant_Crew_Zora` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項)<br>`MTW2_Zora_Mage_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_aztecs_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (outfit_01)<br>配件貼圖：`unit_models/AttachmentSets/Final Aztec_aztecs_diff.texture` |
 
 ---

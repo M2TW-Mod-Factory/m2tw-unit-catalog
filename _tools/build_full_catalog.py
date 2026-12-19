@@ -120,14 +120,51 @@ def decode_texture_bytes(raw: bytes) -> Image.Image:
     return Image.open(io.BytesIO(raw)).convert("RGBA")
 
 
+_EXTRA_EXCLUDE_GRP_PREFIXES = (
+    "attachments",
+    "accesories",
+    "accessories",
+    "sheath",
+    "fodero",
+    "nozhn",
+    "holster",
+    "scabbard",
+    "svertok",
+    "sumka",
+    "flaga",
+    "flag",
+    "banner",
+    "dao",
+    "pole",
+    "stirrup",
+    "saddle",
+)
+_STRUCTURAL_KEEP_KEYWORDS = (
+    "teeth",
+    "eye",
+    "mouth",
+    "neck",
+    "collar",
+    "face",
+    "beard",
+    "hair",
+    "ear",
+    "head",
+)
+
+
 def is_excluded_for_naked_tpose(grp: str, item_name: str) -> bool:
-    if is_weapon_kit_group(grp):
-        return True
     g = grp.lower()
     n = item_name.lower()
+    if is_weapon_kit_group(grp):
+        return True
     if g in ("morda",) or n.startswith("mask"):
         return True
-    if any(k in n for k in ("knife", "dagger", "sword", "axe", "spear", "bow", "mace", "halberd", "lance", "gun", "musket", "pistol", "javelin", "pike", "arrow", "bolt", "shield", "quiver")):
+    if any(k in n for k in ("knife", "dagger", "sword", "axe", "spear", "bow", "mace", "halberd", "lance", "gun", "musket", "pistol", "javelin", "pike", "arrow", "bolt", "shield", "quiver", "scabbard", "sheath", "fodero", "nozhn", "holster", "svertok", "sumka", "flaga", "banner", "flag", "stirrup", "saddle")):
+        return True
+    if any(g.startswith(p) for p in _EXTRA_EXCLUDE_GRP_PREFIXES):
+        if any(sk in n for sk in _STRUCTURAL_KEEP_KEYWORDS):
+            return False
         return True
     return False
 

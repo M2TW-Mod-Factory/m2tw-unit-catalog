@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `71a6831677747831cb6754feffad81064874502c5edd765c55191f996f131877`<br>Diffuse: `4d69bee7365012942c272c9447cb905c66fe518cfafa9d829187505f8025ed2f`<br>Attachment: `91419531e9e42fc700f7882d0ecc304f0be29bd082d3f36fa6304c96b8961e81`<br>Normal: `2fdc119c7f5d8c59402b44d9a4a3e9752cb9b1e316af64f5ef926d98e17b1008` |
 | **出處** | `dlv_ext@6.2`/ahdath_militiaa(`hedjaz`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_peasant_variant_hedjaz.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 140 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (short spear_50), `primaryactive1` (short spear_51), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_hedjaz_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (short spear_50), `primaryactive1` (short spear_51), `shield0` (teardrop simple_95, teardrop simple_96, teardrop simple_97, teardrop simple_98, teardrop simple_99)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_hedjaz_diff.texture` |
 
 ---

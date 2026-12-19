@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `6fa0c8e379869259e275c90079983a1466963030e3f463a0f02e7d57fb02cba8`<br>Diffuse: `0b72a53a8f400959def57b4fc65d2609bb116f2f7826afef8f0509f650d87b83`<br>Attachment: `b9e02738ac7bc63c14ad84c3f2491316953bfcf6ff738fb920dd31fb997e51fd`<br>Normal: `64e235df069e3b87dcdabae8d50fd9a37dc6e0658be632cde66c6fce9b81473f` |
 | **出處** | `sigh_of_empire@1.0`/tiandihui(`merc`), `sigh_of_empire@1.0`/tiandihui(`milan`), `sigh_of_empire@1.0`/tiandihui(`papal_states`), `sigh_of_empire@1.0`/tiandihui(`scotland`), `sigh_of_empire@1.0`/tiandihui(`slave`) |
 | **皮膚路徑** | `unit_models/_units/merc/textures/tiandihui.texture` |
-| **素體子網格** | `limbs`: limbs2 (+2), `shou`: shou, `head`: face_02 (+4), `fa`: fa_01 (+1), `yifu`: yifu1 (+3), `foot`: foot_01, `maozi`: maozi1 (+1), `helmet`: Helmet_01 (+1), `sheath`: sheath_01 |
+| **素體子網格** | `limbs`: limbs2 (+2), `shou`: shou, `head`: face_02 (+4), `fa`: fa_01 (+1), `yifu`: yifu1 (+3), `foot`: foot_01, `maozi`: maozi1 (+1), `helmet`: Helmet_01 (+1) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02), `shield` (shield_01)<br>配件貼圖：`unit_models/AttachmentSets/cuifeng_infantry_equip2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02), `sheath` (sheath_01), `shield` (shield_01)<br>配件貼圖：`unit_models/AttachmentSets/cuifeng_infantry_equip2.texture` |
 
 ---

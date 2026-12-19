@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ceb0cb2aa2f43c733377f35da788a068c68a0abe137204a4fb3cb57c75bd563c`<br>Diffuse: `bdc74d1f4f658a437e77909a8c6d19df383f8b043654a927b970073d4f3b8b00`<br>Attachment: `887dee54aabbe5ce6db09f0bc062926c2196641e5f9a73ff557597f44bfd1e16`<br>Normal: `617edde3ae0fcd63362e5850bc524a9022b486cff9bddf795b83ff1a1816f0f3` |
 | **出處** | `sship@0.99b3`/contaratoi_ug2(`serbia`) |
 | **皮膚路徑** | `unit_models/_units/byzantine_roster/textures/byz_padded_serbia.texture` |
-| **素體子網格** | `legs`: legs_05 (+1), `attachments1`: attatchment_barmica_01, `head`: head_05 (+2), `body`: body_04 (+2), `hands`: Hands01, `helmet`: helmet_04 (+2) |
+| **素體子網格** | `legs`: legs_05 (+1), `head`: head_05 (+2), `body`: body_04 (+2), `hands`: Hands01, `helmet`: helmet_04 (+2) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (light_spear_01, light_spear_02), `shield0` (shield1, shield2, shield3)<br>配件貼圖：`unit_models/_Units/byzantine_roster/AttachmentSets/laca_equipment.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (attatchment_barmica_01), `primaryactive0` (light_spear_01, light_spear_02), `shield0` (shield1, shield2, shield3)<br>配件貼圖：`unit_models/_Units/byzantine_roster/AttachmentSets/laca_equipment.texture` |
 
 ---

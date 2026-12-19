@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `133bf1dfdc6addaeb257a422ac80f56201442a2a6e4e4980b2312db71e9af4fe`<br>Diffuse: `d53bc491f04e1907cfaec59fb0ccd56749dbe75bb3e3e99f49fb330e95320898`<br>Attachment: `5e37fbc8d9832743ff71aed01c4064739861caeff05b633086e6945f6eeb76c2`<br>Normal: `c6cbf811f79b6ec5e012eea64f5b01e9abfe498dfc3e49f613ef20c43155059f` |
 | **出處** | `hansoul_totalwar@1.0`/de_cannon_crew(`denmark`), `hansoul_totalwar@1.0`/de_cannon_crew(`slave`) |
 | **皮膚路徑** | `unit_models/samurai/textures/zuqing1.texture` |
-| **素體子網格** | `daoqiao2`: daoqiao_01, `tou`: tou3 (+3), `legs`: leg_04 (+3), `attachments100`: belt01 (+1), `jiao`: jiao, `flag`: flag1, `helmet`: Helmet_01 (+1), `zhaobu`: zhaobu_02 (+2), `body`: body_01 (+2) |
+| **素體子網格** | `tou`: tou3 (+3), `legs`: leg_04 (+3), `jiao`: jiao, `helmet`: Helmet_01 (+1), `zhaobu`: zhaobu_02 (+2), `body`: body_01 (+2) |
 | **動作清單** | `MTW2_Crew_Basilisk` (`crew_left`, `crew_left_cover`, `crew_left_stoke_1`, `crew_left_stoke_2`, `crew_left_stoke_3cycle`, `crew_left_stoke_4`, `crew_left_to_crew_stand`, `crew_rear` 等 22 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (wushidao), `ramrod0` (ramrod_75), `cannon ball0` (l_cannon_ball_79)<br>配件貼圖：`unit_models/samurai/attachments/zuqingzhuangbei.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (wushidao), `daoqiao2` (daoqiao_01), `ramrod0` (ramrod_75), `cannon ball0` (l_cannon_ball_79), `attachments100` (belt01, belt02), `flag` (flag1)<br>配件貼圖：`unit_models/samurai/attachments/zuqingzhuangbei.texture` |
 
 ---

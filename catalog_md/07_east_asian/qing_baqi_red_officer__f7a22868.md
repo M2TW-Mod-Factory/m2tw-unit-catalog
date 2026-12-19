@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `f7a2286820d21e255282fcdff4fcf9ef56afc2a96379e04c8f3d95eca78b0f7c`<br>Diffuse: `0379ec890cb6501a12c9ed1a6d8f7bd81242e0380c78a0d3dab2fcb25544480a`<br>Attachment: `f836ef2c6cb076414a91ccfe330c0728adb60dd21242b0c2251f55668b914d38`<br>Normal: `b9853a52f7bb632c73940dbc3222118dddccc391f2c336cd8e2e90b87516775f` |
 | **出處** | `sigh_of_empire@1.0`/qing_baqi_red_officer(`byzantium`), `sigh_of_empire@1.0`/qing_baqi_red_officer(`moors`), `sigh_of_empire@1.0`/qing_baqi_red_officer(`turks`) |
 | **皮膚路徑** | `unit_models/_units/baqi/textures/qing_baqi_red_officer.texture` |
-| **素體子網格** | `attachments3`: hair, `attachments4`: yaodai, `body`: body_01 |
+| **素體子網格** | `attachments3`: hair, `body`: body_01 |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (yaodai)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip.texture` |
 
 ---

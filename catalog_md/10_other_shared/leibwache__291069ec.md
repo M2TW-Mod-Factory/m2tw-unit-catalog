@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `291069ec6f9aebb5bdbb513b07b11d6c2b59ffebc8729f43a1c5fe1600c65254`<br>Diffuse: `b07430c023c7034113e76604ffb494b93f45e142378c408c16f1fad4ab96cdb3`<br>Normal: `e9c0b2943541df8c442eaab97641098c2be8db2d699cd487d3007235cb698faf` |
 | **出處** | `1648_thirty_years_of_war@2.0`/leibwache(`merc`) |
 | **皮膚路徑** | `unit_models/_units/leibwache/textures/leibwache.texture` |
-| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_01 (+2), `stiefel`: Stiefel_01, `kragen`: Kragen, `kragen_backside`: Kragen_backside, `body`: Body_01 (+2), `hat`: hat_01 (+2), `hands`: gloves_01, `attachments`: strap_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_01 (+2), `stiefel`: Stiefel_01, `kragen`: Kragen, `kragen_backside`: Kragen_backside, `body`: Body_01 (+2), `hat`: hat_01 (+2), `hands`: gloves_01 |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 140 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (berdiche axe_40, berdiche axe_41, berdiche axe_42)<br>配件貼圖：`unit_models/AttachmentSets/Final Slavic_russia_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (berdiche axe_40, berdiche axe_41, berdiche axe_42), `attachments` (strap_01, strap_02, strap_03)<br>配件貼圖：`unit_models/AttachmentSets/Final Slavic_russia_diff.texture` |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `588b144189459968c2d3d098d505a4f5d33c3a1f44a691463c9f78af67b61373`<br>Diffuse: `f33b0fa59b6e78e73779c9d2a98f10448038fa352c4a63dcf2165bf0411696a6`<br>Normal: `59c2d5c529788b02cdb585b6621ecfa2b9ca3088ec39c74da21c8327b46423e6` |
 | **出處** | `sship@0.99b3`/mount_kahvi_arab_heavy_horse(`abbasid`), `sship@0.99b3`/mount_kahvi_arab_heavy_horse(`egypt`), `sship@0.99b3`/mount_kahvi_arab_heavy_horse(`merc`), `sship@0.99b3`/mount_kahvi_arab_heavy_horse(`moors`), `sship@0.99b3`/mount_kahvi_arab_heavy_horse(`rum`), `sship@0.99b3`/mount_kahvi_arab_heavy_horse(`slave`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/kahvi_units/mounts/textures/heavy_horse_egypt.texture` |
-| **素體子網格** | `cloth`: cloth1 (+8), `tailr`: tailr2 (+3), `satula1`: satula1, `attachments2`: sumka_01, `hair`: hair1 (+7), `body`: horse1 (+2), `dille`: pikkudilledongs (+1), `teltta`: teltta1 (+5), `attachments4`: pussi1 (+2), `niska`: niskavyo1 (+2), `suitset`: suitset1 (+2), `iso`: isovyo1 (+3), `attachments1`: flaga_01 (+2), `belt`: belt1 (+2) |
+| **素體子網格** | `cloth`: cloth1 (+8), `tailr`: tailr2 (+3), `satula1`: satula1, `hair`: hair1 (+7), `body`: horse1 (+2), `dille`: pikkudilledongs (+1), `teltta`: teltta1 (+5), `niska`: niskavyo1 (+2), `suitset`: suitset1 (+2), `iso`: isovyo1 (+3), `belt`: belt1 (+2) |
 | **動作清單** | `fs_horse_marka` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01), `attachments4` (pussi1, pussi2, pussi3), `attachments1` (flaga_01, flaga_02, flaga_03)<br>配件貼圖：無 |
 
 ---

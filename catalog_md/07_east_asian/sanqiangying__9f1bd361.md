@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `9f1bd3613ee38ee8a222ce3303586476ada4442188aa102b2339794f36fd83dd`<br>Diffuse: `fd7def428575a6ec6792a67f6d909cb6a915592ec80d48b2b11a9fdf1c279dbf`<br>Attachment: `93f937e350d67bdece18de0cc53cacf7a3c98a89e75f549945269a3b5cdce097`<br>Normal: `4d47b380d719b56fb978c6b842cb99f27f06573f87a3ebb8600ca777d85c4982` |
 | **出處** | `hansoul_totalwar@1.0`/sanqiangying(`merc`) |
 | **皮膚路徑** | `unit_models/ming/textures/ming_sanqiangying.texture` |
-| **素體子網格** | `head`: face_02 (+3), `helmet`: helmet_04 (+3), `legs`: nogi_01 (+2), `body`: body_01 (+2), `attachments1`: obves_nozh_02, `attachments4`: saadak_01 (+2), `attachments45`: kolchan_D_O_med_01 (+2), `attachments7`: flaga_02 (+1), `attachments555`: nozhni_01 |
+| **素體子網格** | `head`: face_02 (+3), `helmet`: helmet_04 (+3), `legs`: nogi_01 (+2), `body`: body_01 (+2) |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (luk_01, luk_02), `secondaryactive0` (bulava_01, bulava_02, bulava_03, bulava_04, bulava_05), `shieldactive0` (arab round simple_75)<br>配件貼圖：`unit_models/ming/textures/equipment_base.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (obves_nozh_02), `primaryactive0` (luk_01, luk_02), `attachments4` (saadak_01, saadak_02, saadak_03), `attachments45` (kolchan_D_O_med_01, kolchan_D_O_med_02, kolchan_D_O_med_03), `attachments7` (flaga_02, flaga_05), `secondaryactive0` (bulava_01, bulava_02, bulava_03, bulava_04, bulava_05), `shieldactive0` (arab round simple_75), `attachments555` (nozhni_01)<br>配件貼圖：`unit_models/ming/textures/equipment_base.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `b87da92a9510dceb4fca1dabec50c37a1c0eac0c3851900d37422d8c2013d116`<br>Diffuse: `f2bbc9ec170ad17ce422858da54ab9b098fb6395e4a0f69eae9b6d1870fcf40f`<br>Attachment: `14c6c226d0268c72a0b5a72b65648f2aa4dce6ec1c5f83825bf93d043a900e15`<br>Normal: `3378401fb18bd3d21101615544bfb06b7ab6d8db16710f56a9db268fa7369cc9` |
 | **出處** | `rise_of_tang@1.0`/khmer_javelinmen(`Jin`), `rise_of_tang@1.0`/khmer_javelinmen(`Qi`), `rise_of_tang@1.0`/khmer_javelinmen(`Song`), `rise_of_tang@1.0`/khmer_javelinmen(`Tibet`), `rise_of_tang@1.0`/khmer_javelinmen(`XiLiao`), `rise_of_tang@1.0`/khmer_javelinmen(`XiXia`) ...（共 30 處） |
 | **皮膚路徑** | `unit_models/_units/khmer/textures/khmer_javelinmen.texture` |
-| **素體子網格** | `attachments0`: pants_01 (+1), `attachments1`: clothing_02 (+3), `head`: head_01 (+3), `body`: body_01 |
+| **素體子網格** | `head`: head_01 (+3), `body`: body_01 |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (javelin_01, javelin_02, javelin_03, javelin_04), `shield0` (shield_01, shield_02)<br>配件貼圖：`unit_models/AttachmentSets/khmer_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments0` (pants_01, pants_02), `primaryactive0` (javelin_01, javelin_02, javelin_03, javelin_04), `shield0` (shield_01, shield_02), `attachments1` (clothing_02, clothing_03, neck_01, neck_02)<br>配件貼圖：`unit_models/AttachmentSets/khmer_equip.texture` |
 
 ---

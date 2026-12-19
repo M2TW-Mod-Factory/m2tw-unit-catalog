@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a50100394200f0ede43df1f0bceb7aa05743cb2b6277e708a24e7ad052b38599`<br>Diffuse: `5860da7dd6fd35436556e1efdb7eeeeaa508458d45c1c42b6dfdb22282be9c0b`<br>Attachment: `cd66e1eddb8a8023390415d72122958f4272e745c7f637c5eba578452fd8abf1`<br>Normal: `7a38565050c0026382cc5eb548e2a841c9e93fab60de9c39d47b3db4d0c7e5da` |
 | **出處** | `hansoul_totalwar@1.0`/korea_bow_cavalvy(`russia`), `hansoul_totalwar@1.0`/korea_bow_cavalvy(`slave`) |
 | **皮膚路徑** | `unit_models/korea/textures/korea_bow_cavalvy.texture` |
-| **素體子網格** | `legs`: leg_01 (+1), `foot`: foot_01, `yaodai`: yaodai_02 (+1), `toujing`: toujing_01, `attachments1`: shoulder, `body`: body_01 (+2), `attachments5`: nozhni_01, `jiandai`: jiandai_01, `madeng`: madeng_01, `helmet`: Helmet_01, `head`: head_01 (+3), `toufa`: toufa |
+| **素體子網格** | `legs`: leg_01 (+1), `foot`: foot_01, `yaodai`: yaodai_02 (+1), `toujing`: toujing_01, `body`: body_01 (+2), `jiandai`: jiandai_01, `madeng`: madeng_01, `helmet`: Helmet_01, `head`: head_01 (+3), `toufa`: toufa |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder), `attachments5` (nozhni_01), `secondaryactive0` (sablia_01), `primaryactive0` (cav composite bow)<br>配件貼圖：`unit_models/Korea/attachments/Korea_pike_equip.texture` |
 
 ---

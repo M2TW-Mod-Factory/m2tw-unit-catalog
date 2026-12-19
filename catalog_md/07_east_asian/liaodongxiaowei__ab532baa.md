@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `ab532baa3399664eabb017999a3d4c3e5e887f09ddbd6812e5a9b89430301c19`<br>Diffuse: `18f16e44d0b1503de099a19c1297c09894c20e94ea952731b8e36b09216f9928`<br>Attachment: `18f16e44d0b1503de099a19c1297c09894c20e94ea952731b8e36b09216f9928`<br>Normal: `9a9e6a4342b885a3960b76794f807c67ec9324c284266202d4cfac6c672ba2f8` |
 | **出處** | `hansoul_totalwar@1.0`/liaodongxiaowei(`france`), `hansoul_totalwar@1.0`/liaodongxiaowei(`merc`), `hansoul_totalwar@1.0`/liaodongxiaowei(`portugal`), `hansoul_totalwar@1.0`/liaodongxiaowei(`scotland`), `hansoul_totalwar@1.0`/liaodongxiaowei(`slave`) |
 | **皮膚路徑** | `unit_models/ming/textures/jinzhen_cav.texture` |
-| **素體子網格** | `foot`: foot_01, `limbs`: limbs_01 (+2), `attachments55`: zhuangshi_02, `shoulder`: shoulder, `hnd`: hnd, `skin`: skin001 (+3), `body`: body1 (+1), `lingzi`: lingzi, `attachments210`: flask_01, `sablia_01`: sablia_01 |
+| **素體子網格** | `foot`: foot_01, `limbs`: limbs_01 (+2), `shoulder`: shoulder, `hnd`: hnd, `skin`: skin001 (+3), `body`: body1 (+1), `lingzi`: lingzi, `sablia_01`: sablia_01 |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/ming/textures/jinzhen_cav.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_02), `attachments210` (flask_01)<br>配件貼圖：`unit_models/ming/textures/jinzhen_cav.texture` |
 
 ---

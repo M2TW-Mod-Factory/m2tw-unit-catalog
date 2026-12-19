@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `3b62842446519550abd1f6f41bd4c053dc6a664701b703b8d3a118aa193905c5`<br>Diffuse: `dcc70f79181a8a072cdfaed8f60243c6fd937c09da1961f6dbdf29faf36647f9`<br>Attachment: `aba61f1d56741c2990a84621002a74457ee4a778dfa919a6c01aa5205dc00973`<br>Normal: `69344e238629f8290315e4e1fac28d8e670f34c5afd1b007bdde69ad565a32f8` |
 | **出處** | `hansoul_totalwar@1.0`/daxi_jingruichangqiang(`hanhund`), `hansoul_totalwar@1.0`/daxi_jingruichangqiang(`hre`), `hansoul_totalwar@1.0`/daxi_jingruichangqiang(`slave`), `hansoul_totalwar@1.0`/daxi_jingruichangqiang(`turks`), `hansoul_totalwar@1.0`/sunkewang(`merc`), `hansoul_totalwar@1.0`/sunkewang(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/daxi_jingrui.texture` |
-| **素體子網格** | `pijian`: pijian1 (+1), `hnd`: hnd, `daizi`: daizi, `skin`: skin001 (+3), `legs`: leg_01 (+1), `jian`: jian, `body`: body1, `jia`: jia, `pibuo`: pibuo, `jianjia`: jianjia1, `jiao`: jiao, `tou`: tou, `attachments5`: nozhni_01 |
+| **素體子網格** | `pijian`: pijian1 (+1), `hnd`: hnd, `daizi`: daizi, `skin`: skin001 (+3), `legs`: leg_01 (+1), `jian`: jian, `body`: body1, `jia`: jia, `pibuo`: pibuo, `jianjia`: jianjia1, `jiao`: jiao, `tou`: tou |
 | **動作清單** | `MTW2_Halberd_Primary` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 239 項)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_b_slashlr_fail`, `eager_attack_centre_mid_b_slashlr_fatality`, `eager_attack_centre_mid_b_slashlr_success`, `eager_attack_centre_mid_b_slashlr_victim`, `eager_attack_centre_mid_b_stab_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (changqiang_01, changqiang_02, changqiang_03)<br>配件貼圖：`unit_models/qing/textures/zorea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (changqiang_01, changqiang_02, changqiang_03)<br>配件貼圖：`unit_models/qing/textures/zorea_pike_equip.texture` |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `7b389813450dafc4008165b7132ef76c73c9d87ca61c0dc7b16aeb60b55f80df`<br>Diffuse: `751a3cb021f6bd87f5efc3257ca2735c8e8a3a34ca367911fc6466e4dff116e3`<br>Attachment: `45e7f42f657b3b56d90434ec0e7d8ea97001d34cee29d2d1d4e07c74ce8b694f`<br>Normal: `d697c1e1514d477825badf50e7a9cbb99061bc3619d0fa2808411fd361a22f33` |
 | **出處** | `thera@4.0`/gridni_ug2(`merc`) |
 | **皮膚路徑** | `unit_models/_units/wot/textures/druzhina_ug1_wot.texture` |
-| **素體子網格** | `attachments4`: kashelek_01 (+2), `legs`: legs_04 (+3), `hands`: barmica_02 (+1), `head`: face_04 (+3), `body`: body_04 (+3), `helmet`: helmet_01 (+3) |
+| **素體子網格** | `legs`: legs_04 (+3), `hands`: barmica_02 (+1), `head`: face_04 (+3), `body`: body_04 (+3), `helmet`: helmet_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_02, spear_01), `shield0` (shield_06, shield_03, shield_05, shield_01, shield_04, shield_02)<br>配件貼圖：`unit_models/_Units/Wot/attachments/rus_equipment_advans_wot.texture`, `unit_models/_Units/Wot/attachments/rus_equipment_advans_reb.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (kashelek_01, sumka_02, sumka_03), `primaryactive0` (spear_02, spear_01), `shield0` (shield_06, shield_03, shield_05, shield_01, shield_04, shield_02)<br>配件貼圖：`unit_models/_Units/Wot/attachments/rus_equipment_advans_wot.texture`, `unit_models/_Units/Wot/attachments/rus_equipment_advans_reb.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `7b389813450dafc4008165b7132ef76c73c9d87ca61c0dc7b16aeb60b55f80df`<br>Diffuse: `5845f4bed25af1e132e09804869d6419e60ad7914016f717953b8f0f88208f2b`<br>Attachment: `e255cd7bf98e8d448e2520eca85398b935253ddc085e98b20e7426527a882c2e`<br>Normal: `d697c1e1514d477825badf50e7a9cbb99061bc3619d0fa2808411fd361a22f33` |
 | **出處** | `thera@4.0`/gridni_ug2(`slave`) |
 | **皮膚路徑** | `unit_models/_units/wot/textures/druzhina_ug1_reb.texture` |
-| **素體子網格** | `attachments4`: kashelek_01 (+2), `legs`: legs_04 (+3), `hands`: barmica_02 (+1), `head`: face_04 (+3), `body`: body_04 (+3), `helmet`: helmet_01 (+3) |
+| **素體子網格** | `legs`: legs_04 (+3), `hands`: barmica_02 (+1), `head`: face_04 (+3), `body`: body_04 (+3), `helmet`: helmet_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_02, spear_01), `shield0` (shield_06, shield_03, shield_05, shield_01, shield_04, shield_02)<br>配件貼圖：`unit_models/_Units/Wot/attachments/rus_equipment_advans_wot.texture`, `unit_models/_Units/Wot/attachments/rus_equipment_advans_reb.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (kashelek_01, sumka_02, sumka_03), `primaryactive0` (spear_02, spear_01), `shield0` (shield_06, shield_03, shield_05, shield_01, shield_04, shield_02)<br>配件貼圖：`unit_models/_Units/Wot/attachments/rus_equipment_advans_wot.texture`, `unit_models/_Units/Wot/attachments/rus_equipment_advans_reb.texture` |
 
 ---

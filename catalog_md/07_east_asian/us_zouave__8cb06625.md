@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `8cb0662531ea1fd5d38a2d2e980cee2b2c9a756412c05aa967e2f3a25facbdc2`<br>Diffuse: `70c0d9eb29d3f479a42fbd48a5c9bd86c16db394b2cb9370c36a9740fc6e164a`<br>Attachment: `2447bb163b7f1cc2a1f74a65d2186c3575cd777d58ea469875d450c35e48f44c`<br>Normal: `6f5f9c6a8c67a875f74693ef25ae62db9c11b51aac88384c6f87a96c950cd566` |
 | **出處** | `sigh_of_empire@1.0`/us_zouave(`england`), `sigh_of_empire@1.0`/us_zouave(`france`) |
 | **皮膚路徑** | `unit_models/_units/fra/textures/us_zouaves.texture` |
-| **素體子網格** | `heads`: head4 (+5), `zhifu`: zhifu, `baoguo`: baoguo (+2), `bangtui`: bangtui, `limbs`: limbs1, `attachments1`: shoulder, `toujin`: toujin |
+| **素體子網格** | `heads`: head4 (+5), `zhifu`: zhifu, `baoguo`: baoguo (+2), `bangtui`: bangtui, `limbs`: limbs1, `toujin`: toujin |
 | **動作清單** | `MTW2_Fast_Musket_3` (`attack_missile_ready`, `attack_missile_reload`, `attack_missile_reload_extended`, `default`, `run`, `stand_a_idle`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_b_slashlr_fail`, `eager_attack_centre_mid_b_slashlr_fatality`, `eager_attack_centre_mid_b_slashlr_success`, `eager_attack_centre_mid_b_slashlr_victim`, `eager_attack_centre_mid_b_stab_fail` 等 43 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (xiasibo1), `secondaryactive0` (xiasibo2)<br>配件貼圖：`unit_models/_Units/USA/textures/US_SharpShooters.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (xiasibo1), `secondaryactive0` (xiasibo2), `attachments1` (shoulder)<br>配件貼圖：`unit_models/_Units/USA/textures/US_SharpShooters.texture` |
 
 ---

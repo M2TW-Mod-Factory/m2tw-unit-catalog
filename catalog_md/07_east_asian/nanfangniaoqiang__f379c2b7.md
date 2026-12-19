@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `f379c2b7d43a4b2cd11ec3c79ade5dd4e9f70f5c398fcfb81884b6bcf4a7440a`<br>Diffuse: `e4830c05463ea3148dde8ea7d16fe482c1c978eae5952ecf56bf22bf997622f1`<br>Attachment: `f140bda4b9a6e26c8fd8ddf4efc816d46534edbd0fcfc8e7e565a9a01e877764`<br>Normal: `995e97ef2e607b99be3f4d7782e749cf6d711643e35c68c593c3a80c00baea23` |
 | **出處** | `hansoul_totalwar@1.0`/nanfangniaoqiang(`egypt`), `hansoul_totalwar@1.0`/nanfangniaoqiang(`hanhuna`) |
 | **皮膚路徑** | `unit_models/guanning/textures/nanfangweisuolv.texture` |
-| **素體子網格** | `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `maozi`: maozi_01, `attachments5`: nozhni_01 |
+| **素體子網格** | `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `maozi`: maozi_01 |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_02), `primaryactive0` (lumichong)<br>配件貼圖：`unit_models/ming/textures/shenjiyingwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `secondaryactive0` (sablia_02), `primaryactive0` (lumichong)<br>配件貼圖：`unit_models/ming/textures/shenjiyingwuqi.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `f379c2b7d43a4b2cd11ec3c79ade5dd4e9f70f5c398fcfb81884b6bcf4a7440a`<br>Diffuse: `da24e7b09638fcfaaa134da6f0514883552312600c86ffd177e6ea08f9d98f84`<br>Attachment: `f140bda4b9a6e26c8fd8ddf4efc816d46534edbd0fcfc8e7e565a9a01e877764`<br>Normal: `995e97ef2e607b99be3f4d7782e749cf6d711643e35c68c593c3a80c00baea23` |
 | **出處** | `hansoul_totalwar@1.0`/nanfangniaoqiang(`merc`), `hansoul_totalwar@1.0`/nanfangniaoqiang(`scotland`), `hansoul_totalwar@1.0`/nanfangniaoqiang(`slave`) |
 | **皮膚路徑** | `unit_models/guanning/textures/nanfangweisuo.texture` |
-| **素體子網格** | `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `maozi`: maozi_01, `attachments5`: nozhni_01 |
+| **素體子網格** | `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `maozi`: maozi_01 |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_02), `primaryactive0` (lumichong)<br>配件貼圖：`unit_models/ming/textures/shenjiyingwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `secondaryactive0` (sablia_02), `primaryactive0` (lumichong)<br>配件貼圖：`unit_models/ming/textures/shenjiyingwuqi.texture` |
 
 ---
 
@@ -56,8 +56,8 @@
 | **精準資產 SHA256** | Mesh: `f379c2b7d43a4b2cd11ec3c79ade5dd4e9f70f5c398fcfb81884b6bcf4a7440a`<br>Diffuse: `e6d3f1da9298e39b965b168698c914275457caed012fc822804285abb7d75682`<br>Attachment: `f140bda4b9a6e26c8fd8ddf4efc816d46534edbd0fcfc8e7e565a9a01e877764`<br>Normal: `995e97ef2e607b99be3f4d7782e749cf6d711643e35c68c593c3a80c00baea23` |
 | **出處** | `hansoul_totalwar@1.0`/nanfangniaoqiang(`poland`) |
 | **皮膚路徑** | `unit_models/guanning/textures/nanfangweisuolan.texture` |
-| **素體子網格** | `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `maozi`: maozi_01, `attachments5`: nozhni_01 |
+| **素體子網格** | `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `maozi`: maozi_01 |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_02), `primaryactive0` (lumichong)<br>配件貼圖：`unit_models/ming/textures/shenjiyingwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `secondaryactive0` (sablia_02), `primaryactive0` (lumichong)<br>配件貼圖：`unit_models/ming/textures/shenjiyingwuqi.texture` |
 
 ---

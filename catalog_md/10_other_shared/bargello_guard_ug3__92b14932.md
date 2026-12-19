@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `92b14932c2b274ee67139c616229c40901613fa316f90bd65963800bcf815d0f`<br>Diffuse: `4af4dddadc64edbe184e9c2cad5576e417cfcd996de8f2996c7072d7ed7734b2`<br>Attachment: `443bb7cd2484ec78024153d41c02f8c69859a26199256336e2d31a4c883e3c64`<br>Normal: `6847e16056b1765d9f0da092dba8a52ef03f5c7e2f61225a51c35171b1c838f9` |
 | **出處** | `fall_of_constantinople@2.0.13`/bargello_guard_ug3(`florence`), `fall_of_constantinople@2.0.13`/bargello_guard_ug3(`slave`) |
 | **皮膚路徑** | `unit_models/_units/florence/textures/bargello_guard_ug3.texture` |
-| **素體子網格** | `fodero`: fodero_01 (+1), `body`: body1 (+3) |
+| **素體子網格** | `body`: body1 (+3) |
 | **動作清單** | `MTW2_Halberd_Primary` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 239 項)<br>`MTW2_Halberd_Secondary` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`sword` (sword_01), `primaryactive0` (halberd_01, halberd_02, halberd_03, halberd_04)<br>配件貼圖：`unit_models/_units/florence/attachments/bargello_guard_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`fodero` (fodero_01, fodero_02), `sword` (sword_01), `primaryactive0` (halberd_01, halberd_02, halberd_03, halberd_04)<br>配件貼圖：`unit_models/_units/florence/attachments/bargello_guard_att.texture` |
 
 ---

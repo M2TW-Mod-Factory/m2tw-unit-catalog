@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `705ab70378be6a65e0ec5f3a5a69b5de5f0b335d1213886174fef98535ee5804`<br>Diffuse: `e4830c05463ea3148dde8ea7d16fe482c1c978eae5952ecf56bf22bf997622f1`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `995e97ef2e607b99be3f4d7782e749cf6d711643e35c68c593c3a80c00baea23` |
 | **出處** | `hansoul_totalwar@1.0`/nanfangweisuo(`egypt`), `hansoul_totalwar@1.0`/nanfangweisuo(`hanhuna`), `hansoul_totalwar@1.0`/xibeiweisuoqi(`egypt`), `hansoul_totalwar@1.0`/xibeiweisuoqi(`hanhuna`) |
 | **皮膚路徑** | `unit_models/guanning/textures/nanfangweisuolv.texture` |
-| **素體子網格** | `attachments5`: nozhni_01, `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `maozi`: maozi_01 |
+| **素體子網格** | `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `maozi`: maozi_01 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield_01), `primaryactive0` (changqiang_01, changqiang_02, changqiang_03)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield_01), `attachments5` (nozhni_01), `primaryactive0` (changqiang_01, changqiang_02, changqiang_03)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
 
 ---
 
@@ -38,8 +38,8 @@
 | **精準資產 SHA256** | Mesh: `705ab70378be6a65e0ec5f3a5a69b5de5f0b335d1213886174fef98535ee5804`<br>Diffuse: `da24e7b09638fcfaaa134da6f0514883552312600c86ffd177e6ea08f9d98f84`<br>Attachment: `65ec5f8ea5be842628772b9e7e60d96cfc359b974da196fe6267264cd73589e0`<br>Normal: `995e97ef2e607b99be3f4d7782e749cf6d711643e35c68c593c3a80c00baea23` |
 | **出處** | `hansoul_totalwar@1.0`/nanfangweisuo(`hre`), `hansoul_totalwar@1.0`/nanfangweisuo(`merc`), `hansoul_totalwar@1.0`/nanfangweisuo(`papal_states`), `hansoul_totalwar@1.0`/nanfangweisuo(`slave`), `hansoul_totalwar@1.0`/xibeiweisuoqi(`hre`), `hansoul_totalwar@1.0`/xibeiweisuoqi(`merc`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/guanning/textures/nanfangweisuo.texture` |
-| **素體子網格** | `attachments5`: nozhni_01, `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `maozi`: maozi_01 |
+| **素體子網格** | `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `maozi`: maozi_01 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield_01), `primaryactive0` (changqiang_01, changqiang_02, changqiang_03)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield_01), `attachments5` (nozhni_01), `primaryactive0` (changqiang_01, changqiang_02, changqiang_03)<br>配件貼圖：`unit_models/qing/textures/Korea_pike_equip.texture` |
 
 ---

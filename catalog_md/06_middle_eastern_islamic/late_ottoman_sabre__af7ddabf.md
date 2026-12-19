@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `af7ddabf46144cb2377fef005299dd5c6e4c654da57159c03f01157b4f5bf4d6`<br>Diffuse: `0393468fad8f8e847375af8164074f859e82922a167bceda40b61b710ce50d7c`<br>Attachment: `0fe7db94c28874d42cbd29090f3aecf5d9bae08169f6a4d6070ebe65a33134fe`<br>Normal: `65580e46af84ed9d92dc0bf910ae811d1874cf95a332533a231ef6f09fc56f6c` |
 | **出處** | `rocss_m2ex@1.00`/late_ottoman_sabre(`slave`), `rocss_m2ex@1.00`/late_ottoman_sabre(`turks`), `rocss_uno@1.0`/late_ottoman_sabre(`slave`), `rocss_uno@1.0`/late_ottoman_sabre(`turks`) |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/ottoman_armor_upg.texture` |
-| **素體子網格** | `attachments4`: stirrup_01, `attachments3`: Holster_01 (+2), `hands`: Hands_01, `legs`: Legs_01 (+1), `helmet`: Helmet_01 (+10), `body`: Body_02 (+10) |
+| **素體子網格** | `hands`: Hands_01, `legs`: Legs_01 (+1), `helmet`: Helmet_01 (+10), `body`: Body_02 (+10) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 201 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldstrap` (shieldstrap_2), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05, shield_06, shield_07, shield_08, shield_09, shield_10), `primaryactive0` (sabre1, sabre2), `shieldtaban` (shieldtaban1)<br>配件貼圖：`unit_models/_Units/rocm/textures/ottoman_armor_upg_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (stirrup_01), `attachments3` (Holster_01, Scabbard_01, Scabbard_02), `shieldstrap` (shieldstrap_2), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05, shield_06, shield_07, shield_08, shield_09, shield_10), `primaryactive0` (sabre1, sabre2), `shieldtaban` (shieldtaban1)<br>配件貼圖：`unit_models/_Units/rocm/textures/ottoman_armor_upg_att.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ad81393e025bbbcb3520caac1a9ffcbc0378985dc8a2c7e85613453e230d2fe2`<br>Diffuse: `7d48c71ae09f4e7a946925d7a70d7218047e64a3aa8f1cb8e91fd9371ebceb28`<br>Attachment: `8d5b3edcf6af149a26ac970157674f7191526b7a74a844c1c00b64b79f5eff3d`<br>Normal: `26f6bb210606c736abe8b4fcd23adaa104a022c030b46a22c2f76e2ba9385fdf` |
 | **出處** | `dlv_ext@6.2`/lithuanian_archers_ug1(`lit`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/lithuanian_archers/mtw2_az_body_suit_eagle.texture` |
-| **素體子網格** | `head`: head_08 (+5), `arms`: Arms09 (+2), `hands`: hands_06, `attachments1`: Plane01, `legs`: Legs_chainmail, `helmet`: helmet_01 (+3), `body`: L_mail_body_01 (+2) |
+| **素體子網格** | `head`: head_08 (+5), `arms`: Arms09 (+2), `hands`: hands_06, `legs`: Legs_chainmail, `helmet`: helmet_01 (+3), `body`: L_mail_body_01 (+2) |
 | **動作清單** | `MTW2_Crew_Bombard` (`crew_left`, `crew_left_cover`, `crew_left_stoke_1`, `crew_left_stoke_2`, `crew_left_stoke_3cycle`, `crew_left_stoke_4`, `crew_left_to_crew_stand`, `crew_rear` 等 22 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `primaryactive0` (knife primary_16), `ramrod0` (ramrod_75), `cannon ball0` (m_cannon_ball_78)<br>配件貼圖：`unit_models/_Units/Lithuania/lithuanian_archers/Final Aztec_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `attachments` (knife), `primaryactive0` (knife primary_16), `ramrod0` (ramrod_75), `cannon ball0` (m_cannon_ball_78)<br>配件貼圖：`unit_models/_Units/Lithuania/lithuanian_archers/Final Aztec_merc_diff.texture` |
 
 ---

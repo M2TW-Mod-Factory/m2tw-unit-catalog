@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `770db002a35da8b53bcfe8f9ba34aa4078dff114db52bf276f236478c92e1453`<br>Diffuse: `495593e53989a957bf295d058920809038d2c14b16cf64e28b2bfbe154f7923c`<br>Attachment: `09c2b3cae335f481101b62feaa98894502bf7b532e5d35951c3afc920c1fe15e`<br>Normal: `3c2051fca58c77b0057a5baf439402c850e1f69fccc951d9e58ea7ab852a58a2` |
 | **出處** | `broken_crescent_kingdoms@2.4`/sindh_light_spearman(`aztecs`), `broken_crescent_kingdoms@2.4`/sindh_light_spearman(`byzantium`), `broken_crescent_kingdoms@2.4`/sindh_light_spearman(`denmark`), `broken_crescent_kingdoms@2.4`/sindh_light_spearman(`egypt`), `broken_crescent_kingdoms@2.4`/sindh_light_spearman(`england`), `broken_crescent_kingdoms@2.4`/sindh_light_spearman(`france`) ...（共 96 處） |
 | **皮膚路徑** | `unit_models/_units/sindh/textures/sindh_light_1.texture` |
-| **素體子網格** | `head`: head_01 (+4), `legs`: legs_01, `attachments1`: shorts_01, `body`: Body_01 (+3), `attachments2`: scabard (+1), `helmet`: turbin_01 (+6) |
+| **素體子網格** | `head`: head_01 (+4), `legs`: legs_01, `body`: Body_01 (+3), `helmet`: turbin_01 (+6) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 156 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_04, spear_08), `shield0` (shield_01 , shield_02, shield_03, shield_04, shield_05 ), `primaryactive1` (spear_09)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shiel6_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shorts_01), `attachments2` (scabard, scabard_2), `primaryactive0` (spear_04, spear_08), `shield0` (shield_01 , shield_02, shield_03, shield_04, shield_05 ), `primaryactive1` (spear_09)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shiel6_diff.texture` |
 
 ---

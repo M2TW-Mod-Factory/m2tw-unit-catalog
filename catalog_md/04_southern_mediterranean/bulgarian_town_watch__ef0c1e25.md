@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ef0c1e2570f83ee79952470140dd63a161ca55c7aafea393892e860755126462`<br>Diffuse: `f155fa819e27f310e4d226a638b8d0edf7aaf898dcc6b675a9feb4f2238c0ad1`<br>Attachment: `6bd9b5938542e2bb7ea041984e7e5a5a8322a8318ad5d75745b711e8c26c4969`<br>Normal: `9504c558fdc31e1a099ea7e569aac5fac6a191fc2dc0ddb0ac9086990ffe45d2` |
 | **出處** | `fall_of_constantinople@2.0.13`/bulgarian_town_watch(`albania`), `fall_of_constantinople@2.0.13`/bulgarian_town_watch(`athens`), `fall_of_constantinople@2.0.13`/bulgarian_town_watch(`austria`), `fall_of_constantinople@2.0.13`/bulgarian_town_watch(`aydin`), `fall_of_constantinople@2.0.13`/bulgarian_town_watch(`bavaria`), `fall_of_constantinople@2.0.13`/bulgarian_town_watch(`bohemia`) ...（共 62 處） |
 | **皮膚路徑** | `unit_models/_units/bulgaria/textures/bulgarian_town_watch.texture` |
-| **素體子網格** | `attachments`: flask_01 (+5), `attachments2`: bag_01 (+2), `body`: Body_1 (+3), `hands`: hand, `legs`: legs_01 (+2), `head`: Head_01 (+3), `helmet`: hat1 (+6) |
+| **素體子網格** | `body`: Body_1 (+3), `hands`: hand, `legs`: legs_01 (+2), `head`: Head_01 (+3), `helmet`: hat1 (+6) |
 | **動作清單** | `MTW2_Fast_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (knife_01, knife_02), `primaryactive0` (spear_01, spear_02, spear_03), `shieldstrap` (strap), `shield0` (Kite_01, Kite_02, Kite_03, Kite_04, Kite_05)<br>配件貼圖：`unit_models/_Units/Bulgaria/attachments/bulgarian_town_watch_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `attachments2` (bag_01, bag_02, bag_04), `equipment0` (knife_01, knife_02), `primaryactive0` (spear_01, spear_02, spear_03), `shieldstrap` (strap), `shield0` (Kite_01, Kite_02, Kite_03, Kite_04, Kite_05)<br>配件貼圖：`unit_models/_Units/Bulgaria/attachments/bulgarian_town_watch_att.texture` |
 
 ---

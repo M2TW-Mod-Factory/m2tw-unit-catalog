@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `5f5c0aaacafc59e9f4ecd475fbe2511e9d2179e5363b3d22d8b7b55c95d29a78`<br>Diffuse: `64067cfbf8d39c037401660c039e73266b2229e5f6c12028d7282078e8a43066`<br>Attachment: `58db8a1e93bfba5afa90e28d569ab7cf00df0486a963a332c13d774dc865de61`<br>Normal: `dbc0c2840003decc723c8c69a6112f613f117922bc65be3b0a743a46c05cc07c` |
 | **出處** | `fall_of_constantinople@2.0.13`/bosnian_cavalry(`bosnia`), `fall_of_constantinople@2.0.13`/bosnian_cavalry(`slave`), `tsardoms@3.0.15`/bosnian_cavalry(`bosnia`), `tsardoms@3.0.15`/bosnian_cavalry(`slave`) |
 | **皮膚路徑** | `unit_models/_units/bosnia/textures/bosnian_cavalry.texture` |
-| **素體子網格** | `legs`: Legs_3 (+2), `attachments9`: straps1, `head`: head_nohair02 (+3), `helmet`: bascinet (+5), `body`: brigadine_body_03 (+2) |
+| **素體子網格** | `legs`: Legs_3 (+2), `head`: head_nohair02 (+3), `helmet`: bascinet (+5), `body`: brigadine_body_03 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (shield_02, shield_05, shield_04, shield_01, shield_03, shield_06, shield_07), `secondaryactive0` (mac), `primaryactive0` (koplje)<br>配件貼圖：`unit_models/_Units/Bosnia/attachments/bosnian_cavalry_ats.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (shield_02, shield_05, shield_04, shield_01, shield_03, shield_06, shield_07), `attachments9` (straps1), `secondaryactive0` (mac), `primaryactive0` (koplje)<br>配件貼圖：`unit_models/_Units/Bosnia/attachments/bosnian_cavalry_ats.texture` |
 
 ---

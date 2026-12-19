@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `3da045d0d652422488992fd6ab139873681c1cb2f596cbdf7f2c5b2d77b60d97`<br>Diffuse: `232e67c0bce831b3f4fb83536407b0ae6665a081db6539fa4eb79dcb88addb81`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `1c968b1335d99044bf2f13f337e23c6f0e5ed348a90511571b50bda9fd07d3a4` |
 | **出處** | `1648_thirty_years_of_war@2.0`/buergerwehr(`denmark`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew_new/textures/1648_crew_denmark.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `attachments`: strap_01, `hat`: hat_02 (+2), `legs`: Legs_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `hat`: hat_02 (+2), `legs`: Legs_01 (+2) |
 | **動作清單** | `MTW2_Halberd_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `3da045d0d652422488992fd6ab139873681c1cb2f596cbdf7f2c5b2d77b60d97`<br>Diffuse: `e70556ea012ca2b45ff06253ac26a010eeed69fab241e246aba78d492fee9ca2`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `1c968b1335d99044bf2f13f337e23c6f0e5ed348a90511571b50bda9fd07d3a4` |
 | **出處** | `1648_thirty_years_of_war@2.0`/buergerwehr(`england`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew_new/textures/1648_crew_england.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `attachments`: strap_01, `hat`: hat_02 (+2), `legs`: Legs_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `hat`: hat_02 (+2), `legs`: Legs_01 (+2) |
 | **動作清單** | `MTW2_Halberd_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `3da045d0d652422488992fd6ab139873681c1cb2f596cbdf7f2c5b2d77b60d97`<br>Diffuse: `d24e03c0e9a37b7636566758b3cea5336fde52430b7440ec095e0f6a13b50c33`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `1c968b1335d99044bf2f13f337e23c6f0e5ed348a90511571b50bda9fd07d3a4` |
 | **出處** | `1648_thirty_years_of_war@2.0`/buergerwehr(`france`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew_new/textures/1648_crew_france.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `attachments`: strap_01, `hat`: hat_02 (+2), `legs`: Legs_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `hat`: hat_02 (+2), `legs`: Legs_01 (+2) |
 | **動作清單** | `MTW2_Halberd_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `3da045d0d652422488992fd6ab139873681c1cb2f596cbdf7f2c5b2d77b60d97`<br>Diffuse: `f8af92bb73cfbd3151bd1b3e4eaa0883d2a8a403a0d87ee54398767774be4ae5`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `1c968b1335d99044bf2f13f337e23c6f0e5ed348a90511571b50bda9fd07d3a4` |
 | **出處** | `1648_thirty_years_of_war@2.0`/buergerwehr(`hre`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew_new/textures/1648_crew_hre.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `attachments`: strap_01, `hat`: hat_02 (+2), `legs`: Legs_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `hat`: hat_02 (+2), `legs`: Legs_01 (+2) |
 | **動作清單** | `MTW2_Halberd_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `3da045d0d652422488992fd6ab139873681c1cb2f596cbdf7f2c5b2d77b60d97`<br>Diffuse: `762cedafff6b3f8c63ed061d40dc3172155129e7550379ee4744e32592584ea7`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `1c968b1335d99044bf2f13f337e23c6f0e5ed348a90511571b50bda9fd07d3a4` |
 | **出處** | `1648_thirty_years_of_war@2.0`/buergerwehr(`normans`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew_new/textures/1648_crew_normans.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `attachments`: strap_01, `hat`: hat_02 (+2), `legs`: Legs_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `hat`: hat_02 (+2), `legs`: Legs_01 (+2) |
 | **動作清單** | `MTW2_Halberd_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `3da045d0d652422488992fd6ab139873681c1cb2f596cbdf7f2c5b2d77b60d97`<br>Diffuse: `20f09d5e9615433e4e45a64eba06e9e1dca8684bbd0a21b84aa6b0e8bb8e239c`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `1c968b1335d99044bf2f13f337e23c6f0e5ed348a90511571b50bda9fd07d3a4` |
 | **出處** | `1648_thirty_years_of_war@2.0`/buergerwehr(`saxons`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew_new/textures/1648_crew_saxons.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `attachments`: strap_01, `hat`: hat_02 (+2), `legs`: Legs_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `hat`: hat_02 (+2), `legs`: Legs_01 (+2) |
 | **動作清單** | `MTW2_Halberd_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -149,8 +149,8 @@
 | **精準資產 SHA256** | Mesh: `3da045d0d652422488992fd6ab139873681c1cb2f596cbdf7f2c5b2d77b60d97`<br>Diffuse: `5b958f498952dabba5cfad8a384c6e59a00b8a7b1bc146bb468565105bb9de3f`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `1c968b1335d99044bf2f13f337e23c6f0e5ed348a90511571b50bda9fd07d3a4` |
 | **出處** | `1648_thirty_years_of_war@2.0`/buergerwehr(`scotland`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew_new/textures/1648_crew_scotland.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `attachments`: strap_01, `hat`: hat_02 (+2), `legs`: Legs_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `hat`: hat_02 (+2), `legs`: Legs_01 (+2) |
 | **動作清單** | `MTW2_Halberd_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_44), `primaryactive1` (halberd primary_45), `secondaryactive0` (halberd secondary_46), `secondaryactive1` (halberd secondary_47), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---

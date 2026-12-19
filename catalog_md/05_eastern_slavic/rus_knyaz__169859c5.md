@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `169859c5eebe54d6b6ff57dbf748d3f83dcb55db14db45babd37745395ef0006`<br>Diffuse: `64df645d16385233ffc2714b3defbbdd6634015a68a4a423baf78366c5772d3d`<br>Attachment: `64df645d16385233ffc2714b3defbbdd6634015a68a4a423baf78366c5772d3d`<br>Normal: `3e4affae557c88192cd77481ad426b8baa78868390a0f5162bd87b1265e0d42f` |
 | **出處** | `fall_of_constantinople@2.0.13`/rus_knyaz(`kiev`) |
 | **皮膚路徑** | `unit_models/_units/kiev/textures/rus_knyaz.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `legs`: Legs_01, `body`: Body_02, `attachments4`: stirrup_01, `cloak`: cloak1, `head`: head_02 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `legs`: Legs_01, `body`: Body_02, `cloak`: cloak1, `head`: head_02 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_Elephant_Crew` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 199 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword), `shield0` (shield1)<br>配件貼圖：`unit_models/_units/kiev/textures/rus_knyaz.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (stirrup_01), `primaryactive0` (sword), `shield0` (shield1)<br>配件貼圖：`unit_models/_units/kiev/textures/rus_knyaz.texture` |
 
 ---

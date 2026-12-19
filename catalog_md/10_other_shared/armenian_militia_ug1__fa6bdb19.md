@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `fa6bdb19fc74f85c469d790717fda6341530ec712ab30049e9207bf616418f28`<br>Diffuse: `6a659602f9f89339f331c950a957fd46c89194aabfaab482f97e0d62a0631615`<br>Attachment: `0d14ff0ed76b512025a6bfc60ad08a2f0d780bc578b7e677e52f34c7d7bcde78`<br>Normal: `8bfb23e128132fda53f8210b1d1dc12c7b98a7e1a1707f9f74b05f60f500b5a5` |
 | **出處** | `dlv_ext@6.2`/armenian_militia_ug1(`armenia`) |
 | **皮膚路徑** | `unit_models/_units/es_peasant_padded/textures/es_peasant_armenia.texture` |
-| **素體子網格** | `attachments1`: accessories_01 (+1), `hands`: hands_01 (+1), `head`: head_01 (+7), `helmet`: hat_01 (+2), `arms`: padded_arms (+2), `legs`: padded_legs (+1), `body`: padded_body (+2) |
+| **素體子網格** | `hands`: hands_01 (+1), `head`: head_01 (+7), `helmet`: hat_01 (+2), `arms`: padded_arms (+2), `legs`: padded_legs (+1), `body`: padded_body (+2) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 140 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_15), `primaryactive1` (long spear_16), `shield0` (triangular plain_24, triangular plain_25, triangular plain_26, triangular plain_27, triangular plain_28)<br>配件貼圖：`unit_models/AttachmentSets/Final Greek_armenia_diff.texture`, `unit_models/AttachmentSets/Final Greek_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_01, accessories_02), `primaryactive0` (long spear_15), `primaryactive1` (long spear_16), `shield0` (triangular plain_24, triangular plain_25, triangular plain_26, triangular plain_27, triangular plain_28)<br>配件貼圖：`unit_models/AttachmentSets/Final Greek_armenia_diff.texture`, `unit_models/AttachmentSets/Final Greek_slave_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `fa6bdb19fc74f85c469d790717fda6341530ec712ab30049e9207bf616418f28`<br>Diffuse: `f9ccb8592b496cec978b93189ae1e9dcc6a25caf800b0de462d8c2781c7708aa`<br>Attachment: `b1609a1b83541b5191a3305f3ab587fd1636bbb8cce6b423c03b3a33712548e0`<br>Normal: `e5ed4215bdbce2d1a0bc4ed7855c3880a16730a6bc4ba212421dc6a9d0132e39` |
 | **出處** | `dlv_ext@6.2`/armenian_militia_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/es_peasant_padded/textures/es_peasant_rebels.texture` |
-| **素體子網格** | `attachments1`: accessories_01 (+1), `hands`: hands_01 (+1), `head`: head_01 (+7), `helmet`: hat_01 (+2), `arms`: padded_arms (+2), `legs`: padded_legs (+1), `body`: padded_body (+2) |
+| **素體子網格** | `hands`: hands_01 (+1), `head`: head_01 (+7), `helmet`: hat_01 (+2), `arms`: padded_arms (+2), `legs`: padded_legs (+1), `body`: padded_body (+2) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 140 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_15), `primaryactive1` (long spear_16), `shield0` (triangular plain_24, triangular plain_25, triangular plain_26, triangular plain_27, triangular plain_28)<br>配件貼圖：`unit_models/AttachmentSets/Final Greek_armenia_diff.texture`, `unit_models/AttachmentSets/Final Greek_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_01, accessories_02), `primaryactive0` (long spear_15), `primaryactive1` (long spear_16), `shield0` (triangular plain_24, triangular plain_25, triangular plain_26, triangular plain_27, triangular plain_28)<br>配件貼圖：`unit_models/AttachmentSets/Final Greek_armenia_diff.texture`, `unit_models/AttachmentSets/Final Greek_slave_diff.texture` |
 
 ---

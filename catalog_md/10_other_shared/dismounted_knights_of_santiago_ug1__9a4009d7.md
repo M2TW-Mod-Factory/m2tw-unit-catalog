@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `9a4009d760abbad6d09ee6047afbb98bff926e69228fd1a2ee243d5818840b65`<br>Diffuse: `7ff9014f8bbd6b693b75893c0cf70d49c4ccf64ed06f6a651ab8316eba39d7f8`<br>Attachment: `00ce9380a84aaca08821e1f9257c1fc746b6d722c8b1015081ccb8018633a162`<br>Normal: `13c90111076b533c9c72da4d1e131e7343027a3438cbde80114d65340e1c52e7` |
 | **出處** | `sship@0.99b3`/dismounted_knights_of_santiago_ug1(`merc`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_santiag.texture` |
-| **素體子網格** | `attachments`: accessories_02, `sangle`: sangle_01 (+1), `belt`: belt_01, `face`: face_01 (+4), `haubert`: haubert_01 (+7), `helmet`: cap_01 (+8), `attachments1`: capeA (+1), `courroies`: courroies_01 |
+| **素體子網格** | `sangle`: sangle_01 (+1), `belt`: belt_01, `face`: face_01 (+4), `haubert`: haubert_01 (+7), `helmet`: cap_01 (+8), `courroies`: courroies_01 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword_01, sword_02, axe_01), `shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_santiag.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (accessories_02), `primaryactive0` (sword_01, sword_02, axe_01), `shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06), `attachments1` (capeA, capeB)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_santiag.texture` |
 
 ---

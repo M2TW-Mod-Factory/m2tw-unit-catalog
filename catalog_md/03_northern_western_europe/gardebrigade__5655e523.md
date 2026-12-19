@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `5655e523c68ae3c2e18188602df2b17b8ed397ce35debddf07e23874d780469d`<br>Diffuse: `2b83cb88be426390ca9e00c53439bcc8891ded8893f9b18480af05c00006e276`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `83f91d9e3a11698a7c71117f50543672ed1829621dab774996eed8310da6c65c` |
 | **出處** | `1648_thirty_years_of_war@2.0`/gardebrigade(`england`), `1648_thirty_years_of_war@2.0`/gardebrigade(`slave`) |
 | **皮膚路徑** | `unit_models/_units/speziale/gardebrigade/textures/gardebrigade.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `attachments1`: strap_01, `attachments4`: flask_01 (+2), `arm`: arm, `legs`: Legs_01 (+2), `hats`: hat_01 (+2), `collier`: collier |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `arm`: arm, `legs`: Legs_01 (+2), `hats`: hat_01 (+2), `collier`: collier |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (strap_01), `attachments4` (flask_01, flask_02, flask_03), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---

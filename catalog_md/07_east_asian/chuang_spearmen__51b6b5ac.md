@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `51b6b5ac93d9a370d6fe1dd3e023a2cb4aae9f206c8962d919f60099384645f9`<br>Diffuse: `1da252476be0c0d9924e2151ba5b5d9cef1cf0f81877b1d376d83bebabd3bec7`<br>Attachment: `1da252476be0c0d9924e2151ba5b5d9cef1cf0f81877b1d376d83bebabd3bec7`<br>Normal: `b35794d5d9b4945f45e8be8acbb4256215303696995e96d5abdf0b5ed6beb6f0` |
 | **出處** | `hansoul_totalwar@1.0`/chuang_spearmen(`moors`), `hansoul_totalwar@1.0`/chuang_spearmen(`slave`), `hansoul_totalwar@1.0`/chuang_spearmen(`turks`) |
 | **皮膚路徑** | `unit_models/_units/chuang/textures/dashun_army.texture` |
-| **素體子網格** | `legs`: leg_01 (+2), `foot`: foot_01 (+1), `attachments1`: shoulder, `jia`: jia_02 (+1), `body`: body_01 (+3), `daizi`: daizi (+2), `pijian`: pijian3 (+2), `lizi`: lizi, `skin`: skin001 (+3), `hairshortblack`: hairShortBlack |
+| **素體子網格** | `legs`: leg_01 (+2), `foot`: foot_01 (+1), `jia`: jia_02 (+1), `body`: body_01 (+3), `daizi`: daizi (+2), `pijian`: pijian3 (+2), `lizi`: lizi, `skin`: skin001 (+3), `hairshortblack`: hairShortBlack |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (heater5, heater1, heater2), `primaryactive0` (spear_05)<br>配件貼圖：`unit_models/_Units/chuang/textures/dashun_army.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder), `shield0` (heater5, heater1, heater2), `primaryactive0` (spear_05)<br>配件貼圖：`unit_models/_Units/chuang/textures/dashun_army.texture` |
 
 ---

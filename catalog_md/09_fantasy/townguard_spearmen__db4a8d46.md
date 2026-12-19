@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `db4a8d4606e2bef543c2186c6f768b7fe0133bcf3616044aaf3ac79160447482`<br>Diffuse: `78b4c9d980928be3762bf5d003657589c85520486458f1e606a3a13c1dd48836`<br>Attachment: `78b4c9d980928be3762bf5d003657589c85520486458f1e606a3a13c1dd48836`<br>Normal: `ef304e1b37b18d563de433c2a716be7e703090235cb1b5648c59a0d985cdcdf1` |
 | **出處** | `testw@2.02.2`/townguard_spearmen(`england`), `testw@2.02.2`/townguard_spearmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/imperial/textures/etgs_tx.texture` |
-| **素體子網格** | `body`: body_anvil (+7), `head`: Im_Head_02 (+3), `helmethr`: Helm04, `attachments`: Plates_02, `scarf`: attach04, `legs`: Legs01, `helmethauberk`: helmet_04 |
+| **素體子網格** | `body`: body_anvil (+7), `head`: Im_Head_02 (+3), `helmethr`: Helm04, `scarf`: attach04, `legs`: Legs01, `helmethauberk`: helmet_04 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 167 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment3` (nojni_01), `primaryactive0` (spear_02, spear_02)<br>配件貼圖：`unit_models/_Units/imperial/textures/etgs_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment3` (nojni_01), `attachments` (Plates_02), `primaryactive0` (spear_02, spear_02)<br>配件貼圖：`unit_models/_Units/imperial/textures/etgs_tx.texture` |
 
 ---

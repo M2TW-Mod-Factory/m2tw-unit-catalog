@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0f61147adf01a645affdedd779be5ed4f32c0112f2fbe7199a89a5ec4b2a2d4b`<br>Diffuse: `9da92969412ae3cfb442c01baa3f932d24a302cfd006b4db82ad45e7de21c65b`<br>Attachment: `3688dc8c8a922e21db05294fbe3a3d0a0bcb264339d4313c8bf5bd8a0c6942da`<br>Normal: `1b1160c0bea322b34a0635bbaf0fe4eb742280d27a05066b2b85ae979cb4ced4` |
 | **出處** | `roc_lma_ix@1.0`/dismounted_khassaki(`kwarezm`), `roc_lma_ix@1.0`/dismounted_khassaki_ug1(`kwarezm`), `rocss_uno@1.0`/dismounted_khassaki(`kwarezm`), `rocss_uno@1.0`/dismounted_khassaki_ug1(`kwarezm`) |
 | **皮膚路徑** | `unit_models/_units/me_mail_plate_hvy_mplate/textures/me_super_heavy_mail_plate2_kwarezm.texture` |
-| **素體子網格** | `body`: me_mail_plate_heavy_body_01 (+4), `arms`: me_mail_plate_heavy_arms_01 (+1), `legs`: me_mail_plate_heavey_legs_01 (+2), `helmet`: helmet_04 (+2), `head`: heavy_head_06, `attachments1`: Plate_shoulders, `attachments`: Leg_Plating |
+| **素體子網格** | `body`: me_mail_plate_heavy_body_01 (+4), `arms`: me_mail_plate_heavy_arms_01 (+1), `legs`: me_mail_plate_heavey_legs_01 (+2), `helmet`: helmet_04 (+2), `head`: heavy_head_06 |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (2h axe primary_17, 2h axe primary_18), `primaryactive1` (2h axe primary_19), `shield0` (med round regular passive_43, med round regular passive_44, med round regular passive_45, med round regular passive_46)<br>配件貼圖：`unit_models/AttachmentSets/Final Greek_byzantium_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plate_shoulders), `attachments` (Leg_Plating), `primaryactive0` (2h axe primary_17, 2h axe primary_18), `primaryactive1` (2h axe primary_19), `shield0` (med round regular passive_43, med round regular passive_44, med round regular passive_45, med round regular passive_46)<br>配件貼圖：`unit_models/AttachmentSets/Final Greek_byzantium_diff.texture` |
 
 ---

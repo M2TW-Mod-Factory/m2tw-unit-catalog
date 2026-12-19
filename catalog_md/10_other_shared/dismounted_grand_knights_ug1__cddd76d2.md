@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `cddd76d2ad20da015de87a4210c7940f0eb937b259d8a90f8615f3fdf0039973`<br>Diffuse: `ce23fe811392c06174fb6dc6fd6e283cc4d23b756c3ddf656fb575876881e77e`<br>Attachment: `ea2f6b9fd3449c4aeafe7db81c4745d719ae33fd6f662bdbd4bbaad97afc28aa`<br>Normal: `7290abcacba7fae8eb4c551deafd50b0c9af09f6766e27e2cc824368628ef5f5` |
 | **出處** | `fall_of_constantinople@2.0.13`/dismounted_grand_knights_ug1(`rhodes`), `fall_of_constantinople@2.0.13`/dismounted_grand_knights_ug1(`slave`), `roc_lma_ix@1.0`/dismounted_grand_knights_ug1(`jerusalem`), `roc_lma_ix@1.0`/dismounted_grand_knights_ug1(`slave`), `rocss_m2ex@1.00`/dismounted_grand_knights_ug1(`jerusalem`), `rocss_m2ex@1.00`/dismounted_grand_knights_ug1(`slave`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/_units/knights/textures/grand_knights_ug1.texture` |
-| **素體子網格** | `head`: bascinet (+3), `attachments`: Attachments, `legs`: legs, `body`: body_1 (+3), `attachments1`: cloak (+1), `attachments2`: ovratnik |
+| **素體子網格** | `head`: bascinet (+3), `legs`: legs, `body`: body_1 (+3) |
 | **動作清單** | `MTW2_Slow_2H_Poleaxe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (axe, sword1, sword2)<br>配件貼圖：`unit_models/_Units/Knights/attachments/grand_knights_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Attachments), `attachments1` (cloak, cloak1), `attachments2` (ovratnik), `primaryactive0` (axe, sword1, sword2)<br>配件貼圖：`unit_models/_Units/Knights/attachments/grand_knights_ug1_att.texture` |
 
 ---

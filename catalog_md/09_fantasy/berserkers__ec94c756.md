@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `ec94c7567726a242cdb7eddc1cd48b2d9977aec81e9ce7d3d638612f66a3af49`<br>Diffuse: `74c20d3cf9e5f6eb4f23c35fe2dbbecd9277f760ef7131a3ab77dd70f3c40a7e`<br>Normal: `3cdeb869d52b40c6160ad5ab246ac16c7e23751e924eb7d0bac784cbf05c911f` |
 | **出處** | `thera@4.0`/berserkers(`merc`), `thera@4.0`/berserkers(`slave`) |
 | **皮膚路徑** | `unit_models/_units/en_berserker/textures/berserker2.texture` |
-| **素體子網格** | `body`: Body, `arms`: Arm (+1), `attachments`: Fee, `legs`: Leg, `attachments3`: teet, `bear_skin`: bear_skin_1 (+1), `head`: head_long _hair_0 (+1) |
+| **素體子網格** | `body`: Body, `arms`: Arm (+1), `legs`: Leg, `bear_skin`: bear_skin_1 (+1), `head`: head_long _hair_0 (+1) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 191 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (1h axe sec_16), `primaryactive0` (1h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Fee), `attachments3` (teet), `secondaryactive0` (1h axe sec_16), `primaryactive0` (1h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_slave_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `ec94c7567726a242cdb7eddc1cd48b2d9977aec81e9ce7d3d638612f66a3af49`<br>Diffuse: `a73900e67df0525efd56a8ebc9a29e614bb04a310c454b3e944bb28229f81718`<br>Normal: `3cdeb869d52b40c6160ad5ab246ac16c7e23751e924eb7d0bac784cbf05c911f` |
 | **出處** | `thera@4.0`/berserkers(`scotland`) |
 | **皮膚路徑** | `unit_models/_units/en_berserker/textures/berserker1.texture` |
-| **素體子網格** | `body`: Body, `arms`: Arm (+1), `attachments`: Fee, `legs`: Leg, `attachments3`: teet, `bear_skin`: bear_skin_1 (+1), `head`: head_long _hair_0 (+1) |
+| **素體子網格** | `body`: Body, `arms`: Arm (+1), `legs`: Leg, `bear_skin`: bear_skin_1 (+1), `head`: head_long _hair_0 (+1) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 191 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (1h axe sec_16), `primaryactive0` (1h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Fee), `attachments3` (teet), `secondaryactive0` (1h axe sec_16), `primaryactive0` (1h axe primary_16)<br>配件貼圖：`unit_models/AttachmentSets/Final Danish_slave_diff.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `34f955085b8ccc7ddc352042bd6d473ff4693b9380c3301a8bbc537fdbf503cb`<br>Diffuse: `cfbd167e1f1b8ecba71756f25a962f978ca8bdebd5210fecf781477f4a293a76`<br>Attachment: `87b0895fb92596e3e1e48f2c23b15de8acb01f391f10b7e2a42114da6c1f8369`<br>Normal: `dc3ef20ca070ae7bc3b195078850a8bf04a9cda32d47649c2c79aac15a8abeb8` |
 | **出處** | `rise_of_tang@1.0`/gaol_light_pike(`Japan`), `rise_of_tang@1.0`/gaol_light_pike(`Jin`), `rise_of_tang@1.0`/gaol_light_pike(`Qi`), `rise_of_tang@1.0`/gaol_light_pike(`Song`), `rise_of_tang@1.0`/gaol_light_pike(`Tibet`), `rise_of_tang@1.0`/gaol_light_pike(`XiLiao`) ...（共 32 處） |
 | **皮膚路徑** | `unit_models/_units/song2/textures/lianghuai_militia.texture` |
-| **素體子網格** | `body1`: Body1 (+1), `head`: head_04 (+4), `attachments2`: flaga_02 (+2), `limbs`: limbs |
+| **素體子網格** | `body1`: Body1 (+1), `head`: head_04 (+4), `limbs`: limbs |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 206 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (shou_dao), `primaryactive0` (pike)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/zhutun_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (flaga_02, flaga_01, flaga_03), `secondaryactive0` (shou_dao), `primaryactive0` (pike)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/zhutun_pike_equip.texture` |
 
 ---

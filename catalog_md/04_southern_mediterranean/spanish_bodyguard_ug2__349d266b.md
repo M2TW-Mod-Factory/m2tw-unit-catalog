@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `349d266b285ba06ce4f36b5dfe0758ad152426c691dc4a2518b8ce1bf521f11c`<br>Diffuse: `f3c81ef77b1d7cafea94ece5c1071e967b3f42d82d68e5559c4c5b00da619b5b`<br>Attachment: `f3c81ef77b1d7cafea94ece5c1071e967b3f42d82d68e5559c4c5b00da619b5b`<br>Normal: `3a22a136610b170daec9f5866b0a7b44d9243be66e041556066f552abfad0bc3` |
 | **出處** | `fall_of_constantinople@2.0.13`/spanish_bodyguard_ug2(`athens`), `fall_of_constantinople@2.0.13`/spanish_bodyguard_ug2(`slave`), `fall_of_constantinople@2.0.13`/spanish_bodyguard_ug2(`trinacria`) |
 | **皮膚路徑** | `unit_models/_units/athens/textures/spanish_bodyguard_ug2.texture` |
-| **素體子網格** | `fodero`: fodero_01 (+2), `head`: Head_01 (+3), `belt`: Belt_01, `attachments4`: stirrup_01, `straps`: straps1, `armour`: milanese_armour_01 (+5) |
+| **素體子網格** | `head`: Head_01 (+3), `belt`: Belt_01, `straps`: straps1, `armour`: milanese_armour_01 (+5) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02), `secondaryactive0` (Longsword, Hammer), `shield0` (Targha_01, Targha_02, Targha_03, Adarga_01, Adarga_02)<br>配件貼圖：`unit_models/_Units/Athens/textures/spanish_bodyguard_ug2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01, spear_02), `secondaryactive0` (Longsword, Hammer), `fodero` (fodero_01, fodero_02, fodero_03), `attachments4` (stirrup_01), `shield0` (Targha_01, Targha_02, Targha_03, Adarga_01, Adarga_02)<br>配件貼圖：`unit_models/_Units/Athens/textures/spanish_bodyguard_ug2.texture` |
 
 ---

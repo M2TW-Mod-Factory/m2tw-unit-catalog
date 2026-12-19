@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `f4148247203d242d085e0dfe7bbf5d21b8ce8cdf527f8c4d31ee7cec981f952c`<br>Normal: `03499e468cd642b5b17ad0400d779c0c040ec73824cf262f54fe6491891ebf18` |
 | **出處** | `broken_crescent_kingdoms@2.4`/mount_heavy_horse_marka(`armenia`), `broken_crescent_kingdoms@2.4`/mount_heavy_horse_marka(`galich`), `roc_lma_ix@1.0`/mount_russian_barded_horse(`bulgaria`), `roc_lma_ix@1.0`/mount_russian_barded_horse(`russia`), `rocss_m2ex@1.00`/mount_russian_barded_horse(`bulgaria`), `rocss_m2ex@1.00`/mount_russian_barded_horse(`russia`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse_marka/textures/rus_horse_heavy_kie.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `46d4db5232d457b67d1c27563fed771abd84481885120ccfc79a6f3d9a0f65da`<br>Normal: `03499e468cd642b5b17ad0400d779c0c040ec73824cf262f54fe6491891ebf18` |
 | **出處** | `broken_crescent_kingdoms@2.4`/mount_heavy_horse_marka(`polock`), `broken_crescent_kingdoms@2.4`/mount_heavy_horse_marka(`russia`), `roc_lma_ix@1.0`/mount_russian_barded_horse(`cumans`), `roc_lma_ix@1.0`/mount_russian_barded_horse(`kievan_rus`), `rocss_m2ex@1.00`/mount_russian_barded_horse(`cumans`), `rocss_m2ex@1.00`/mount_russian_barded_horse(`kievan_rus`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse_marka/textures/rus_horse_heavy_nov.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `a3cc008a72e38a84ec60913fd3addd75cb16db3d17883b1b745aa61b85fc5497`<br>Normal: `03499e468cd642b5b17ad0400d779c0c040ec73824cf262f54fe6491891ebf18` |
 | **出處** | `broken_crescent_kingdoms@2.4`/mount_heavy_horse_marka(`saxons`), `broken_crescent_kingdoms@2.4`/mount_heavy_horse_marka(`smolensk`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse_marka/textures/rus_horse_heavy_suz.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `d07a74ac4adcf12086843332b754b14dc4bebfb0b2159ff0bfcccc490fa88c70`<br>Normal: `03499e468cd642b5b17ad0400d779c0c040ec73824cf262f54fe6491891ebf18` |
 | **出處** | `broken_crescent_kingdoms@2.4`/mount_heavy_horse_marka(`aztecs`), `broken_crescent_kingdoms@2.4`/mount_heavy_horse_marka(`bulgaria`), `broken_crescent_kingdoms@2.4`/mount_heavy_horse_marka(`byzantium`), `broken_crescent_kingdoms@2.4`/mount_heavy_horse_marka(`chernigov`), `broken_crescent_kingdoms@2.4`/mount_heavy_horse_marka(`denmark`), `broken_crescent_kingdoms@2.4`/mount_heavy_horse_marka(`egypt`) ...（共 121 處） |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse_marka/textures/rus_horse_heavy_reb.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -92,9 +92,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `e34a1dbf73527e9baeead3ecd2cddd58a1f74c40aa0ab2df69190da8a62dfd1b`<br>Normal: `03499e468cd642b5b17ad0400d779c0c040ec73824cf262f54fe6491891ebf18` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_russian_armoured_horse_charger(`kiev`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse_marka/textures/kiev_armoured_horse.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -110,9 +110,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `c0b2db8d7f5e81995fbe6e7032c239a3e8d12df8e9d28aa5b202348464da6870`<br>Normal: `03499e468cd642b5b17ad0400d779c0c040ec73824cf262f54fe6491891ebf18` |
 | **出處** | `fall_of_constantinople@2.0.13`/mount_russian_armoured_horse_charger(`merc`), `fall_of_constantinople@2.0.13`/mount_russian_armoured_horse_charger(`slave`), `tsardoms@3.0.15`/mount_russian_armoured_horse_charger(`merc`), `tsardoms@3.0.15`/mount_russian_armoured_horse_charger(`slave`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse_marka/textures/lithuanian_armoured_horse.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `a328cf39c7849d6080f754e49831a9315ffe3de828d92260c69c43245f534de1`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`aztecs`), `rocss_uno@1.0`/mount_heavy_horse_marka(`aztecs`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_aztecs.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -146,9 +146,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `f16c8de6884bb58c076d5c0605141ca0e1ec5d2eab6bb36f371f46638417083f`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`byzantium`), `rocss_uno@1.0`/mount_heavy_horse_marka(`byzantium`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_byzantium.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -164,9 +164,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `8125a0f9b571dd7642792f3f46e4241da9a4da9899dab64589e65a69a3ef8fe9`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`denmark`), `rocss_uno@1.0`/mount_heavy_horse_marka(`denmark`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_denmark.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -182,9 +182,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `b4e961a779d888dddac929190d547c83100ed5fa7b646f591cb0c5fb08b3e2ea`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`egypt`), `rocss_uno@1.0`/mount_heavy_horse_marka(`egypt`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_egypt.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -200,9 +200,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `3e68b2909450636be96635f2bf2db7ce92f1f2ca8b524533c20310533502ade0`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`england`), `roc_lma_ix@1.0`/mount_heavy_horse_marka(`normans`), `rocss_uno@1.0`/mount_heavy_horse_marka(`england`), `rocss_uno@1.0`/mount_heavy_horse_marka(`normans`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_england.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -218,9 +218,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `e345ceeefec47ceffd2812d8820cf943330ec4d551df2a1dbd76b3f052e4ab91`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`france`), `rocss_uno@1.0`/mount_heavy_horse_marka(`france`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_france.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -236,9 +236,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `0005d2af464fc8a256c81e5547945ace1ecc65dc35244705e59fd16a86446f44`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`hre`), `rocss_uno@1.0`/mount_heavy_horse_marka(`hre`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_hre.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -254,9 +254,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `6d359d30ea41c77c4f0e0b0455db028bf3e43703f59395a7396df7a501ea4042`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`hungary`), `rocss_uno@1.0`/mount_heavy_horse_marka(`hungary`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_hungary.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -272,9 +272,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `ac8d4e8f3b9619bf2af5dcbbad999d310ce74da1d76f7bba9be41650044a4a9c`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`merc`), `rocss_uno@1.0`/mount_heavy_horse_marka(`merc`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_mercs.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -290,9 +290,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `3d75fa5590f2ffb37bd7164e4b1671cb72f5cf8bd78f0c2c40d3ceec19b3c5c8`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`milan`), `rocss_uno@1.0`/mount_heavy_horse_marka(`milan`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_milan.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -308,9 +308,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `ab1c0b984f5d0ad440b7284f57267c2a4036771ebdd891639a2884b5869ab63a`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`mongols`), `rocss_uno@1.0`/mount_heavy_horse_marka(`mongols`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_mongols.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -326,9 +326,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `43f7f114826d71a8dc0fd6f036ab5b2e6febf40b5aefb0791e95a9976b039b1d`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`moors`), `rocss_uno@1.0`/mount_heavy_horse_marka(`moors`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_moors.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -344,9 +344,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `5dd3c3ba987f4db61d76150802fb9f4a21d773b56b6b9db876c6f45951608696`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`papal_states`), `rocss_uno@1.0`/mount_heavy_horse_marka(`papal_states`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_papal_states.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -362,9 +362,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `bed603971d47d0e473af4fb860feffdee4b931a0d0c814a4ee586ed22f164116`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`poland`), `rocss_uno@1.0`/mount_heavy_horse_marka(`poland`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_poland.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -380,9 +380,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `c35b94b14f6f1497b33ac1c0312ca2594395750f129c187db24fc544b97b3666`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`portugal`), `rocss_uno@1.0`/mount_heavy_horse_marka(`portugal`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_portugal.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -398,9 +398,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `0c98d025c8776c37aa660500d30638392dbb275c808c2801fa4cbb86c0759b4a`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`russia`), `rocss_uno@1.0`/mount_heavy_horse_marka(`russia`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_russia.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -416,9 +416,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `58a361ae7f72a4f651a15a023ffcfa509e938c8be8e3ac59009b48c55e9a8bf9`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`scotland`), `rocss_uno@1.0`/mount_heavy_horse_marka(`scotland`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_scotland.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -434,9 +434,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `18a7207f22c617bdc23fd413d3ffcf8214f3187fa943d3364373b33ef98a18b6`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`sicily`), `rocss_uno@1.0`/mount_heavy_horse_marka(`sicily`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_sicily.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -452,9 +452,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `c1c2373790da7525b05835e510b78e55101ee552e9b419f31025e347fa4b9c1b`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`slave`), `rocss_uno@1.0`/mount_heavy_horse_marka(`slave`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_rebels.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -470,9 +470,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `b55254cf5d3931fc2542798af08c61dd16a268634bb1c1e7299fc79904b49428`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`spain`), `rocss_uno@1.0`/mount_heavy_horse_marka(`spain`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_spain.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -488,9 +488,9 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `f036cdc0191463fd1bd4efb3cc529ae3d217ad6d61945d4a1336c2d0d5b5982b`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`timurids`), `rocss_uno@1.0`/mount_heavy_horse_marka(`timurids`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_timurids.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---
 
@@ -506,8 +506,8 @@
 | **精準資產 SHA256** | Mesh: `1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e`<br>Diffuse: `3b0adf7b058fedfc448b9150c40e2881ebe5add34b650f42937dcf2942314047`<br>Normal: `d0fdbe3609a92749049da536c52c27dead8a9f18decaa8344e600cfe7f44c3c0` |
 | **出處** | `roc_lma_ix@1.0`/mount_heavy_horse_marka(`venice`), `rocss_uno@1.0`/mount_heavy_horse_marka(`venice`) |
 | **皮膚路徑** | `unit_models/mounts/heavy_horse/textures/heavy_horse_venice.texture` |
-| **素體子網格** | `arms`: obves_06 (+5), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_06 (+5), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---

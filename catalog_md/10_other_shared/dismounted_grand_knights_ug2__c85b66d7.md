@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `c85b66d7561b3c102514ef0af6080b44b3ec22a03cdcf967b8836ad3f58d32a3`<br>Diffuse: `83a3f2905f6e2dec1afb0af9400117ed32c31f9db9aed5c52e5bc8f231f7cb33`<br>Attachment: `ea8ea4feb5123bd6963e1220aedc1e6368e4896dfb456175051e105802fb815f`<br>Normal: `641a626f96fec9d8a7730a5f04ccc2f4067305fc92144b6b7fc31fea6c5d3706` |
 | **出處** | `fall_of_constantinople@2.0.13`/dismounted_grand_knights_ug2(`rhodes`), `fall_of_constantinople@2.0.13`/dismounted_grand_knights_ug2(`slave`), `roc_lma_ix@1.0`/dismounted_grand_knights_ug2(`jerusalem`), `roc_lma_ix@1.0`/dismounted_grand_knights_ug2(`slave`), `rocss_m2ex@1.00`/dismounted_grand_knights_ug2(`jerusalem`), `rocss_m2ex@1.00`/dismounted_grand_knights_ug2(`slave`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/_units/knights/textures/grand_knights_ug2.texture` |
-| **素體子網格** | `legs`: legs, `hands`: hands, `attachments`: Attachments, `body`: Body3 (+2), `head`: flemish (+2), `attachments1`: cloak (+1) |
+| **素體子網格** | `legs`: legs, `hands`: hands, `body`: Body3 (+2), `head`: flemish (+2) |
 | **動作清單** | `MTW2_Slow_2H_Poleaxe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sword_hip), `primaryactive0` (axe, zweihander, zweihander1)<br>配件貼圖：`unit_models/_Units/Knights/attachments/grand_knights_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sword_hip), `primaryactive0` (axe, zweihander, zweihander1), `attachments` (Attachments), `attachments1` (cloak, cloak2)<br>配件貼圖：`unit_models/_Units/Knights/attachments/grand_knights_ug2_att.texture` |
 
 ---

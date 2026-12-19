@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `872cad4ee74a82326f626e5e9d5d0075f95ff631134eb94cd6d540864add45f3`<br>Diffuse: `3bb6cde0deb599af5de54abc88c7986bf7642a38c42043602ddc90866c5a0134`<br>Attachment: `ee6c95d0972e5d05550fd2651e780ccde1152871982dc159b8f92db95b602485`<br>Normal: `c3aef58721738f1924f13857c6f43a31c8cfd36ab41c4689c4401ae3d30e7389` |
 | **出處** | `bellum_crucis@7.0`/kursibay_ug1(`emirs`), `bellum_crucis@7.0`/kursibay_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/volga/textures/kursibay_he.texture` |
-| **素體子網格** | `legs`: me_mail_plate_heavey_legs_01 (+2), `helmet`: helmet_02 (+5), `attachments4`: obves (+2), `head`: heavy_head_01 (+3), `body`: body1 (+3) |
+| **素體子網格** | `legs`: me_mail_plate_heavey_legs_01 (+2), `helmet`: helmet_02 (+5), `head`: heavy_head_01 (+3), `body`: body1 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_01), `shield0` (conical fancy_68, conical fancy_69, conical fancy_70, conical fancy_71)<br>配件貼圖：`unit_models/AttachmentSets/armi_bulgare.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (obves, obves1, obves2), `primaryactive0` (spear_01), `shield0` (conical fancy_68, conical fancy_69, conical fancy_70, conical fancy_71)<br>配件貼圖：`unit_models/AttachmentSets/armi_bulgare.texture` |
 
 ---

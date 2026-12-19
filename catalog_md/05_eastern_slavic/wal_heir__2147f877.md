@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `2147f8777b70eb6f3d6837d37fe955c77ff40929f14943983d20eb78a60202e9`<br>Diffuse: `afd27f8339070b646ace13385acc72aa76b5a43917bdc2f8a3e1eb6d0e5b998f`<br>Attachment: `afd27f8339070b646ace13385acc72aa76b5a43917bdc2f8a3e1eb6d0e5b998f`<br>Normal: `7484077c6fe27317408e5494568542ba5b620d915aefb7e09da277174b25b15a` |
 | **出處** | `fall_of_constantinople@2.0.13`/wal_heir(`wallachia`), `tsardoms@3.0.15`/wal_heir(`wallachia`) |
 | **皮膚路徑** | `unit_models/_units/wallachia/textures/wallachia_heir.texture` |
-| **素體子網格** | `plash`: plash_01 (+1), `body`: bodybey, `kemer`: kemer, `head`: head_03, `hair`: hair_01, `legs`: legs_02, `arms`: Arms_01, `attachments3`: nozhhy_01, `helmet`: shapka_01 |
+| **素體子網格** | `plash`: plash_01 (+1), `body`: bodybey, `kemer`: kemer, `head`: head_03, `hair`: hair_01, `legs`: legs_02, `arms`: Arms_01, `helmet`: shapka_01 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_Elephant_Crew` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 199 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`mace` (mace_02)<br>配件貼圖：`unit_models/_units/wallachia/textures/wallachia_heir.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (nozhhy_01), `mace` (mace_02)<br>配件貼圖：`unit_models/_units/wallachia/textures/wallachia_heir.texture` |
 
 ---

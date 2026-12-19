@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0d29293b92b8dc45291a1ce1b61fa59cfa43c67a2f897aaa2fba6b17d6ede28d`<br>Diffuse: `ee2c74a4691773a403cee18893a5982c4c3e4b67c97698eeaf1928d09d3344c9`<br>Attachment: `9b566044dbff79f6774822bc0fd42c0a0899ddf034c9f1a64877712c7a61fd7c`<br>Normal: `392df962fa3bdc3c5eda3d1d20ff3e5bf0181008127a1291742a3433d2ff5d3e` |
 | **出處** | `thera@4.0`/hoshiga_upg2(`merc`), `thera@4.0`/hoshiga_upg2(`slave`) |
 | **皮膚路徑** | `unit_models/_units/warhammer/empire/model/warpriest/horned_hunters.texture` |
-| **素體子網格** | `body`: Body_marauder_1 (+3), `pelvis`: Pelvis_1 (+1), `legs`: Legs_chaos_warrior_1 (+2), `hands`: Hands_marauder_1 (+1), `arms`: Arms_marauder_2 (+2), `attachments0`: waistband_1 (+1), `cloak`: coat_02 (+1), `head`: face_01 (+2), `headback`: head_back, `helmet`: skull (+1) |
+| **素體子網格** | `body`: Body_marauder_1 (+3), `pelvis`: Pelvis_1 (+1), `legs`: Legs_chaos_warrior_1 (+2), `hands`: Hands_marauder_1 (+1), `arms`: Arms_marauder_2 (+2), `cloak`: coat_02 (+1), `head`: face_01 (+2), `headback`: head_back, `helmet`: skull (+1) |
 | **動作清單** | `MTW2_Fast_2H_Axe` (`default`, `run`)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`knife` (knife_02, knife_04), `primaryactive0` (axe)<br>配件貼圖：`unit_models/_units/warhammer/empire/model/Warpriest/horned_hunters_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments0` (waistband_1, waistband_2), `knife` (knife_02, knife_04), `primaryactive0` (axe)<br>配件貼圖：`unit_models/_units/warhammer/empire/model/Warpriest/horned_hunters_att.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `9a907734780b4cbc6a8b24025536d9f9f9eb5bf563e7b8a748eeb640726f2c9d`<br>Diffuse: `1430105ae76a7606e3f70bf57242ef8d4604d9ff91b451e65f25791ca0ec7ded`<br>Attachment: `5e37fbc8d9832743ff71aed01c4064739861caeff05b633086e6945f6eeb76c2`<br>Normal: `c6cbf811f79b6ec5e012eea64f5b01e9abfe498dfc3e49f613ef20c43155059f` |
 | **出處** | `hansoul_totalwar@1.0`/flag_zuqing(`denmark`), `hansoul_totalwar@1.0`/flag_zuqing(`scotland`), `hansoul_totalwar@1.0`/flag_zuqing(`slave`) |
 | **皮膚路徑** | `unit_models/samurai/textures/zuqing.texture` |
-| **素體子網格** | `tou`: tou3 (+3), `helmet`: Helmet_01 (+1), `zhaobu`: zhaobu_02 (+2), `legs`: leg_04 (+3), `attachments100`: belt01 (+1), `jiao`: jiao, `caojuan`: caojuan (+1), `body`: body_06 (+2), `daoqiao`: daoqiao_01 |
+| **素體子網格** | `tou`: tou3 (+3), `helmet`: Helmet_01 (+1), `zhaobu`: zhaobu_02 (+2), `legs`: leg_04 (+3), `jiao`: jiao, `caojuan`: caojuan (+1), `body`: body_06 (+2) |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (wushidao), `shield0` (silvan_flag1)<br>配件貼圖：`unit_models/samurai/attachments/zuqingzhuangbei.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments100` (belt01, belt02), `primaryactive0` (wushidao), `daoqiao` (daoqiao_01), `shield0` (silvan_flag1)<br>配件貼圖：`unit_models/samurai/attachments/zuqingzhuangbei.texture` |
 
 ---

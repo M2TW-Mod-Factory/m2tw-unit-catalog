@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `2aa46728cccc9ec50024ec479fd00630a3b8f2fdd837454a52d807c991580c4e`<br>Diffuse: `c41b8f8195ad7776943891239be4330be7150213f2802991d771f37e5cc3b1c6`<br>Normal: `9980e218f02238eb122441688145529fbc2de1f3c50e763a11a7e656479f0eee` |
 | **出處** | `1648_thirty_years_of_war@2.0`/hermannstadt(`siebenbuergen`), `1648_thirty_years_of_war@2.0`/hermannstadt(`slave`), `thera@4.0`/streltsy(`merc`), `thera@4.0`/streltsy(`slave`) |
 | **皮膚路徑** | `unit_models/new_units/_siebenburgen/aufgebot_hermannstadt/textures/hermannstadt.texture` |
-| **素體子網格** | `body`: Body 10, `arms`: Arms09, `hands`: hands_06, `attachments`: strap_01, `helmet`: Hat01 (+2), `legs`: legs_01, `head`: head_14 (+6) |
+| **素體子網格** | `body`: Body 10, `arms`: Arms09, `hands`: hands_06, `helmet`: Hat01 (+2), `legs`: legs_01, `head`: head_14 (+6) |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment20` (powderbag_45), `primaryactive0` (musket_30), `secondaryactive0` (ren sword secondary_13)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (strap_01), `equipment20` (powderbag_45), `primaryactive0` (musket_30), `secondaryactive0` (ren sword secondary_13)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_slave_diff.texture` |
 
 ---

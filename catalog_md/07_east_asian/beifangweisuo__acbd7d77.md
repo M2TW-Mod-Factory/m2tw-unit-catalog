@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `acbd7d773c7662899b1149365e5820ea0bc6fb19212ca57de0409161fb2e1018`<br>Diffuse: `5b376b8eacf611664cb2bef2c064593f37ea102f2acf74867e962192bb136f74`<br>Attachment: `b9e02738ac7bc63c14ad84c3f2491316953bfcf6ff738fb920dd31fb997e51fd`<br>Normal: `e97ebfe4644b6d86b3504075b0e4cf47f1fc78e4848e78d301c64f5b628ccdf2` |
 | **出處** | `hansoul_totalwar@1.0`/beifangweisuo(`merc`), `hansoul_totalwar@1.0`/beifangweisuo(`slave`) |
 | **皮膚路徑** | `unit_models/guanning/textures/beifangwiesuo.texture` |
-| **素體子網格** | `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `toukui`: toukui, `sheath`: sheath_01 |
+| **素體子網格** | `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `toukui`: toukui |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02), `shield` (shield_01)<br>配件貼圖：`unit_models/ming/attachments/xinshiwuqi_01.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02), `sheath` (sheath_01), `shield` (shield_01)<br>配件貼圖：`unit_models/ming/attachments/xinshiwuqi_01.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `acbd7d773c7662899b1149365e5820ea0bc6fb19212ca57de0409161fb2e1018`<br>Diffuse: `2a9b146a5cc9c400ccbff5092105d80e7fa900b3d8c6941f539ec9f684d505cc`<br>Attachment: `b9e02738ac7bc63c14ad84c3f2491316953bfcf6ff738fb920dd31fb997e51fd`<br>Normal: `e97ebfe4644b6d86b3504075b0e4cf47f1fc78e4848e78d301c64f5b628ccdf2` |
 | **出處** | `hansoul_totalwar@1.0`/liaodongweisuo(`merc`) |
 | **皮膚路徑** | `unit_models/guanning/textures/liaodongwiesuo.texture` |
-| **素體子網格** | `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `toukui`: toukui, `sheath`: sheath_01 |
+| **素體子網格** | `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `toukui`: toukui |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02), `shield` (shield_01)<br>配件貼圖：`unit_models/ming/attachments/xinshiwuqi_01.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02), `sheath` (sheath_01), `shield` (shield_01)<br>配件貼圖：`unit_models/ming/attachments/xinshiwuqi_01.texture` |
 
 ---
 
@@ -56,8 +56,8 @@
 | **精準資產 SHA256** | Mesh: `acbd7d773c7662899b1149365e5820ea0bc6fb19212ca57de0409161fb2e1018`<br>Diffuse: `8e4d381cce8d48893bb7c67d4c9d91aaed6ae192f434380af428cd3009d125b5`<br>Attachment: `b9e02738ac7bc63c14ad84c3f2491316953bfcf6ff738fb920dd31fb997e51fd`<br>Normal: `68f9a26c643201c99ed23355cecceb8f29c3e0d5704a6ce6a0c7406df9c121a6` |
 | **出處** | `hansoul_totalwar@1.0`/liaodongweisuo(`slave`) |
 | **皮膚路徑** | `unit_models/guanning/textures/guanningtieqi.texture` |
-| **素體子網格** | `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `toukui`: toukui, `sheath`: sheath_01 |
+| **素體子網格** | `tou`: tou1 (+3), `shou`: shou, `xiezi`: xiezi, `mianjia`: mianjia, `toukui`: toukui |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02), `shield` (shield_01)<br>配件貼圖：`unit_models/ming/attachments/xinshiwuqi_01.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02), `sheath` (sheath_01), `shield` (shield_01)<br>配件貼圖：`unit_models/ming/attachments/xinshiwuqi_01.texture` |
 
 ---

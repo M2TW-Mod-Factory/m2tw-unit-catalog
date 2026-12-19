@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `e8499a486a414217d36dde81b876b742f6d300279f31284758bdc7d6dd0dcf3c`<br>Diffuse: `69519733bed849f9a957066f9b9e60a67bf225d88ff1c0b1a80e7e04b45c7411`<br>Attachment: `f836ef2c6cb076414a91ccfe330c0728adb60dd21242b0c2251f55668b914d38`<br>Normal: `1f481c91ed6a40c1f749d7c7eab2c18c3a9f25b35ad1017424b8d44e660ae337` |
 | **出處** | `hansoul_totalwar@1.0`/lvyingzongjia(`byzantium`), `hansoul_totalwar@1.0`/lvyingzongjia(`hre`), `hansoul_totalwar@1.0`/lvyingzongjia(`milan`), `hansoul_totalwar@1.0`/lvyingzongjia(`poland`), `hansoul_totalwar@1.0`/lvyingzongjia(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/lvyingzongjia.texture` |
-| **素體子網格** | `helmet`: Helmet_01, `head`: face_01 (+3), `foot`: foot_01, `body`: body1, `attachments5`: nozhni_01, `attachments22`: daizi_01 (+2), `attachments55`: zhuangshi_01, `limbs`: limbs_01 |
+| **素體子網格** | `helmet`: Helmet_01, `head`: face_01 (+3), `foot`: foot_01, `body`: body1, `limbs`: limbs_01 |
 | **動作清單** | `MTW2_jianK`<br>`MTW2_jianK_Primary`<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/AZAQ_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (sablia_01), `attachments22` (daizi_01, daizi_02, daizi_03), `attachments55` (zhuangshi_01)<br>配件貼圖：`unit_models/qing/textures/AZAQ_Archers.texture` |
 
 ---

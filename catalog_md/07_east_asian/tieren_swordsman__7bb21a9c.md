@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `7bb21a9c3ebb81ef8a5cb5f11f12277339f1538b36e016dec12f80901e8e63fb`<br>Diffuse: `15825552ddded491d99f023a52bbb27eca14ac761e206e0755ff22f5516fdd78`<br>Attachment: `15825552ddded491d99f023a52bbb27eca14ac761e206e0755ff22f5516fdd78`<br>Normal: `462efa36011428e02659e1588c0a854130152acbeb43b1a63474c0624d3cce26` |
 | **出處** | `hansoul_totalwar@1.0`/tieren_swordsman(`poland`), `hansoul_totalwar@1.0`/tieren_swordsman(`slave`) |
 | **皮膚路徑** | `unit_models/zheng/textures/iron_man.texture` |
-| **素體子網格** | `armour`: armour2 (+1), `helmet`: Helmet_01 (+4), `sleeve`: sleeve_02 (+1), `hnd`: hnd, `limbs`: limbs (+2), `foot`: foot_01 (+1), `yaodai`: yaodai2 (+1), `skin`: skin003 (+3), `attachments5`: nozhni_02 |
+| **素體子網格** | `armour`: armour2 (+1), `helmet`: Helmet_01 (+4), `sleeve`: sleeve_02 (+1), `hnd`: hnd, `limbs`: limbs (+2), `foot`: foot_01 (+1), `yaodai`: yaodai2 (+1), `skin`: skin003 (+3) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield_01, shield_02, shield_03), `primaryactive0` (sablia_01), `equipment0` (quiver_33, quiver_1)<br>配件貼圖：`unit_models/zheng/textures/iron_man.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield_01, shield_02, shield_03), `attachments5` (nozhni_02), `primaryactive0` (sablia_01), `equipment0` (quiver_33, quiver_1)<br>配件貼圖：`unit_models/zheng/textures/iron_man.texture` |
 
 ---

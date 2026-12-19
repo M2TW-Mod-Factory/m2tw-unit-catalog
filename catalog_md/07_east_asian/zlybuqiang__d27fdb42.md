@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `d27fdb42a131ac55cd4a4d5d856f99140589ab80cc86b024cba2d1f68d0ff117`<br>Diffuse: `d8f49a7318cf1134ed4ae5b0138e1e61ab1c2761cbe0da2ade770ab79f42b17e`<br>Attachment: `4dfaa427b03fb57a2740034f281dfa235bfed2e42556100d8081d4b235dd55d5`<br>Normal: `11a360d994c9d7e3a1be99659d4f4e19843f28635ddcccf54734a1260651cf99` |
 | **出處** | `hansoul_totalwar@1.0`/zlybuqiang(`saxons`), `hansoul_totalwar@1.0`/zlybuqiang(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/bgbb_archers.texture` |
-| **素體子網格** | `body`: body_01 (+5), `helmet`: head_01 (+1), `attachments7`: flaga_02 (+1), `head`: face_01 (+2), `attachments77`: skull |
+| **素體子網格** | `body`: body_01 (+5), `helmet`: head_01 (+1), `head`: face_01 (+2) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_05), `shield0` (heater)<br>配件貼圖：`unit_models/qing/textures/OZYL_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_05), `attachments7` (flaga_02, flaga_05), `attachments77` (skull), `shield0` (heater)<br>配件貼圖：`unit_models/qing/textures/OZYL_Archers.texture` |
 
 ---

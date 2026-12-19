@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `d2a742cc638e11f8473129efaa6296be89c8e412291a9045b06b681e8c3c47a9`<br>Diffuse: `a5ca74615feb9dccc4ce528769b6a9b07fc36c9e05a77e4af4aba77188b9b427`<br>Attachment: `c33d130b97bb3807f108c01d14851dcd84f2e55c388184381323c34528ce346f`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_helm(`denmark`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_denmark.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01, `attachments`: strap_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `d2a742cc638e11f8473129efaa6296be89c8e412291a9045b06b681e8c3c47a9`<br>Diffuse: `6a39a02c0fc9526501ed80fdcf3a22dca37ad18223d8bf8234cf2bc0a1a78ca8`<br>Attachment: `4b9de8aed00464bd6f8af0012d5da87ebfae9c8958f62c79dc8a04d39bac90ee`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_helm(`england`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_england.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01, `attachments`: strap_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `d2a742cc638e11f8473129efaa6296be89c8e412291a9045b06b681e8c3c47a9`<br>Diffuse: `3a43d0847019196d67ab2a0c42a4fc7de5db06ba8050d76aecb1e0e07332e81e`<br>Attachment: `97b0faa41f60118f1f7ac2d300ebd06d040d2adb3548c086eea2a2c9d545a7b5`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_helm(`france`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_france.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01, `attachments`: strap_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `d2a742cc638e11f8473129efaa6296be89c8e412291a9045b06b681e8c3c47a9`<br>Diffuse: `7f42b6f8ab72d40c3d809ea7fd91a4e755133627a66c7545a0fe4fb0d70610ef`<br>Attachment: `e7d93b2fe2ffa5412129ec639e6eb24c14f15e47945487186b884a027d258f80`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_helm(`hre`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_hre.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01, `attachments`: strap_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -92,9 +92,9 @@
 | **精準資產 SHA256** | Mesh: `d2a742cc638e11f8473129efaa6296be89c8e412291a9045b06b681e8c3c47a9`<br>Diffuse: `e0ff35d37495b755dfb21c954cf20e8724607cfa99eaea398fbea9f9cb2c7708`<br>Attachment: `73b9e49a2ba5b11ad5176f30a1beafc456599ccd7b60c89efceed913aaac1e37`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_helm(`normans`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_normans.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01, `attachments`: strap_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -110,9 +110,9 @@
 | **精準資產 SHA256** | Mesh: `d2a742cc638e11f8473129efaa6296be89c8e412291a9045b06b681e8c3c47a9`<br>Diffuse: `1df1e56404200785e6256aa4bdb07c43f444f203f29ae880312fec663a1703af`<br>Attachment: `7dac08db164e440407577397ac1daa73b11be0dac359cc11883d41155bd32e1e`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_helm(`saxons`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_saxons.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01, `attachments`: strap_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `d2a742cc638e11f8473129efaa6296be89c8e412291a9045b06b681e8c3c47a9`<br>Diffuse: `6eea55ace0a9faee422a5bece72927c714f71e1e1ef95c556f63c31057928d0d`<br>Attachment: `04f704bb5832917bba38191c99f1a661c753cacfdbd0a7984c2b7cbff5da4fc5`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_helm(`scotland`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_scotland.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01, `attachments`: strap_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -146,8 +146,8 @@
 | **精準資產 SHA256** | Mesh: `d2a742cc638e11f8473129efaa6296be89c8e412291a9045b06b681e8c3c47a9`<br>Diffuse: `6a39a02c0fc9526501ed80fdcf3a22dca37ad18223d8bf8234cf2bc0a1a78ca8`<br>Attachment: `e059302dc2dd8f62bb194a0a071bda755f649456587d88f881dfe00d12b059f6`<br>Normal: `a67ca6fce060a6866932ea844617f4f023738546f99b0800c14fa688060861a7` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_smalander(`england`) |
 | **皮膚路徑** | `unit_models/_units/kuerassiere_late/textures/kuerassiere_late_england.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01, `attachments`: strap_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `buegel`: buegel, `stiefel`: Stiefel_01, `helmet`: Helmet_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england_smalander.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag), `attachments` (strap_01)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england_smalander.texture` |
 
 ---

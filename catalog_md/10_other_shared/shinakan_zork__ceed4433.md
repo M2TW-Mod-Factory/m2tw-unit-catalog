@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ceed443306a59fe362ef1d5b1f0741acd405185a431d14b9ad84ebcff033ae75`<br>Diffuse: `13ee485983a26b09ae9aab97bb4b8562d79bee957d3088ae6cd8fd6e110ae037`<br>Attachment: `c964a29fb35425a446bd374a0b6b7e35cd961266c68387bbd20f62e872b8b654`<br>Normal: `e6c8457696129d607dedc645ab5da0eb6a63a917ee3973b7de082a592c8ca250` |
 | **出處** | `dlv_ext@6.2`/shinakan_zork(`armenia`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_light_padded_armenia.texture` |
-| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments3`: accessories_01 |
+| **素體子網格** | `body`: body_01 (+2), `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+2), `hands`: hands_01 (+1), `legs`: legs_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 140 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (short spear_23), `primaryactive1` (short spear_24), `shield0` (small round plain_83, small round plain_84, small round plain_85, small round plain_86, small round plain_87, small round plain_88, small round plain_89, small round plain_90, small round plain_91, small round plain_92)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_armenia_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01), `primaryactive0` (short spear_23), `primaryactive1` (short spear_24), `shield0` (small round plain_83, small round plain_84, small round plain_85, small round plain_86, small round plain_87, small round plain_88, small round plain_89, small round plain_90, small round plain_91, small round plain_92)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_armenia_diff.texture` |
 
 ---

@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `eef92568953d7e2ff8e1030af1960b8f8a2124af9a869703d927007f2584a393`<br>Diffuse: `48ffa17427b244184f207e4a08a80d4043692b8d769ecf791d2caf52ecdbb1d6`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `169271269d8e4a44ec36365fe6df4198b288c584f2e9654db57717c90d8fe30d` |
 | **出處** | `1648_thirty_years_of_war@2.0`/officer_mounted(`hungary`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug3_hungary.texture` |
-| **素體子網格** | `head`: head_05, `legs`: Legs_01, `attachments1`: strap_01, `body`: Body_02, `stiefel`: Stiefel_01, `hands`: gloves_01, `helmet`: Helmet_04, `buegel`: buegel |
+| **素體子網格** | `head`: head_05, `legs`: Legs_01, `body`: Body_02, `stiefel`: Stiefel_01, `hands`: gloves_01, `helmet`: Helmet_04, `buegel`: buegel |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 71 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 84 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (saeble_secondary)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (strap_01), `primaryactive0` (saeble_secondary)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `eef92568953d7e2ff8e1030af1960b8f8a2124af9a869703d927007f2584a393`<br>Diffuse: `c9ca3a3be1641307f12b3d68d076e934335a76e43a4da95ba6901b9b814302d9`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `169271269d8e4a44ec36365fe6df4198b288c584f2e9654db57717c90d8fe30d` |
 | **出處** | `1648_thirty_years_of_war@2.0`/officer_mounted(`poland`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug3_poland.texture` |
-| **素體子網格** | `head`: head_05, `legs`: Legs_01, `attachments1`: strap_01, `body`: Body_02, `stiefel`: Stiefel_01, `hands`: gloves_01, `helmet`: Helmet_04, `buegel`: buegel |
+| **素體子網格** | `head`: head_05, `legs`: Legs_01, `body`: Body_02, `stiefel`: Stiefel_01, `hands`: gloves_01, `helmet`: Helmet_04, `buegel`: buegel |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 71 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 84 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (saeble_secondary)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (strap_01), `primaryactive0` (saeble_secondary)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -56,8 +56,8 @@
 | **精準資產 SHA256** | Mesh: `eef92568953d7e2ff8e1030af1960b8f8a2124af9a869703d927007f2584a393`<br>Diffuse: `b1dbc4e0de2d0c30c1d0bda99667c41b338fb930609952b6c4d5d5d7e0a33f57`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `169271269d8e4a44ec36365fe6df4198b288c584f2e9654db57717c90d8fe30d` |
 | **出處** | `1648_thirty_years_of_war@2.0`/officer_mounted(`russia`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug3_russia.texture` |
-| **素體子網格** | `head`: head_05, `legs`: Legs_01, `attachments1`: strap_01, `body`: Body_02, `stiefel`: Stiefel_01, `hands`: gloves_01, `helmet`: Helmet_04, `buegel`: buegel |
+| **素體子網格** | `head`: head_05, `legs`: Legs_01, `body`: Body_02, `stiefel`: Stiefel_01, `hands`: gloves_01, `helmet`: Helmet_04, `buegel`: buegel |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 71 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 84 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (saeble_secondary)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (strap_01), `primaryactive0` (saeble_secondary)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---

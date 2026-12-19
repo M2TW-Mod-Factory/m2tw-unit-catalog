@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `923ac0992dcbef5e19d5f2bd2556079316933f8964febbe7d02cf088646a40e3`<br>Diffuse: `d77798e7e3bca1940cf25e2052692b1f7a091e4187260fa9b6f7cdfb7932f88b`<br>Attachment: `d77798e7e3bca1940cf25e2052692b1f7a091e4187260fa9b6f7cdfb7932f88b`<br>Normal: `2025580f85e20f3a7b2efce9b92a553038547e975546c1698c0a4845714cdb65` |
 | **出處** | `bellum_crucis@7.0`/bc_euro_captain_macdougal(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_scozzesi_macdougal.texture` |
-| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth (+1), `fodero`: fodero, `helmet`: helmet_01 (+1) |
+| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth (+1), `helmet`: helmet_01 (+1) |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 206 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `primaryactive0` (claymore_65)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_macdougal.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `fodero` (fodero), `primaryactive0` (claymore_65)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_macdougal.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `923ac0992dcbef5e19d5f2bd2556079316933f8964febbe7d02cf088646a40e3`<br>Diffuse: `69a1ba3f09a93fe9f51b09c4b8d71bcc9303d392237e81590ae2c525af5df70d`<br>Attachment: `69a1ba3f09a93fe9f51b09c4b8d71bcc9303d392237e81590ae2c525af5df70d`<br>Normal: `cc70246bc2ede17bc2ca5520735fdcdfa86e80ea74e25b34a875dbec005c0ea1` |
 | **出處** | `bellum_crucis@7.0`/bc_euro_captain_mackenzie(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_scozzesi_mackenzie.texture` |
-| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth (+1), `fodero`: fodero, `helmet`: helmet_01 (+1) |
+| **素體子網格** | `body`: body_chainmail_01, `legs`: Legs_chainmail, `attachments3`: teeth (+1), `helmet`: helmet_01 (+1) |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 206 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `primaryactive0` (claymore_65)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_mackenzie.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (targe_116), `fodero` (fodero), `primaryactive0` (claymore_65)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scozzesi_mackenzie.texture` |
 
 ---

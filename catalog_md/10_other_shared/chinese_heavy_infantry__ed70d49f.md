@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ed70d49ff1f1624b3644780fb1bf1ade4addb7f401fd1edcf6292c897af11f0f`<br>Diffuse: `ae2795ea164c59910406ce436ae1d9165dc9e681fa67fd689c8c92b6e8888fa6`<br>Attachment: `c3aa411aacc464cedfe9945be4bade6387b30453329b7281d17938b1172f390e`<br>Normal: `7c126f0ae303ccf14eef40cc582253bfd06c03a82052535c182417d6ada12b57` |
 | **出處** | `rocss_m2ex@1.00`/chinese_heavy_infantry(`merc`), `rocss_m2ex@1.00`/chinese_heavy_infantry(`mongols`), `rocss_m2ex@1.00`/chinese_heavy_infantry(`timurids`), `rocss_uno@1.0`/chinese_heavy_infantry(`merc`), `rocss_uno@1.0`/chinese_heavy_infantry(`mongols`), `rocss_uno@1.0`/chinese_heavy_infantry(`timurids`) |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/elite_chinese.texture` |
-| **素體子網格** | `limbs`: limbs, `head`: head_4 (+3), `shenti`: shenti (+3), `handfeet`: handfeet, `toukui`: toukui (+1), `coif`: coif2, `attachments1`: cloak_02 (+1), `attachments2`: face_1 (+1) |
+| **素體子網格** | `limbs`: limbs, `head`: head_4 (+3), `shenti`: shenti (+3), `handfeet`: handfeet, `toukui`: toukui (+1), `coif`: coif2, `attachments2`: face_1 (+1) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 201 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (bulava_06, bulava_05, bulava_07, bulava_04, bulava_03, bulava_02, bulava_01), `shield0` (hi_shield_01, hi_shield_01.001, hi_shield_01.002)<br>配件貼圖：`unit_models/_Units/rocm/textures/elite_chinese_infantry_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (cloak_02, cloak_01), `primaryactive0` (bulava_06, bulava_05, bulava_07, bulava_04, bulava_03, bulava_02, bulava_01), `shield0` (hi_shield_01, hi_shield_01.001, hi_shield_01.002)<br>配件貼圖：`unit_models/_Units/rocm/textures/elite_chinese_infantry_att.texture` |
 
 ---

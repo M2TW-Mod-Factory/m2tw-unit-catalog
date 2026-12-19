@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `996442cb98acd811785645112dd34845cf63ec606ff993c47f4f3602a9ec90ad`<br>Diffuse: `697472f06db6cfa3d9072ae97c705f6b958b3465e4e6fa9332e6bded2bc0fae2`<br>Attachment: `697472f06db6cfa3d9072ae97c705f6b958b3465e4e6fa9332e6bded2bc0fae2`<br>Normal: `f7c1252c9bb98ad301905af3c0c6a62b287a74268a6b9e741a9bcec827dd0e3b` |
 | **出處** | `hansoul_totalwar@1.0`/manqingqinwang(`byzantium`), `hansoul_totalwar@1.0`/manqingqinwang(`merc`), `hansoul_totalwar@1.0`/manqingqinwang(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/manqingqinwang.texture` |
-| **素體子網格** | `maozi`: maozi, `xiezi`: xiezi, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001, `attachments5`: nozhni_01, `shenti`: shenti |
+| **素體子網格** | `maozi`: maozi, `xiezi`: xiezi, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001, `shenti`: shenti |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/manqingqinwang.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/manqingqinwang.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `31580527915403079b3a56c2105b9cc0320c06670e1c12a7a5863185b0d12649`<br>Diffuse: `98ca26a46f1f20e01803883572cff4f692daeca9ea49962310c5e5a55c547efc`<br>Attachment: `832a0227ad35289feb2d0015bd042c39865a50907310170863fc3283c8bcf878`<br>Normal: `3bc69ad15242c464bb9c2ce1de9af8900269c2620ad16c56f7f63733a1c192dd` |
 | **出處** | `tsardoms@3.0.15`/ragusan_pikemen_ug1(`ragusa`), `tsardoms@3.0.15`/ragusan_pikemen_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/knights/textures/latin_crossbowmen_ug1.texture` |
-| **素體子網格** | `legs`: legs_01 (+1), `body`: body_1 (+3), `attachments8`: lent01, `head`: head03 (+3), `attachments54`: ovratnik, `attachments756`: bag, `helmet`: barbuta1 (+4) |
+| **素體子網格** | `legs`: legs_01 (+1), `body`: body_1 (+3), `head`: head03 (+3), `helmet`: barbuta1 (+4) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Non_Shield_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment1` (satchle), `crossbow` (crossbow), `primaryactive0` (Pike3, Pike2)<br>配件貼圖：`unit_models/_Units/Knights/attachments/latin_crossbowmen_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment1` (satchle), `attachments8` (lent01), `attachments54` (ovratnik), `crossbow` (crossbow), `attachments756` (bag), `primaryactive0` (Pike3, Pike2)<br>配件貼圖：`unit_models/_Units/Knights/attachments/latin_crossbowmen_ug1_att.texture` |
 
 ---

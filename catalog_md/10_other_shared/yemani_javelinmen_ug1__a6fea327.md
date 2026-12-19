@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a6fea3274b06c379390be8f78bee70cc3201ce95b7329bab5ced0f9f9fb2f152`<br>Diffuse: `219076eb46abca1796aedc7621da6692666f23e8db8d48b50821a770dfe01a68`<br>Attachment: `db22cb0d77f4124e6fe1bef31e2f82bb9625fa1c73c09293cbf9d11decc976d1`<br>Normal: `e6c8457696129d607dedc645ab5da0eb6a63a917ee3973b7de082a592c8ca250` |
 | **出處** | `dlv_ext@6.2`/yemani_javelinmen_ug1(`hedjaz`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_light_padded_timurids.texture` |
-| **素體子網格** | `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+3), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments1`: accessories_01, `body`: padded_body_04 (+2), `attachments2`: attatchment01 (+2) |
+| **素體子網格** | `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+3), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `body`: padded_body_04 (+2) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword secondary_2), `secondaryactive1` (sword secondary_6, sword secondary_7, sword secondary_8), `primaryactive0` (javelin_29), `primaryactive1` (javelin_30), `shield0` (oval_89, oval_90, oval_91, oval_92, oval_93)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_timurids_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_01), `attachments2` (attatchment01, attatchment02, attatchment03), `secondaryactive0` (sword secondary_2), `secondaryactive1` (sword secondary_6, sword secondary_7, sword secondary_8), `primaryactive0` (javelin_29), `primaryactive1` (javelin_30), `shield0` (oval_89, oval_90, oval_91, oval_92, oval_93)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_timurids_diff.texture` |
 
 ---

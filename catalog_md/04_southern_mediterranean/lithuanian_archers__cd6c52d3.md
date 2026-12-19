@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `cd6c52d3fa056b08a03fe6a10df106fbdf2a5d8eb7f693d0f1f6fd0f8da88df5`<br>Diffuse: `bf0c513b788f7bb7ab1ea1b8003558faf7d77e83fa427615f756a58496fc72ba`<br>Attachment: `8d5b3edcf6af149a26ac970157674f7191526b7a74a844c1c00b64b79f5eff3d`<br>Normal: `32ec967e394469ddce6b079cbfd922dc5df9507899bc1416cd14ec5f2c1569a7` |
 | **出處** | `dlv_ext@6.2`/lithuanian_archers(`lit`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/lithuanian_archers/mtw2_az_body_suit_arrow.texture` |
-| **素體子網格** | `arms`: arms_Lmail_01 (+3), `body`: L_mail_body_01 (+2), `hands`: hands_06, `legs`: legs_02 (+1), `head`: head_helmet_long _hair_01 (+3), `helmet`: helmet_01 (+2), `attachments1`: Plane01 |
+| **素體子網格** | `arms`: arms_Lmail_01 (+3), `body`: L_mail_body_01 (+2), `hands`: hands_06, `legs`: legs_02 (+1), `head`: head_helmet_long _hair_01 (+3), `helmet`: helmet_01 (+2) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (side quiver_83, side quiver_84, side quiver_85), `secondaryactive0` (sword primary_0, sword primary_1), `primaryactive1` (cav self bow_61), `primaryactive0` (cav self bow_60)<br>配件貼圖：`unit_models/_Units/Lithuania/lithuanian_archers/Final Aztec_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `equipment0` (side quiver_83, side quiver_84, side quiver_85), `secondaryactive0` (sword primary_0, sword primary_1), `primaryactive1` (cav self bow_61), `primaryactive0` (cav self bow_60)<br>配件貼圖：`unit_models/_Units/Lithuania/lithuanian_archers/Final Aztec_merc_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `cd6c52d3fa056b08a03fe6a10df106fbdf2a5d8eb7f693d0f1f6fd0f8da88df5`<br>Diffuse: `bf0c513b788f7bb7ab1ea1b8003558faf7d77e83fa427615f756a58496fc72ba`<br>Attachment: `0e5f17116c7a5b70120d43f4adc6dbdb859247be238dd4b625e60eb0f93a7e3d`<br>Normal: `32ec967e394469ddce6b079cbfd922dc5df9507899bc1416cd14ec5f2c1569a7` |
 | **出處** | `dlv_ext@6.2`/lithuanian_archers(`lit`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/lithuanian_archers/mtw2_az_body_suit_arrow.texture` |
-| **素體子網格** | `arms`: arms_Lmail_01 (+3), `body`: L_mail_body_01 (+2), `hands`: hands_06, `legs`: legs_02 (+1), `head`: head_helmet_long _hair_01 (+3), `helmet`: helmet_01 (+2), `attachments1`: Plane01 |
+| **素體子網格** | `arms`: arms_Lmail_01 (+3), `body`: L_mail_body_01 (+2), `hands`: hands_06, `legs`: legs_02 (+1), `head`: head_helmet_long _hair_01 (+3), `helmet`: helmet_01 (+2) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (side quiver_83, side quiver_84, side quiver_85), `secondaryactive0` (sword primary_0, sword primary_1), `primaryactive1` (cav self bow_61), `primaryactive0` (cav self bow_60)<br>配件貼圖：`unit_models/_Units/Lithuania/lithuanian_archers/Final Aztec_aztecs_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `equipment0` (side quiver_83, side quiver_84, side quiver_85), `secondaryactive0` (sword primary_0, sword primary_1), `primaryactive1` (cav self bow_61), `primaryactive0` (cav self bow_60)<br>配件貼圖：`unit_models/_Units/Lithuania/lithuanian_archers/Final Aztec_aztecs_diff.texture` |
 
 ---

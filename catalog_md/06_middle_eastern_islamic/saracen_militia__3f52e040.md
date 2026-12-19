@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `3f52e0402ce5766bfaa769052e4d08d671be67bb823e4081a88586c0f3a27cdc`<br>Diffuse: `9a39daa0a17118ea3ac6b679a96c4e9dc1e4f838914dbecb202a39ec42ff127c`<br>Attachment: `38814840d59a5fc339a31ae6bd438bb412890e67823cf94022327a534d3745dd`<br>Normal: `4f011e183ed6885480a9f721d9a288fa25a1e193cf51d9387beb9f274526e84d` |
 | **出處** | `sship@0.99b3`/saracen_militia(`egypt`) |
 | **皮膚路徑** | `unit_models/_units/khwarezm/textures/saracen_egypt_m.texture` |
-| **素體子網格** | `hands`: hands_01, `body`: body_01 (+4), `head`: head_01 (+10), `legs`: legs_01 (+3), `attachments`: accessories_01 (+1), `foulard`: foulard_01 (+1) |
+| **素體子網格** | `hands`: hands_01, `body`: body_01 (+4), `head`: head_01 (+10), `legs`: legs_01 (+3), `foulard`: foulard_01 (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (roundarab_4, roundarab_5, roundarab_6, afghan_round_01, afghan_round_02, afghan_round_03), `primaryactive0` (spear_01, spear_02)<br>配件貼圖：`unit_models/_Units/khwarezm/textures/saracen_shields_moors.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (roundarab_4, roundarab_5, roundarab_6, afghan_round_01, afghan_round_02, afghan_round_03), `primaryactive0` (spear_01, spear_02), `attachments` (accessories_01, accessories_02)<br>配件貼圖：`unit_models/_Units/khwarezm/textures/saracen_shields_moors.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `3f52e0402ce5766bfaa769052e4d08d671be67bb823e4081a88586c0f3a27cdc`<br>Diffuse: `7ef475f89fdc7da1c294c655b4537a4db8cfe95111da5a8f886641ab9c6e87e2`<br>Attachment: `38814840d59a5fc339a31ae6bd438bb412890e67823cf94022327a534d3745dd`<br>Normal: `4f011e183ed6885480a9f721d9a288fa25a1e193cf51d9387beb9f274526e84d` |
 | **出處** | `sship@0.99b3`/saracen_militia(`moors`) |
 | **皮膚路徑** | `unit_models/_units/khwarezm/textures/saracen_moors_m.texture` |
-| **素體子網格** | `hands`: hands_01, `body`: body_01 (+4), `head`: head_01 (+10), `legs`: legs_01 (+3), `attachments`: accessories_01 (+1), `foulard`: foulard_01 (+1) |
+| **素體子網格** | `hands`: hands_01, `body`: body_01 (+4), `head`: head_01 (+10), `legs`: legs_01 (+3), `foulard`: foulard_01 (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (roundarab_4, roundarab_5, roundarab_6, afghan_round_01, afghan_round_02, afghan_round_03), `primaryactive0` (spear_01, spear_02)<br>配件貼圖：`unit_models/_Units/khwarezm/textures/saracen_shields_moors.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (roundarab_4, roundarab_5, roundarab_6, afghan_round_01, afghan_round_02, afghan_round_03), `primaryactive0` (spear_01, spear_02), `attachments` (accessories_01, accessories_02)<br>配件貼圖：`unit_models/_Units/khwarezm/textures/saracen_shields_moors.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `3f52e0402ce5766bfaa769052e4d08d671be67bb823e4081a88586c0f3a27cdc`<br>Diffuse: `05756c96391dfd50e2991ae4591b2b09fd7e051823c54d08fbc4e97594214969`<br>Attachment: `38814840d59a5fc339a31ae6bd438bb412890e67823cf94022327a534d3745dd`<br>Normal: `4f011e183ed6885480a9f721d9a288fa25a1e193cf51d9387beb9f274526e84d` |
 | **出處** | `sship@0.99b3`/saracen_militia(`turks`) |
 | **皮膚路徑** | `unit_models/_units/khwarezm/textures/saracen_seldj_m.texture` |
-| **素體子網格** | `hands`: hands_01, `body`: body_01 (+4), `head`: head_01 (+10), `legs`: legs_01 (+3), `attachments`: accessories_01 (+1), `foulard`: foulard_01 (+1) |
+| **素體子網格** | `hands`: hands_01, `body`: body_01 (+4), `head`: head_01 (+10), `legs`: legs_01 (+3), `foulard`: foulard_01 (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (roundarab_4, roundarab_5, roundarab_6, afghan_round_01, afghan_round_02, afghan_round_03), `primaryactive0` (spear_01, spear_02)<br>配件貼圖：`unit_models/_Units/khwarezm/textures/saracen_shields_moors.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (roundarab_4, roundarab_5, roundarab_6, afghan_round_01, afghan_round_02, afghan_round_03), `primaryactive0` (spear_01, spear_02), `attachments` (accessories_01, accessories_02)<br>配件貼圖：`unit_models/_Units/khwarezm/textures/saracen_shields_moors.texture` |
 
 ---

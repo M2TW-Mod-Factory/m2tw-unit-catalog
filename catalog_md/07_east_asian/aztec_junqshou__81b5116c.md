@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `81b5116c47f70d821553c129ed5b19c6058a0c6d28d4e84244cdf11b3cf0bbaf`<br>Diffuse: `efaef8859075b8c465f9b3df7fbaf37037d8aa0ea64849339afd6e95307b91be`<br>Attachment: `e05d8fe80dda8f56af1e5708c0346e3d11446cacb6d51a0a1936a4a58439efed`<br>Normal: `9fdf43bad13999a15b016a4e86bf4286b68408c35e62ce2aad587ce64cc692d9` |
 | **出處** | `sigh_of_empire@1.0`/aztec_junqshou(`aztecs`), `sigh_of_empire@1.0`/aztec_junqshou(`merc`), `sigh_of_empire@1.0`/aztec_junqshou(`slave`) |
 | **皮膚路徑** | `unit_models/_units/jp/textures/jap_bravewq.texture` |
-| **素體子網格** | `beibao`: beibao, `shuihu`: shuihu, `pugai`: pugai, `head`: head_01 (+4), `jianzhang`: jianzhang, `kuzi`: kuzi, `zhifu`: zhifu, `kouzi`: kouzi, `cidao`: cidao, `limbs`: limbs1, `bangtui`: bangtui, `attachments55`: zhuangshi_02 (+2), `zidanhe`: zidanhe, `maozi`: maozi |
+| **素體子網格** | `beibao`: beibao, `shuihu`: shuihu, `pugai`: pugai, `head`: head_01 (+4), `jianzhang`: jianzhang, `kuzi`: kuzi, `zhifu`: zhifu, `kouzi`: kouzi, `cidao`: cidao, `limbs`: limbs1, `bangtui`: bangtui, `zidanhe`: zidanhe, `maozi`: maozi |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 154 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (big_flag)<br>配件貼圖：`unit_models/_Units/jp/textures/jap_qishous.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments55` (zhuangshi_02, zhuangshi_04, zhuangshi_03), `primaryactive0` (big_flag)<br>配件貼圖：`unit_models/_Units/jp/textures/jap_qishous.texture` |
 
 ---

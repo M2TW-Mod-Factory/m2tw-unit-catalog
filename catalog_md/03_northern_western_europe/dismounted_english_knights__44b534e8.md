@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `44b534e80d0318753d3f21e88e6abc59d4f1b6f8b76132644e32e1a0da7bbbaf`<br>Diffuse: `533f43668792f9b97950d574338b5ee41246ba0347a65925bb7624503bfdb629`<br>Attachment: `aed5ea91eb801a0348924fd0bd6b1eef1154ed906621eb694b1b62c1742f3a86`<br>Normal: `c18a31013397040fea9dcc4f4ec45a84e10bc65f93dc0bd7f73874ec374f680b` |
 | **出處** | `bellum_crucis@7.0`/dismounted_english_knights(`england`) |
 | **皮膚路徑** | `unit_models/inglesi/textures/mtw2_bc_transl_england.texture` |
-| **素體子網格** | `body`: Body 01 (+2), `arms`: Arms 01 (+2), `hands`: Hands_01 (+1), `legs`: Legs 01 (+2), `attachments1`: Object01 (+3), `attachments2`: Cintura_01 (+1), `head`: head_01 (+3), `teeth`: teeth, `helmet`: Helm_01 (+1) |
+| **素體子網格** | `body`: Body 01 (+2), `arms`: Arms 01 (+2), `hands`: Hands_01 (+1), `legs`: Legs 01 (+2), `head`: head_01 (+3), `teeth`: teeth, `helmet`: Helm_01 (+1) |
 | **動作清單** | `MTW2_Slow_2H_Axe` (`default`, `run`)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (poleaxe_51, poleaxe_52), `primaryactive1` (poleaxe_53, poleaxe_54)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_england_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Object01, Object02, Object03, Object04), `attachments2` (Cintura_01, Cintura_02 ), `primaryactive0` (poleaxe_51, poleaxe_52), `primaryactive1` (poleaxe_53, poleaxe_54)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_england_diff.texture` |
 
 ---

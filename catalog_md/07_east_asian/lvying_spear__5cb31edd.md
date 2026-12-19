@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `5cb31edd9eb1d6d423b8c3bbf74a2ffe40b658643b9eb9b2694fb90381ddd34b`<br>Diffuse: `6f8660a6dfa60c7856ca1438baf7c1e8f2d0bfbafc6357c7c6591f7885a6fec6`<br>Attachment: `f836ef2c6cb076414a91ccfe330c0728adb60dd21242b0c2251f55668b914d38`<br>Normal: `0f29f947424b4ae5386200e56b5013c4baf0bd44bb18497c9b6396e6cda8545e` |
 | **出處** | `sigh_of_empire@1.0`/lvying_spear(`byzantium`) |
 | **皮膚路徑** | `unit_models/_units/lvying/textures/chao_lvying_infantry.texture` |
-| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `attachments22`: daizi_02 (+2), `body`: body1 (+1), `belt`: belt_02 (+1), `plane`: Plane_01, `helmet`: Helmet_02 |
+| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `body`: body1 (+1), `belt`: belt_02 (+1), `plane`: Plane_01, `helmet`: Helmet_02 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02, sablia_03)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments22` (daizi_02, daizi_01, daizi_03), `primaryactive0` (sablia_01, sablia_02, sablia_03)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `5cb31edd9eb1d6d423b8c3bbf74a2ffe40b658643b9eb9b2694fb90381ddd34b`<br>Diffuse: `3cdb88a91f9c1c7bc5f48e4109225a94ad85114338f7a97914fec53e0de95df6`<br>Attachment: `f836ef2c6cb076414a91ccfe330c0728adb60dd21242b0c2251f55668b914d38`<br>Normal: `0f29f947424b4ae5386200e56b5013c4baf0bd44bb18497c9b6396e6cda8545e` |
 | **出處** | `sigh_of_empire@1.0`/lvying_spear(`egypt`), `sigh_of_empire@1.0`/lvying_spear(`slave`), `sigh_of_empire@1.0`/lvying_spear(`timurids`), `sigh_of_empire@1.0`/lvying_spear(`turks`) |
 | **皮膚路徑** | `unit_models/_units/lvying/textures/qing_lvying_infantry.texture` |
-| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `attachments22`: daizi_02 (+2), `body`: body1 (+1), `belt`: belt_02 (+1), `plane`: Plane_01, `helmet`: Helmet_02 |
+| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `body`: body1 (+1), `belt`: belt_02 (+1), `plane`: Plane_01, `helmet`: Helmet_02 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02, sablia_03)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments22` (daizi_02, daizi_01, daizi_03), `primaryactive0` (sablia_01, sablia_02, sablia_03)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `5cb31edd9eb1d6d423b8c3bbf74a2ffe40b658643b9eb9b2694fb90381ddd34b`<br>Diffuse: `2231b1a9d4c50c97925ff9b89ce6859f120d42401903708bc631fd199123cf3b`<br>Attachment: `f836ef2c6cb076414a91ccfe330c0728adb60dd21242b0c2251f55668b914d38`<br>Normal: `0f29f947424b4ae5386200e56b5013c4baf0bd44bb18497c9b6396e6cda8545e` |
 | **出處** | `sigh_of_empire@1.0`/lvying_spear(`mongols`) |
 | **皮膚路徑** | `unit_models/_units/lvying/textures/meng_lvying_infantry.texture` |
-| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `attachments22`: daizi_02 (+2), `body`: body1 (+1), `belt`: belt_02 (+1), `plane`: Plane_01, `helmet`: Helmet_02 |
+| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `body`: body1 (+1), `belt`: belt_02 (+1), `plane`: Plane_01, `helmet`: Helmet_02 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02, sablia_03)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments22` (daizi_02, daizi_01, daizi_03), `primaryactive0` (sablia_01, sablia_02, sablia_03)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip.texture` |
 
 ---
 
@@ -86,8 +86,8 @@
 | **精準資產 SHA256** | Mesh: `5cb31edd9eb1d6d423b8c3bbf74a2ffe40b658643b9eb9b2694fb90381ddd34b`<br>Diffuse: `fa2222da0339fe419297b1513da812dbcba29485e46a18b4675c657ce85eb50f`<br>Attachment: `f836ef2c6cb076414a91ccfe330c0728adb60dd21242b0c2251f55668b914d38`<br>Normal: `0f29f947424b4ae5386200e56b5013c4baf0bd44bb18497c9b6396e6cda8545e` |
 | **出處** | `sigh_of_empire@1.0`/lvying_spear(`moors`) |
 | **皮膚路徑** | `unit_models/_units/lvying/textures/qing_lvying_infantry_red.texture` |
-| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `attachments22`: daizi_02 (+2), `body`: body1 (+1), `belt`: belt_02 (+1), `plane`: Plane_01, `helmet`: Helmet_02 |
+| **素體子網格** | `head`: face_01 (+3), `foot`: foot_01, `body`: body1 (+1), `belt`: belt_02 (+1), `plane`: Plane_01, `helmet`: Helmet_02 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_jump_attack` 等 139 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02, sablia_03)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments22` (daizi_02, daizi_01, daizi_03), `primaryactive0` (sablia_01, sablia_02, sablia_03)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip.texture` |
 
 ---

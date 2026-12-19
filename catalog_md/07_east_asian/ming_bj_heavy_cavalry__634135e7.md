@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `634135e7bb2d91dda6eedc91e6afd1bf2fcd8df6839579247bee0b83b83f40a2`<br>Diffuse: `36112bcaf059eb00e991a597cfaa51ffadc768b10b872cfcf85ac24108c83766`<br>Attachment: `c89ad2f92962359819c7b326266405ee48102b606d70793153f25fb4069ae778`<br>Normal: `8a7446ec95b59e16c0e3d373f28777de904a3e63335aff40246a8ca0df47610f` |
 | **出處** | `hansoul_totalwar@1.0`/ming_bj_heavy_cavalry(`merc`), `hansoul_totalwar@1.0`/ming_bj_heavy_cavalry(`slave`) |
 | **皮膚路徑** | `unit_models/ming/textures/ming_bj_heavy_cavalry.texture` |
-| **素體子網格** | `tou`: tou1 (+3), `band`: band3 (+2), `hnd`: hnd, `leg`: leg3 (+2), `sleeve`: sleeve_01 (+1), `helmet`: Helmet_01, `armour`: armour2 (+2), `huxinjing`: huxinjing_01 (+1), `sheath`: sheath_01, `huxiang`: huxiang1 (+2), `madeng`: madeng_01, `attachments7`: flaga_02 (+1) |
+| **素體子網格** | `tou`: tou1 (+3), `band`: band3 (+2), `hnd`: hnd, `leg`: leg3 (+2), `sleeve`: sleeve_01 (+1), `helmet`: Helmet_01, `armour`: armour2 (+2), `huxinjing`: huxinjing_01 (+1), `huxiang`: huxiang1 (+2), `madeng`: madeng_01 |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `primaryactive0` (spear_02), `shield` (shield_01)<br>配件貼圖：`unit_models/ming/attachments/xinshiwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sablia_01), `sheath` (sheath_01), `primaryactive0` (spear_02), `attachments7` (flaga_02, flaga_05), `shield` (shield_01)<br>配件貼圖：`unit_models/ming/attachments/xinshiwuqi.texture` |
 
 ---

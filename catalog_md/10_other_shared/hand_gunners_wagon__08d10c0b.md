@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `08d10c0bec9342ff134f75ef8f6cbd2497316e423bbb3e58633979b57664a979`<br>Diffuse: `c8738b6911dbd7740c16da1b236bfe9265d350e956b6b4d638f8b5f0457da115`<br>Attachment: `8bc2e963b80d2dce5da9a2dfa8288f13ea50eaef31e4e3baa47d1a5cff95e5ec`<br>Normal: `b2ad38ff4015ef288df0cca738785e4cb2fe3266465d188fe505003ad8e2bd3a` |
 | **出處** | `roc_lma_ix@1.0`/hand_gunners_wagon(`merc`), `roc_lma_ix@1.0`/hand_gunners_wagon(`slave`), `rocss_uno@1.0`/hand_gunners_wagon(`merc`), `rocss_uno@1.0`/hand_gunners_wagon(`slave`) |
 | **皮膚路徑** | `unit_models/_units/banzai/tevton_pikemen_padded.texture` |
-| **素體子網格** | `arms`: arms_Lmail_01 (+3), `body`: L_mail_body_01 (+2), `hands`: hands_06, `legs`: legs_02 (+1), `head`: head_helmet_long _hair_01 (+3), `helmet`: helmet_01 (+4), `attachments1`: Plane01 |
+| **素體子網格** | `arms`: arms_Lmail_01 (+3), `body`: L_mail_body_01 (+2), `hands`: hands_06, `legs`: legs_02 (+1), `head`: head_helmet_long _hair_01 (+3), `helmet`: helmet_01 (+4) |
 | **動作清單** | `MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項)<br>`MTW2_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword primary_0, sword primary_1), `equipment20` (powderhorn_46, powderhorn_47), `primaryactive0` (arquebus_32)<br>配件貼圖：`unit_models/_units/banzai/tevt_late_cavalry_stuff_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `secondaryactive0` (sword primary_0, sword primary_1), `equipment20` (powderhorn_46, powderhorn_47), `primaryactive0` (arquebus_32)<br>配件貼圖：`unit_models/_units/banzai/tevt_late_cavalry_stuff_diff.texture` |
 
 ---

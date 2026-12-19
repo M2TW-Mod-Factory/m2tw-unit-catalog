@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `b2d49da2bbcf1d7edcfc59274b00d32253c793c5092221d1caee7f165f88e657`<br>Diffuse: `b75b342e30fdd49415a31e6a7501b14cec85c1a595062ce565710994344c0006`<br>Attachment: `b75b342e30fdd49415a31e6a7501b14cec85c1a595062ce565710994344c0006`<br>Normal: `7d93f3baa38ad4fe3d4039c11b12db779f5b59c1ef2a784f8f073c0d89cbd6e3` |
 | **出處** | `bellum_crucis@7.0`/crimean_goths(`merc`) |
 | **皮膚路徑** | `unit_models/lithuania/textures/crimean_goths.texture` |
-| **素體子網格** | `hands`: hands_01, `legs`: legs_02 (+1), `headprotection`: headprotection_01, `attachments3`: accessories_01, `helmet`: helmet_01 (+1), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01, `body`: L_mail_body_01 (+3) |
+| **素體子網格** | `hands`: hands_01, `legs`: legs_02 (+1), `headprotection`: headprotection_01, `helmet`: helmet_01 (+1), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01, `body`: L_mail_body_01 (+3) |
 | **動作清單** | `MTW2_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 194 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (1h axe primary_14), `shield0` (afghan_round_01 , afghan_round_02 , afghan_round_03 , afghan_round_04 , afghan_round_05 )<br>配件貼圖：`unit_models/lithuania/textures/crimean_goths.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (1h axe primary_14), `attachments3` (accessories_01), `shield0` (afghan_round_01 , afghan_round_02 , afghan_round_03 , afghan_round_04 , afghan_round_05 )<br>配件貼圖：`unit_models/lithuania/textures/crimean_goths.texture` |
 
 ---

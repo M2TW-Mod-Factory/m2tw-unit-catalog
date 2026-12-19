@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `e0599c0e9576503aa3b232c5ef0aa4a5c1a238383f633243494219954ecb3d96`<br>Diffuse: `49def456a3f17beaefb878a436a31c0eb03d409708d5c49040bdcd5ceb849389`<br>Normal: `d1247a9968b1a30ecd15a0288018b429af78de61538c44edf98434a5bfcc14b3` |
 | **出處** | `rise_of_tang@1.0`/mount_tibetan_heavy_horse(`Jin`), `rise_of_tang@1.0`/mount_tibetan_heavy_horse(`Qi`), `rise_of_tang@1.0`/mount_tibetan_heavy_horse(`Song`), `rise_of_tang@1.0`/mount_tibetan_heavy_horse(`Tibet`), `rise_of_tang@1.0`/mount_tibetan_heavy_horse(`XiLiao`), `rise_of_tang@1.0`/mount_tibetan_heavy_horse(`XiXia`) ...（共 30 處） |
 | **皮膚路徑** | `unit_models/mounts/auh/heavy_horse/textures/tibetan_horse_heavy.texture` |
-| **素體子網格** | `attachments1`: reins_01 (+1), `attachments2`: sumka_01 (+1), `attachments3`: svertok_02 (+1), `body`: heavy_horse_01 (+3), `attachments4`: saddle_01 (+2), `attachments5`: armour_02 |
+| **素體子網格** | `body`: heavy_horse_01 (+3) |
 | **動作清單** | `fs_horse_jurchen` |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (reins_01, reins_02), `attachments2` (sumka_01, sumka_02), `attachments3` (svertok_02, svertok_03), `attachments4` (saddle_01, saddle_02, saddle_03), `attachments5` (armour_02)<br>配件貼圖：無 |
 
 ---

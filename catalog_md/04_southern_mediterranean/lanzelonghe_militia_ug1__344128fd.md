@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `344128fd8009930194897198e6695a45527cf09b6ba8c0a55a8e66a633adbf24`<br>Diffuse: `7aa0e44e746d1f74a26fd0c503ffa85232ece0bac319d2fd2cedeacd0034f81c`<br>Attachment: `3ebeee46ed1e60fc9c1ec7f9d169a29d5f2c7ae869673535204f6ddd3015c5b8`<br>Normal: `38c32e548b6eb019233600724709a819807d21414750accc52db835197d3e1b9` |
 | **出處** | `roc_lma_ix@1.0`/lanzelonghe_militia_ug1(`milan`), `roc_lma_ix@1.0`/lanzelonghe_militia_ug1(`papal_states`), `roc_lma_ix@1.0`/lanzelonghe_militia_ug1(`sicily`), `roc_lma_ix@1.0`/lanzelonghe_militia_ug1(`slave`), `roc_lma_ix@1.0`/lanzelonghe_militia_ug1(`venice`), `rocss_m2ex@1.00`/lanzelonghe_militia_ug1(`milan`) ...（共 24 處） |
 | **皮膚路徑** | `unit_models/_units/italians/textures/lanzelonghe_militia_ug1.texture` |
-| **素體子網格** | `hand`: Hand_01, `body`: Body_01 (+4), `helmet`: Celleta (+1), `attachment0`: scabbard (+1), `attachments`: baudrier_2, `face`: Face_01 (+1), `facialhair`: facialhair_03 (+2), `attachment1`: bag |
+| **素體子網格** | `hand`: Hand_01, `body`: Body_01 (+4), `helmet`: Celleta (+1), `face`: Face_01 (+1), `facialhair`: facialhair_03 (+2), `attachment1`: bag |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Rotelle_01, Rotelle_02, Rotelle_03), `primaryactive0` (Lanzalongua)<br>配件貼圖：`unit_models/_Units/italians/attachments/lanzelonghe_militia_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachment0` (scabbard, scabbard2), `attachments` (baudrier_2), `shield0` (Rotelle_01, Rotelle_02, Rotelle_03), `primaryactive0` (Lanzalongua)<br>配件貼圖：`unit_models/_Units/italians/attachments/lanzelonghe_militia_att.texture` |
 
 ---

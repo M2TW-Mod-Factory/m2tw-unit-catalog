@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `0fda840df9b259f5e5ca4deb00a49270bf627fa7dcd439a43b0f524b4d0b98c9`<br>Diffuse: `6223679d6f4c48e0d8851da440c6ec3026cbddec1cb911dbb2f8421da4f3e671`<br>Normal: `d688e037cffe91613a0fa983c092820741cacbb32e6a679437d16ca169d6d399` |
 | **出處** | `broken_crescent_kingdoms@2.4`/cuman_capitan(`milan`), `broken_crescent_kingdoms@2.4`/cuman_capitan(`mongols`), `broken_crescent_kingdoms@2.4`/cuman_capitan(`moors`), `broken_crescent_kingdoms@2.4`/cuman_capitan(`normans`), `broken_crescent_kingdoms@2.4`/cuman_capitan(`slave`), `broken_crescent_kingdoms@2.4`/cuman_capitan(`timurids`) ...（共 12 處） |
 | **皮膚路徑** | `unit_models/cumans/textures/cum_kagan.texture` |
-| **素體子網格** | `body`: body, `attachments4`: obves |
+| **素體子網格** | `body`: body |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 21 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/AttachmentSets/Final General_normans_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments4` (obves)<br>配件貼圖：`unit_models/AttachmentSets/Final General_normans_diff.texture` |
 
 ---

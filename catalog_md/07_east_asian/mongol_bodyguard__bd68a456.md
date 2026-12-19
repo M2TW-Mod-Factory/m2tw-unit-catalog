@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `bd68a4569ec8aa08fe49ee35534107fc78577dba12226856310b66fb945b3e54`<br>Diffuse: `bf4eae3e57201f5a854dd38e6fbdd941954575e6e75296a89e15ec5ee6aaf983`<br>Attachment: `f836ef2c6cb076414a91ccfe330c0728adb60dd21242b0c2251f55668b914d38`<br>Normal: `f39bfef703546008d912fc51c727b4c5addfca32a789862715816a9471d880da` |
 | **出處** | `sigh_of_empire@1.0`/mongol_bodyguard(`mongols`), `sigh_of_empire@1.0`/mongol_bodyguard(`slave`) |
 | **皮膚路徑** | `unit_models/_units/mongols/textures/sengwang_bodyguard.texture` |
-| **素體子網格** | `foot`: foot_01 (+1), `body`: body1 (+3), `ling`: ling_01, `shou`: shou, `xiuzi`: xiuzi1 (+1), `helmet`: Helmet_01, `attachments5`: nozhni_01, `madeng`: madeng_01, `head`: head_01 (+3) |
+| **素體子網格** | `foot`: foot_01 (+1), `body`: body1 (+3), `ling`: ling_01, `shou`: shou, `xiuzi`: xiuzi1 (+1), `helmet`: Helmet_01, `madeng`: madeng_01, `head`: head_01 (+3) |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (sablia_01)<br>配件貼圖：`unit_models/AttachmentSets/bq_pike_equip.texture` |
 
 ---

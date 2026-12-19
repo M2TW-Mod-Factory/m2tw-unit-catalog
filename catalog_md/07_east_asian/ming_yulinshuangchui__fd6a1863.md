@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `fd6a1863b33945fecdff7139027d565e56ea895073dd89f555917c1149c3a7c0`<br>Diffuse: `6edadc8ff8317aaca559239fa81d918c3426a83ed71c9ea5babc8f5481a3590e`<br>Attachment: `d0b62a8a434ed93e2a6b1e518a585fb0042049c02290857d238a5738750b4ea0`<br>Normal: `b8c79494c52845e0121c277edae8a8b0140cfa2bd9c368d8e864f5d9919bbfe1` |
 | **出處** | `hansoul_totalwar@1.0`/ming_yulinshuangchui(`papal_states`), `hansoul_totalwar@1.0`/ming_yulinshuangchui(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/ming_jinjia.texture` |
-| **素體子網格** | `dao 1`: dao 1, `dao`: dao, `toukui`: toukui, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `huxing`: huxing, `kuijia`: kuijia |
+| **素體子網格** | `toukui`: toukui, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `huxing`: huxing, `kuijia`: kuijia |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qing/textures/ming_chuiwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao 1` (dao 1), `dao` (dao)<br>配件貼圖：`unit_models/qing/textures/ming_chuiwuqi.texture` |
 
 ---

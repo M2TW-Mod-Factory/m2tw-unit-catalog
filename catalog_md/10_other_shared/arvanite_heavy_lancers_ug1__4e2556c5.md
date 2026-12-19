@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `4e2556c531aa6f5bdc45886eb07d283039de22c76fb8d49e33ea3da28787a463`<br>Diffuse: `9f78ba031766688a866168736cce9c057f4e06f38d9cc2a7462eaf269cad5735`<br>Attachment: `cbc9e4305316239591d479f16d29677908abdbfb5ac70720c24d90beec66c1a0`<br>Normal: `b393bc424d880040adf57b325dbe3a8211cdcb44096e1ca2454a72bab5e7b402` |
 | **出處** | `fall_of_constantinople@2.0.13`/arvanite_heavy_lancers_ug1(`merc`), `fall_of_constantinople@2.0.13`/arvanite_heavy_lancers_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/albania/textures/arvanite_heavy_lancers_ug1.texture` |
-| **素體子網格** | `head`: head_01 (+1), `h`: h_02, `b`: b_01 (+3), `stirrup`: stirrup1, `attachments4`: Holster_01, `hands`: hands1, `body`: Body_01 (+4), `helmet`: Helmet_01 (+4) |
+| **素體子網格** | `head`: head_01 (+1), `h`: h_02, `b`: b_01 (+3), `hands`: hands1, `body`: Body_01 (+4), `helmet`: Helmet_01 (+4) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword_Slash` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 89 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`holster` (holster_01, holster_02), `secondaryactive0` (sabre1, sabre2), `shieldstrap` (strap_01), `shield0` (wing-03, wing-02, wing-03, wing-04, wing-05), `primaryactive0` (light_lance_01, light_lance_02)<br>配件貼圖：`unit_models/_units/albania/attachments/arvanite_heavy_lancers_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`holster` (holster_01, holster_02), `secondaryactive0` (sabre1, sabre2), `stirrup` (stirrup1), `attachments4` (Holster_01), `shieldstrap` (strap_01), `shield0` (wing-03, wing-02, wing-03, wing-04, wing-05), `primaryactive0` (light_lance_01, light_lance_02)<br>配件貼圖：`unit_models/_units/albania/attachments/arvanite_heavy_lancers_att.texture` |
 
 ---

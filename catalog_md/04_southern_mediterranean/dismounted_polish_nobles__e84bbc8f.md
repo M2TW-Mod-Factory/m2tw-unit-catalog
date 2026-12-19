@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `e84bbc8f3f45848442178e230d881fc30166179360440f6d33f8786f90972664`<br>Diffuse: `4f589100b50ac732d15076ee9d9d8b8db508a9b8cb92935df41dfa4bc333f08e`<br>Attachment: `7c8b09cf516644a515907515f6c8a943c396c690b1abf61428c709a1e717dff3`<br>Normal: `d9e12560840038f61f3e0e0ba9426717a3cf58c5e54eceac5e95b4c9cdafad59` |
 | **出處** | `sship@0.99b3`/dismounted_polish_nobles(`poland`), `sship@0.99b3`/dismounted_polish_nobles(`slave`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/lith_late_cavalry/textures/pole_lanc_cavalry_armor.texture` |
-| **素體子網格** | `arms`: arms_Lmail_01 (+1), `hands`: hands_06, `attachments1`: Plane01 (+2), `helmet`: helmet_04 (+5), `legs`: legs 07 (+1), `body`: L_mail_body_03 (+2), `head`: head_helmet_long _hair_01 (+3) |
+| **素體子網格** | `arms`: arms_Lmail_01 (+1), `hands`: hands_06, `helmet`: helmet_04 (+5), `legs`: legs 07 (+1), `body`: L_mail_body_03 (+2), `head`: head_helmet_long _hair_01 (+3) |
 | **動作清單** | `MTW2_Axe_New` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 187 項)<br>`MTW2_Axe_New_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (knife), `shield0` (kite simple_64, kite simple_65, kite simple_66, kite simple_67, kite simple_68, kite simple_63), `primaryactive0` (sword primary_1)<br>配件貼圖：`unit_models/_units/Lithuania/Baltic_Midle_Spearmen/AttachmentSets/pole_midle_spearman_stuff_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01, Object01, accessories_01), `attachments` (knife), `shield0` (kite simple_64, kite simple_65, kite simple_66, kite simple_67, kite simple_68, kite simple_63), `primaryactive0` (sword primary_1)<br>配件貼圖：`unit_models/_units/Lithuania/Baltic_Midle_Spearmen/AttachmentSets/pole_midle_spearman_stuff_diff.texture` |
 
 ---

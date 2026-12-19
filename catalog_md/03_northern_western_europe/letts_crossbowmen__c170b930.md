@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `c170b930e5155fc7b2877b2eecaac8fb09ccfcce356aee361af7888ae435fe8e`<br>Diffuse: `3b0835340f862c69c87285ceebd0d8479f402bfe0067973ab307d11d831932ea`<br>Attachment: `0e5f17116c7a5b70120d43f4adc6dbdb859247be238dd4b625e60eb0f93a7e3d`<br>Normal: `31765429cb430d213c1b2e2c242f0ac060aeba243febe79d12797bbc3296d7c3` |
 | **出處** | `dlv_ext@6.2`/letts_crossbowmen(`lit`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/baltic_hunters/textures/mtw2_az_light_padded_aztecs2.texture` |
-| **素體子網格** | `head`: head_08 (+5), `body`: Body 08 (+2), `legs`: legs 08 (+2), `arms`: Arms09 (+2), `helmet`: Hat (+1), `hands`: hands_06, `attachments1`: Plane01 |
+| **素體子網格** | `head`: head_08 (+5), `body`: Body 08 (+2), `legs`: legs 08 (+2), `arms`: Arms09 (+2), `helmet`: Hat (+1), `hands`: hands_06 |
 | **動作清單** | `MTW2_Fast_Crossbow` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_67, quiver_68), `secondaryactive0` (1h axe primary_12, 1h axe primary_14, 1h axe primary_15), `primaryactive0` (steel crossbow_29)<br>配件貼圖：`unit_models/_units/Lithuania/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/_units/Lithuania/AttachmentSets/Final Aztec_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_67, quiver_68), `attachments1` (Plane01), `secondaryactive0` (1h axe primary_12, 1h axe primary_14, 1h axe primary_15), `primaryactive0` (steel crossbow_29)<br>配件貼圖：`unit_models/_units/Lithuania/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/_units/Lithuania/AttachmentSets/Final Aztec_slave_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `c170b930e5155fc7b2877b2eecaac8fb09ccfcce356aee361af7888ae435fe8e`<br>Diffuse: `3b0835340f862c69c87285ceebd0d8479f402bfe0067973ab307d11d831932ea`<br>Attachment: `15b7fa6eb67efdf4b91083d1b3c11830907647c828b130ae800515e0f57c0756`<br>Normal: `31765429cb430d213c1b2e2c242f0ac060aeba243febe79d12797bbc3296d7c3` |
 | **出處** | `dlv_ext@6.2`/letts_crossbowmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/lithuania/baltic_hunters/textures/mtw2_az_light_padded_aztecs2.texture` |
-| **素體子網格** | `head`: head_08 (+5), `body`: Body 08 (+2), `legs`: legs 08 (+2), `arms`: Arms09 (+2), `helmet`: Hat (+1), `hands`: hands_06, `attachments1`: Plane01 |
+| **素體子網格** | `head`: head_08 (+5), `body`: Body 08 (+2), `legs`: legs 08 (+2), `arms`: Arms09 (+2), `helmet`: Hat (+1), `hands`: hands_06 |
 | **動作清單** | `MTW2_Fast_Crossbow` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_67, quiver_68), `secondaryactive0` (1h axe primary_12, 1h axe primary_14, 1h axe primary_15), `primaryactive0` (steel crossbow_29)<br>配件貼圖：`unit_models/_units/Lithuania/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/_units/Lithuania/AttachmentSets/Final Aztec_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_67, quiver_68), `attachments1` (Plane01), `secondaryactive0` (1h axe primary_12, 1h axe primary_14, 1h axe primary_15), `primaryactive0` (steel crossbow_29)<br>配件貼圖：`unit_models/_units/Lithuania/AttachmentSets/Final Aztec_aztecs_diff.texture`, `unit_models/_units/Lithuania/AttachmentSets/Final Aztec_slave_diff.texture` |
 
 ---

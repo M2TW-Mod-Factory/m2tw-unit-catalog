@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `b0dc5fc90d7085dfc5ae6be56c422c92f2d6200bd7828549487e7034ead8e55a`<br>Diffuse: `674bcd5206f2a9a8938d725606cac53b965d33bcd52779da4c67bbbc5194c9e6`<br>Attachment: `46acac51b8de89329f81b7f4bacd67f0922cee6579fea2d48b0d43280e7b764a`<br>Normal: `0fdb87d9d402bbe912890ca941125d61e475f4dac0b291bc78864906a5fc4948` |
 | **出處** | `hansoul_totalwar@1.0`/mandonggongshou(`egypt`), `hansoul_totalwar@1.0`/mandonggongshou(`merc`), `hansoul_totalwar@1.0`/mandonggongshou(`slave`), `hansoul_totalwar@1.0`/xingminggong(`papal_states`) |
 | **皮膚路徑** | `unit_models/qing/textures/xinmingzhongjia.texture` |
-| **素體子網格** | `dao`: dao02, `attachments4`: kolchan_D_O_light_03, `attachments2`: saadak_1, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `boy`: boy |
+| **素體子網格** | `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `boy`: boy |
 | **動作清單** | `MTW2_daixuangong`<br>`MTW2_fuK`<br>`MTW2_daixuangong_Primary`<br>`MTW2_fuK_Primary` |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldpassive0` (dun01, dun02, dun03), `secondaryactive0` (sablia_01), `shieldactive0` (beidun01, beidun02, beidun03), `primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao02), `shieldpassive0` (dun01, dun02, dun03), `secondaryactive0` (sablia_01), `attachments4` (kolchan_D_O_light_03), `attachments2` (saadak_1), `shieldactive0` (beidun01, beidun02, beidun03), `primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `b0dc5fc90d7085dfc5ae6be56c422c92f2d6200bd7828549487e7034ead8e55a`<br>Diffuse: `0d06bae3653b93c363a8f04a4459a08626628ee793e01d2959046edcd4315b09`<br>Attachment: `46acac51b8de89329f81b7f4bacd67f0922cee6579fea2d48b0d43280e7b764a`<br>Normal: `5620f16ec0377d6380a3107ede1cf24b064315a4be2de2eaeb0ceba923d97b73` |
 | **出處** | `hansoul_totalwar@1.0`/xingminggong(`england`) |
 | **皮膚路徑** | `unit_models/qing/textures/mingzhongjia1.texture` |
-| **素體子網格** | `dao`: dao02, `attachments4`: kolchan_D_O_light_03, `attachments2`: saadak_1, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `boy`: boy |
+| **素體子網格** | `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `boy`: boy |
 | **動作清單** | `MTW2_daixuangong`<br>`MTW2_jianK`<br>`MTW2_daixuangong_Primary`<br>`MTW2_jianK_Primary` |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldpassive0` (dun01, dun02, dun03), `secondaryactive0` (sablia_01), `shieldactive0` (beidun01, beidun02, beidun03), `primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao02), `shieldpassive0` (dun01, dun02, dun03), `secondaryactive0` (sablia_01), `attachments4` (kolchan_D_O_light_03), `attachments2` (saadak_1), `shieldactive0` (beidun01, beidun02, beidun03), `primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `b0dc5fc90d7085dfc5ae6be56c422c92f2d6200bd7828549487e7034ead8e55a`<br>Diffuse: `b2df90d084fd486ebdc559e2da623a33af831d40f3925c497fb96753347786e6`<br>Attachment: `46acac51b8de89329f81b7f4bacd67f0922cee6579fea2d48b0d43280e7b764a`<br>Normal: `5620f16ec0377d6380a3107ede1cf24b064315a4be2de2eaeb0ceba923d97b73` |
 | **出處** | `hansoul_totalwar@1.0`/xingminggong(`normans`) |
 | **皮膚路徑** | `unit_models/qing/textures/mingzhongjia3.texture` |
-| **素體子網格** | `dao`: dao02, `attachments4`: kolchan_D_O_light_03, `attachments2`: saadak_1, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `boy`: boy |
+| **素體子網格** | `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `boy`: boy |
 | **動作清單** | `MTW2_daixuangong`<br>`MTW2_jianK`<br>`MTW2_daixuangong_Primary`<br>`MTW2_jianK_Primary` |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldpassive0` (dun01, dun02, dun03), `secondaryactive0` (sablia_01), `shieldactive0` (beidun01, beidun02, beidun03), `primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao02), `shieldpassive0` (dun01, dun02, dun03), `secondaryactive0` (sablia_01), `attachments4` (kolchan_D_O_light_03), `attachments2` (saadak_1), `shieldactive0` (beidun01, beidun02, beidun03), `primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `b0dc5fc90d7085dfc5ae6be56c422c92f2d6200bd7828549487e7034ead8e55a`<br>Diffuse: `c64324fcce2940d4b7d5a67416bf74c9ab1a0a645fbcaa2c3590498bba2c5530`<br>Attachment: `46acac51b8de89329f81b7f4bacd67f0922cee6579fea2d48b0d43280e7b764a`<br>Normal: `1ddd448919ff185a222a18c17b0c7ef93453de082fd0f1c09c65bf09ecaaa5b4` |
 | **出處** | `hansoul_totalwar@1.0`/xingminggong(`saxons`), `hansoul_totalwar@1.0`/xingminggong(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/mingzhongjia5.texture` |
-| **素體子網格** | `dao`: dao02, `attachments4`: kolchan_D_O_light_03, `attachments2`: saadak_1, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `boy`: boy |
+| **素體子網格** | `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `boy`: boy |
 | **動作清單** | `MTW2_daixuangong`<br>`MTW2_jianK`<br>`MTW2_daixuangong_Primary`<br>`MTW2_jianK_Primary` |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldpassive0` (dun01, dun02, dun03), `secondaryactive0` (sablia_01), `shieldactive0` (beidun01, beidun02, beidun03), `primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao02), `shieldpassive0` (dun01, dun02, dun03), `secondaryactive0` (sablia_01), `attachments4` (kolchan_D_O_light_03), `attachments2` (saadak_1), `shieldactive0` (beidun01, beidun02, beidun03), `primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `b0dc5fc90d7085dfc5ae6be56c422c92f2d6200bd7828549487e7034ead8e55a`<br>Diffuse: `2b90292b29cf96b59302ac3263faa656cf4b3ee49b467ec0a09a91a12d748d81`<br>Attachment: `46acac51b8de89329f81b7f4bacd67f0922cee6579fea2d48b0d43280e7b764a`<br>Normal: `721e3e3376d9cb5c32d65f9dbaf0862bb0eb982d8910e773ea3e7d153d7b7493` |
 | **出處** | `hansoul_totalwar@1.0`/xingminggong(`sicily`) |
 | **皮膚路徑** | `unit_models/qing/textures/mingzhongjia2.texture` |
-| **素體子網格** | `dao`: dao02, `attachments4`: kolchan_D_O_light_03, `attachments2`: saadak_1, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `boy`: boy |
+| **素體子網格** | `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `boy`: boy |
 | **動作清單** | `MTW2_daixuangong`<br>`MTW2_jianK`<br>`MTW2_daixuangong_Primary`<br>`MTW2_jianK_Primary` |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldpassive0` (dun01, dun02, dun03), `secondaryactive0` (sablia_01), `shieldactive0` (beidun01, beidun02, beidun03), `primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao02), `shieldpassive0` (dun01, dun02, dun03), `secondaryactive0` (sablia_01), `attachments4` (kolchan_D_O_light_03), `attachments2` (saadak_1), `shieldactive0` (beidun01, beidun02, beidun03), `primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
 
 ---
 
@@ -128,8 +128,8 @@
 | **精準資產 SHA256** | Mesh: `b0dc5fc90d7085dfc5ae6be56c422c92f2d6200bd7828549487e7034ead8e55a`<br>Diffuse: `fef07bdaab8b84327d6c784767e367ad2e3117cbb31ceb009d570ccf4d7df737`<br>Attachment: `46acac51b8de89329f81b7f4bacd67f0922cee6579fea2d48b0d43280e7b764a`<br>Normal: `1ddd448919ff185a222a18c17b0c7ef93453de082fd0f1c09c65bf09ecaaa5b4` |
 | **出處** | `hansoul_totalwar@1.0`/xingminggong(`turks`) |
 | **皮膚路徑** | `unit_models/qing/textures/mingzhongjia4.texture` |
-| **素體子網格** | `dao`: dao02, `attachments4`: kolchan_D_O_light_03, `attachments2`: saadak_1, `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `boy`: boy |
+| **素體子網格** | `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `toukui`: toukui, `touying`: touying, `boy`: boy |
 | **動作清單** | `MTW2_daixuangong`<br>`MTW2_jianK`<br>`MTW2_daixuangong_Primary`<br>`MTW2_jianK_Primary` |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldpassive0` (dun01, dun02, dun03), `secondaryactive0` (sablia_01), `shieldactive0` (beidun01, beidun02, beidun03), `primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao02), `shieldpassive0` (dun01, dun02, dun03), `secondaryactive0` (sablia_01), `attachments4` (kolchan_D_O_light_03), `attachments2` (saadak_1), `shieldactive0` (beidun01, beidun02, beidun03), `primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/qing/textures/sjwq_Archers.texture` |
 
 ---

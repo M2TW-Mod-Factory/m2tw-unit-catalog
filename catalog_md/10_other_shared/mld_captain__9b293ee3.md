@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `9b293ee3f9efa5443682fb6bc49223c4acd1596f500acc83856cc71936326ead`<br>Diffuse: `250bb398561c00508933a158d15e706183e04577499c4b64cf13a863f84896c6`<br>Attachment: `250bb398561c00508933a158d15e706183e04577499c4b64cf13a863f84896c6`<br>Normal: `5604094f92798f29b9fcd8698169ec3ba45febc1b48163cd7434982cf8098da2` |
 | **出處** | `fall_of_constantinople@2.0.13`/mld_captain(`merc`), `fall_of_constantinople@2.0.13`/mld_captain(`moldova`), `fall_of_constantinople@2.0.13`/mld_captain(`slave`), `fall_of_constantinople@2.0.13`/mld_general(`moldova`), `fall_of_constantinople@2.0.13`/mld_general(`slave`), `tsardoms@3.0.15`/mld_captain(`merc`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/_units/moldova/textures/moldova_general.texture` |
-| **素體子網格** | `body`: Body_01, `head`: head_01, `attachments4`: Holster_01 |
+| **素體子網格** | `body`: Body_01, `head`: head_01 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_Elephant_Crew` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 199 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Axe_02)<br>配件貼圖：`unit_models/_Units/moldova/textures/moldova_general.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Axe_02), `attachments4` (Holster_01)<br>配件貼圖：`unit_models/_Units/moldova/textures/moldova_general.texture` |
 
 ---

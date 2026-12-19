@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `d8dabbd50586706954e62b6b14e3e6be1a502df3c67e27d514b89d8b58805fd7`<br>Diffuse: `c9b5407333c2ce6b65478398b4692bf6088f79411afc9546e52979491b164d49`<br>Attachment: `1659ef31d6047c355076913926e712a70c10c14291e11a7ad33426d946c925bb`<br>Normal: `33a9bbec13c494f215b2fc2be808cfb28923c0219848bad832ec2b1fa4716103` |
 | **出處** | `hansoul_totalwar@1.0`/nongming(`merc`), `hansoul_totalwar@1.0`/nongming(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/nongming.texture` |
-| **素體子網格** | `body`: body_03 (+2), `helmet`: maozi2 (+1), `shou_dao`: shou_dao, `legs`: leg_01 (+1), `foot`: foot_01, `yaodai`: yaodai_01, `head`: head_04 (+1), `attachments1`: shoulder |
+| **素體子網格** | `body`: body_03 (+2), `helmet`: maozi2 (+1), `shou_dao`: shou_dao, `legs`: leg_01 (+1), `foot`: foot_01, `yaodai`: yaodai_01, `head`: head_04 (+1) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qing/textures/jinghu_arch_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder)<br>配件貼圖：`unit_models/qing/textures/jinghu_arch_equip.texture` |
 
 ---

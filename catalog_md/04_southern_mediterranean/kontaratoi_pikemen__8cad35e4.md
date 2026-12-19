@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `8cad35e4521c592733336ed976a670907e79d9e0a9cc201d76daf87de3634b59`<br>Diffuse: `41b8f5e482966c5a7f875ec24a93e66ae6250519e261bcf4a521f76625b23614`<br>Attachment: `41b8f5e482966c5a7f875ec24a93e66ae6250519e261bcf4a521f76625b23614`<br>Normal: `87c45bc55747bd13ddd4a88174f9886aae6610d3150b3d3ff4bceb73174e8958` |
 | **出處** | `fall_of_constantinople@2.0.13`/kontaratoi_pikemen(`byzantium`), `tsardoms@3.0.15`/kontaratoi_pikemen(`byzantium`) |
 | **皮膚路徑** | `unit_models/_units/byzantium/textures/byz_pikemen.texture` |
-| **素體子網格** | `legs`: boots1 (+2), `head`: head1 (+2), `helmet`: helm1 (+2), `kontos`: kontos, `attachments2`: ciao2 (+2), `body`: shirt1 (+3) |
+| **素體子網格** | `legs`: boots1 (+2), `head`: head1 (+2), `helmet`: helm1 (+2), `kontos`: kontos, `body`: shirt1 (+3) |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/_units/byzantium/textures/byz_pikemen.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (ciao2, ciao3, ciao4)<br>配件貼圖：`unit_models/_units/byzantium/textures/byz_pikemen.texture` |
 
 ---

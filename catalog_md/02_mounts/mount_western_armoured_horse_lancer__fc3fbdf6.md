@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `fc3fbdf61981760b398f3c5aa425cd1263a5863236d54c1b4612eec5d4d24eed`<br>Diffuse: `3cbea8baafb100da887b61dd8f4dff6fb54ad9669205fad2db72e75fbd4bf946`<br>Normal: `bd13fd889957bb728806f86eef50179fa984af09580b4f1387cfeccf538504c3` |
 | **出處** | `rocss_m2ex@1.00`/mount_western_armoured_horse_lancer(`aragon`), `rocss_m2ex@1.00`/mount_western_armoured_horse_lancer(`denmark`), `rocss_m2ex@1.00`/mount_western_armoured_horse_lancer(`england`), `rocss_m2ex@1.00`/mount_western_armoured_horse_lancer(`france`), `rocss_m2ex@1.00`/mount_western_armoured_horse_lancer(`hre`), `rocss_m2ex@1.00`/mount_western_armoured_horse_lancer(`hungary`) ...（共 38 處） |
 | **皮膚路徑** | `unit_models/mounts/armoured horse/textures/western_armoured_horse.texture` |
-| **素體子網格** | `body`: Body_1 (+1), `helmet0`: helmet_point1 (+2), `attachments`: cause_1, `horsecloth0`: horsecloth_1 (+1), `neck`: Neck_1 (+2), `plate`: Plate_2, `croup`: Croup_1, `head`: Head_3 (+1) |
+| **素體子網格** | `body`: Body_1 (+1), `helmet0`: helmet_point1 (+2), `horsecloth0`: horsecloth_1 (+1), `neck`: Neck_1 (+2), `plate`: Plate_2, `croup`: Croup_1, `head`: Head_3 (+1) |
 | **動作清單** | `fs_heavy_horse_brawler` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_falling_cycle`, `die_falling_end`, `die_forward_1`, `die_galloping` 等 44 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (cause_1)<br>配件貼圖：無 |
 
 ---

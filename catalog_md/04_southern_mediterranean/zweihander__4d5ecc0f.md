@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `4d5ecc0f003dd21983c5e377998cc224b99ac31e286d64ac38b37a27e1ecc63f`<br>Diffuse: `8b26a0fc1247a34aea0c9347030b201484132d982951b307063bf82c6f4fe203`<br>Attachment: `3eafc03876ba5668be91c5fb57e842b558a0c1df35874ccf494081b99045a9ee`<br>Normal: `c3f20f9b06c72bce09dd4745a6dd14d633426adac048ddae6d0828c80b6d8d94` |
 | **出處** | `bellum_crucis@7.0`/zweihander(`merc`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_hre.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+7), `body`: Body 2 (+2), `face`: face_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+7), `body`: Body 2 (+2), `face`: face_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 206 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (2h sword_46), `primaryactive1` (2h sword_47, 2h sword_48)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `primaryactive0` (2h sword_46), `primaryactive1` (2h sword_47, 2h sword_48)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_hre_diff.texture` |
 
 ---

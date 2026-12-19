@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `cd5af82e8f85734ab5f7b52dbaa091da89e94a7ca99bebc88b2b7140c401995e`<br>Diffuse: `9849d38e09faa6a21afb738cc44d1c69ae12a426c725cb77943e066084c28941`<br>Attachment: `aed5ea91eb801a0348924fd0bd6b1eef1154ed906621eb694b1b62c1742f3a86`<br>Normal: `f6d0f90b6f556d66e8157f331540efcdf03850cd7d1550086a823edda5430127` |
 | **出處** | `bellum_crucis@7.0`/ee_halberd_militia(`novgorod`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_novgor.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `hands`: hands_01, `helmet`: russian_helmet_light_02 (+4), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `hands`: hands_01, `helmet`: russian_helmet_light_02 (+4), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_35, halberd primary_37)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_england_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `primaryactive0` (halberd primary_35, halberd primary_37)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_england_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `cd5af82e8f85734ab5f7b52dbaa091da89e94a7ca99bebc88b2b7140c401995e`<br>Diffuse: `51659c29a9c119c8d734f55f950e24974abe769e9f7fd6950c235fa1ad2d9cef`<br>Attachment: `aed5ea91eb801a0348924fd0bd6b1eef1154ed906621eb694b1b62c1742f3a86`<br>Normal: `f6d0f90b6f556d66e8157f331540efcdf03850cd7d1550086a823edda5430127` |
 | **出處** | `bellum_crucis@7.0`/ee_halberd_militia(`poland`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_poland.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `hands`: hands_01, `helmet`: russian_helmet_light_02 (+4), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `hands`: hands_01, `helmet`: russian_helmet_light_02 (+4), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_35, halberd primary_37)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_england_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `primaryactive0` (halberd primary_35, halberd primary_37)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_england_diff.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `cd5af82e8f85734ab5f7b52dbaa091da89e94a7ca99bebc88b2b7140c401995e`<br>Diffuse: `83b41c79e51511d7646d05fca406f9736914f9449a9c9067e4738b3051961e1e`<br>Attachment: `aed5ea91eb801a0348924fd0bd6b1eef1154ed906621eb694b1b62c1742f3a86`<br>Normal: `f6d0f90b6f556d66e8157f331540efcdf03850cd7d1550086a823edda5430127` |
 | **出處** | `bellum_crucis@7.0`/ee_halberd_militia(`russia`) |
 | **皮膚路徑** | `unit_models/_units/ee_peasant_leather/textures/mtw2_ee_peasant_russia.texture` |
-| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `attachments1`: Plane01, `hands`: hands_01, `helmet`: russian_helmet_light_02 (+4), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
+| **素體子網格** | `arms`: Arms06 (+2), `body`: Body 06 (+2), `legs`: legs 07 (+2), `hands`: hands_01, `helmet`: russian_helmet_light_02 (+4), `headprotection`: headprotection_01, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Halberd_Secondary` (`default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_b_stab_fail`, `eager_attack_centre_hi_b_stab_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_a_push_fail` 等 43 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (halberd primary_35, halberd primary_37)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_england_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Plane01), `primaryactive0` (halberd primary_35, halberd primary_37)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_england_diff.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `d3ebc7620e3998fabb5cd228cd09432525a6600545ec8536491ac9e74108ea0e`<br>Diffuse: `8b0d90c4d9dfc2475b0bec9129118bdfad3cc55be0d5e33a2f35229a1800c44e`<br>Attachment: `5f2900b6fa123ae42bb94571852191b0327b4b60021205dd0ba73f95f2f0a9fc`<br>Normal: `7f03b64b588456685e68deeeb49adea5cee83c4e2fe7248e600a7cdd94c29ff0` |
 | **出處** | `broken_crescent_kingdoms@2.4`/al_fursan(`slave`), `broken_crescent_kingdoms@2.4`/al_fursan(`yemen`) |
 | **皮膚路徑** | `unit_models/_units/yemen/textures/al_fursan_yemen.texture` |
-| **素體子網格** | `hands`: hands_06, `helmet`: turbin_02 (+4), `body`: Body_01 (+3), `legs`: legs_01 (+1), `head`: head_01 (+3), `sheath`: sheath_01 (+2) |
+| **素體子網格** | `hands`: hands_06, `helmet`: turbin_02 (+4), `body`: Body_01 (+3), `legs`: legs_01 (+1), `head`: head_01 (+3) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2` 等 78 項)<br>`MTW2_HR_Sword` (`eager_attack_left_hi_c_slashlr_fail`, `eager_attack_left_hi_c_slashlr_success`, `eager_attack_left_hi_c_slashrl_fail`, `eager_attack_left_hi_c_slashrl_success`, `eager_attack_left_hi_c_stab_fail`, `eager_attack_left_hi_c_stab_success`, `eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success` 等 36 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_1, sword_2, sword_3), `shield0` (dropform_01, dropform_02, dropform_03), `primaryactive0` (spear_01, spear_02, spear_03)<br>配件貼圖：`unit_models/_Units/yemen/textures/Final al_fursan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_1, sword_2, sword_3), `sheath` (sheath_01, sheath_02, sheath_03), `shield0` (dropform_01, dropform_02, dropform_03), `primaryactive0` (spear_01, spear_02, spear_03)<br>配件貼圖：`unit_models/_Units/yemen/textures/Final al_fursan_diff.texture` |
 
 ---

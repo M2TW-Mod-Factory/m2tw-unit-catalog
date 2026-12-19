@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `df6cfe7d6231a9e8eb493c964c33cb87ffc31d509b96455478967a3328a21391`<br>Diffuse: `87c425cd2e7a68a006ae6f581992f56c92ff80cc2d77128a279784fc416f0d36`<br>Attachment: `ffb6a102d4eabdc8d8b2d40bd1e7b225e36537bc97fe370a78db6a41ddd35b27`<br>Normal: `cff6bbcab52fb3ce7d559ef53853417a11ac56a6b9cf522884223151f75328e3` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_knights_ug1(`austria`), `roc_lma_ix@1.0`/german_knights_ug1(`hre`), `rocss_m2ex@1.00`/german_knights_ug1(`hre`), `rocss_uno@1.0`/german_knights_ug1(`hre`), `tsardoms@3.0.15`/german_knights_ug1(`austria`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/ritter_ug1.texture` |
-| **素體子網格** | `legs`: leg_01, `attachments2`: perchatki_03, `mamuze`: mamuze1, `helmet`: helmet2 (+4), `face`: face3 (+2), `body`: body_1 (+4) |
+| **素體子網格** | `legs`: leg_01, `mamuze`: mamuze1, `helmet`: helmet2 (+4), `face`: face3 (+2), `body`: body_1 (+4) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (sword_nozhna_01), `secondaryactive0` (Longsword_04), `primaryactive0` (lance-1, lance-2)<br>配件貼圖：`unit_models/_Units/bohemia/attachments/ritter_ug1_att.texture`, `unit_models/_Units/austria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/swiss/attachments/swiss_ritter_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (sword_nozhna_01), `secondaryactive0` (Longsword_04), `primaryactive0` (lance-1, lance-2), `attachments2` (perchatki_03)<br>配件貼圖：`unit_models/_Units/bohemia/attachments/ritter_ug1_att.texture`, `unit_models/_Units/austria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/swiss/attachments/swiss_ritter_ug1_att.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `df6cfe7d6231a9e8eb493c964c33cb87ffc31d509b96455478967a3328a21391`<br>Diffuse: `ea7dffdbbff164db214bb13c31cded9550bb88c9c3eada942cc7cde262b06ea6`<br>Attachment: `9288bba158d102df13149748dadda0ea593d39a522dbd91c130f9f03f7594c7e`<br>Normal: `cff6bbcab52fb3ce7d559ef53853417a11ac56a6b9cf522884223151f75328e3` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_knights_ug1(`bavaria`), `tsardoms@3.0.15`/german_knights_ug1(`bavaria`) |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/ritter_ug1.texture` |
-| **素體子網格** | `legs`: leg_01, `attachments2`: perchatki_03, `mamuze`: mamuze1, `helmet`: helmet2 (+4), `face`: face3 (+2), `body`: body_1 (+4) |
+| **素體子網格** | `legs`: leg_01, `mamuze`: mamuze1, `helmet`: helmet2 (+4), `face`: face3 (+2), `body`: body_1 (+4) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (sword_nozhna_01), `secondaryactive0` (Longsword_04), `primaryactive0` (lance-1, lance-2)<br>配件貼圖：`unit_models/_Units/bohemia/attachments/ritter_ug1_att.texture`, `unit_models/_Units/austria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/swiss/attachments/swiss_ritter_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (sword_nozhna_01), `secondaryactive0` (Longsword_04), `primaryactive0` (lance-1, lance-2), `attachments2` (perchatki_03)<br>配件貼圖：`unit_models/_Units/bohemia/attachments/ritter_ug1_att.texture`, `unit_models/_Units/austria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/swiss/attachments/swiss_ritter_ug1_att.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `df6cfe7d6231a9e8eb493c964c33cb87ffc31d509b96455478967a3328a21391`<br>Diffuse: `de75ea8391863c3853ce467a37acfca023e50325e6c6ff2467e831034c24d1b3`<br>Attachment: `674397e37ffdb47e9ae1a830813dec9fc7b8d96f8c5504b9221e8bf00fa52374`<br>Normal: `cff6bbcab52fb3ce7d559ef53853417a11ac56a6b9cf522884223151f75328e3` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_knights_ug1(`bohemia`), `tsardoms@3.0.15`/german_knights_ug1(`bohemia`) |
 | **皮膚路徑** | `unit_models/_units/bohemia/textures/ritter_ug1.texture` |
-| **素體子網格** | `legs`: leg_01, `attachments2`: perchatki_03, `mamuze`: mamuze1, `helmet`: helmet2 (+4), `face`: face3 (+2), `body`: body_1 (+4) |
+| **素體子網格** | `legs`: leg_01, `mamuze`: mamuze1, `helmet`: helmet2 (+4), `face`: face3 (+2), `body`: body_1 (+4) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (sword_nozhna_01), `secondaryactive0` (Longsword_04), `primaryactive0` (lance-1, lance-2)<br>配件貼圖：`unit_models/_Units/bohemia/attachments/ritter_ug1_att.texture`, `unit_models/_Units/austria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/swiss/attachments/swiss_ritter_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (sword_nozhna_01), `secondaryactive0` (Longsword_04), `primaryactive0` (lance-1, lance-2), `attachments2` (perchatki_03)<br>配件貼圖：`unit_models/_Units/bohemia/attachments/ritter_ug1_att.texture`, `unit_models/_Units/austria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/swiss/attachments/swiss_ritter_ug1_att.texture` |
 
 ---
 
@@ -86,8 +86,8 @@
 | **精準資產 SHA256** | Mesh: `df6cfe7d6231a9e8eb493c964c33cb87ffc31d509b96455478967a3328a21391`<br>Diffuse: `f8b6f4d08afd72d8005ece33052de6f461a761b79786d30ecbc38b58c03ec5e2`<br>Attachment: `c2895120bf6d98b93770cbbb181f0fda33136a5b1f5027551ce83989dae5c04d`<br>Normal: `cff6bbcab52fb3ce7d559ef53853417a11ac56a6b9cf522884223151f75328e3` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_knights_ug1(`merc`), `fall_of_constantinople@2.0.13`/german_knights_ug1(`slave`), `roc_lma_ix@1.0`/german_knights_ug1(`merc`), `roc_lma_ix@1.0`/german_knights_ug1(`slave`), `rocss_m2ex@1.00`/german_knights_ug1(`merc`), `rocss_m2ex@1.00`/german_knights_ug1(`slave`) ...（共 21 處） |
 | **皮膚路徑** | `unit_models/_units/swiss/textures/swiss_ritter_ug0.texture` |
-| **素體子網格** | `legs`: leg_01, `attachments2`: perchatki_03, `mamuze`: mamuze1, `helmet`: helmet2 (+4), `face`: face3 (+2), `body`: body_1 (+4) |
+| **素體子網格** | `legs`: leg_01, `mamuze`: mamuze1, `helmet`: helmet2 (+4), `face`: face3 (+2), `body`: body_1 (+4) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (sword_nozhna_01), `secondaryactive0` (Longsword_04), `primaryactive0` (lance-1, lance-2)<br>配件貼圖：`unit_models/_Units/bohemia/attachments/ritter_ug1_att.texture`, `unit_models/_Units/austria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/swiss/attachments/swiss_ritter_ug1_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (sword_nozhna_01), `secondaryactive0` (Longsword_04), `primaryactive0` (lance-1, lance-2), `attachments2` (perchatki_03)<br>配件貼圖：`unit_models/_Units/bohemia/attachments/ritter_ug1_att.texture`, `unit_models/_Units/austria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/bavaria/attachments/ritter_ug1_att.texture`, `unit_models/_Units/swiss/attachments/swiss_ritter_ug1_att.texture` |
 
 ---

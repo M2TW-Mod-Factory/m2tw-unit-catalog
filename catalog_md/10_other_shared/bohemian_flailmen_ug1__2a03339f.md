@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `2a03339fe719b3ee4cb83c54c51256dd839d2f293709d3aab5a81181b23d33f6`<br>Diffuse: `a66eaa27521fbf314080a4dc5a7026b1a7c9d345401fd5709fe5a2d3283290c4`<br>Attachment: `a66eaa27521fbf314080a4dc5a7026b1a7c9d345401fd5709fe5a2d3283290c4`<br>Normal: `e38490f9b8d7af356ec950cac493f3bfe46835698464dafaa486ffd199f6d612` |
 | **出處** | `fall_of_constantinople@2.0.13`/bohemian_flailmen_ug1(`merc`), `fall_of_constantinople@2.0.13`/bohemian_flailmen_ug1(`slave`), `rocss_m2ex@1.00`/bohemian_flailmen_ug1(`merc`), `rocss_m2ex@1.00`/bohemian_flailmen_ug1(`slave`), `rocss_uno@1.0`/bohemian_flailmen_ug1(`merc`), `rocss_uno@1.0`/bohemian_flailmen_ug1(`slave`) ...（共 18 處） |
 | **皮膚路徑** | `unit_models/_units/mercs/textures/hussite_flailmen.texture` |
-| **素體子網格** | `head`: head 1 (+2), `b`: B_03 (+3), `hand`: hands, `legs`: leg_01 (+4), `attachments`: bag_01 (+2), `body`: Body_01 (+5) |
+| **素體子網格** | `head`: head 1 (+2), `b`: B_03 (+3), `hand`: hands, `legs`: leg_01 (+4), `body`: Body_01 (+5) |
 | **動作清單** | `MTW2_Fast_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 197 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment2` (dagger_01, dagger_02, dagger_03), `primaryactive0` (morningstar, spikedclub, spikedclub3, spikedmace, spikedmace2, scythe, scythe2)<br>配件貼圖：`unit_models/_Units/mercs/textures/hussite_flailmen.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment2` (dagger_01, dagger_02, dagger_03), `attachments` (bag_01, bag_02, bag_03), `primaryactive0` (morningstar, spikedclub, spikedclub3, spikedmace, spikedmace2, scythe, scythe2)<br>配件貼圖：`unit_models/_Units/mercs/textures/hussite_flailmen.texture` |
 
 ---

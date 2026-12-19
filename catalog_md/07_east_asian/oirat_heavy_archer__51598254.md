@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `515982541a22ff1beffee2e18ae9660d911a629335e1b6702f8fb645d320cec2`<br>Diffuse: `dab3e8b584a1aea6c87f39b3a0d0857676be43fcb668bb5347042689121015a4`<br>Attachment: `5fc7d5bc336c465ec2fae95ba93846e98606410edc03a51a1f53362f4656c308`<br>Normal: `2f70668d2218ae93c2d6841e75b5b3e2d66b4c2977d75cc1e31909ee24c7a359` |
 | **出處** | `hansoul_totalwar@1.0`/oirat_heavy_archer(`slave`), `hansoul_totalwar@1.0`/oirat_heavy_archer(`spain`) |
 | **皮膚路徑** | `unit_models/mongols/textures/jiujun.texture` |
-| **素體子網格** | `head`: head_01 (+2), `body`: body1, `helmet`: helmet4 (+3), `attachments6`: verevka_01 (+1) |
+| **素體子網格** | `head`: head_01 (+2), `body`: body1, `helmet`: helmet4 (+3) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shieldpassive0` (mid_shield_02, mid_shield_03, mid_shield_04), `shieldactive0` (mid_shield_08, mid_shield_09, mid_shield_10), `attachments11` (khergit_bow_case), `attachments10` (quiver_b), `primaryactive0` (khergit_bow, khergit_bow1), `secondaryactive0` (khergit_sword, khergit_sword1)<br>配件貼圖：`unit_models/mongols/attachments/mon_habutu_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments6` (verevka_01, verevka_02), `shieldpassive0` (mid_shield_02, mid_shield_03, mid_shield_04), `shieldactive0` (mid_shield_08, mid_shield_09, mid_shield_10), `attachments11` (khergit_bow_case), `attachments10` (quiver_b), `primaryactive0` (khergit_bow, khergit_bow1), `secondaryactive0` (khergit_sword, khergit_sword1)<br>配件貼圖：`unit_models/mongols/attachments/mon_habutu_equip.texture` |
 
 ---

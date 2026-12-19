@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `8e29a105894e670e656098b2efbb17d99dd5d5e1bacdfec33b3267d13a5c2d37`<br>Diffuse: `cb57f40a823f0aa5da697b930a1046fa7559edbd550692b9a73070c7a1146bf0`<br>Attachment: `8029e1a4a14b8a6b6286885d0fa4c52382ac3c99b1ad9096d2a1ead03c70f956`<br>Normal: `a4b665a2af7551c8137b54908129cb7f846fa52d2c722af7ab9b04198f5eed0a` |
 | **出處** | `hansoul_totalwar@1.0`/manzujingruiqigong(`byzantium`), `hansoul_totalwar@1.0`/manzujingruiqigong(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/manzujingrui.texture` |
-| **素體子網格** | `jiandai`: jiandai_01, `attachments5`: nozhni_01, `shenti`: shenti, `xiezi`: xiezi, `maozi`: maozi, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
+| **素體子網格** | `jiandai`: jiandai_01, `shenti`: shenti, `xiezi`: xiezi, `maozi`: maozi, `helmet`: Helmet_02, `hnd`: hnd, `skin`: skin001 (+3) |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/mq_jianglin_wuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (nozhni_01), `primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/qing/textures/mq_jianglin_wuqi.texture` |
 
 ---

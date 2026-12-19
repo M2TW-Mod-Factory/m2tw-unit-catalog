@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `169e9d57cbd7018ba9990cd04185473c088642dea44e44c6b278569d72bb0ad8`<br>Diffuse: `86f77e801caf217820bab10a614d874c8f807af1431569cfa753c9f12badf0ac`<br>Attachment: `443c8c95a70d85d433b35e9bae8c15070c39d39888d994cf17c0acc130193a4a`<br>Normal: `8b34d4bd0926d0d7cfda1cec98d8b5391592f01e71addf00c2afb76d5c364146` |
 | **出處** | `hansoul_totalwar@1.0`/ee_bombard_crew(`moors`), `hansoul_totalwar@1.0`/ee_bombard_crew(`slave`), `hansoul_totalwar@1.0`/ee_bombard_crew(`turks`), `hansoul_totalwar@1.0`/ee_mortar_crew(`moors`), `hansoul_totalwar@1.0`/ee_mortar_crew(`slave`), `hansoul_totalwar@1.0`/ee_mortar_crew(`turks`) |
 | **皮膚路徑** | `unit_models/_units/chuang/textures/dashun_gune.texture` |
-| **素體子網格** | `sheath`: sheath_01, `head`: head_4 (+3), `legs`: leg_01 (+2), `foot`: foot_01 (+1), `attachments1`: shoulder, `jia`: jia_02 (+1), `body`: body_01 (+3), `daizi`: daizi (+2), `pijian`: pijian3 (+2), `lizi`: lizi |
+| **素體子網格** | `head`: head_4 (+3), `legs`: leg_01 (+2), `foot`: foot_01 (+1), `jia`: jia_02 (+1), `body`: body_01 (+3), `daizi`: daizi (+2), `pijian`: pijian3 (+2), `lizi`: lizi |
 | **動作清單** | `MTW2_Crew_Bombard` (`crew_left`, `crew_left_cover`, `crew_left_stoke_1`, `crew_left_stoke_2`, `crew_left_stoke_3cycle`, `crew_left_stoke_4`, `crew_left_to_crew_stand`, `crew_rear` 等 22 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02), `ramrod0` (ramrod_75), `cannon ball0` (l_cannon_ball_79)<br>配件貼圖：`unit_models/_Units/chuang/textures/shunguqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_01, sablia_02), `sheath` (sheath_01), `ramrod0` (ramrod_75), `cannon ball0` (l_cannon_ball_79), `attachments1` (shoulder)<br>配件貼圖：`unit_models/_Units/chuang/textures/shunguqi.texture` |
 
 ---

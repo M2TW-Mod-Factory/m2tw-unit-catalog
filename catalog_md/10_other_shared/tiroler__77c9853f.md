@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `77c9853fb6f6d815fd04ba055905d0c4d630aaea296ef5f819ca3803e828e6a6`<br>Diffuse: `693893320dda5918a7173f8d4aa880350f613dcec08512def2974eebf95c4815`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `97216272ec9aa80fb4bb0428edff31b87c1688e5b153a79390fc1a93c6f7eeff` |
 | **出處** | `1648_thirty_years_of_war@2.0`/tiroler(`merc`) |
 | **皮膚路徑** | `unit_models/_units/tiroler/textures/tiroler.texture` |
-| **素體子網格** | `helmet`: hat_01 (+2), `head`: head_01 (+5), `attachments`: strap_01, `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01, `legs`: Legs_light_01 (+3), `stiefel`: Stiefel_01 |
+| **素體子網格** | `helmet`: hat_01 (+2), `head`: head_01 (+5), `body`: RN_Light_Body_01 (+2), `arms`: arms_light_01, `legs`: Legs_light_01 (+3), `stiefel`: Stiefel_01 |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `ramrod0` (hand ramrod_42), `equipment20` (powderbag_43), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (strap_01), `secondaryactive0` (ren sword secondary_12), `ramrod0` (hand ramrod_42), `equipment20` (powderbag_43), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---

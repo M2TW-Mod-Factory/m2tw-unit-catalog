@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `20e74622af8601d6e4e8fec93853edebcf8951a7901ba82928b66b4d3402d095`<br>Diffuse: `cc210c857081289ee59c89053bcccc06023180e03e30fc371cf30495a44c6b3e`<br>Normal: `042c60d256677cd451bd441f37b727b8337f78c629fad7354536b03234d55a91` |
 | **出處** | `rocss_m2ex@1.00`/mount_elephant(`kwarezm`), `rocss_m2ex@1.00`/mount_elephant(`merc`), `rocss_m2ex@1.00`/mount_elephant(`timurids`), `rocss_uno@1.0`/mount_elephant(`kwarezm`), `rocss_uno@1.0`/mount_elephant(`merc`), `rocss_uno@1.0`/mount_elephant(`timurids`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/mounts/elephant/textures/elephant.texture` |
-| **素體子網格** | `body`: Elephant_01 (+2), `attachments1`: Strapping_01 (+1), `attachments2`: Detailing_01 |
+| **素體子網格** | `body`: Elephant_01 (+2) |
 | **動作清單** | `fs_african_elephant` (`attack_mid_centre_1`, `attack_mid_high_1`, `attack_mid_low_1`, `charge`, `charge_attack`, `default`, `die_backward_1`, `die_forward_1` 等 31 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Strapping_01, Strapping_02), `attachments2` (Detailing_01)<br>配件貼圖：無 |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `20e74622af8601d6e4e8fec93853edebcf8951a7901ba82928b66b4d3402d095`<br>Diffuse: `ea995c09f58e60894458da8c9bda2c25529a9b4b7380c85e3a73e72f7c03a447`<br>Normal: `4524284635e44b86cea7b6852a4107630a37825b5d816877218327719d4eb84a` |
 | **出處** | `rocss_uno@1.0`/mount_bc_armoured_elephant(`aztecs`), `rocss_uno@1.0`/mount_bc_armoured_elephant(`byzantium`), `rocss_uno@1.0`/mount_bc_armoured_elephant(`denmark`), `rocss_uno@1.0`/mount_bc_armoured_elephant(`egypt`), `rocss_uno@1.0`/mount_bc_armoured_elephant(`england`), `rocss_uno@1.0`/mount_bc_armoured_elephant(`france`) ...（共 24 處） |
 | **皮膚路徑** | `unit_models/_units/rajput/textures/indian_armoured_elephant.texture` |
-| **素體子網格** | `body`: Elephant_01 (+2), `attachments1`: Strapping_01 (+1), `attachments2`: Detailing_01 |
+| **素體子網格** | `body`: Elephant_01 (+2) |
 | **動作清單** | `fs_african_elephant` (`attack_mid_centre_1`, `attack_mid_high_1`, `attack_mid_low_1`, `charge`, `charge_attack`, `default`, `die_backward_1`, `die_forward_1` 等 31 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Strapping_01, Strapping_02), `attachments2` (Detailing_01)<br>配件貼圖：無 |
 
 ---
 
@@ -56,8 +56,8 @@
 | **精準資產 SHA256** | Mesh: `20e74622af8601d6e4e8fec93853edebcf8951a7901ba82928b66b4d3402d095`<br>Diffuse: `73ec115f612bfde101fb5dafea0822273230acc8b5bc0b6ce220c119ffcf78d2`<br>Normal: `7a0971f19e7e788b7bdc685b08a79713f776dd01a09b76597d7df65dd79cb6de` |
 | **出處** | `rocss_uno@1.0`/mount_bc_elephant(`aztecs`), `rocss_uno@1.0`/mount_bc_elephant(`byzantium`), `rocss_uno@1.0`/mount_bc_elephant(`denmark`), `rocss_uno@1.0`/mount_bc_elephant(`egypt`), `rocss_uno@1.0`/mount_bc_elephant(`england`), `rocss_uno@1.0`/mount_bc_elephant(`france`) ...（共 24 處） |
 | **皮膚路徑** | `unit_models/_units/rajput/textures/indian_elephant.texture` |
-| **素體子網格** | `body`: Elephant_01 (+2), `attachments1`: Strapping_01 (+1), `attachments2`: Detailing_01 |
+| **素體子網格** | `body`: Elephant_01 (+2) |
 | **動作清單** | `fs_african_elephant` (`attack_mid_centre_1`, `attack_mid_high_1`, `attack_mid_low_1`, `charge`, `charge_attack`, `default`, `die_backward_1`, `die_forward_1` 等 31 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Strapping_01, Strapping_02), `attachments2` (Detailing_01)<br>配件貼圖：無 |
 
 ---

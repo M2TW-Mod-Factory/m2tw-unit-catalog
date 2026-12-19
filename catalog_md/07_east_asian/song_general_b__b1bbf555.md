@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `b1bbf555b4b6ebb977868379865a8109bb9bd006c5c1afa5d6a3f622cff74e47`<br>Diffuse: `e4307d10759ae074c1ec34fcd07b026bc9ecc1168a649349f32a0a8744f62198`<br>Attachment: `efef0a47a9c3995423823cbc9699b6d311da7a4d18ddf49b0b38b76aa10abc0c`<br>Normal: `450c6884c697edaf77984f330b3370eddf5d559d487d20b96e13822657c6dfde` |
 | **出處** | `rise_of_tang@1.0`/song_general_b(`Song`), `rise_of_tang@1.0`/song_general_b(`sicily`), `rise_of_tang@1.0`/song_general_b(`slave`) |
 | **皮膚路徑** | `unit_models/generals/song/textures/song_dajiang.texture` |
-| **素體子網格** | `pifeng`: pifeng, `shenti`: shenti, `kuiying`: kuiying, `head`: head_04 (+2), `shou`: shou, `toukui`: toukui, `handfeet`: handfeet, `hushou`: hushou4, `sheath`: sheath_01 |
+| **素體子網格** | `pifeng`: pifeng, `shenti`: shenti, `kuiying`: kuiying, `head`: head_04 (+2), `shou`: shou, `toukui`: toukui, `handfeet`: handfeet, `hushou`: hushou4 |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 93 項)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (changqiang1)<br>配件貼圖：`unit_models/Generals/song/textures/song_dajiang2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sheath` (sheath_01), `primaryactive0` (changqiang1)<br>配件貼圖：`unit_models/Generals/song/textures/song_dajiang2.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `9adcce7ed7b97fba11a77f13d1643bb071cc0b4f4db7699e2a28114bf5f474ea`<br>Diffuse: `dc44d4349974250377c1c684945afac2710d77919f5ee0755ad5005d0bdb118a`<br>Attachment: `5856536fbf3aba18d93108a1b5c805b9e98a014733faaab8a43fccae6ef13c54`<br>Normal: `c1284e95f422543cf116f595d5a14231fc8b951f73f9fae983080205eddbb44c` |
 | **出處** | `rise_of_tang@1.0`/burenjia_pike(`Song`), `rise_of_tang@1.0`/burenjia_pike(`papal_states`), `rise_of_tang@1.0`/burenjia_pike(`slave`) |
 | **皮膚路徑** | `unit_models/_units/song/textures/song_burenjia_tong.texture` |
-| **素體子網格** | `attachments5`: sheath, `handfeet`: handfeet, `hushou`: hushou1 (+2), `body`: body, `head`: head_02 (+3), `helmet`: helmet |
+| **素體子網格** | `handfeet`: handfeet, `hushou`: hushou1 (+2), `body`: body, `head`: head_02 (+3), `helmet`: helmet |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 206 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_03, pike_01, pike_02, pike_04), `secondaryactive0` (han_sabre)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/jianglingrongsi_pike_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments5` (sheath), `primaryactive0` (pike_03, pike_01, pike_02, pike_04), `secondaryactive0` (han_sabre)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/jianglingrongsi_pike_equip.texture` |
 
 ---

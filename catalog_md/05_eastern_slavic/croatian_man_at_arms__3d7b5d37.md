@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `3d7b5d371f2f0744859d5df0afa33778c0e757e14ce654c8c5e4019a06fa5cb6`<br>Diffuse: `338cf9a7f002819c539ed5f55e7bb0c741370d42d326cb2b88e73c6023697c17`<br>Attachment: `362334d104ace4884d923d35605e365db7cfc2423b90ab47c783a52da0130ff8`<br>Normal: `3bb3dfbfc5c8075f2e4d7b18776ec26ffb41865942931938bf3bee7151b3213f` |
 | **出處** | `fall_of_constantinople@2.0.13`/croatian_man_at_arms(`bosnia`), `fall_of_constantinople@2.0.13`/croatian_man_at_arms(`croatia`), `fall_of_constantinople@2.0.13`/croatian_man_at_arms(`hungary`), `fall_of_constantinople@2.0.13`/croatian_man_at_arms(`slave`), `tsardoms@3.0.15`/croatian_man_at_arms(`bosnia`), `tsardoms@3.0.15`/croatian_man_at_arms(`croatia`) ...（共 8 處） |
 | **皮膚路徑** | `unit_models/_units/bosnia/textures/croatian_men_at_arms.texture` |
-| **素體子網格** | `helmet`: helmetkettle2 (+3), `attachments2`: Satchle, `legs`: legs01 (+1), `body`: body1 (+3), `head`: head_02 (+2) |
+| **素體子網格** | `helmet`: helmetkettle2 (+3), `legs`: legs01 (+1), `body`: body1 (+3), `head`: head_02 (+2) |
 | **動作清單** | `MTW2_Slow_2H_Poleaxe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (poleaxe_01, poleaxe_02, poleaxe_03, poleaxe_04), `attacgments7` (sword)<br>配件貼圖：`unit_models/_Units/Bosnia/attachments/croatian_men_at_arms_ats.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (poleaxe_01, poleaxe_02, poleaxe_03, poleaxe_04), `attachments2` (Satchle), `attacgments7` (sword)<br>配件貼圖：`unit_models/_Units/Bosnia/attachments/croatian_men_at_arms_ats.texture` |
 
 ---

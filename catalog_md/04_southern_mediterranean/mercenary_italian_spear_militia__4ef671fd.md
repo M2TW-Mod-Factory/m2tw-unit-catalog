@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `4ef671fde85512adfd792943b2c465cd1a3ecc51ae7df3ba91c25ffe131d1965`<br>Diffuse: `778fb5ec48e3a21b3c30f49abbacef7544d2795a9f724a2ec0b184a72d7a56b4`<br>Attachment: `1362227a190d0cc5a1530a623e6995687943df321655ace9a56ac85ba9b0312a`<br>Normal: `41f534468d2abc3b0ca5b9d2866224a559cf153a312e574ea78c5321b6c7df2f` |
 | **出處** | `fall_of_constantinople@2.0.13`/mercenary_italian_spear_militia(`merc`), `fall_of_constantinople@2.0.13`/mercenary_italian_spear_militia(`slave`) |
 | **皮膚路徑** | `unit_models/_units/knights/textures/mercenary_italian_spear_militia.texture` |
-| **素體子網格** | `pouches`: pouche_01 (+3), `bags`: bag_01 (+1), `lacci`: laccetti_01 (+1), `helmet`: cervelliera_03 (+16), `scarpe`: scarpe_01, `head`: faccia_01 (+2), `hands`: hands_02 (+1), `gambe`: gambe_01 (+2), `corpo`: brigantina_01 (+6), `fodero`: baudrier_1, `scudo`: scudo_01 (+5) |
+| **素體子網格** | `pouches`: pouche_01 (+3), `bags`: bag_01 (+1), `lacci`: laccetti_01 (+1), `helmet`: cervelliera_03 (+16), `scarpe`: scarpe_01, `head`: faccia_01 (+2), `hands`: hands_02 (+1), `gambe`: gambe_01 (+2), `corpo`: brigantina_01 (+6), `scudo`: scudo_01 (+5) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (italiansword), `primaryactive0` (spiedo_01, spiedo_02, spiedo_03), `shieldhandle` (shield_handle)<br>配件貼圖：`unit_models/_Units/Knights/attachments/mercenary_italian_spear_militia_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`fodero` (baudrier_1), `secondaryactive0` (italiansword), `primaryactive0` (spiedo_01, spiedo_02, spiedo_03), `shieldhandle` (shield_handle)<br>配件貼圖：`unit_models/_Units/Knights/attachments/mercenary_italian_spear_militia_att.texture` |
 
 ---

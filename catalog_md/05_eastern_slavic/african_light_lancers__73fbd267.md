@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `73fbd267bc6319285ef33cef96d94e4cb31a5f97c4f4586c5f3cd37188d3c681`<br>Diffuse: `2d7cf81f693b41bec2c1e360b9d8feabfd2d250dcfc5c459273af9a571e89af4`<br>Attachment: `a3c98879dcc2818c2d3d18dbe0eac74c4e9b23474c074a0042e2acbfd875d1a7`<br>Normal: `de1302d91b1921b68316b384ec131b2097e59bba4045792b011f8a4cca862b37` |
 | **出處** | `rocss_m2ex@1.00`/african_light_lancers(`zimbabwe`), `rocss_uno@1.0`/african_light_lancers(`zimbabwe`) |
 | **皮膚路徑** | `unit_models/_units/ethiopia/textures/light_ethiopia.texture` |
-| **素體子網格** | `hat`: hat_01 (+2), `body`: body_01 (+3), `head`: head_01 (+4), `bracelets`: bracelets_01 (+1), `legs`: legs_01, `belt`: belt_01 (+1), `fur`: fur_01 (+4), `attachments1`: scabbard_01 (+1) |
+| **素體子網格** | `hat`: hat_01 (+2), `body`: body_01 (+3), `head`: head_01 (+4), `bracelets`: bracelets_01 (+1), `legs`: legs_01, `belt`: belt_01 (+1), `fur`: fur_01 (+4) |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 77 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield_01, shield_02, shield_03, shield_04, shield_05), `secondaryactive0` (sword_01), `primaryactive0` (lance_01)<br>配件貼圖：`unit_models/_Units/ethiopia/textures/gear_merc.texture`, `unit_models/_Units/ethiopia/textures/gear_songhai.texture`, `unit_models/_Units/ethiopia/textures/gear_mali.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield_01, shield_02, shield_03, shield_04, shield_05), `attachments1` (scabbard_01, scabbard_02), `secondaryactive0` (sword_01), `primaryactive0` (lance_01)<br>配件貼圖：`unit_models/_Units/ethiopia/textures/gear_merc.texture`, `unit_models/_Units/ethiopia/textures/gear_songhai.texture`, `unit_models/_Units/ethiopia/textures/gear_mali.texture` |
 
 ---

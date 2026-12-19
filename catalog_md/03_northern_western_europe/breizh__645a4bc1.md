@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `645a4bc1445014880c2a538bb25ad19742c1cb5e3e844a5fa9abb519d85e4132`<br>Diffuse: `7f5af9a6e14dc71f3b829bcc02cb63b11e2f8798978c51ed2733d8e4ab5f5459`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `83f91d9e3a11698a7c71117f50543672ed1829621dab774996eed8310da6c65c` |
 | **出處** | `1648_thirty_years_of_war@2.0`/breizh(`france`), `1648_thirty_years_of_war@2.0`/breizh(`slave`) |
 | **皮膚路徑** | `unit_models/_units/speziale/breizh/textures/breizh.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `legs`: Legs_01 (+2), `attachments1`: strap_01, `attachments4`: flask_01 (+2), `stiefel`: Stiefel_01, `arm`: arm, `strap`: strap_02, `hat`: Hat_02 (+1) |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `legs`: Legs_01 (+2), `stiefel`: Stiefel_01, `arm`: arm, `strap`: strap_02, `hat`: Hat_02 (+1) |
 | **動作清單** | `MTW2_Musket` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 148 項)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (strap_01), `attachments4` (flask_01, flask_02, flask_03), `secondaryactive0` (saeble_secondary), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---

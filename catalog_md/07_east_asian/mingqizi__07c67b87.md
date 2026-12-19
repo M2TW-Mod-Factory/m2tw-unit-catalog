@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `07c67b87ad1ad32cac3ebce3a859ae11117d56ffb5d9916133564ca51d555004`<br>Diffuse: `55d226d3e6da8121d5c7230c1094b6f6c50b463f4ad192c95d11ef983db6b0a7`<br>Attachment: `a3ff15713aad6f12a2acd7847727a2f74020c767ae5de7b843b680c336dc1c79`<br>Normal: `138c067cd47ee04e28534d5976508cfa1b3021b9bca5694322c499ef7edfea1e` |
 | **出處** | `hansoul_totalwar@1.0`/mingqizi(`england`), `hansoul_totalwar@1.0`/mingqizi(`merc`), `hansoul_totalwar@1.0`/mingqizi(`milan`), `hansoul_totalwar@1.0`/mingqizi(`normans`), `hansoul_totalwar@1.0`/mingqizi(`papal_states`), `hansoul_totalwar@1.0`/mingqizi(`saxons`) ...（共 9 處） |
 | **皮膚路徑** | `unit_models/qing/textures/ming_yulin.texture` |
-| **素體子網格** | `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `huxing`: huxing, `maoying`: maoying, `toukui`: toukui, `qizi`: qizi, `dao`: dao, `boy`: boy |
+| **素體子網格** | `head`: face_01 (+2), `shou`: shou, `xiezi`: xiezi, `huxing`: huxing, `maoying`: maoying, `toukui`: toukui, `qizi`: qizi, `boy`: boy |
 | **動作清單** | `MTW2_Spear_new` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Spear_primary_new` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/qing/textures/mingqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`dao` (dao)<br>配件貼圖：`unit_models/qing/textures/mingqi.texture` |
 
 ---

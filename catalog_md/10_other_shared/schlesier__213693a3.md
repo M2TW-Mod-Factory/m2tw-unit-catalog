@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `213693a31a3f919a7b6fade9a967f819317813449956651ffa8b408a4cc74a41`<br>Diffuse: `81b0153491ba04ad58ddfc0b5af67d07702ded4c638ed46c16ea9116712cae8a`<br>Attachment: `cef125d6751e32b14fe5af9890a3873ab906d07a84210d8559e8aad6df4084cf`<br>Normal: `5002f4b6b24220b7838d377d13b5c5a37807208bbefd73e1d0addc02910b3bd6` |
 | **出處** | `1648_thirty_years_of_war@2.0`/schlesier(`merc`) |
 | **皮膚路徑** | `unit_models/_units/schlesier/textures/schlesier.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `legs`: Legs_01 (+2), `helmet`: helmet02 (+2), `attachments`: strap_01, `bickel_2`: bickel_2 (+1) |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+2), `legs`: Legs_01 (+2), `helmet`: helmet02 (+2), `bickel_2`: bickel_2 (+1) |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (1h axe primary_24), `primaryactive1` (1h axe primary_26), `equipment1` (powderbag_44), `equipment2` (powderbag_45), `equipment3` (powderbag_46)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (1h axe primary_24), `primaryactive1` (1h axe primary_26), `attachments` (strap_01), `equipment1` (powderbag_44), `equipment2` (powderbag_45), `equipment3` (powderbag_46)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_hre_diff.texture` |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `22863a83e138a1538b15d729fc2affa0fa4c07900994a1f975130087c95afe39`<br>Diffuse: `b7ca61df6c762ffc82f3b6c02f1087f1161f54c64896068ce21f5e5fc5a16a2d`<br>Attachment: `bb3bff53f9d8a6ba2087f49587f237224571e88d3289565228b0168c99d682fe`<br>Normal: `25e458a18b627a432a87ab954ebd948eb092166dc73f5440c069c17925d75a24` |
 | **出處** | `thera@4.0`/elephant_javelin(`egypt`), `thera@4.0`/elephant_javelin(`merc`), `thera@4.0`/elephant_javelin(`moors`), `thera@4.0`/elephant_javelin(`pisa`), `thera@4.0`/elephant_javelin(`slave`), `thera@4.0`/elephant_javelin(`turks`) |
 | **皮膚路徑** | `unit_models/_units/sindh/textures/sindh_light_p.texture` |
-| **素體子網格** | `attachments2`: shorts_01 (+3), `legs`: legs 07 (+1), `helmet`: turbin_01 (+4), `head`: head_01 (+4), `body`: body_03 (+4), `arms`: arms_01 |
+| **素體子網格** | `legs`: legs 07 (+1), `helmet`: turbin_01 (+4), `head`: head_01 (+4), `body`: body_03 (+4), `arms`: arms_01 |
 | **動作清單** | `MTW2_Elephant_Javelin` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (javelin_29), `primaryactive1` (javelin_30), `secondaryactive1` (spear_02)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shielP_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (shorts_01, shorts_02, shorts_03, shorts_04), `primaryactive0` (javelin_29), `primaryactive1` (javelin_30), `secondaryactive1` (spear_02)<br>配件貼圖：`unit_models/_Units/levy/textures/levy_in_shielP_diff.texture` |
 
 ---

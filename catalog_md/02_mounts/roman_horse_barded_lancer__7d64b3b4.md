@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `7d64b3b495c2d544eb31eb64fd423549aadf0468a7c463a5d95c5fdd9f1b3d40`<br>Diffuse: `f9bbe73690ea6893b464bacf17104cf28f4db2a9b7f446ecdbe5a0bc81803794`<br>Normal: `2b43f7410781bbd2e3b06c3ed53322ea758ab3881442f43d08e33683e1bbefe7` |
 | **出處** | `fall_of_constantinople@2.0.13`/roman_horse_barded_brawler(`aydin`), `fall_of_constantinople@2.0.13`/roman_horse_barded_brawler(`byzantium`), `fall_of_constantinople@2.0.13`/roman_horse_barded_brawler(`genoa`), `fall_of_constantinople@2.0.13`/roman_horse_barded_brawler(`karaman`), `fall_of_constantinople@2.0.13`/roman_horse_barded_brawler(`kiev`), `fall_of_constantinople@2.0.13`/roman_horse_barded_brawler(`slave`) ...（共 21 處） |
 | **皮膚路徑** | `unit_models/mounts/barded_horse/textures/roman_horse_armored.texture` |
-| **素體子網格** | `arms`: obves_01 (+3), `attachments2`: sumka_01 (+1), `attachments3`: svertok_01 (+2), `attachments4`: meshok_01 (+1), `body`: heavy_horce_08 (+3) |
+| **素體子網格** | `arms`: obves_01 (+3), `body`: heavy_horce_08 (+3) |
 | **動作清單** | `fs_horse_marka_lancer_and_HA` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (sumka_01, sumka_02), `attachments3` (svertok_01, svertok_02, svertok_03), `attachments4` (meshok_01, meshok_02)<br>配件貼圖：無 |
 
 ---

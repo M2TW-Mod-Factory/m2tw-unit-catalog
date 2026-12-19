@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `f098a11658d6fbcbd68ca7b90b601443081dd6979e4ae72fc0027451905a0866`<br>Diffuse: `fe3e7a97c60ff2b228c1aa05e2ad6c6c5a894dc24a0a0d22d269cc07ff64ae31`<br>Attachment: `fe3e7a97c60ff2b228c1aa05e2ad6c6c5a894dc24a0a0d22d269cc07ff64ae31`<br>Normal: `a65c31e0dc5d38549fe163c099b633300fd2343f3f05d00914639870f831bcb8` |
 | **出處** | `rise_of_tang@1.0`/husheng_cav(`Song`), `rise_of_tang@1.0`/husheng_cav(`slave`) |
 | **皮膚路徑** | `unit_models/_units/song/textures/song_xinguard.texture` |
-| **素體子網格** | `kuzi`: kuzi, `kuijia`: kuijia, `xiezi`: xiezi, `shou`: shou, `head`: face_01, `toukui`: toukui, `yumao`: yumao, `shenzi`: shenzi, `zuoyoudang`: zuoyoudang, `jingdai`: jingdai, `hujing`: hujing, `kouzi`: kouzi4, `weijin`: weijin, `attachments5`: sheath |
+| **素體子網格** | `kuzi`: kuzi, `kuijia`: kuijia, `xiezi`: xiezi, `shou`: shou, `head`: face_01, `toukui`: toukui, `yumao`: yumao, `shenzi`: shenzi, `zuoyoudang`: zuoyoudang, `jingdai`: jingdai, `hujing`: hujing, `kouzi`: kouzi4, `weijin`: weijin |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (primary weapon)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/sanya_full_xin_cav_equip1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (primary weapon), `attachments5` (sheath)<br>配件貼圖：`unit_models/_Units/song/AttachmentSets/sanya_full_xin_cav_equip1.texture` |
 
 ---

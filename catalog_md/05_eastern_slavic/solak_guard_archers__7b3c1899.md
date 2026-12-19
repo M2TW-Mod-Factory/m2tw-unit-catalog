@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `7b3c1899f2fc23b6dd0354ceeec1001452c375d52aea683c70ba2673d376e36f`<br>Diffuse: `c41a675005256ff30e69af037f2d569ae08342a5e16cad5b659c63c848e136a7`<br>Attachment: `4c11a80bb50b6d60f7818194cc913fb23b992cad35cb46cdfdbe8c1f0ddecf24`<br>Normal: `d904ec1d8c9a2b5d2f1c299832831bfa1dbc611c79f4a03110e0ceac13c24653` |
 | **出處** | `fall_of_constantinople@2.0.13`/solak_guard_archers(`ottoman`), `fall_of_constantinople@2.0.13`/solak_guard_archers(`slave`), `tsardoms@3.0.15`/solak_guard_archers(`ottoman`), `tsardoms@3.0.15`/solak_guard_archers(`slave`) |
 | **皮膚路徑** | `unit_models/_units/ottomans/textures/solak.texture` |
-| **素體子網格** | `kemer`: kemer1, `head`: face_03 (+2), `kais`: kais01, `body`: telo_01 (+2), `hat`: Hat04, `pero`: pero01 (+3), `hands`: hands1, `attachments2`: attachments4 (+1) |
+| **素體子網格** | `kemer`: kemer1, `head`: face_03 (+2), `kais`: kais01, `body`: telo_01 (+2), `hat`: Hat04, `pero`: pero01 (+3), `hands`: hands1 |
 | **動作清單** | `MTW2_Shortbowman_String` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 147 項)<br>`MTW2_Non_Shield_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`holster` (holster_01, holster_02), `secondaryactive0` (sabre1, sabre2), `primaryactive0` (Composite_Bow_01, Composite_Bow_02, Composite_Bow_03)<br>配件貼圖：`unit_models/_units/ottomans/attachments/janissary_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`holster` (holster_01, holster_02), `secondaryactive0` (sabre1, sabre2), `primaryactive0` (Composite_Bow_01, Composite_Bow_02, Composite_Bow_03), `attachments2` (attachments4, attachments3)<br>配件貼圖：`unit_models/_units/ottomans/attachments/janissary_att.texture` |
 
 ---

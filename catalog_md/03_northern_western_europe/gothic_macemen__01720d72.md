@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `01720d724dbac2b471c90104d1d395bcd6fc165784773fa364548c2dfaf48543`<br>Diffuse: `81fee5bb055431942d8519ee5cef5b78aae264f2955bca4355a6484819163d21`<br>Attachment: `f7b117ddd7d7238748b356ea285bccb6e2ad182a0cd1eee04012df1e2b813be8`<br>Normal: `2f5b53e55bdccbd98bce365d914af4f3051a53a84d0fee4258bce590d15d9da6` |
 | **出處** | `roc_lma_ix@1.0`/gothic_macemen(`hre`), `rocss_m2ex@1.00`/gothic_macemen(`hre`), `rocss_m2ex@1.00`/gothic_macemen(`merc`), `rocss_m2ex@1.00`/gothic_macemen(`norway`), `rocss_uno@1.0`/gothic_macemen(`hre`), `rocss_uno@1.0`/gothic_macemen(`merc`) ...（共 7 處） |
 | **皮膚路徑** | `unit_models/_units/ln_gothic_rn_plate/textures/ln_gothic_rn_plate_hre.texture` |
-| **素體子網格** | `attachments1`: Helmet_accent_01 (+2), `head`: ln_gothic_head_01 (+3), `attachments`: ln_gothic_plate_shoulder_armor, `body`: ln_gothic_body_01 (+2), `legs`: ln_gothic_legs_01 (+2), `arms`: ln_gothic_arms_01 (+2) |
+| **素體子網格** | `head`: ln_gothic_head_01 (+3), `body`: ln_gothic_body_01 (+2), `legs`: ln_gothic_legs_01 (+2), `arms`: ln_gothic_arms_01 (+2) |
 | **動作清單** | `MTW2_Slow_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (mace primary_49, mace primary_51), `primaryactive1` (mace primary_53, mace primary_55), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_hre_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Helmet_accent_01, Helmet_accent_02, Helmet_accent_03), `attachments` (ln_gothic_plate_shoulder_armor), `primaryactive0` (mace primary_49, mace primary_51), `primaryactive1` (mace primary_53, mace primary_55), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Heater_hre_diff.texture` |
 
 ---

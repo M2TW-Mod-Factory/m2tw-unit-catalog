@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `0d913dbc5365f7daa29b1f32629e74c8f4c23c6f6ab5375f437ac933bca40c94`<br>Diffuse: `a1f6115ab7d0e6b088e866a1bce93ab3ead2780828d7fbbd7bc8a4ab925ae252`<br>Normal: `1274a94a2266ff5d90ebdd709b9fe610727c84e75e896d6c036d95f91290c12e` |
 | **出處** | `rocss_m2ex@1.00`/griffin_horse(`aragon`), `rocss_m2ex@1.00`/griffin_horse(`bohemia`), `rocss_m2ex@1.00`/griffin_horse(`byzantium`), `rocss_m2ex@1.00`/griffin_horse(`croatia`), `rocss_m2ex@1.00`/griffin_horse(`denmark`), `rocss_m2ex@1.00`/griffin_horse(`england`) ...（共 42 處） |
 | **皮膚路徑** | `unit_models/_units/rocm/mount/textures/griffin_horse.texture` |
-| **素體子網格** | `body`: Body_1 (+1), `attachments`: cause_1, `horsecloth0`: horsecloth_1 (+2), `neck`: Neck_1 (+2), `plate`: Plate_2 (+1), `croup`: Croup_1 (+1), `griffon`: Griffon_01 |
+| **素體子網格** | `body`: Body_1 (+1), `horsecloth0`: horsecloth_1 (+2), `neck`: Neck_1 (+2), `plate`: Plate_2 (+1), `croup`: Croup_1 (+1), `griffon`: Griffon_01 |
 | **動作清單** | `fs_heavy_horse_marka_charger` (`attack_mid_centre_1`, `charge`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle`, `die_falling_end`, `die_forward_1` 等 48 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (cause_1)<br>配件貼圖：無 |
 
 ---

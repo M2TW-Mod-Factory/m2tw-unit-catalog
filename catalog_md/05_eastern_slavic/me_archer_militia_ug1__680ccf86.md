@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `680ccf86ce3d104b82a0c5f15107621fbe034b5f1688ccf22d76f51861257192`<br>Diffuse: `5f7f83cae1959f66e66cf82c30c7d46de806cce4aa9b06b668c19226e503bee6`<br>Attachment: `ff9723483a2f65d579ba4b1ccfdac4a931fc47667b91f661aaba7263110e33d7`<br>Normal: `e8e2f0ecb54fbb5bf75b1aa8c42b2c7cd4fccd79d6ed6c85382a05b5f528d975` |
 | **出處** | `roc_lma_ix@1.0`/me_archer_militia_ug1(`kwarezm`), `rocss_m2ex@1.00`/me_archer_militia_ug1(`kwarezm`), `rocss_uno@1.0`/me_archer_militia_ug1(`kwarezm`) |
 | **皮膚路徑** | `unit_models/_units/me_light_padded/textures/me_peasant_variant_kwarezm.texture` |
-| **素體子網格** | `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+3), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `attachments1`: accessories_01, `body`: padded_body_04 (+2), `attachments2`: attatchment01 (+2) |
+| **素體子網格** | `arms`: arms_01 (+3), `head`: head_01 (+5), `helmet`: hat_01 (+3), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `body`: padded_body_04 (+2) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Knifeman` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (quiver), `primaryactive0` (self bow_45), `primaryactive1` (self bow_46), `secondaryactive0` (knife secondary_50, knife secondary_51, knife secondary_52), `secondaryactive1` (knife secondary_54)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_kwarezm_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (accessories_01), `attachments2` (attatchment01, attatchment02, attatchment03), `attachments3` (quiver), `primaryactive0` (self bow_45), `primaryactive1` (self bow_46), `secondaryactive0` (knife secondary_50, knife secondary_51, knife secondary_52), `secondaryactive1` (knife secondary_54)<br>配件貼圖：`unit_models/AttachmentSets/Final Middle Eastern_egypt_diff.texture`, `unit_models/AttachmentSets/Final Middle Eastern_kwarezm_diff.texture` |
 
 ---

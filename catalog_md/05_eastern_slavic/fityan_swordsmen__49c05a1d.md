@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `49c05a1d801909113f882d54a9533b728e12a814a6ed73d0714d7a30dc5d24ab`<br>Diffuse: `89626416b52d3de45628492e8e314eeca1793d969c6e7684e170be38c21730fd`<br>Attachment: `ba978ecbeac1fff829e99ebf2877014df9b0ea26b270bac478b181d795afe184`<br>Normal: `b4b91ff4c729858ef2d50bbbdc57aa9a13f4f681e9659a5fd3974587f7fad050` |
 | **出處** | `fall_of_constantinople@2.0.13`/fityan_swordsmen(`karaman`), `fall_of_constantinople@2.0.13`/fityan_swordsmen(`slave`), `roc_lma_ix@1.0`/fityan_swordsmen(`egypt`), `roc_lma_ix@1.0`/fityan_swordsmen(`moors`), `roc_lma_ix@1.0`/fityan_swordsmen(`slave`), `rocss_m2ex@1.00`/fityan_swordsmen(`egypt`) ...（共 11 處） |
 | **皮膚路徑** | `unit_models/_units/karamanids/textures/fityan.texture` |
-| **素體子網格** | `hat`: helmet1 (+1), `head`: Head_Turk1 (+3), `coif2`: Coif_01 (+1), `body`: body_01 (+3), `legs`: legs_01 (+1), `shou`: shou1, `attachments1`: scabbard_1 (+1) |
+| **素體子網格** | `hat`: helmet1 (+1), `head`: Head_Turk1 (+3), `coif2`: Coif_01 (+1), `body`: body_01 (+3), `legs`: legs_01 (+1), `shou`: shou1 |
 | **動作清單** | `MTW2_Swordsman_Slash` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 197 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (shield010, shield011, shield012, shield020, shield021, shield030), `primaryactive0` (sword_6, sword_7), `shieldstrap` (shieldstrap1)<br>配件貼圖：`unit_models/_Units/karamanids/attachments/fityan_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (shield010, shield011, shield012, shield020, shield021, shield030), `primaryactive0` (sword_6, sword_7), `shieldstrap` (shieldstrap1), `attachments1` (scabbard_1, scabbard_2)<br>配件貼圖：`unit_models/_Units/karamanids/attachments/fityan_att.texture` |
 
 ---

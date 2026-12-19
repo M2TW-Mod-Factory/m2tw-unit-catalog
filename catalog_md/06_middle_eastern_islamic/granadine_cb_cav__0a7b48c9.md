@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `0a7b48c9cb3ba996c51b6f7a5674b4e7578d6b376bbece3e22dc95bfa65a1a01`<br>Diffuse: `e9ef34730a94405b11d79109c49d5f63b168b0be05cedf34a70fb0dd8520dab9`<br>Attachment: `2d1e5d264974f13bc281faffee4cd03bd90d2814fc0122e5ee3e7f9fe29d4239` |
 | **出處** | `bellum_crucis@7.0`/granadine_cb_cav(`moors`), `bellum_crucis@7.0`/granadine_cb_cav(`slave`) |
 | **皮膚路徑** | `unit_models/_units/me_leather_lamallae_brigadine/textures/me_leather_lamallea_moors.texture` |
-| **素體子網格** | `protezione`: protezione1 (+2), `hands`: hands_02, `arms`: n_arms_04 (+2), `body`: brigadine_body_04 (+2), `attachments`: Plane01, `legs`: legs 04 (+2), `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+2), `attachments1`: Plane05 |
+| **素體子網格** | `protezione`: protezione1 (+2), `hands`: hands_02, `arms`: n_arms_04 (+2), `body`: brigadine_body_04 (+2), `legs`: legs 04 (+2), `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+2) |
 | **動作清單** | `MTW2_HR_Crossbow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav crossbow_28), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Plane01), `attachments1` (Plane05), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav crossbow_28), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_merc_diff.texture` |
 
 ---
 
@@ -38,8 +38,8 @@
 | **精準資產 SHA256** | Mesh: `0a7b48c9cb3ba996c51b6f7a5674b4e7578d6b376bbece3e22dc95bfa65a1a01`<br>Diffuse: `e9ef34730a94405b11d79109c49d5f63b168b0be05cedf34a70fb0dd8520dab9` |
 | **出處** | `bellum_crucis@7.0`/granadine_cb_cav(`moors`) |
 | **皮膚路徑** | `unit_models/_units/me_leather_lamallae_brigadine/textures/me_leather_lamallea_moors.texture` |
-| **素體子網格** | `protezione`: protezione1 (+2), `hands`: hands_02, `arms`: n_arms_04 (+2), `body`: brigadine_body_04 (+2), `attachments`: Plane01, `legs`: legs 04 (+2), `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+2), `attachments1`: Plane05 |
+| **素體子網格** | `protezione`: protezione1 (+2), `hands`: hands_02, `arms`: n_arms_04 (+2), `body`: brigadine_body_04 (+2), `legs`: legs 04 (+2), `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+2) |
 | **動作清單** | `MTW2_HR_Crossbow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav crossbow_28), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_moors_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Plane01), `attachments1` (Plane05), `secondaryactive0` (sword secondary_3, sword secondary_4, sword secondary_5), `secondaryactive1` (sword secondary_9, sword secondary_10, sword secondary_11), `primaryactive0` (cav crossbow_28), `equipment0` (cb quiver_41)<br>配件貼圖：`unit_models/AttachmentSets/Final European CB Gun_moors_diff.texture` |
 
 ---

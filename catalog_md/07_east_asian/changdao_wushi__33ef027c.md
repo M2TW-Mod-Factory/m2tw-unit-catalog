@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `33ef027caf3b0968120b4d7185713896975f8823c4c2be8473207ff917b2c69b`<br>Diffuse: `f534512cd2233cbc68cca3413a4735f9e4962a6f149e560b2beef8d1b0062a64`<br>Attachment: `5e37fbc8d9832743ff71aed01c4064739861caeff05b633086e6945f6eeb76c2`<br>Normal: `0e90d5037f2565609f2e21365b76b3cf07cc6504327ad10f6588300f6d5a29cd` |
 | **出處** | `hansoul_totalwar@1.0`/changdao_wushi(`denmark`), `hansoul_totalwar@1.0`/changdao_wushi(`scotland`), `hansoul_totalwar@1.0`/changdao_wushi(`slave`), `hansoul_totalwar@1.0`/yingzhao_wushi(`merc`), `hansoul_totalwar@1.0`/yingzhao_wushi(`slave`) |
 | **皮膚路徑** | `unit_models/samurai/textures/zhong_wushi.texture` |
-| **素體子網格** | `tou`: tou3 (+3), `attachments1`: shoulder, `qianli`: qianli_01 (+8), `qunjia`: qunjia (+2), `huwan`: huwan_01, `attachments100`: belt01 (+1), `jiao`: jiao, `helmet`: helmet1 (+6), `ban`: ban1 (+1), `fanchui`: fanchui (+2), `legs`: leg_04 (+3), `daoqiao2`: daoqiao_01, `gemei`: gemei_01 (+2), `huhou`: huhou (+3), `body`: body_01 (+2) |
+| **素體子網格** | `tou`: tou3 (+3), `qianli`: qianli_01 (+8), `qunjia`: qunjia (+2), `huwan`: huwan_01, `jiao`: jiao, `helmet`: helmet1 (+6), `ban`: ban1 (+1), `fanchui`: fanchui (+2), `legs`: leg_04 (+3), `gemei`: gemei_01 (+2), `huhou`: huhou (+3), `body`: body_01 (+2) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 153 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (tidao1)<br>配件貼圖：`unit_models/samurai/attachments/zuqingzhuangbei.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder), `attachments100` (belt01, belt02), `daoqiao2` (daoqiao_01), `primaryactive0` (tidao1)<br>配件貼圖：`unit_models/samurai/attachments/zuqingzhuangbei.texture` |
 
 ---

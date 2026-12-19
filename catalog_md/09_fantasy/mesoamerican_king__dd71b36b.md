@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `dd71b36bf92dca55213e48bcc8cd0e72091e85accb28d464a0c931981b6f6bd2`<br>Diffuse: `b0859af0dc4c7549033ea31aa7f0b0c3f70bf52ebef97322446db4a18c31ed8d`<br>Attachment: `9c190b48c3c205fefbdf7c601a56e7be7084e7c7683c847dfc05322ff833580f`<br>Normal: `daeaac1f1437f3aa9771f667326488a0ad4b3b0356e6b057ab6d2477cc3ff04a` |
 | **出處** | `thera@4.0`/mesoamerican_king(`aztecs`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/mesoamerican_king/textures/mesoamerican_king_aztecs.texture` |
-| **素體子網格** | `body`: Body1, `attachments1`: Box01 |
+| **素體子網格** | `body`: Body1 |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 85 項)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (maquahuitl primary_5, maquahuitl primary_6, maquahuitl primary_7, maquahuitl primary_8)<br>配件貼圖：`unit_models/AttachmentSets/Final General_mayans_diff.texture`, `unit_models/AttachmentSets/Final General_aztecs_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Box01), `primaryactive0` (maquahuitl primary_5, maquahuitl primary_6, maquahuitl primary_7, maquahuitl primary_8)<br>配件貼圖：`unit_models/AttachmentSets/Final General_mayans_diff.texture`, `unit_models/AttachmentSets/Final General_aztecs_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `dd71b36bf92dca55213e48bcc8cd0e72091e85accb28d464a0c931981b6f6bd2`<br>Diffuse: `d70dd2dc98b1961236fb84e8e456d085e281d5d6badffb220680f8e1cde2f2bd`<br>Attachment: `9c190b48c3c205fefbdf7c601a56e7be7084e7c7683c847dfc05322ff833580f`<br>Normal: `daeaac1f1437f3aa9771f667326488a0ad4b3b0356e6b057ab6d2477cc3ff04a` |
 | **出處** | `thera@4.0`/mesoamerican_king(`milan`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/mesoamerican_king/textures/mesoamerican_king_mayans.texture` |
-| **素體子網格** | `body`: Body1, `attachments1`: Box01 |
+| **素體子網格** | `body`: Body1 |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 85 項)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (maquahuitl primary_5, maquahuitl primary_6, maquahuitl primary_7, maquahuitl primary_8)<br>配件貼圖：`unit_models/AttachmentSets/Final General_mayans_diff.texture`, `unit_models/AttachmentSets/Final General_aztecs_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Box01), `primaryactive0` (maquahuitl primary_5, maquahuitl primary_6, maquahuitl primary_7, maquahuitl primary_8)<br>配件貼圖：`unit_models/AttachmentSets/Final General_mayans_diff.texture`, `unit_models/AttachmentSets/Final General_aztecs_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture` |
 
 ---
 
@@ -56,8 +56,8 @@
 | **精準資產 SHA256** | Mesh: `dd71b36bf92dca55213e48bcc8cd0e72091e85accb28d464a0c931981b6f6bd2`<br>Diffuse: `0d5430811e65554d75db2fba482d30568f9146094a389a8f9e72b91ece95d5aa`<br>Attachment: `fda53c362d7acc63610db412fa3151e87202fa7adf7bce5999d2d483ba460be6`<br>Normal: `daeaac1f1437f3aa9771f667326488a0ad4b3b0356e6b057ab6d2477cc3ff04a` |
 | **出處** | `thera@4.0`/mesoamerican_king(`slave`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/mesoamerican_king/textures/mesoamerican_king_rebels.texture` |
-| **素體子網格** | `body`: Body1, `attachments1`: Box01 |
+| **素體子網格** | `body`: Body1 |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 85 項)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (maquahuitl primary_5, maquahuitl primary_6, maquahuitl primary_7, maquahuitl primary_8)<br>配件貼圖：`unit_models/AttachmentSets/Final General_mayans_diff.texture`, `unit_models/AttachmentSets/Final General_aztecs_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (Box01), `primaryactive0` (maquahuitl primary_5, maquahuitl primary_6, maquahuitl primary_7, maquahuitl primary_8)<br>配件貼圖：`unit_models/AttachmentSets/Final General_mayans_diff.texture`, `unit_models/AttachmentSets/Final General_aztecs_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture` |
 
 ---

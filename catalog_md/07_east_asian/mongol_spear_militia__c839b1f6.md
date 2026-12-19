@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `c839b1f613cd586549d03f055e64a80f9bbcf3f50e6ce3b6e9a5e36830ffbb4a`<br>Diffuse: `c7f505047c2ae97a8ae507de5b01e2967b08aadc12e4c6c1d66b1d01185a500e`<br>Attachment: `4a56435974fc00c6634a028d3e90308db8fee04210995a8cf8038524670c643f`<br>Normal: `2b410b3873b6ec27b62596a0b7615a925d4b4b1cbca024e9f89f5f78b08bef29` |
 | **出處** | `hansoul_totalwar@1.0`/mongol_spear_militia(`merc`), `hansoul_totalwar@1.0`/mongol_spear_militia(`moors`), `hansoul_totalwar@1.0`/mongol_spear_militia(`novgorod`), `hansoul_totalwar@1.0`/mongol_spear_militia(`slave`) |
 | **皮膚路徑** | `unit_models/mongols/textures/mon_light.texture` |
-| **素體子網格** | `limbs`: limbs, `legs`: nogi_01 (+2), `shenti`: shenti2 (+6), `attachments0`: verevka_01 (+1), `head`: head_04 (+8), `attachments3`: sumka_01 (+2) |
+| **素體子網格** | `limbs`: limbs, `legs`: nogi_01 (+2), `shenti`: shenti2 (+6), `head`: head_04 (+8) |
 | **動作清單** | `MTW2_mao`<br>`MTW2_mao_primary` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (spear_03, spear_04, spear_05, spear_07, spear_01, spear_02), `shield0` (kv_shit_02, kv_shit_03, kv_shit_04, kv_shit_01, kv_shit_05)<br>配件貼圖：`unit_models/mongols/textures/mon_light2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments0` (verevka_01, verevka_02), `primaryactive0` (spear_03, spear_04, spear_05, spear_07, spear_01, spear_02), `shield0` (kv_shit_02, kv_shit_03, kv_shit_04, kv_shit_01, kv_shit_05), `attachments3` (sumka_01, sumka_02, sumka_03)<br>配件貼圖：`unit_models/mongols/textures/mon_light2.texture` |
 
 ---

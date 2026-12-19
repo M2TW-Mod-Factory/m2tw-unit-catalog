@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `3c2a74ab585a37911abff99b4d873ae1037eb0441d6709a07f1afaeb192fa20b`<br>Diffuse: `1b1a83f21dd2399d170e624dc2478c9dcc56dac10e1b9cb9e9765fd6142b18ab`<br>Attachment: `014da779bc01c01de9c66ff27f07664af35504a9d119d23324d0fe1601f91a18`<br>Normal: `6018fe8cd15530c1a0088215d1165652c7e3388483aefe4467562aa946000173` |
 | **出處** | `crpfr@1.0`/me_spear_militia_ug1(`slave`), `rocss_uno@1.0`/me_spear_militia_ug1(`slave`), `vanilla@m2tw`/me_spear_militia_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/me_leather_lamallae_brigadine/textures/me_leather_lamallea_rebels.texture` |
-| **素體子網格** | `hands`: hands_02, `arms`: n_arms_04 (+1), `legs`: legs 2 (+2), `body`: brigadine_body_04 (+1), `attachments`: Plane01, `head`: Head01 (+5), `helmet`: helmet_06 |
+| **素體子網格** | `hands`: hands_02, `arms`: n_arms_04 (+1), `legs`: legs 2 (+2), `body`: brigadine_body_04 (+1), `head`: Head01 (+5), `helmet`: helmet_06 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Plane01), `primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_slave_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `3c2a74ab585a37911abff99b4d873ae1037eb0441d6709a07f1afaeb192fa20b`<br>Diffuse: `98cdd39d1ff748c85acb62d5464c121943d07a56a9b73ee1eb0e3db37a3187d3`<br>Attachment: `12cd82475b643d269f3af02a349cbf4e3c615f04313bcad44d1dc67abdbee08e`<br>Normal: `85548c4c821a495726794c727ba0e9c6a12a8334630c3a0d7d0187b483e65f39` |
 | **出處** | `rocss_uno@1.0`/me_spear_militia_ug1(`kwarezm`) |
 | **皮膚路徑** | `unit_models/_units/me_leather_lamallae_brigadine/textures/me_leather_lamallea_kwarezm.texture` |
-| **素體子網格** | `hands`: hands_02, `arms`: n_arms_04 (+1), `legs`: legs 2 (+2), `body`: brigadine_body_04 (+1), `attachments`: Plane01, `head`: Head01 (+5), `helmet`: helmet_06 |
+| **素體子網格** | `hands`: hands_02, `arms`: n_arms_04 (+1), `legs`: legs 2 (+2), `body`: brigadine_body_04 (+1), `head`: Head01 (+5), `helmet`: helmet_06 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_kwarezm_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Plane01), `primaryactive0` (long spear_23), `primaryactive1` (long spear_24), `shield0` (kite arab_79, kite arab_80, kite arab_81, kite arab_82, kite arab_83, kite arab_84, kite arab_85, kite arab_86, kite arab_87, kite arab_88)<br>配件貼圖：`unit_models/AttachmentSets/Final ME Heavy_moors_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_egypt_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_kwarezm_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_turks_diff.texture`, `unit_models/AttachmentSets/Final ME Heavy_mongols_diff.texture` |
 
 ---

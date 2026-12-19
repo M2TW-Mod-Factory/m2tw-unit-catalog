@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `fec86064cf657e251acc7287dc1ea08e51638e1eaf34404becae3b8fa32474c2`<br>Diffuse: `5b21a7aa09be7761138ae55499df1eae42663d87515d68f62920dd66bfd49823`<br>Attachment: `c9fc927ebf6dcbe38735a9e556cad4212d0576061e26c3ab0adc2866b7789c9a`<br>Normal: `e60f15e787dfb3bea8fdc89ccd008f8696f6bd17009c920e2ea08b3889ab938b` |
 | **出處** | `fall_of_constantinople@2.0.13`/tirpanlu_guardsmen(`aydin`), `fall_of_constantinople@2.0.13`/tirpanlu_guardsmen(`slave`), `roc_lma_ix@1.0`/tirpanlu_guardsmen(`slave`), `roc_lma_ix@1.0`/tirpanlu_guardsmen(`timurids`), `rocss_m2ex@1.00`/tirpanlu_guardsmen(`slave`), `rocss_m2ex@1.00`/tirpanlu_guardsmen(`timurids`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/_units/aydinids/textures/tirpanlu_guardsmen.texture` |
-| **素體子網格** | `head`: Head_Turk1 (+3), `helmet`: helmet_01 (+3), `attachments1`: aventail_01, `leg`: leg3, `shou`: shou01, `body`: Body01 (+3) |
+| **素體子網格** | `head`: Head_Turk1 (+3), `helmet`: helmet_01 (+3), `leg`: leg3, `shou`: shou01, `body`: Body01 (+3) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 197 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Axe_01, Axe_02, Axe_03)<br>配件貼圖：`unit_models/_Units/aydinids/attachments/tirpanlu_guardsmen_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (aventail_01), `primaryactive0` (Axe_01, Axe_02, Axe_03)<br>配件貼圖：`unit_models/_Units/aydinids/attachments/tirpanlu_guardsmen_att.texture` |
 
 ---

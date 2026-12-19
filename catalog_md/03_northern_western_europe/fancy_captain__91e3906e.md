@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `91e3906e748211afd6373b8a864215f5d4d542ab0fb6178c097fbb3a2d68e713`<br>Diffuse: `9b0dd22cc479d71ebe8384fefc9002828fcc9481a5adc6287587f644906d7178`<br>Attachment: `c9d98594925324b946d2da9508df8e4aa12b96f6e78a6209cada5105c9abf745`<br>Normal: `18d0219063a31f363e6ade61883bf0b9f59a269b74c8e8f2a187a617e35609e0` |
 | **出處** | `dlv_ext@6.2`/fancy_captain(`france`), `roc_lma_ix@1.0`/fancy_captain(`slave`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/fancy_captain/textures/fancy_captain_rebels.texture` |
-| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `head`: Barrel_Helmet_03, `attachments`: Cylinder01, `body`: Cloaked_Body_02, `arms`: Arm01 |
+| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `head`: Barrel_Helmet_03, `body`: Cloaked_Body_02, `arms`: Arm01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_england_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder01), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_england_diff.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `91e3906e748211afd6373b8a864215f5d4d542ab0fb6178c097fbb3a2d68e713`<br>Diffuse: `57f8465b217263c84a5aa193e5c72701c4e9b9e5ef18d607d86d78fbaedcd1a7`<br>Attachment: `fda53c362d7acc63610db412fa3151e87202fa7adf7bce5999d2d483ba460be6`<br>Normal: `18d0219063a31f363e6ade61883bf0b9f59a269b74c8e8f2a187a617e35609e0` |
 | **出處** | `roc_lma_ix@1.0`/fancy_captain(`denmark`), `rocss_m2ex@1.00`/fancy_captain(`denmark`), `rocss_uno@1.0`/fancy_captain(`denmark`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/fancy_captain/textures/fancy_captain_denmark.texture` |
-| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `head`: Barrel_Helmet_03, `attachments`: Cylinder01, `body`: Cloaked_Body_02, `arms`: Arm01 |
+| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `head`: Barrel_Helmet_03, `body`: Cloaked_Body_02, `arms`: Arm01 |
 | **動作清單** | `MTW2_Non_Shield_Swordsman` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield_Sword` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder01), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture` |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `91e3906e748211afd6373b8a864215f5d4d542ab0fb6178c097fbb3a2d68e713`<br>Diffuse: `63389dc8571ad97c1c16778a48d9b09587aee9cdd587069e2c2523c8fa78eeeb`<br>Attachment: `fda53c362d7acc63610db412fa3151e87202fa7adf7bce5999d2d483ba460be6`<br>Normal: `18d0219063a31f363e6ade61883bf0b9f59a269b74c8e8f2a187a617e35609e0` |
 | **出處** | `roc_lma_ix@1.0`/fancy_captain(`england`), `rocss_m2ex@1.00`/fancy_captain(`england`), `rocss_uno@1.0`/fancy_captain(`england`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/fancy_captain/textures/fancy_captain_england.texture` |
-| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `head`: Barrel_Helmet_03, `attachments`: Cylinder01, `body`: Cloaked_Body_02, `arms`: Arm01 |
+| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `head`: Barrel_Helmet_03, `body`: Cloaked_Body_02, `arms`: Arm01 |
 | **動作清單** | `MTW2_Non_Shield_Swordsman` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield_Sword` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder01), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture` |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `91e3906e748211afd6373b8a864215f5d4d542ab0fb6178c097fbb3a2d68e713`<br>Diffuse: `52682d483643e8af97510251dd5eaa44a89c6db107031529a2ae3a175e9ff50c`<br>Attachment: `fda53c362d7acc63610db412fa3151e87202fa7adf7bce5999d2d483ba460be6`<br>Normal: `18d0219063a31f363e6ade61883bf0b9f59a269b74c8e8f2a187a617e35609e0` |
 | **出處** | `roc_lma_ix@1.0`/fancy_captain(`france`), `rocss_m2ex@1.00`/fancy_captain(`france`), `rocss_uno@1.0`/fancy_captain(`france`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/fancy_captain/textures/fancy_captain_france.texture` |
-| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `head`: Barrel_Helmet_03, `attachments`: Cylinder01, `body`: Cloaked_Body_02, `arms`: Arm01 |
+| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `head`: Barrel_Helmet_03, `body`: Cloaked_Body_02, `arms`: Arm01 |
 | **動作清單** | `MTW2_Non_Shield_Swordsman` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield_Sword` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder01), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture` |
 
 ---
 
@@ -92,9 +92,9 @@
 | **精準資產 SHA256** | Mesh: `91e3906e748211afd6373b8a864215f5d4d542ab0fb6178c097fbb3a2d68e713`<br>Diffuse: `492fd21391b38801d54f7dac9d5650c8eb90af9475ff570b27cd25b10bc55e29`<br>Attachment: `fda53c362d7acc63610db412fa3151e87202fa7adf7bce5999d2d483ba460be6`<br>Normal: `18d0219063a31f363e6ade61883bf0b9f59a269b74c8e8f2a187a617e35609e0` |
 | **出處** | `roc_lma_ix@1.0`/fancy_captain(`hre`), `rocss_m2ex@1.00`/fancy_captain(`hre`), `rocss_uno@1.0`/fancy_captain(`hre`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/fancy_captain/textures/fancy_captain_hre.texture` |
-| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `head`: Barrel_Helmet_03, `attachments`: Cylinder01, `body`: Cloaked_Body_02, `arms`: Arm01 |
+| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `head`: Barrel_Helmet_03, `body`: Cloaked_Body_02, `arms`: Arm01 |
 | **動作清單** | `MTW2_Non_Shield_Swordsman` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield_Sword` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder01), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture` |
 
 ---
 
@@ -110,8 +110,8 @@
 | **精準資產 SHA256** | Mesh: `91e3906e748211afd6373b8a864215f5d4d542ab0fb6178c097fbb3a2d68e713`<br>Diffuse: `141b2759702fb7d9602af3610b55409637c6c69cef01541ffe2411599f839aab`<br>Attachment: `fda53c362d7acc63610db412fa3151e87202fa7adf7bce5999d2d483ba460be6`<br>Normal: `18d0219063a31f363e6ade61883bf0b9f59a269b74c8e8f2a187a617e35609e0` |
 | **出處** | `roc_lma_ix@1.0`/fancy_captain(`norway`), `rocss_m2ex@1.00`/fancy_captain(`norway`), `rocss_uno@1.0`/fancy_captain(`norway`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/fancy_captain/textures/fancy_captain_norway.texture` |
-| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `head`: Barrel_Helmet_03, `attachments`: Cylinder01, `body`: Cloaked_Body_02, `arms`: Arm01 |
+| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `head`: Barrel_Helmet_03, `body`: Cloaked_Body_02, `arms`: Arm01 |
 | **動作清單** | `MTW2_Non_Shield_Swordsman` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield_Sword` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder01), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_jerusalem_diff.texture`, `unit_models/AttachmentSets/Final General_slave_diff.texture`, `unit_models/AttachmentSets/Final General_merc_diff.texture` |
 
 ---

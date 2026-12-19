@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `15393219a45bc80e1d650eae5fc5818b3491298a439d5e145adf013d8cc4478d`<br>Diffuse: `7fcb69c8fa3a0bc58262643514228374c86cab43f25f141efce425a7fd4f8b9e`<br>Attachment: `992bc86bc7790a21fe0dbd5b0f3089e2ab3175d5008feef0d66190dfccb3bcb0`<br>Normal: `d02dcb4c6d7283751b29b70f7e965ae5ede7e61c7df6bc7b40b624e7d35de6eb` |
 | **出處** | `broken_crescent_kingdoms@2.4`/koj_dismounted_templar(`aztecs`), `broken_crescent_kingdoms@2.4`/koj_dismounted_templar(`byzantium`), `broken_crescent_kingdoms@2.4`/koj_dismounted_templar(`denmark`), `broken_crescent_kingdoms@2.4`/koj_dismounted_templar(`egypt`), `broken_crescent_kingdoms@2.4`/koj_dismounted_templar(`england`), `broken_crescent_kingdoms@2.4`/koj_dismounted_templar(`france`) ...（共 72 處） |
 | **皮膚路徑** | `unit_models/_units/koj/textures/early_templar_diff.texture` |
-| **素體子網格** | `helmet`: helm_3 (+1), `attachments3`: accessories_01 (+1), `attachments2`: knie_a (+1), `legs`: legs_1, `arms`: arms_01 (+2), `head`: head_01 (+1), `body`: body_01 (+1) |
+| **素體子網格** | `helmet`: helm_3 (+1), `legs`: legs_1, `arms`: arms_01 (+2), `head`: head_01 (+1), `body`: body_01 (+1) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality`, `eager_attack_centre_mid_c_slashlr_v0_success`, `eager_attack_centre_mid_c_slashlr_v0_victim` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1), `shield0` (kite_shield_2, kite_shield_1, kite_shield_4, kite_shield_5)<br>配件貼圖：`unit_models/_Units/koj/textures/koj_kite_shields_diff_A.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments3` (accessories_01, accessories_02), `attachments2` (knie_a, knie_b), `primaryactive0` (sword primary_0, sword primary_1), `shield0` (kite_shield_2, kite_shield_1, kite_shield_4, kite_shield_5)<br>配件貼圖：`unit_models/_Units/koj/textures/koj_kite_shields_diff_A.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0421675d47c8ea976cd274705f9d85b07ba4a36e09413e2687fe9cfc5429fdb8`<br>Diffuse: `6dde5469deb23b2f740ce213417d0c7d8faf22b622a975d0a2c9db032d944655`<br>Attachment: `6dde5469deb23b2f740ce213417d0c7d8faf22b622a975d0a2c9db032d944655`<br>Normal: `bbe03b28e28341c8d00ad9d02bacc0d8941d5d619395e12dd9da2e0d45cf3072` |
 | **出處** | `hansoul_totalwar@1.0`/zhen_light_archer(`poland`), `hansoul_totalwar@1.0`/zhen_light_archer(`slave`) |
 | **皮膚路徑** | `unit_models/zheng/textures/zheng_regular.texture` |
-| **素體子網格** | `head`: head_4 (+3), `helmet`: Helmet_01, `attachments1`: shoulder, `jia`: jia_02 (+1), `waiyi`: waiyi (+4), `arms`: Arm4, `legs`: leg_01 (+2), `caoxie`: caoxie2, `daizi`: daizi (+2), `attachments5`: nozhni_02, `toukui`: toukui2 (+2) |
+| **素體子網格** | `head`: head_4 (+3), `helmet`: Helmet_01, `jia`: jia_02 (+1), `waiyi`: waiyi (+4), `arms`: Arm4, `legs`: leg_01 (+2), `caoxie`: caoxie2, `daizi`: daizi (+2), `toukui`: toukui2 (+2) |
 | **動作清單** | `MTW2_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2` 等 115 項)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_lo_c_stab_fail`, `eager_attack_centre_lo_c_stab_success`, `eager_attack_centre_mid_c_slashlr_v0_fail`, `eager_attack_centre_mid_c_slashlr_v0_fatality` 等 26 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_33), `bow_case` (bow_case), `primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/zheng/textures/zheng_regular.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (shoulder), `attachments5` (nozhni_02), `equipment0` (quiver_33), `bow_case` (bow_case), `primaryactive0` (cav composite bow), `secondaryactive0` (sablia_01)<br>配件貼圖：`unit_models/zheng/textures/zheng_regular.texture` |
 
 ---

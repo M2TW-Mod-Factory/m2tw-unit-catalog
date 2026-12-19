@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `1dc5374cb2e2f22cb6eb42fdb22d77255e6ea8fffafa3d42a0d2a05ae5c95dc6`<br>Diffuse: `c9b27a84f47c20e9523515d6a4878eefe04eff65ab4cb0033fb86271509f2740`<br>Attachment: `7c5d3bd761b443325e896a0b0324269254a371fb659adf27e190e5410030de2b`<br>Normal: `3504e3dbcb408a36f2e11ef2f0bf3e1f73981f00c628fda9bc1a96b415fcc16c` |
 | **出處** | `crpfr@1.0`/silesian_swordsmen(`byzantium`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_opole.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (rect oval_33, rect oval_34, rect oval_35, rect oval_36, rect oval_37, rect oval_38, rect oval_39, rect oval_40, rect oval_41, rect oval_42), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2), `primaryactive1` (sword primary_6, sword primary_7, sword primary_8)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_silesia2_diff.texture`, `unit_models/AttachmentSets/Final Italian_opole2_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `shield0` (rect oval_33, rect oval_34, rect oval_35, rect oval_36, rect oval_37, rect oval_38, rect oval_39, rect oval_40, rect oval_41, rect oval_42), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2), `primaryactive1` (sword primary_6, sword primary_7, sword primary_8)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_silesia2_diff.texture`, `unit_models/AttachmentSets/Final Italian_opole2_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `1dc5374cb2e2f22cb6eb42fdb22d77255e6ea8fffafa3d42a0d2a05ae5c95dc6`<br>Diffuse: `32a547beccab9ea2079b3568c538e7c7fba2268bb1f19a6c11cad337a189503d`<br>Attachment: `e22bdbaaf8169b796e42fc02028a1c23675f922d7a1657722afc472ce02ba2a0`<br>Normal: `3504e3dbcb408a36f2e11ef2f0bf3e1f73981f00c628fda9bc1a96b415fcc16c` |
 | **出處** | `crpfr@1.0`/silesian_swordsmen(`venice`) |
 | **皮膚路徑** | `unit_models/_units/ln_3qplate_halfplate/textures/mtw2_ln_halfplate_silesia.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `attachments`: Satchle, `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `legs`: Legs 1 (+3), `arms`: Arms 2 (+4), `head`: Head 1 (+5), `body`: Body 2 (+2) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (rect oval_33, rect oval_34, rect oval_35, rect oval_36, rect oval_37, rect oval_38, rect oval_39, rect oval_40, rect oval_41, rect oval_42), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2), `primaryactive1` (sword primary_6, sword primary_7, sword primary_8)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_silesia2_diff.texture`, `unit_models/AttachmentSets/Final Italian_opole2_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Satchle), `shield0` (rect oval_33, rect oval_34, rect oval_35, rect oval_36, rect oval_37, rect oval_38, rect oval_39, rect oval_40, rect oval_41, rect oval_42), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2), `primaryactive1` (sword primary_6, sword primary_7, sword primary_8)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_silesia2_diff.texture`, `unit_models/AttachmentSets/Final Italian_opole2_diff.texture` |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `a09a5d08480eead72b7763ce00966cd549ff069b5a000a20709c5f1d641adfb2`<br>Diffuse: `c83aa2e2b1715e65bf63eb4429f52becbffd5bd3c24e94363fe4cdf91467b3cf`<br>Attachment: `c9d98594925324b946d2da9508df8e4aa12b96f6e78a6209cada5105c9abf745`<br>Normal: `72f706ab8f457e8cf251f2bd60a3099d16e1b48f7121f3b5bd275f2aeb0da6a1` |
 | **出處** | `dlv_ext@6.2`/welsh_king(`venice`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/welsh_king/textures/welsh_king.texture` |
-| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `attachments`: Cylinder01, `body`: Cloaked_Body_02, `arms`: Arm01, `head`: head_01 |
+| **素體子網格** | `legs`: legs_01, `hands`: hands_01, `body`: Cloaked_Body_02, `arms`: Arm01, `head`: head_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_scotland_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (Cylinder01), `primaryactive0` (sword primary_0, sword primary_1, sword primary_2)<br>配件貼圖：`unit_models/AttachmentSets/Final General_scotland_diff.texture` |
 
 ---

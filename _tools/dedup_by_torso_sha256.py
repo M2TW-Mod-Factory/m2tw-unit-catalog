@@ -16,15 +16,32 @@ WEAPON_PREFIXES = (
     "primary",
     "secondary",
     "shield",
+    "buckler",
     "equipment",
     "quiver",
     "scabbard",
+    "sheath",
+    "fodero",
+    "nozhn",
     "holster",
     "bolts",
+    "ramrod",
+    "ballista",
+    "cannon",
     "attachment",
-    "fodero",
+    "accesories",
+    "accessories",
+    "svertok",
+    "sumka",
+    "flaga",
+    "flag",
+    "banner",
+    "dao",
+    "pole",
+    "stirrup",
+    "saddle",
 )
-HEAD_PREFIXES = ("head", "helmet")
+HEAD_PREFIXES = ("head", "helmet", "helm", "face", "toukui", "tou", "maozi")
 
 
 def compute_torso_sha256(raw: bytes) -> str:

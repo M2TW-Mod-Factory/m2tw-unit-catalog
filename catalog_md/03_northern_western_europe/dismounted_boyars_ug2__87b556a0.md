@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `87b556a0e1429a6678c4607059d2508874e164a7e5881da42ac645d7722ac6f8`<br>Diffuse: `07e413b66bc87256d806e91801c40a2016b1f6f3ab1b696f69e4f741feb119e6`<br>Attachment: `4ffe295b4ff6b11fefec8f600f5eb5b4f233a2e842e76515156b8199c969d490`<br>Normal: `c5847a9cd82a04e51030a8082f18eb8de545c7ad557284d6c5b222e39e772b33` |
 | **出處** | `crpfr@1.0`/dismounted_boyars_ug2(`normans`) |
 | **皮膚路徑** | `unit_models/_units/ee_bekhtera_heavy_lamellar/textures/ee_bekhtera_heavy_lamellar_pereyeslav.texture` |
-| **素體子網格** | `body`: body_01, `legs`: leg armour_01, `arms`: arms_armour-01, `attachments`: armour_plates_01 (+1), `head`: head_mask_02 (+4) |
+| **素體子網格** | `body`: body_01, `legs`: leg armour_01, `arms`: arms_armour-01, `head`: head_mask_02 (+4) |
 | **動作清單** | `MTW2_Slow_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (teardrop faction_100, teardrop faction_101, teardrop faction_102, teardrop faction_103, teardrop faction_104), `primaryactive0` (mace primary_43, mace primary_45), `primaryactive1` (mace primary_47, mace primary_49)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_turovBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_czernihovBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_galiciaBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_smolenskBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_riazanBY_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (armour_plates_01, armour_plates_02), `shield0` (teardrop faction_100, teardrop faction_101, teardrop faction_102, teardrop faction_103, teardrop faction_104), `primaryactive0` (mace primary_43, mace primary_45), `primaryactive1` (mace primary_47, mace primary_49)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_turovBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_czernihovBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_galiciaBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_smolenskBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_riazanBY_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `87b556a0e1429a6678c4607059d2508874e164a7e5881da42ac645d7722ac6f8`<br>Diffuse: `1248cb74180c3254cc8f8d7627ea0b893862b9c54c72093a7c6afece0230fb28`<br>Attachment: `ba13525e63242c1d896dc09f8c9860519ac9e218bb4c8237271bdf710d6b18e2`<br>Normal: `c5847a9cd82a04e51030a8082f18eb8de545c7ad557284d6c5b222e39e772b33` |
 | **出處** | `crpfr@1.0`/dismounted_boyars_ug2(`saxons`) |
 | **皮膚路徑** | `unit_models/_units/ee_bekhtera_heavy_lamellar/textures/ee_bekhtera_heavy_lamellar_vladimir.texture` |
-| **素體子網格** | `body`: body_01, `legs`: leg armour_01, `arms`: arms_armour-01, `attachments`: armour_plates_01 (+1), `head`: head_mask_02 (+4) |
+| **素體子網格** | `body`: body_01, `legs`: leg armour_01, `arms`: arms_armour-01, `head`: head_mask_02 (+4) |
 | **動作清單** | `MTW2_Slow_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (teardrop faction_100, teardrop faction_101, teardrop faction_102, teardrop faction_103, teardrop faction_104), `primaryactive0` (mace primary_43, mace primary_45), `primaryactive1` (mace primary_47, mace primary_49)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_turovBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_czernihovBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_galiciaBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_smolenskBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_riazanBY_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (armour_plates_01, armour_plates_02), `shield0` (teardrop faction_100, teardrop faction_101, teardrop faction_102, teardrop faction_103, teardrop faction_104), `primaryactive0` (mace primary_43, mace primary_45), `primaryactive1` (mace primary_47, mace primary_49)<br>配件貼圖：`unit_models/AttachmentSets/Final Teardrop_turovBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_czernihovBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_galiciaBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_smolenskBY_diff.texture`, `unit_models/AttachmentSets/Final Teardrop_riazanBY_diff.texture` |
 
 ---

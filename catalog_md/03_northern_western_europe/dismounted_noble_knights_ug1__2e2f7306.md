@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `2e2f73061fa3c5f089c554e4648c0697f4b29497494119e3438555e6f6ac68d3`<br>Diffuse: `1e8eceaa7904c7345179f7a00d50140be9ce814c6647f6912135ca2f48a6e666`<br>Attachment: `772bcf7e757df8a41397373e8430bfd64e0bffa534e4bfcf9978746d92f91c6a`<br>Normal: `5e9d930a453332f686264dee821424ce398b0efab7fa4b97c2caef6c89e25caf` |
 | **出處** | `roc_lma_ix@1.0`/dismounted_noble_knights_ug1(`france`), `roc_lma_ix@1.0`/dismounted_noble_knights_ug1(`scotland`), `rocss_m2ex@1.00`/dismounted_noble_knights_ug1(`england`), `rocss_m2ex@1.00`/dismounted_noble_knights_ug1(`france`), `rocss_m2ex@1.00`/dismounted_noble_knights_ug1(`hre`), `rocss_m2ex@1.00`/dismounted_noble_knights_ug1(`scotland`) ...（共 10 處） |
 | **皮膚路徑** | `unit_models/_units/en_pplate_plate/textures/mtw2_en_pplate_france.texture` |
-| **素體子網格** | `helmet`: Object01, `legs`: Legs 3 (+3), `body`: Body 2 (+2), `arms`: Arms 03 (+3), `besagews`: besagews, `attachments`: plate_shoulder_armor 01 (+1), `hands`: Plate 01 (+1), `head0`: mixed helms_64 (+8) |
+| **素體子網格** | `helmet`: Object01, `legs`: Legs 3 (+3), `body`: Body 2 (+2), `arms`: Arms 03 (+3), `besagews`: besagews, `hands`: Plate 01 (+1), `head0`: mixed helms_64 (+8) |
 | **動作清單** | `MTW2_Slow_2H_Poleaxe` (`default`, `run`)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (poleaxe_51), `primaryactive1` (poleaxe_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Knights Heads_france_diff.texture`, `unit_models/AttachmentSets/Final Knights Heads_spain_diff.texture`, `unit_models/AttachmentSets/Final Knights Heads_sicily_diff.texture`, `unit_models/AttachmentSets/Final Knights Heads_poland_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (plate_shoulder_armor 01, plate_shoulder_armor 02), `primaryactive0` (poleaxe_51), `primaryactive1` (poleaxe_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Knights Heads_france_diff.texture`, `unit_models/AttachmentSets/Final Knights Heads_spain_diff.texture`, `unit_models/AttachmentSets/Final Knights Heads_sicily_diff.texture`, `unit_models/AttachmentSets/Final Knights Heads_poland_diff.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `2e2f73061fa3c5f089c554e4648c0697f4b29497494119e3438555e6f6ac68d3`<br>Diffuse: `1e8eceaa7904c7345179f7a00d50140be9ce814c6647f6912135ca2f48a6e666`<br>Attachment: `129a31dcccecd4393405a55165876d2ebf790ff50c60cbe0f23725b4bb25536a`<br>Normal: `5e9d930a453332f686264dee821424ce398b0efab7fa4b97c2caef6c89e25caf` |
 | **出處** | `roc_lma_ix@1.0`/dismounted_noble_knights_ug1(`france`), `rocss_uno@1.0`/dismounted_noble_knights_ug1(`france`) |
 | **皮膚路徑** | `unit_models/_units/en_pplate_plate/textures/mtw2_en_pplate_france.texture` |
-| **素體子網格** | `helmet`: Object01, `legs`: Legs 3 (+3), `body`: Body 2 (+2), `arms`: Arms 03 (+3), `besagews`: besagews, `attachments`: plate_shoulder_armor 01 (+1), `hands`: Plate 01 (+1), `head0`: mixed helms_64 (+8) |
+| **素體子網格** | `helmet`: Object01, `legs`: Legs 3 (+3), `body`: Body 2 (+2), `arms`: Arms 03 (+3), `besagews`: besagews, `hands`: Plate 01 (+1), `head0`: mixed helms_64 (+8) |
 | **動作清單** | `MTW2_Slow_2H_Axe` (`default`, `run`)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (poleaxe_51), `primaryactive1` (poleaxe_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_france_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (plate_shoulder_armor 01, plate_shoulder_armor 02), `primaryactive0` (poleaxe_51), `primaryactive1` (poleaxe_52)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_france_diff.texture` |
 
 ---
 
@@ -56,8 +56,8 @@
 | **精準資產 SHA256** | Mesh: `2e2f73061fa3c5f089c554e4648c0697f4b29497494119e3438555e6f6ac68d3`<br>Diffuse: `9a98aa5e387eada089370f9873fe9cb310ec4899dd23f07085be7ade2dd89dfc`<br>Attachment: `772bcf7e757df8a41397373e8430bfd64e0bffa534e4bfcf9978746d92f91c6a`<br>Normal: `1e138bc42e8d85606435d89529e9fa6e80b3d2feed979af73d2ac01372eed9c7` |
 | **出處** | `sship@0.99b3`/dismounted_noble_knights_ug3(`france`) |
 | **皮膚路徑** | `unit_models/baraban_units/en_pplate_plate/textures/mtw2_en_pplate_france.texture` |
-| **素體子網格** | `helmet`: Object01, `legs`: Legs 3 (+3), `body`: Body 2 (+2), `arms`: Arms 03 (+3), `besagews`: besagews, `attachments`: plate_shoulder_armor 01 (+1), `hands`: Plate 01 (+1), `head0`: mixed helms_64 (+8) |
+| **素體子網格** | `helmet`: Object01, `legs`: Legs 3 (+3), `body`: Body 2 (+2), `arms`: Arms 03 (+3), `besagews`: besagews, `hands`: Plate 01 (+1), `head0`: mixed helms_64 (+8) |
 | **動作清單** | `MTW2_Slow_2H_Poleaxe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (poleaxe_51), `primaryactive1` (poleaxe_52)<br>配件貼圖：`unit_models/baraban_units/AttachmentSets/Final Knights Heads_france_diff.texture`, `unit_models/baraban_units/AttachmentSets/final knights heads_jerusalem_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (plate_shoulder_armor 01, plate_shoulder_armor 02), `primaryactive0` (poleaxe_51), `primaryactive1` (poleaxe_52)<br>配件貼圖：`unit_models/baraban_units/AttachmentSets/Final Knights Heads_france_diff.texture`, `unit_models/baraban_units/AttachmentSets/final knights heads_jerusalem_diff.texture` |
 
 ---

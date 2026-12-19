@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `23b660dc41eac7545c16d21625da78055affb57400e03aa46a4c135c7686a901`<br>Diffuse: `1ac72fed699576eb6d7102660e1ef9c49d4514539c676703379fe91dc4c67a69`<br>Attachment: `b251acb4a09a929e152c4bbfc2a15ee6f02d8d5f74e31c021855193a3434fd82`<br>Normal: `ec505c9b23c60822fa489693950503201551f96341c972162ff4733a7874f9ad` |
 | **出處** | `roc_lma_ix@1.0`/burg_halberdiers_ug2(`aragon`), `roc_lma_ix@1.0`/burg_halberdiers_ug2(`denmark`), `roc_lma_ix@1.0`/burg_halberdiers_ug2(`england`), `roc_lma_ix@1.0`/burg_halberdiers_ug2(`france`), `roc_lma_ix@1.0`/burg_halberdiers_ug2(`hre`), `roc_lma_ix@1.0`/burg_halberdiers_ug2(`hungary`) ...（共 104 處） |
 | **皮膚路徑** | `unit_models/_units/slave/textures/burg_halberdiers_ug1.texture` |
-| **素體子網格** | `head`: head_02 (+3), `body`: body_1 (+4), `attachments`: flask_01 (+5), `bag`: bag1 (+1), `shoes`: Shoes_01 (+1), `legs`: Legs_01 (+2), `armour3`: knee_plates, `helmet`: Helmet_01 (+5), `hands`: hands_01 (+1) |
+| **素體子網格** | `head`: head_02 (+3), `body`: body_1 (+4), `bag`: bag1 (+1), `shoes`: Shoes_01 (+1), `legs`: Legs_01 (+2), `armour3`: knee_plates, `helmet`: Helmet_01 (+5), `hands`: hands_01 (+1) |
 | **動作清單** | `MTW2_Fast_Halberd_Secondary` (`default`, `run`)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`attachments0` (knife), `primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03)<br>配件貼圖：`unit_models/_Units/austria/attachments/burg_halberdiers_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments0` (knife), `attachments` (flask_01, flask_02, flask_03, flask_04, flask_05, flask_06), `primaryactive0` (halberd_primary_01, halberd_primary_02, halberd_primary_03)<br>配件貼圖：`unit_models/_Units/austria/attachments/burg_halberdiers_att.texture` |
 
 ---

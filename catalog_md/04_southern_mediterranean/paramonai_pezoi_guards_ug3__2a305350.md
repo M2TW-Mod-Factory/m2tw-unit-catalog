@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `2a3053500c436d6c3a6b0db8cf04e2648d1a5d9fb291d257c14de8490174862d`<br>Diffuse: `435813c1f5b9be9a76896b89643105820c8b8392927c0256edd9931c86342ec3`<br>Attachment: `996acbe46b83be60cef66efd84b65919a9461accc4631ba807d564be90260903`<br>Normal: `7014448cb2ffa313f826f185ca325539af93514daf51ecc45f858c6b5fc3c5ba` |
 | **出處** | `rocss_m2ex@1.00`/paramonai_pezoi_guards_ug3(`byzantium`), `rocss_m2ex@1.00`/paramonai_pezoi_guards_ug3(`kantakouzenos`), `rocss_m2ex@1.00`/paramonai_pezoi_guards_ug3(`slave`), `rocss_uno@1.0`/paramonai_pezoi_guards_ug3(`byzantium`), `rocss_uno@1.0`/paramonai_pezoi_guards_ug3(`kantakouzenos`), `rocss_uno@1.0`/paramonai_pezoi_guards_ug3(`slave`) |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/byz_paramonai_ug2.texture` |
-| **素體子網格** | `head`: Head_01 (+3), `belt`: Belt_01, `armour`: milanese_armour_01 (+7), `pennacchio`: pennacchio_01, `cloak`: cloak_01 (+1), `attachments3`: Holster_01, `attachments1`: Scabbard_01 |
+| **素體子網格** | `head`: Head_01 (+3), `belt`: Belt_01, `armour`: milanese_armour_01 (+7), `pennacchio`: pennacchio_01, `cloak`: cloak_01 (+1) |
 | **動作清單** | `MTW2_Slow_Mace` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 194 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05, Targha_06), `primaryactive0` (sword1, sword2), `passivesword` (Sword_02)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_varangian_ug2_ats.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05, Targha_06), `primaryactive0` (sword1, sword2), `passivesword` (Sword_02), `attachments3` (Holster_01), `attachments1` (Scabbard_01)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_varangian_ug2_ats.texture` |
 
 ---

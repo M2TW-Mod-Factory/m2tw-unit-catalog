@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `334f0ee3ce9a3889e90b12824556aeac6cf59711bea001ca46bdb22e1de7b0af`<br>Diffuse: `1c5f6e4a8d3d06383d455897750c32ea31e42ead1912f564e6e9c26ac8a61807`<br>Attachment: `cd34cc717435c3456ca5f0786334b0c04da0e1d6ac39c525537cef6d84f3024d`<br>Normal: `692be42485d56cfd04dde19672921ed0e612d64c73ff689c6b91c1bdd253e19a` |
 | **出處** | `fall_of_constantinople@2.0.13`/spathatoi_swordsmen(`kiev`), `fall_of_constantinople@2.0.13`/spathatoi_swordsmen(`slave`), `roc_lma_ix@1.0`/spathatoi_swordsmen(`slave`), `rocss_m2ex@1.00`/spathatoi_swordsmen(`slave`), `rocss_uno@1.0`/spathatoi_swordsmen(`slave`), `tsardoms@3.0.15`/spathatoi_swordsmen(`kantakouzenos`) ...（共 7 處） |
 | **皮膚路徑** | `unit_models/_units/byzantium/textures/reg_spathatoi.texture` |
-| **素體子網格** | `hands`: hand_01, `attachments`: bag_01 (+2), `legs`: foot_01, `attachments3`: straps1, `head`: face_01 (+3), `helmet`: helmet_04 (+3), `body`: body1 (+3) |
+| **素體子網格** | `hands`: hand_01, `legs`: foot_01, `head`: face_01 (+3), `helmet`: helmet_04 (+3), `body`: body1 (+3) |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword_01, sword_02), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_spathatoi_ats.texture`, `unit_models/_Units/Byzantium/attachments/reg_spathatoi_ats.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments` (bag_01, bag_02, attach_04), `attachments3` (straps1), `primaryactive0` (sword_01, sword_02), `shield0` (shield_01, shield_02, shield_03, shield_04, shield_05)<br>配件貼圖：`unit_models/_Units/Byzantium/attachments/byz_spathatoi_ats.texture`, `unit_models/_Units/Byzantium/attachments/reg_spathatoi_ats.texture` |
 
 ---

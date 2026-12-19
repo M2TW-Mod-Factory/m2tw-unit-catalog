@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `3fcc1663ece5255703b7f3f5bf97056ad077650c2d47f30e71d13621f53f0a82`<br>Diffuse: `45ef5b7df265f951ed7ceed259bdf9d13dfa34f6761871ab26aa84d8270ffa3e`<br>Attachment: `1659ef31d6047c355076913926e712a70c10c14291e11a7ad33426d946c925bb`<br>Normal: `5fbac60a4ee3f93289211310c17155b67902d8a651552a93d24c763c855d4146` |
 | **出處** | `hansoul_totalwar@1.0`/dashunbugong(`france`), `hansoul_totalwar@1.0`/dashunbugong(`hre`), `hansoul_totalwar@1.0`/dashunbugong(`slave`), `hansoul_totalwar@1.0`/dashunfeiqi(`france`), `hansoul_totalwar@1.0`/dashunfeiqi(`hre`), `hansoul_totalwar@1.0`/dashunfeiqi(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/dashunbuz.texture` |
-| **素體子網格** | `helmet`: helmet1, `handfeet`: handfeet, `head`: head_04 (+3), `attachments2`: flaga_02 (+2), `attachments6`: obves, `sabercase`: sabercase, `body`: body (+1) |
+| **素體子網格** | `helmet`: helmet1, `handfeet`: handfeet, `head`: head_04 (+3), `sabercase`: sabercase, `body`: body (+1) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment0` (quiver_32), `primaryactive0` (hornbow1), `secondaryactive0` (saber), `shieldpassive0` (song_round_02, song_round_04), `shieldactive0` (song_round_01  , song_round_03  )<br>配件貼圖：`unit_models/qing/textures/jinghu_arch_equip.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments2` (flaga_02, flaga_01, flaga_03), `attachments6` (obves), `equipment0` (quiver_32), `primaryactive0` (hornbow1), `secondaryactive0` (saber), `shieldpassive0` (song_round_02, song_round_04), `shieldactive0` (song_round_01  , song_round_03  )<br>配件貼圖：`unit_models/qing/textures/jinghu_arch_equip.texture` |
 
 ---

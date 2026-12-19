@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `40ed77e8c1e9ccd72f2130e64ffe30d6ea22848523f789d76aee7c06a192fad8`<br>Diffuse: `680cf32c515b2ea94848eba8736ad86350740f0a430e4c814035b124120b0b5e`<br>Attachment: `583652d8e041af57bead31c90c91dedc7135f87d77cbda7fc72bfcf29e2a77d6`<br>Normal: `2ddb68d4e5f547e2b04ef06bb6fde4c4627ff3753b8cd4dff1d7379cab57e475` |
 | **出處** | `sship@0.99b3`/me_bodyguard(`egypt`) |
 | **皮膚路徑** | `unit_models/_units/oman/textures/bodygard_egypt_lance.texture` |
-| **素體子網格** | `legs`: legs_01 (+2), `hands`: hands_01, `body`: body_01 (+3), `attachments1`: turban_01 (+3), `attachments3`: trousers_01 (+2), `helmet`: helmet_01 (+2), `attachments`: Sash_01 (+2) |
+| **素體子網格** | `legs`: legs_01 (+2), `hands`: hands_01, `body`: body_01 (+3), `helmet`: helmet_01 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 71 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 93 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (afghan_round_01, afghan_round_02, afghan_round_03, afghan_round_04, afghan_round_05), `equipment0` (ceinture_01, ceinture_02), `secondaryactive0` (second_sword_01, second_sword_02), `primaryactive0` (spear_01, spear_02, spear_03, spear_04)<br>配件貼圖：`unit_models/bc_units/textures/ayyubid_shields_diff_1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (turban_01, turban_02, turban_03, turban_04), `attachments3` (trousers_01, trousers_02, trousers_03), `attachments` (Sash_01, Sash_02, Sash_03), `shield0` (afghan_round_01, afghan_round_02, afghan_round_03, afghan_round_04, afghan_round_05), `equipment0` (ceinture_01, ceinture_02), `secondaryactive0` (second_sword_01, second_sword_02), `primaryactive0` (spear_01, spear_02, spear_03, spear_04)<br>配件貼圖：`unit_models/bc_units/textures/ayyubid_shields_diff_1.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `40ed77e8c1e9ccd72f2130e64ffe30d6ea22848523f789d76aee7c06a192fad8`<br>Diffuse: `e0fa57866e098017ec38065b01f090c4402344e8eb0ffd467cb87bb057d44f00`<br>Attachment: `583652d8e041af57bead31c90c91dedc7135f87d77cbda7fc72bfcf29e2a77d6`<br>Normal: `2ddb68d4e5f547e2b04ef06bb6fde4c4627ff3753b8cd4dff1d7379cab57e475` |
 | **出處** | `sship@0.99b3`/me_bodyguard(`moors`) |
 | **皮膚路徑** | `unit_models/_units/oman/textures/bodygard_moors_lance.texture` |
-| **素體子網格** | `legs`: legs_01 (+2), `hands`: hands_01, `body`: body_01 (+3), `attachments1`: turban_01 (+3), `attachments3`: trousers_01 (+2), `helmet`: helmet_01 (+2), `attachments`: Sash_01 (+2) |
+| **素體子網格** | `legs`: legs_01 (+2), `hands`: hands_01, `body`: body_01 (+3), `helmet`: helmet_01 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 71 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 93 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (afghan_round_01, afghan_round_02, afghan_round_03, afghan_round_04, afghan_round_05), `equipment0` (ceinture_01, ceinture_02), `secondaryactive0` (second_sword_01, second_sword_02), `primaryactive0` (spear_01, spear_02, spear_03, spear_04)<br>配件貼圖：`unit_models/bc_units/textures/ayyubid_shields_diff_1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (turban_01, turban_02, turban_03, turban_04), `attachments3` (trousers_01, trousers_02, trousers_03), `attachments` (Sash_01, Sash_02, Sash_03), `shield0` (afghan_round_01, afghan_round_02, afghan_round_03, afghan_round_04, afghan_round_05), `equipment0` (ceinture_01, ceinture_02), `secondaryactive0` (second_sword_01, second_sword_02), `primaryactive0` (spear_01, spear_02, spear_03, spear_04)<br>配件貼圖：`unit_models/bc_units/textures/ayyubid_shields_diff_1.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `40ed77e8c1e9ccd72f2130e64ffe30d6ea22848523f789d76aee7c06a192fad8`<br>Diffuse: `1928b7b0281dad3146f77b0d5a162076d20ad20a621673575d856bf7d6e35e1c`<br>Attachment: `583652d8e041af57bead31c90c91dedc7135f87d77cbda7fc72bfcf29e2a77d6`<br>Normal: `2ddb68d4e5f547e2b04ef06bb6fde4c4627ff3753b8cd4dff1d7379cab57e475` |
 | **出處** | `sship@0.99b3`/me_bodyguard(`turks`) |
 | **皮膚路徑** | `unit_models/_units/oman/textures/bodygard_turks_lance.texture` |
-| **素體子網格** | `legs`: legs_01 (+2), `hands`: hands_01, `body`: body_01 (+3), `attachments1`: turban_01 (+3), `attachments3`: trousers_01 (+2), `helmet`: helmet_01 (+2), `attachments`: Sash_01 (+2) |
+| **素體子網格** | `legs`: legs_01 (+2), `hands`: hands_01, `body`: body_01 (+3), `helmet`: helmet_01 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 71 項)<br>`MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 93 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (afghan_round_01, afghan_round_02, afghan_round_03, afghan_round_04, afghan_round_05), `equipment0` (ceinture_01, ceinture_02), `secondaryactive0` (second_sword_01, second_sword_02), `primaryactive0` (spear_01, spear_02, spear_03, spear_04)<br>配件貼圖：`unit_models/bc_units/textures/ayyubid_shields_diff_1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`attachments1` (turban_01, turban_02, turban_03, turban_04), `attachments3` (trousers_01, trousers_02, trousers_03), `attachments` (Sash_01, Sash_02, Sash_03), `shield0` (afghan_round_01, afghan_round_02, afghan_round_03, afghan_round_04, afghan_round_05), `equipment0` (ceinture_01, ceinture_02), `secondaryactive0` (second_sword_01, second_sword_02), `primaryactive0` (spear_01, spear_02, spear_03, spear_04)<br>配件貼圖：`unit_models/bc_units/textures/ayyubid_shields_diff_1.texture` |
 
 ---
