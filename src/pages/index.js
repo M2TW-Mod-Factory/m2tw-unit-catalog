@@ -110,6 +110,17 @@ export default function CodexPage() {
   const [page, setPage] = useState(1);
   const [selectedMesh, setSelectedMesh] = useState(null);
   const [selectedHeadKey, setSelectedHeadKey] = useState('');
+  const [zoomImg, setZoomImg] = useState(null);
+  const [zoomLevel, setZoomLevel] = useState(2);
+
+  useEffect(() => {
+    if (!zoomImg) return;
+    const onKey = (e) => {
+      if (e.key === 'Escape') setZoomImg(null);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [zoomImg]);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -1038,13 +1049,27 @@ export default function CodexPage() {
 
                     <div className="codex-views">
                       <figure>
-                        <img src={`${imgPrefix}${s.cid}__front.webp`} alt={`${s.code} front`} loading="lazy" />
-                        <figcaption>{cat === '13_weapons_shields' ? '3/4 View' : 'Front T-pose (Unarmed)'}</figcaption>
+                        <img
+                          src={`${imgPrefix}${s.cid}__front.webp`}
+                          alt={`${s.code} front`}
+                          loading="lazy"
+                          style={{ cursor: 'zoom-in' }}
+                          title="Click to zoom / 點擊放大"
+                          onClick={() => { setZoomLevel(2); setZoomImg({ src: `${imgPrefix}${s.cid}__front.webp`, label: `${s.code} · Front` }); }}
+                        />
+                        <figcaption>{cat === '13_weapons_shields' ? '3/4 View (click to zoom)' : 'Front T-pose (click to zoom)'}</figcaption>
                       </figure>
                       {cat !== '13_weapons_shields' && (
                         <figure>
-                          <img src={`${imgPrefix}${s.cid}__back.webp`} alt={`${s.code} back`} loading="lazy" />
-                          <figcaption>Back T-pose (Unarmed)</figcaption>
+                          <img
+                            src={`${imgPrefix}${s.cid}__back.webp`}
+                            alt={`${s.code} back`}
+                            loading="lazy"
+                            style={{ cursor: 'zoom-in' }}
+                            title="Click to zoom / 點擊放大"
+                            onClick={() => { setZoomLevel(2); setZoomImg({ src: `${imgPrefix}${s.cid}__back.webp`, label: `${s.code} · Back` }); }}
+                          />
+                          <figcaption>Back T-pose (click to zoom)</figcaption>
                         </figure>
                       )}
                     </div>
@@ -1056,7 +1081,14 @@ export default function CodexPage() {
                           {headSpecStr ? <code>{headSpecStr}</code> : null}
                         </div>
                         {s.heads && (
-                          <img src={`${imgPrefix}${s.cid}__heads.webp`} alt={`${s.code} heads`} loading="lazy" />
+                          <img
+                            src={`${imgPrefix}${s.cid}__heads.webp`}
+                            alt={`${s.code} heads`}
+                            loading="lazy"
+                            style={{ cursor: 'zoom-in' }}
+                            title="Click to zoom / 點擊放大"
+                            onClick={() => { setZoomLevel(2); setZoomImg({ src: `${imgPrefix}${s.cid}__heads.webp`, label: `${s.code} · Heads` }); }}
+                          />
                         )}
                       </div>
                     )}
@@ -1082,6 +1114,72 @@ export default function CodexPage() {
                   );
                 })()}
               </div>
+            </div>
+          </div>
+        )}
+        {zoomImg && (
+          <div
+            onClick={() => setZoomImg(null)}
+            onWheel={(e) => {
+              e.preventDefault();
+              setZoomLevel((lv) => Math.max(1, Math.min(4, +(lv + (e.deltaY < 0 ? 0.5 : -0.5)).toFixed(1))));
+            }}
+            style={{
+              position: 'fixed',
+              inset: 0,
+              zIndex: 9999,
+              background: 'rgba(8, 10, 14, 0.92)',
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center',
+              padding: 16,
+            }}
+          >
+            <div
+              onClick={(e) => e.stopPropagation()}
+              style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 12, flexWrap: 'wrap' }}
+            >
+              <strong style={{ color: '#f3e7c9', marginRight: 8 }}>{zoomImg.label}</strong>
+              {[1, 2, 3, 4].map((lv) => (
+                <button
+                  key={lv}
+                  type="button"
+                  className={`codex-copy-btn ${zoomLevel === lv ? 'active' : ''}`}
+                  style={zoomLevel === lv ? { borderColor: '#e0b860', color: '#ffe5a0' } : undefined}
+                  onClick={() => setZoomLevel(lv)}
+                >
+                  {lv}×
+                </button>
+              ))}
+              <button type="button" className="codex-copy-btn" onClick={() => setZoomImg(null)}>
+                Close (Esc)
+              </button>
+            </div>
+            <div
+              onClick={(e) => e.stopPropagation()}
+              style={{
+                maxWidth: '94vw',
+                maxHeight: '84vh',
+                overflow: 'auto',
+                border: '1px solid rgba(255,255,255,0.18)',
+                borderRadius: 8,
+                background: '#111419',
+                padding: 8,
+              }}
+            >
+              <img
+                src={zoomImg.src}
+                alt={zoomImg.label}
+                style={{
+                  display: 'block',
+                  width: `${Math.round(360 * zoomLevel)}px`,
+                  maxWidth: 'none',
+                  height: 'auto',
+                  cursor: zoomLevel >= 4 ? 'zoom-out' : 'zoom-in',
+                }}
+                onClick={() => setZoomLevel((lv) => (lv >= 4 ? 1 : lv + 1))}
+              />
             </div>
           </div>
         )}
