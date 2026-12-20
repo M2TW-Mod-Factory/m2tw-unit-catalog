@@ -82,6 +82,7 @@ export default function CodexPage() {
   const orphanUrl = useBaseUrl('/data/orphan_animations.json');
   const topoUrl = useBaseUrl('/data/skeleton_topologies.json');
   const catTopoUrl = useBaseUrl('/data/codex_topo_index.json');
+  const bodyClustersUrl = useBaseUrl('/data/body_clusters.json');
   const dataPrefix = useBaseUrl('/data/');
   const imgPrefix = useBaseUrl('/images/');
 
@@ -104,6 +105,8 @@ export default function CodexPage() {
   const [modFilter, setModFilter] = useState('');
   const [labelFilter, setLabelFilter] = useState('');
   const [curatedFilter, setCuratedFilter] = useState(''); // '' | 'curated' | 'uncurated'
+  const [bodyClusters, setBodyClusters] = useState({});
+  const [foldSameBody, setFoldSameBody] = useState(true);
   const [page, setPage] = useState(1);
   const [selectedMesh, setSelectedMesh] = useState(null);
   const [selectedHeadKey, setSelectedHeadKey] = useState('');
@@ -142,7 +145,11 @@ export default function CodexPage() {
       .then((r) => r.json())
       .then(setCatTopoIndex)
       .catch(() => {});
-  }, [manifestUrl, animUrl, orphanUrl, topoUrl, catTopoUrl]);
+    fetch(bodyClustersUrl + v)
+      .then((r) => r.json())
+      .then(setBodyClusters)
+      .catch(() => {});
+  }, [manifestUrl, animUrl, orphanUrl, topoUrl, catTopoUrl, bodyClustersUrl]);
 
   useEffect(() => {
     if (mode !== 'model') return;
@@ -269,7 +276,7 @@ export default function CodexPage() {
 
   const filteredMeshes = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return meshes.filter((m) => {
+    const list = meshes.filter((m) => {
       if (cat === '13_weapons_shields' && weaponSub && m.subcat !== weaponSub) return false;
       if (modFilter && !m.skins.some((s) => s.mod === modFilter)) return false;
       if (labelFilter && !(m.labels || []).includes(labelFilter)) return false;
@@ -304,7 +311,25 @@ export default function CodexPage() {
           s.occ.toLowerCase().includes(q)
       );
     });
-  }, [meshes, query, modFilter, labelFilter, curatedFilter, cat, weaponSub, topoFilter, skelNameToTopo]);
+    if (!foldSameBody || !Object.keys(bodyClusters).length) return list;
+    const seenCid = new Map();
+    const folded = [];
+    for (const m of list) {
+      const info = bodyClusters[m.msha];
+      if (!info) {
+        folded.push(m);
+        continue;
+      }
+      if (!seenCid.has(info.cid)) {
+        const entry = { ...m, _bodyCid: info.cid, _bodyFamilySize: info.size, _bodyMembers: info.members, _foldedHere: 1 };
+        seenCid.set(info.cid, entry);
+        folded.push(entry);
+      } else {
+        seenCid.get(info.cid)._foldedHere += 1;
+      }
+    }
+    return folded;
+  }, [meshes, query, modFilter, labelFilter, curatedFilter, cat, weaponSub, topoFilter, skelNameToTopo, foldSameBody, bodyClusters]);
 
   const matchAnimFilter = (a, q) => {
     if (a.rig !== rig) return false;
@@ -608,11 +633,23 @@ export default function CodexPage() {
               </button>
             </div>
           )}
+            <div className="codex-tabs" style={{ marginBottom: 0 }}>
+              <button
+                type="button"
+                className={`codex-tab ${foldSameBody ? 'active' : ''}`}
+                onClick={() => {
+                  setFoldSameBody((v) => !v);
+                  setPage(1);
+                }}
+              >
+                {foldSameBody ? '✓ Fold Same-Body / 已摺疊同身體' : '○ Fold Same-Body / 展開全部'}
+              </button>
+            </div>
           <div className="codex-count">
             {mode === 'model'
               ? loading
                 ? 'Loading...'
-                : `${filteredMeshes.length.toLocaleString()} meshes`
+                : `${filteredMeshes.length.toLocaleString()} ${foldSameBody ? 'cards' : 'meshes'}`
               : showOrphans
               ? `${filteredOrphans.length.toLocaleString()} table rows`
               : `${filteredAnims.length.toLocaleString()} animation sets`}
@@ -637,7 +674,8 @@ export default function CodexPage() {
                         {(() => {
                           const texCnt = new Set(m.skins.map((s) => s.dsha || s.csha)).size;
                           const headCnt = (m.variants_msha || []).length;
-                          return headCnt > 1 ? `${texCnt} tex · ${headCnt} heads` : `${texCnt} textures`;
+                          const base = headCnt > 1 ? `${texCnt} tex · ${headCnt} heads` : `${texCnt} textures`;
+                          return m._foldedHere > 1 ? `${base} · 同身體 ×${m._foldedHere}` : base;
                         })()}
                       </span>
                     </div>
@@ -807,6 +845,26 @@ export default function CodexPage() {
                       </>
                     )}
                   </div>
+                  {selectedMesh._bodyMembers && selectedMesh._bodyMembers.length > 1 && (
+                    <div style={{ marginTop: 8, padding: '8px 10px', background: 'rgba(255,215,120,0.08)', border: '1px solid rgba(255,215,120,0.35)', borderRadius: 6 }}>
+                      <div style={{ fontSize: '0.78rem', marginBottom: 4 }}>
+                        <b>Same-Body Family / 同身體家族</b> <code>{selectedMesh._bodyCid}</code> ({selectedMesh._bodyMembers.length} meshes)
+                      </div>
+                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                        {selectedMesh._bodyMembers.map((mem) => (
+                          <span
+                            key={mem.sha}
+                            className="codex-copy-btn"
+                            style={{ fontSize: '0.7rem' }}
+                            title={mem.sha}
+                            onClick={() => navigator.clipboard?.writeText(mem.sha)}
+                          >
+                            {mem.mod.split('@')[0]}/{mem.key} ({mem.sha.slice(0, 6)}, h={mem.h})
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
                   <div className="codex-modal-sub">
                     Skeletons:{' '}
                     {selectedMesh.skels.map((s) => (
