@@ -106,6 +106,7 @@ export default function CodexPage() {
   const [curatedFilter, setCuratedFilter] = useState(''); // '' | 'curated' | 'uncurated'
   const [page, setPage] = useState(1);
   const [selectedMesh, setSelectedMesh] = useState(null);
+  const [selectedHeadKey, setSelectedHeadKey] = useState('');
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -339,6 +340,7 @@ export default function CodexPage() {
 
   const openMesh = (m) => {
     setSelectedMesh(m);
+    setSelectedHeadKey('');
     const url = new URL(window.location.href);
     url.searchParams.set('cat', cat);
     url.searchParams.set('mesh', m.m8);
@@ -347,6 +349,7 @@ export default function CodexPage() {
 
   const closeMesh = () => {
     setSelectedMesh(null);
+    setSelectedHeadKey('');
     const url = new URL(window.location.href);
     url.searchParams.delete('mesh');
     window.history.replaceState({}, '', url.toString());
@@ -631,7 +634,11 @@ export default function CodexPage() {
                     <div className="codex-card-img">
                       <img src={`${imgPrefix}${rep.cid}__front.webp`} alt={m.key} loading="lazy" />
                       <span className="codex-skin-pill">
-                        {new Set(m.skins.map((s) => s.dsha || s.csha)).size} textures
+                        {(() => {
+                          const texCnt = new Set(m.skins.map((s) => s.dsha || s.csha)).size;
+                          const headCnt = (m.variants_msha || []).length;
+                          return headCnt > 1 ? `${texCnt} tex · ${headCnt} heads` : `${texCnt} textures`;
+                        })()}
                       </span>
                     </div>
                     <div className="codex-card-body">
@@ -844,8 +851,29 @@ export default function CodexPage() {
 
               <div className="codex-modal-body">
                 {(() => {
+                  const byHead = new Map();
+                  if (cat !== '13_weapons_shields') {
+                    for (const s of selectedMesh.skins) {
+                      const hKey = s.head_spec || s.msha || selectedMesh.msha;
+                      if (!byHead.has(hKey)) {
+                        byHead.set(hKey, {
+                          key: hKey,
+                          rep: s,
+                          label: s.head_spec || s.mkey || selectedMesh.key,
+                          count: 1,
+                        });
+                      } else {
+                        byHead.get(hKey).count += 1;
+                      }
+                    }
+                  }
+                  const headList = Array.from(byHead.values());
+                  const filteredSkins = selectedHeadKey
+                    ? selectedMesh.skins.filter((s) => (s.head_spec || s.msha || selectedMesh.msha) === selectedHeadKey)
+                    : selectedMesh.skins;
+
                   const byTex = new Map();
-                  for (const s of selectedMesh.skins) {
+                  for (const s of filteredSkins) {
                     const key = s.dsha || s.csha;
                     if (!byTex.has(key)) {
                       byTex.set(key, {
@@ -865,7 +893,69 @@ export default function CodexPage() {
                       if (s.occ) g.occs.add(s.occ);
                     }
                   }
-                  return Array.from(byTex.values()).map(({ rep: s, count, facs, mods, headSpecs, occs }) => {
+                  const texCards = Array.from(byTex.values());
+
+                  return (
+                    <>
+                      {headList.length > 1 && (
+                        <div style={{ marginBottom: 18, paddingBottom: 14, borderBottom: '1px solid var(--ifm-color-emphasis-300)' }}>
+                          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
+                            <strong style={{ fontSize: '0.92rem' }}>
+                              Heads / Helmets on this Torso ({headList.length})
+                            </strong>
+                            {selectedHeadKey && (
+                              <button
+                                type="button"
+                                className="codex-copy-btn"
+                                onClick={() => setSelectedHeadKey('')}
+                              >
+                                Show All Heads
+                              </button>
+                            )}
+                          </div>
+                          <div style={{ display: 'flex', gap: 10, overflowX: 'auto', paddingBottom: 6 }}>
+                            {headList.map((h) => {
+                              const active = selectedHeadKey === h.key;
+                              return (
+                                <button
+                                  key={h.key}
+                                  type="button"
+                                  onClick={() => setSelectedHeadKey(active ? '' : h.key)}
+                                  style={{
+                                    flex: '0 0 118px',
+                                    textAlign: 'left',
+                                    padding: 6,
+                                    borderRadius: 8,
+                                    cursor: 'pointer',
+                                    border: active ? '2px solid var(--ifm-color-primary)' : '1px solid var(--ifm-color-emphasis-300)',
+                                    background: active ? 'var(--ifm-color-emphasis-100)' : 'transparent',
+                                  }}
+                                >
+                                  <img
+                                    src={`${imgPrefix}${h.rep.cid}__front.webp`}
+                                    alt={h.label}
+                                    loading="lazy"
+                                    style={{ width: '100%', aspectRatio: '3 / 4', objectFit: 'cover', borderRadius: 4, display: 'block' }}
+                                  />
+                                  <div style={{ fontSize: '0.72rem', marginTop: 4, fontWeight: 600, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }} title={h.label}>
+                                    {h.label}
+                                  </div>
+                                  <div style={{ fontSize: '0.68rem', opacity: 0.7 }}>
+                                    {h.count} {h.count === 1 ? 'skin' : 'skins'}
+                                  </div>
+                                </button>
+                              );
+                            })}
+                          </div>
+                        </div>
+                      )}
+
+                      <div style={{ fontSize: '0.88rem', fontWeight: 600, marginBottom: 10 }}>
+                        Color / Faction Textures ({texCards.length})
+                        {selectedHeadKey ? ` · Filtered by head` : ''}
+                      </div>
+
+                      {texCards.map(({ rep: s, count, facs, mods, headSpecs, occs }) => {
                     const facStr = Array.from(facs).slice(0, 5).join(', ') + (facs.size > 5 ? ` (+${facs.size - 5})` : '');
                     const modStr = Array.from(mods).join(', ');
                     const headSpecStr = Array.from(headSpecs).join(' || ');
@@ -929,7 +1019,9 @@ export default function CodexPage() {
                     </div>
                   </div>
                     );
-                  });
+                  })}
+                    </>
+                  );
                 })()}
               </div>
             </div>
