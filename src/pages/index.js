@@ -982,7 +982,7 @@ export default function CodexPage() {
                               </button>
                             )}
                           </div>
-                          <div style={{ display: 'flex', gap: 10, overflowX: 'auto', paddingBottom: 6 }}>
+                          <div style={{ display: 'flex', gap: 10, overflowX: 'auto', paddingBottom: 8, alignItems: 'flex-start' }}>
                             {headList.map((h) => {
                               const active = selectedHeadKey === h.key;
                               return (
@@ -990,8 +990,14 @@ export default function CodexPage() {
                                   key={h.key}
                                   type="button"
                                   onClick={() => setSelectedHeadKey(active ? '' : h.key)}
+                                  title={h.label}
                                   style={{
-                                    flex: '0 0 118px',
+                                    flex: '0 0 120px',
+                                    width: 120,
+                                    minWidth: 120,
+                                    maxWidth: 120,
+                                    overflow: 'hidden',
+                                    boxSizing: 'border-box',
                                     textAlign: 'left',
                                     padding: 6,
                                     borderRadius: 8,
@@ -1000,13 +1006,22 @@ export default function CodexPage() {
                                     background: active ? 'var(--ifm-color-emphasis-100)' : 'transparent',
                                   }}
                                 >
-                                  <img
-                                    src={`${imgPrefix}${h.rep.cid}__front.webp`}
-                                    alt={h.label}
-                                    loading="lazy"
-                                    style={{ width: '100%', aspectRatio: '3 / 4', objectFit: 'cover', borderRadius: 4, display: 'block' }}
-                                  />
-                                  <div style={{ fontSize: '0.72rem', marginTop: 4, fontWeight: 600, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }} title={h.label}>
+                                  <div style={{ width: '100%', height: 112, overflow: 'hidden', borderRadius: 4, background: '#1e232a', position: 'relative' }}>
+                                    <img
+                                      src={`${imgPrefix}${h.rep.cid}__front.webp`}
+                                      alt={h.label}
+                                      loading="lazy"
+                                      style={{
+                                        width: '100%',
+                                        height: '100%',
+                                        objectFit: 'cover',
+                                        transform: 'scale(2.65)',
+                                        transformOrigin: '50% 18%',
+                                        display: 'block',
+                                      }}
+                                    />
+                                  </div>
+                                  <div style={{ fontSize: '0.72rem', marginTop: 4, fontWeight: 600, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', width: '100%' }} title={h.label}>
                                     {h.label}
                                   </div>
                                   <div style={{ fontSize: '0.68rem', opacity: 0.7 }}>
