@@ -11,7 +11,6 @@ const RIG_TABS = [
     label: 'SK-HUM · Tactical Humanoid / 戰術人形',
     topos: ['58af5046df83', '39f9e1d18671', '4266b481c51a', '1b6dd6c84bf0', '537c8a930d31', 'd3389cdc26c6', 'e7ac406e280d'],
     cats: [
-      '14_curated_classified',
       '01_female',
       '04_fantasy_humanoid',
       '05_northern_western_europe',
@@ -21,6 +20,7 @@ const RIG_TABS = [
       '09_east_asian',
       '10_mesoamerican',
       '11_other_shared',
+      '14_curated_classified',
     ],
   },
   {

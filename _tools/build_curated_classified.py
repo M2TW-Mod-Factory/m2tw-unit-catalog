@@ -18,7 +18,7 @@ ROOT = Path("/home/kiwi/M2TW_Dev/unit_model_catalog")
 DATA_DIR = ROOT / "static" / "data"
 CSV_PATH = ROOT / "_tools" / "units_sheet_override.csv"
 NEW_CAT_ID = "14_curated_classified"
-NEW_CAT_LABEL = "14 · New Classified (Era / Culture / Armour) / 新分類（時代／文化／裝甲）"
+NEW_CAT_LABEL = "12 · Curated / 已整理"
 _SHA_RE = re.compile(r"Mesh SHA256:\s*([0-9a-f]{60,64})", re.I)
 
 
@@ -45,6 +45,18 @@ def main() -> None:
                 by_sha[sha] = (p.stem, it)
             if key:
                 by_key.setdefault(key, []).append((p.stem, it))
+
+    # Also seed from existing NEW_CAT_ID so re-running this script is idempotent
+    existing_new_path = DATA_DIR / f"{NEW_CAT_ID}.json"
+    if existing_new_path.is_file():
+        for it in json.loads(existing_new_path.read_text(encoding="utf-8")):
+            src_cat = str(it.get("source_cat") or "11_other_shared")
+            sha = str(it.get("msha") or "").lower()
+            key = str(it.get("key") or "")
+            if sha and sha not in by_sha:
+                by_sha[sha] = (src_cat, it)
+            if key:
+                by_key.setdefault(key, []).append((src_cat, it))
 
     new_items: list[dict] = []
     seen_sigs: set[tuple[str, str]] = set()
@@ -123,30 +135,24 @@ def main() -> None:
             entry["curated"] = True
             new_items.append(entry)
 
-            # Also mark as curated + attach the 3 axes inside the legacy category file
-            # so these entries disappear from `Uncurated / 待整理` in old categories.
+            # Move entry out of legacy category so old categories only keep unorganized items.
+            # (Full provenance is preserved in `source_cat` inside 14_curated_classified.json.)
             src_list = cat_cache[source_cat]
-            for idx, orig in enumerate(src_list):
-                if str(orig.get("msha") or "") == sig[0] and str(orig.get("key") or "") == sig[1]:
-                    updated = dict(orig)
-                    updated["curated"] = True
-                    updated["era"] = era
-                    updated["culture_region"] = culture
-                    updated["armour_level"] = armour
-                    if note:
-                        updated["sheet_note"] = note
-                    updated["labels"] = labels
-                    src_list[idx] = updated
-                    dirty_cats[source_cat] = src_list
-                    break
+            filtered_src = [
+                orig
+                for orig in src_list
+                if not (str(orig.get("msha") or "") == sig[0] and str(orig.get("key") or "") == sig[1])
+            ]
+            if len(filtered_src) != len(src_list):
+                cat_cache[source_cat] = filtered_src
+                dirty_cats[source_cat] = filtered_src
 
     for src_cat, src_list in sorted(dirty_cats.items()):
         (DATA_DIR / f"{src_cat}.json").write_text(
             json.dumps(src_list, ensure_ascii=False, separators=(",", ":")),
             encoding="utf-8",
         )
-        cur_cnt = sum(1 for x in src_list if x.get("curated"))
-        print(f"Updated legacy {src_cat}: {cur_cnt}/{len(src_list)} marked curated")
+        print(f"Moved curated items out of legacy {src_cat}: remaining {len(src_list)}")
 
     out_path = DATA_DIR / f"{NEW_CAT_ID}.json"
     out_text = json.dumps(new_items, ensure_ascii=False, separators=(",", ":"))
@@ -154,7 +160,7 @@ def main() -> None:
     size_kb = max(1, round(len(out_text.encode("utf-8")) / 1024))
     combos = sum(len(x.get("skins") or []) for x in new_items)
 
-    # Update manifest.json without modifying legacy categories
+    # Update manifest.json (both new curated bucket and trimmed legacy buckets)
     mp = DATA_DIR / "manifest.json"
     manifest = json.loads(mp.read_text(encoding="utf-8"))
     new_entry = {
@@ -167,15 +173,23 @@ def main() -> None:
     }
     replaced = False
     for i, item in enumerate(manifest):
-        if item.get("id") == NEW_CAT_ID:
+        cid = item.get("id")
+        if cid == NEW_CAT_ID:
             manifest[i] = new_entry
             replaced = True
-            break
+        elif cid in dirty_cats:
+            d_list = dirty_cats[cid]
+            d_combos = sum(len(x.get("skins") or []) for x in d_list)
+            d_size = max(1, round(len(json.dumps(d_list, ensure_ascii=False, separators=(",", ":")).encode("utf-8")) / 1024))
+            item["meshes"] = len(d_list)
+            item["combos"] = d_combos
+            item["skins"] = d_combos
+            item["size_kb"] = d_size
     if not replaced:
         manifest.append(new_entry)
     mp.write_text(json.dumps(manifest, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
-    # Update codex_topo_index.json for the new category
+    # Update codex_topo_index.json for both the new category and trimmed legacy buckets
     anim = json.loads((DATA_DIR / "animations_codex.json").read_text(encoding="utf-8"))
     orphan = json.loads((DATA_DIR / "orphan_animations.json").read_text(encoding="utf-8"))
     name_to_tsha: dict[str, str] = {}
@@ -185,18 +199,23 @@ def main() -> None:
             for v in a.get("variants") or []:
                 name_to_tsha[v.lower()] = a["topo_sha256"]
 
+    def _topo_counts(items_list: list[dict]) -> dict[str, int]:
+        out: dict[str, int] = {}
+        for m_item in items_list:
+            ts = ""
+            for sk in m_item.get("skels") or []:
+                ts = name_to_tsha.get(sk.lower(), "")
+                if ts:
+                    break
+            if ts:
+                out[ts] = out.get(ts, 0) + 1
+        return out
+
     topo_path = DATA_DIR / "codex_topo_index.json"
     cat_topo = json.loads(topo_path.read_text(encoding="utf-8"))
-    counts: dict[str, int] = {}
-    for m_item in new_items:
-        ts = ""
-        for sk in m_item.get("skels") or []:
-            ts = name_to_tsha.get(sk.lower(), "")
-            if ts:
-                break
-        if ts:
-            counts[ts] = counts.get(ts, 0) + 1
-    cat_topo[NEW_CAT_ID] = counts
+    cat_topo[NEW_CAT_ID] = _topo_counts(new_items)
+    for src_cat, src_list in dirty_cats.items():
+        cat_topo[src_cat] = _topo_counts(src_list)
     topo_path.write_text(json.dumps(cat_topo, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     print(f"Built {NEW_CAT_ID}: {len(new_items)} meshes, {combos} skins, {size_kb} KB")
