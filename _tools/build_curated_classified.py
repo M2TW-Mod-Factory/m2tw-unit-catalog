@@ -18,7 +18,7 @@ ROOT = Path("/home/kiwi/M2TW_Dev/unit_model_catalog")
 DATA_DIR = ROOT / "static" / "data"
 CSV_PATH = ROOT / "_tools" / "units_sheet_override.csv"
 NEW_CAT_ID = "14_curated_classified"
-NEW_CAT_LABEL = "12 · Curated / 已整理"
+NEW_CAT_LABEL = "14 · Curated / 已整理"
 _SHA_RE = re.compile(r"Mesh SHA256:\s*([0-9a-f]{60,64})", re.I)
 
 
