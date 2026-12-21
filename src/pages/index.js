@@ -105,6 +105,9 @@ export default function CodexPage() {
   const [query, setQuery] = useState('');
   const [modFilter, setModFilter] = useState('');
   const [labelFilter, setLabelFilter] = useState('');
+  const [eraFilter, setEraFilter] = useState('');
+  const [cultureFilter, setCultureFilter] = useState('');
+  const [armourFilter, setArmourFilter] = useState('');
   const [curatedFilter, setCuratedFilter] = useState(''); // '' | 'curated' | 'uncurated'
   const [bodyClusters, setBodyClusters] = useState({});
   const [foldSameBody, setFoldSameBody] = useState(true);
@@ -169,7 +172,10 @@ export default function CodexPage() {
     setPage(1);
     setModFilter('');
     setLabelFilter('');
-    fetch(`${dataPrefix}${cat}.json?v=20261216c`)
+    setEraFilter('');
+    setCultureFilter('');
+    setArmourFilter('');
+    fetch(`${dataPrefix}${cat}.json?v=20261222a`)
       .then((r) => r.json())
       .then((data) => {
         setMeshes(data);
@@ -282,7 +288,44 @@ export default function CodexPage() {
 
   const availableLabels = useMemo(() => {
     const s = new Set();
-    meshes.forEach((m) => (m.labels || []).forEach((lb) => s.add(lb)));
+    meshes.forEach((m) =>
+      (m.labels || []).forEach((lb) => {
+        if (
+          !lb.startsWith('era:') &&
+          !lb.startsWith('culture:') &&
+          !lb.startsWith('armour:') &&
+          !lb.startsWith('era_group:') &&
+          !lb.startsWith('culture_group:') &&
+          !lb.startsWith('armour_group:')
+        ) {
+          s.add(lb);
+        }
+      })
+    );
+    return Array.from(s).sort();
+  }, [meshes]);
+
+  const availableEras = useMemo(() => {
+    const s = new Set();
+    meshes.forEach((m) => {
+      if (m.era) s.add(m.era);
+    });
+    return Array.from(s).sort();
+  }, [meshes]);
+
+  const availableCultures = useMemo(() => {
+    const s = new Set();
+    meshes.forEach((m) => {
+      if (m.culture_region) s.add(m.culture_region);
+    });
+    return Array.from(s).sort();
+  }, [meshes]);
+
+  const availableArmours = useMemo(() => {
+    const s = new Set();
+    meshes.forEach((m) => {
+      if (m.armour_level) s.add(m.armour_level);
+    });
     return Array.from(s).sort();
   }, [meshes]);
 
@@ -292,6 +335,9 @@ export default function CodexPage() {
       if (cat === '13_weapons_shields' && weaponSub && m.subcat !== weaponSub) return false;
       if (modFilter && !m.skins.some((s) => s.mod === modFilter)) return false;
       if (labelFilter && !(m.labels || []).includes(labelFilter)) return false;
+      if (eraFilter && m.era !== eraFilter) return false;
+      if (cultureFilter && m.culture_region !== cultureFilter) return false;
+      if (armourFilter && m.armour_level !== armourFilter) return false;
       if (curatedFilter === 'curated' && !m.curated) return false;
       if (curatedFilter === 'uncurated' && m.curated) return false;
       if (topoFilter) {
@@ -341,7 +387,7 @@ export default function CodexPage() {
       }
     }
     return folded;
-  }, [meshes, query, modFilter, labelFilter, curatedFilter, cat, weaponSub, topoFilter, skelNameToTopo, foldSameBody, bodyClusters]);
+  }, [meshes, query, modFilter, labelFilter, eraFilter, cultureFilter, armourFilter, curatedFilter, cat, weaponSub, topoFilter, skelNameToTopo, foldSameBody, bodyClusters]);
 
   const matchAnimFilter = (a, q) => {
     if (a.rig !== rig) return false;
@@ -617,6 +663,57 @@ export default function CodexPage() {
               {availableMods.map((mod) => (
                 <option key={mod} value={mod}>
                   {mod}
+                </option>
+              ))}
+            </select>
+          )}
+          {mode === 'model' && availableEras.length > 0 && (
+            <select
+              className="codex-select"
+              value={eraFilter}
+              onChange={(e) => {
+                setEraFilter(e.target.value);
+                setPage(1);
+              }}
+            >
+              <option value="">All Eras / 全部時代 ({availableEras.length})</option>
+              {availableEras.map((er) => (
+                <option key={er} value={er}>
+                  {er}
+                </option>
+              ))}
+            </select>
+          )}
+          {mode === 'model' && availableCultures.length > 0 && (
+            <select
+              className="codex-select"
+              value={cultureFilter}
+              onChange={(e) => {
+                setCultureFilter(e.target.value);
+                setPage(1);
+              }}
+            >
+              <option value="">All Cultures / 全部文化 ({availableCultures.length})</option>
+              {availableCultures.map((cu) => (
+                <option key={cu} value={cu}>
+                  {cu}
+                </option>
+              ))}
+            </select>
+          )}
+          {mode === 'model' && availableArmours.length > 0 && (
+            <select
+              className="codex-select"
+              value={armourFilter}
+              onChange={(e) => {
+                setArmourFilter(e.target.value);
+                setPage(1);
+              }}
+            >
+              <option value="">All Armour / 全部裝甲 ({availableArmours.length})</option>
+              {availableArmours.map((ar) => (
+                <option key={ar} value={ar}>
+                  {ar}
                 </option>
               ))}
             </select>

@@ -49,6 +49,13 @@ def main() -> None:
     new_items: list[dict] = []
     seen_sigs: set[tuple[str, str]] = set()
     missing: list[str] = []
+    dirty_cats: dict[str, list[dict]] = {}
+    cat_cache: dict[str, list[dict]] = {}
+
+    for p in sorted(DATA_DIR.glob("[0-9][0-9]_*.json")):
+        if p.stem in ("12_siege_engines", "13_weapons_shields", NEW_CAT_ID):
+            continue
+        cat_cache[p.stem] = json.loads(p.read_text(encoding="utf-8"))
 
     with CSV_PATH.open(encoding="utf-8", newline="") as fh:
         for row in csv.DictReader(fh):
@@ -81,7 +88,11 @@ def main() -> None:
             seen_sigs.add(sig)
 
             entry = dict(base_entry)
-            labels = list(entry.get("labels") or [])
+            labels = [
+                lb
+                for lb in (entry.get("labels") or [])
+                if not str(lb).startswith(("era:", "culture:", "armour:", "era_group:", "culture_group:", "armour_group:"))
+            ]
             for tag in (
                 f"era:{era}",
                 f"culture:{culture}",
@@ -111,6 +122,31 @@ def main() -> None:
             entry["labels"] = labels
             entry["curated"] = True
             new_items.append(entry)
+
+            # Also mark as curated + attach the 3 axes inside the legacy category file
+            # so these entries disappear from `Uncurated / 待整理` in old categories.
+            src_list = cat_cache[source_cat]
+            for idx, orig in enumerate(src_list):
+                if str(orig.get("msha") or "") == sig[0] and str(orig.get("key") or "") == sig[1]:
+                    updated = dict(orig)
+                    updated["curated"] = True
+                    updated["era"] = era
+                    updated["culture_region"] = culture
+                    updated["armour_level"] = armour
+                    if note:
+                        updated["sheet_note"] = note
+                    updated["labels"] = labels
+                    src_list[idx] = updated
+                    dirty_cats[source_cat] = src_list
+                    break
+
+    for src_cat, src_list in sorted(dirty_cats.items()):
+        (DATA_DIR / f"{src_cat}.json").write_text(
+            json.dumps(src_list, ensure_ascii=False, separators=(",", ":")),
+            encoding="utf-8",
+        )
+        cur_cnt = sum(1 for x in src_list if x.get("curated"))
+        print(f"Updated legacy {src_cat}: {cur_cnt}/{len(src_list)} marked curated")
 
     out_path = DATA_DIR / f"{NEW_CAT_ID}.json"
     out_text = json.dumps(new_items, ensure_ascii=False, separators=(",", ":"))
