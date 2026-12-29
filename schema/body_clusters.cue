@@ -10,7 +10,7 @@ package catalog
 }
 
 #BodyClusterEntry: {
-	cid:  =~"^BF-[0-9]{4,}$"
+	cid:  =~"^BF-M?[0-9]{3,}$"
 	size: int & >=1
 	members: [...#BodyClusterMember]
 }
