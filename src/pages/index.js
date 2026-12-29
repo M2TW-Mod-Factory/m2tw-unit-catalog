@@ -440,7 +440,13 @@ export default function CodexPage() {
 
   const availableFactionGroups = useMemo(() => {
     const s = new Set();
-    meshes.forEach((m) => m.skins.forEach((sk) => sk.fac && s.add(String(sk.fac).toLowerCase())));
+    meshes.forEach((m) =>
+      m.skins.forEach((sk) => {
+        if (!sk.fac) return;
+        if (modFilter && sk.mod !== modFilter) return;
+        s.add(String(sk.fac).toLowerCase());
+      })
+    );
     const grouped = {};
     Array.from(s)
       .sort()
@@ -452,7 +458,7 @@ export default function CodexPage() {
       });
     const order = [...FACTION_CULTURE_GROUPS.map((g) => g.label), '其他與奇幻 / Fantasy & Other'];
     return order.filter((lbl) => grouped[lbl]?.length).map((lbl) => ({ label: lbl, factions: grouped[lbl] }));
-  }, [meshes]);
+  }, [meshes, modFilter]);
 
   const availableLabels = useMemo(() => {
     const s = new Set();
@@ -744,7 +750,14 @@ export default function CodexPage() {
               className="codex-select"
               value={modFilter}
               onChange={(e) => {
-                setModFilter(e.target.value);
+                const nextMod = e.target.value;
+                setModFilter(nextMod);
+                if (nextMod && factionFilter) {
+                  const stillValid = meshes.some((m) =>
+                    m.skins.some((sk) => sk.mod === nextMod && String(sk.fac || '').toLowerCase() === factionFilter)
+                  );
+                  if (!stillValid) setFactionFilter('');
+                }
                 setPage(1);
               }}
               title="4. 來源模組 / Source Mod"
