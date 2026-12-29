@@ -244,6 +244,7 @@ export default function CodexPage() {
   const [entityFilter, setEntityFilter] = useState('');
   const [roleFilter, setRoleFilter] = useState(''); // '' | 'female' | 'male' | 'nonhuman'
   const [factionFilter, setFactionFilter] = useState('');
+  const [eduFactionFilter, setEduFactionFilter] = useState('');
   const [labelFilter, setLabelFilter] = useState('');
   const [eraFilter, setEraFilter] = useState('');
   const [cultureFilter, setCultureFilter] = useState('');
@@ -279,7 +280,7 @@ export default function CodexPage() {
     if (q) setQuery(q);
     if (m === 'anim') setMode('anim');
 
-    const v = '?v=20261229p';
+    const v = '?v=20261229q';
     fetch(manifestUrl + v)
       .then((r) => r.json())
       .then(setManifest)
@@ -316,11 +317,12 @@ export default function CodexPage() {
     setEntityFilter('');
     setRoleFilter('');
     setFactionFilter('');
+    setEduFactionFilter('');
     setLabelFilter('');
     setEraFilter('');
     setCultureFilter('');
     setArmourFilter('');
-    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229p`)
+    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229q`)
       .then((r) => r.json())
       .then((data) => {
         if (!active) return;
@@ -405,6 +407,7 @@ export default function CodexPage() {
     setEntityFilter('');
     setRoleFilter('');
     setFactionFilter('');
+    setEduFactionFilter('');
     setModFilter('');
     setAnimStyle('');
     setTopoFilter('');
@@ -450,6 +453,25 @@ export default function CodexPage() {
         s.add(String(sk.fac).toLowerCase());
       })
     );
+    const grouped = {};
+    Array.from(s)
+      .sort()
+      .forEach((fac) => {
+        const baseFac = fac.replace(/_shadow$/, '');
+        const gLabel = FACTION_TO_GROUP[fac] || FACTION_TO_GROUP[baseFac] || '其他與奇幻 / Fantasy & Other';
+        if (!grouped[gLabel]) grouped[gLabel] = [];
+        grouped[gLabel].push(fac);
+      });
+    const order = [...FACTION_CULTURE_GROUPS.map((g) => g.label), '其他與奇幻 / Fantasy & Other'];
+    return order.filter((lbl) => grouped[lbl]?.length).map((lbl) => ({ label: lbl, factions: grouped[lbl] }));
+  }, [meshes, modFilter]);
+
+  const availableEduFactionGroups = useMemo(() => {
+    const s = new Set();
+    meshes.forEach((m) => {
+      if (modFilter && !m.skins.some((sk) => sk.mod === modFilter)) return;
+      (m.edu_factions || []).forEach((fac) => fac && s.add(String(fac).toLowerCase()));
+    });
     const grouped = {};
     Array.from(s)
       .sort()
@@ -514,6 +536,7 @@ export default function CodexPage() {
       if (rig !== 'weapons' && rig !== 'siege' && entityFilter && inferEntityType(m, cat) !== entityFilter) return false;
       if (rig === 'humanoid' && roleFilter && m.unit_role !== roleFilter) return false;
       if (factionFilter && !m.skins.some((s) => String(s.fac || '').toLowerCase() === factionFilter)) return false;
+      if (eduFactionFilter && !(m.edu_factions || []).includes(eduFactionFilter)) return false;
       if (labelFilter && !(m.labels || []).includes(labelFilter)) return false;
       if (eraFilter && m.era !== eraFilter) return false;
       if (cultureFilter && m.culture_region !== cultureFilter) return false;
@@ -599,7 +622,7 @@ export default function CodexPage() {
       }
     }
     return folded;
-  }, [meshes, query, modFilter, entityFilter, roleFilter, factionFilter, labelFilter, eraFilter, cultureFilter, armourFilter, curatedFilter, rig, cat, weaponSub, topoFilter, skelNameToTopo, foldSameBody, bodyClusters]);
+  }, [meshes, query, modFilter, entityFilter, roleFilter, factionFilter, eduFactionFilter, labelFilter, eraFilter, cultureFilter, armourFilter, curatedFilter, rig, cat, weaponSub, topoFilter, skelNameToTopo, foldSameBody, bodyClusters]);
 
   const matchAnimFilter = (a, q) => {
     if (a.rig !== rig) return false;
@@ -751,10 +774,33 @@ export default function CodexPage() {
                 setFactionFilter(e.target.value);
                 setPage(1);
               }}
-              title="3. 勢力（依文化分類） / Faction by Culture"
+              title="3a. 貼圖勢力 (modeldb) / Texture Faction"
             >
-              <option value="">勢力: All Factions / 全部勢力</option>
+              <option value="">貼圖勢力 (modeldb): All / 全部</option>
               {availableFactionGroups.map((grp) => (
+                <optgroup key={grp.label} label={grp.label}>
+                  {grp.factions.map((fac) => (
+                    <option key={fac} value={fac}>
+                      {fac}
+                    </option>
+                  ))}
+                </optgroup>
+              ))}
+            </select>
+          )}
+
+          {mode === 'model' && availableEduFactionGroups.length > 0 && (
+            <select
+              className="codex-select"
+              value={eduFactionFilter}
+              onChange={(e) => {
+                setEduFactionFilter(e.target.value);
+                setPage(1);
+              }}
+              title="3b. 可招募勢力 (EDU ownership) / Recruitable Faction"
+            >
+              <option value="">EDU 勢力: All / 全部</option>
+              {availableEduFactionGroups.map((grp) => (
                 <optgroup key={grp.label} label={grp.label}>
                   {grp.factions.map((fac) => (
                     <option key={fac} value={fac}>
