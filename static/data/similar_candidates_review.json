@@ -31,7 +31,7 @@
         "key": "mongol_bg_ug_bow",
         "sha": "58619598e50191a8062ee8858c15d74739233971079ac26f022c1a163c98301c",
         "body_max_tris": 688,
-        "img": "",
+        "img": "6eab1e4dc1cd1240__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/mongol_bg_ug_lod0.mesh"
       },
@@ -40,7 +40,7 @@
         "key": "mongol_bg_ug_str",
         "sha": "a0635446d1eabd7ddefb1810aa1afe80a9296d73e9a9aa13f4100e7a4fb9a481",
         "body_max_tris": 688,
-        "img": "",
+        "img": "ca5101a9b9a382af__front.webp",
         "mod": "rocex@0.72",
         "mp": "unit_models/_Units/rocm/mongol_bg_ug_str_lod0.mesh"
       }
@@ -71,7 +71,7 @@
         "key": "sun_crusader",
         "sha": "dc93e98994d2522b9db30574e23ba01d51b1c0c90016e477fe5f0df937dc098a",
         "body_max_tris": 212,
-        "img": "",
+        "img": "c4951c84922f6dd5__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/rocm_sun_crusader_lod0.mesh"
       },
@@ -80,7 +80,7 @@
         "key": "sun_rider",
         "sha": "bb03605b6bf7455da4b0a3a8a78afd9dd6d194fe351cf0e7a1b737b9adfb1cae",
         "body_max_tris": 212,
-        "img": "",
+        "img": "5e726fd033d31bbd__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/rocm_sun_rider_lod0.mesh"
       }
@@ -109,7 +109,7 @@
         "key": "harp_bannermen",
         "sha": "e32045d868700c50be8a509dcf09abeda77e6a5fc8b65865b5429aa6e3b308e2",
         "body_max_tris": 484,
-        "img": "",
+        "img": "160620639aeefb57__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Gondolin/harp_bannermen_lod0.mesh"
       },
@@ -118,7 +118,7 @@
         "key": "harp_swordsmen",
         "sha": "659708dac261e2849a28b1b00fff78110314be04b1357c70c89bac68c033c95d",
         "body_max_tris": 484,
-        "img": "",
+        "img": "da0970e955b36592__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Gondolin/harp_lod0.mesh"
       }
@@ -146,7 +146,7 @@
         "key": "rangers_crossbow_reward",
         "sha": "d774af0ca1424f924bd16c01afb678681fef1916b342632900e234a54be194af",
         "body_max_tris": 479,
-        "img": "",
+        "img": "7c5e3dfc52a97b70__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/rangers_reward_crossbow_lod0.mesh"
       },
@@ -155,7 +155,7 @@
         "key": "rangers_reward",
         "sha": "558d9d47632955cef3de673f6241eaa3e28f4bb8e7f016ae50efc8dde45052c8",
         "body_max_tris": 479,
-        "img": "",
+        "img": "67d4021d5ae3e17b__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/rangers_reward_lod0.mesh"
       }
@@ -181,7 +181,7 @@
         "key": "dismounted_imperial_gothic_ug0",
         "sha": "fec9ba0d2b548acdef9f98affde2e08f7e28788589117d17676a5f2ddf6efa38",
         "body_max_tris": 3554,
-        "img": "",
+        "img": "9027c9ffab6c64a2__front.webp",
         "mod": "rocss_uno@1.0",
         "mp": "unit_models/_units/rocm/imperial_gothic_dismounted_lod0.mesh"
       },
@@ -190,7 +190,7 @@
         "key": "imperial_gothic_ug0",
         "sha": "201f83bedcbbe9f8e020dbcd9f0f0d17257f0be70235936e351d52d3b0e8794b",
         "body_max_tris": 3554,
-        "img": "",
+        "img": "bbb274fe5fb7900a__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/imperial_gothic_lod0.mesh"
       }
@@ -216,7 +216,7 @@
         "key": "irish_footmen",
         "sha": "a26a807171a24d5103675b78b48e22e286dd80966f31d7ad44ba9a9786a3f48b",
         "body_max_tris": 1150,
-        "img": "",
+        "img": "1d1832689a1c947f__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/irish_knights_dismounted_lod0.mesh"
       },
@@ -225,7 +225,7 @@
         "key": "irish_knights",
         "sha": "5bc21af781a68a004f4c029b6b148ba6785017124607e7a4b38c7391a8513342",
         "body_max_tris": 1150,
-        "img": "",
+        "img": "294e63b90d6ec017__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/irish_knights_lod0.mesh"
       }
@@ -251,7 +251,7 @@
         "key": "teuton_zweihander",
         "sha": "7e6423292497e17f37f696bd97c1d1ec9f812c49cfb01e59c4f6740d0bd5d6e7",
         "body_max_tris": 2171,
-        "img": "",
+        "img": "6f1b4ed12f0dbe86__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/teuton_zweihander_upg_lod0.mesh"
       },
@@ -260,7 +260,7 @@
         "key": "teutonic_knights_adv",
         "sha": "dc88dd9a85b0a2fbbe16f174e5dcc7a5cd89812a53517b6294c42410986dd067",
         "body_max_tris": 2171,
-        "img": "",
+        "img": "c539abd2c60d7c89__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/adv_ritterbruder_lod0.mesh"
       }
@@ -286,7 +286,7 @@
         "key": "dism_norman_knights",
         "sha": "1319e322567bc73fe4007e713999e3ab6ae32d2a4b10616261109d29e6e1ce64",
         "body_max_tris": 252,
-        "img": "",
+        "img": "8b4d0b03d6ba2953__front.webp",
         "mod": "bellum_crucis@7.0",
         "mp": "unit_models/_units/csur/dism_norman_knights_lod0.mesh"
       },
@@ -295,7 +295,7 @@
         "key": "latinkon",
         "sha": "e654e729a89a776673709961900091f5af2183fb5c8fd1595162b3dea173a87d",
         "body_max_tris": 252,
-        "img": "",
+        "img": "947564b6035aa705__front.webp",
         "mod": "bellum_crucis@7.0",
         "mp": "unit_models/_units/csur/mount_latinikon_lod0.mesh"
       }
@@ -320,7 +320,7 @@
         "key": "fallen_auxillary_cavalry",
         "sha": "ea7918cae40332a330b1867719be4b347173aa545cb1e727bdee4203db2503a8",
         "body_max_tris": 398,
-        "img": "",
+        "img": "48ea09762552e4b9__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/fallen_auxillary_cavalry_lod0.mesh"
       },
@@ -329,7 +329,7 @@
         "key": "fallen_auxillary_pike",
         "sha": "1cf52d2a2d1f815560c359b6cf45b1aad663650bd2471bdc51d31165d80f6acd",
         "body_max_tris": 398,
-        "img": "",
+        "img": "85a91ff344b426ce__front.webp",
         "mod": "rocex@0.72",
         "mp": "unit_models/_Units/rocm/fallen_auxillary_pike_lod0.mesh"
       }
@@ -354,7 +354,7 @@
         "key": "lithuanian_pagan_crossbow",
         "sha": "9e4963b5cb80fade8c8d7755d7fefa742cdb1c18e06dab40a8e370fef04fa691",
         "body_max_tris": 208,
-        "img": "",
+        "img": "a81b8ff222145691__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/lithuanian_pagan_crossbow_lod0.mesh"
       },
@@ -363,7 +363,7 @@
         "key": "pagan_archers",
         "sha": "e8a34ed86a001255e60a05f517e62edcbd288169630c5c99eea6d46a4daad263",
         "body_max_tris": 208,
-        "img": "",
+        "img": "30ef1fc3be12c1e7__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/pagan_horsearcher_lod0.mesh"
       }
@@ -387,7 +387,7 @@
         "key": "byzantium_legion_cavalry",
         "sha": "fc9baaf726decc639d2c2d0f13526bb532b8658e870cf80deb5c8f41e91e9eae",
         "body_max_tris": 208,
-        "img": "",
+        "img": "764bbe1e08d47689__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/byzantium_legionnaire_cavalry_lod0.mesh"
       },
@@ -396,7 +396,7 @@
         "key": "byzantium_legion_spearmen",
         "sha": "c6e99283091212c0148604d03a07fe357ea447c8bc8fdeea1eda28b180128c87",
         "body_max_tris": 208,
-        "img": "",
+        "img": "05144379d7c192f6__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/byzantium_heavy_infantry_spearmen_lod0.mesh"
       }
@@ -420,7 +420,7 @@
         "key": "spartharii_tou_vasileos_dlve",
         "sha": "819c90aa087c9b355a686813345303c641c3f587f0eae096a1cc5a5c5f933131",
         "body_max_tris": 447,
-        "img": "",
+        "img": "0f066aea4fcbec3f__front.webp",
         "mod": "rocex@0.72",
         "mp": "unit_models/DLV_ext1/Units/byzantium/Vestiaritai_ug1_lod0.mesh"
       },
@@ -429,7 +429,7 @@
         "key": "Spartharii_tou_Vasileos_ug1",
         "sha": "36dcc545c571570a605331efde99be2cb334c7a06c5db8cd7abdb1ec6c4ecf1c",
         "body_max_tris": 447,
-        "img": "",
+        "img": "25c99e82212f7058__front.webp",
         "mod": "rocex@0.72",
         "mp": "unit_models/DLV_ext1/Units/byzantium/Vestiaritai_ug2_lod0.mesh"
       }
@@ -452,7 +452,7 @@
         "key": "dismounted_french_gothic_knight_ug1",
         "sha": "377da02f33c96b07d7fcee3f480b92c995900a842b6592d24f875186a53d4a48",
         "body_max_tris": 3554,
-        "img": "",
+        "img": "bb24c8022734a0db__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/dismounted_french_gothic_knight_ug1_lod0.mesh"
       },
@@ -461,7 +461,7 @@
         "key": "french_knights_ug1_new",
         "sha": "e17e06811784a93b6137e7243e71ce28db802112bc2216f21e7f4d570baeed1f",
         "body_max_tris": 3554,
-        "img": "",
+        "img": "88611d01572ee58c__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/french_knights_ug1_v2_lod0.mesh"
       }
@@ -484,7 +484,7 @@
         "key": "basilisk_crew",
         "sha": "e12b64fe3c6e198d628cea94df73617e7577ee38852681ff7bf3f8c7cf9b57b7",
         "body_max_tris": 494,
-        "img": "",
+        "img": "987a176d5479c6fa__front.webp",
         "mod": "bellum_crucis@7.0",
         "mp": "unit_models/_units/assedio/basilisk_crew_lod0.mesh"
       },
@@ -493,7 +493,7 @@
         "key": "catapult_crew",
         "sha": "e2998241d31c3cf70f2bebf811cbaeeeef1ff308205f241de87e6341b34dd184",
         "body_max_tris": 494,
-        "img": "",
+        "img": "7341e216c0ee622a__front.webp",
         "mod": "bellum_crucis@7.0",
         "mp": "unit_models/_units/assedio/catapult_crew_lod0.mesh"
       }
@@ -515,7 +515,7 @@
         "key": "lorainne_longbowmen",
         "sha": "9a38cdb73634fff68ed2c24ad101febc977bcac51a266059d3de4480b5b291fb",
         "body_max_tris": 1035,
-        "img": "",
+        "img": "64e4ba3b5c847a4a__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/lorainne_longbowmen_lod0.mesh"
       },
@@ -524,7 +524,7 @@
         "key": "new_ulster_swordsmen",
         "sha": "85758401183c2b9ee4165cfcebee96fcc4384d394356f3670b36cc6adc305e31",
         "body_max_tris": 1035,
-        "img": "",
+        "img": "c9f63fa93875531e__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/irish_greatswords_lod0.mesh"
       }
@@ -546,7 +546,7 @@
         "key": "timurid_guardsmen",
         "sha": "d5adea02d86178a270b01a8c3770ee5ab62010da8cebee157a95e457ae487911",
         "body_max_tris": 1012,
-        "img": "",
+        "img": "884eafadfe9b8023__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/timurid_guardsmen_lod0.mesh"
       },
@@ -555,7 +555,7 @@
         "key": "timurid_guard_horsearcher",
         "sha": "ac74b2c81a578ab2f19ab070773bbb3799572ff50332168e4065fb23e514d0d2",
         "body_max_tris": 1012,
-        "img": "",
+        "img": "16e5bb246f75e59e__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/timurid_guard_horsearcher_lod0.mesh"
       }
@@ -576,7 +576,7 @@
         "key": "adv_templar_knights",
         "sha": "3a417c0d44434f6ebc43f074d1ee570d2bda402d10012dcb5b1f20fc78c93a02",
         "body_max_tris": 833,
-        "img": "",
+        "img": "50397ff7fe37d341__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/adtemplar_lod0.mesh"
       },
@@ -585,7 +585,7 @@
         "key": "templar_halberdier_upg2",
         "sha": "d5d1d14749d0be35e846d806e8f7a985a260fa7508fb2874ed5b364695852d12",
         "body_max_tris": 833,
-        "img": "",
+        "img": "918047813496baf4__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/templar_halberdier_upg_lod0.mesh"
       }
@@ -606,7 +606,7 @@
         "key": "gothic_huscarls",
         "sha": "592edb3e9b8b0aa43ddb2ce9427fd0883107b6aebcdc33fa02d1fb98d2365b93",
         "body_max_tris": 5418,
-        "img": "",
+        "img": "59b0814c8ae4811a__front.webp",
         "mod": "rocss_uno@1.0",
         "mp": "unit_models/_units/rocm/gothic_norse_huscarl_lod0.mesh"
       },
@@ -615,7 +615,7 @@
         "key": "gothic_upg_norse_2handaxe",
         "sha": "d2e1fa4fd61f9b14756406a933d7ebb8de133aee1cd506d78ccb1c2c8d3d8d20",
         "body_max_tris": 5418,
-        "img": "",
+        "img": "107450a673dbc54f__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/gothic_norse_2h_axe_upg_lod0.mesh"
       }
@@ -636,7 +636,7 @@
         "key": "bulgarian_guards_ug2",
         "sha": "668c2589c3370582fa68684f66a435a1f9fde6c65497f69bb49dc4e9ac4280fb",
         "body_max_tris": 162,
-        "img": "",
+        "img": "d31e88094567f34b__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/bulgarian_armor_guard_lod0.mesh"
       },
@@ -645,7 +645,7 @@
         "key": "bulgarian_heavy_infantry_ug2",
         "sha": "4ca711984cd0f0d5f85f480997d4b37b00428c5d297c2efa855651ffb0403c1d",
         "body_max_tris": 162,
-        "img": "",
+        "img": "87f9a17f7384ff16__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/bulgarian_armor_infantry_lod0.mesh"
       }
@@ -666,7 +666,7 @@
         "key": "bulgarian_guards_ug2",
         "sha": "668c2589c3370582fa68684f66a435a1f9fde6c65497f69bb49dc4e9ac4280fb",
         "body_max_tris": 162,
-        "img": "",
+        "img": "d31e88094567f34b__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/bulgarian_armor_guard_lod0.mesh"
       },
@@ -675,7 +675,7 @@
         "key": "bulgarian_spearmen_ug2",
         "sha": "ede22edaee1735d14ba1f009cad36d516b8f26761b0ed4440443ac611fd6bdd3",
         "body_max_tris": 162,
-        "img": "",
+        "img": "b6f652949f06911e__front.webp",
         "mod": "rocex@0.72",
         "mp": "unit_models/_Units/rocm/bulgarian_armor_spearmen_lod0.mesh"
       }
@@ -696,7 +696,7 @@
         "key": "bulgarian_heavy_infantry_ug2",
         "sha": "4ca711984cd0f0d5f85f480997d4b37b00428c5d297c2efa855651ffb0403c1d",
         "body_max_tris": 162,
-        "img": "",
+        "img": "87f9a17f7384ff16__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/bulgarian_armor_infantry_lod0.mesh"
       },
@@ -705,7 +705,7 @@
         "key": "bulgarian_spearmen_ug2",
         "sha": "ede22edaee1735d14ba1f009cad36d516b8f26761b0ed4440443ac611fd6bdd3",
         "body_max_tris": 162,
-        "img": "",
+        "img": "b6f652949f06911e__front.webp",
         "mod": "rocex@0.72",
         "mp": "unit_models/_Units/rocm/bulgarian_armor_spearmen_lod0.mesh"
       }
@@ -726,7 +726,7 @@
         "key": "al_haqa_infantry",
         "sha": "5104601440e8233cd9e707346aa5c2c297943e2878ff01bc869835c4292bc07e",
         "body_max_tris": 282,
-        "img": "",
+        "img": "212dbc618f890a36__front.webp",
         "mod": "thera@4.0",
         "mp": "unit_models/_units/me_light_mail_heavy_mail/al_haqa_infantry_lod0.mesh"
       },
@@ -735,7 +735,7 @@
         "key": "sultans_rifles",
         "sha": "ff009975393ab99c8b72baeb113bdb26836825795eb9a3b48b2cfc3d80e11792",
         "body_max_tris": 282,
-        "img": "",
+        "img": "3be0475d165fc2eb__front.webp",
         "mod": "thera@4.0",
         "mp": "unit_models/_units/me_light_mail_heavy_mail/sultans_rifles_lod0.mesh"
       }
@@ -756,7 +756,7 @@
         "key": "arbaletier_crossbowmen",
         "sha": "06e2fdc12d54a603aa8d480586afa32a5e540707fd8c937d8c1b7f3d6a44202e",
         "body_max_tris": 1189,
-        "img": "",
+        "img": "30588248fe0975a7__front.webp",
         "mod": "fall_of_constantinople@2.0.13",
         "mp": "unit_models/_units/wallachia/arbaletier_crossbowmen_lod0.mesh"
       },
@@ -765,7 +765,7 @@
         "key": "slujitori_spearmen",
         "sha": "24ae31582d92cc2486503337bfca6ad260b635bb02b641388418d595af4f16fc",
         "body_max_tris": 1189,
-        "img": "",
+        "img": "c2c3b99f69c9dc8a__front.webp",
         "mod": "fall_of_constantinople@2.0.13",
         "mp": "unit_models/_units/wallachia/slujitori_spearmen_lod0.mesh"
       }
@@ -785,7 +785,7 @@
         "key": "adv_english_late_bodyguard_ug1",
         "sha": "6d181df69bbe0eb01b6c947710fbe2f1fb0acb28a4a97d4c3ae5ecc6dec834cd",
         "body_max_tris": 312,
-        "img": "",
+        "img": "e0440891b3ad3a01__front.webp",
         "mod": "crpfr@1.0",
         "mp": "unit_models/_units/ln_gothic_rn_plate/adv_english_late_bodyguard_ug1_lod0.mesh"
       },
@@ -794,7 +794,7 @@
         "key": "lancers",
         "sha": "8bf7088861680e905837c81a3356d7b4468639a60db11ba1e2bcd97fd951ff1e",
         "body_max_tris": 312,
-        "img": "",
+        "img": "c8aa3ea90e856d0e__front.webp",
         "mod": "bellum_crucis@7.0",
         "mp": "unit_models/_units/ln_gothic_rn_plate/lancers_lod0.mesh"
       }
@@ -814,7 +814,7 @@
         "key": "andalusia_elite",
         "sha": "17279f26257c6accdbf4a29a964f08a6fd5cf70e6ed36c115e133d62eae86517",
         "body_max_tris": 764,
-        "img": "",
+        "img": "0ddcd0874a45d7f6__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/andalusia_elite_lod0.mesh"
       },
@@ -823,7 +823,7 @@
         "key": "andeas_guardsmen",
         "sha": "e51cb5221ae6182669c050ebffdd4cc2f123361b87809e943812fa5be8358974",
         "body_max_tris": 764,
-        "img": "",
+        "img": "c5c57c919ce4359b__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/andeas_guardsmen_lod0.mesh"
       }
@@ -843,7 +843,7 @@
         "key": "bidenhander",
         "sha": "ef80c9cc823e30a98dd9db584f492323fb533ac053ddea78c8bee8d9bcacb55c",
         "body_max_tris": 674,
-        "img": "",
+        "img": "e28f5b394082291d__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/austria/bidenhander_lod0.mesh"
       },
@@ -852,7 +852,7 @@
         "key": "northern_captain",
         "sha": "9ad882489718e82007caa1f4e3556b76b68cf6496cf6fea098c2f8547dcea095",
         "body_max_tris": 674,
-        "img": "",
+        "img": "d99223f9d7fd36f2__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/austria/northern_officer_lod0.mesh"
       }
@@ -872,7 +872,7 @@
         "key": "arquebusiers_ug1",
         "sha": "88ba7793f224864a361f3afed78714147c2c1a17f2cb70fd236fc4ca2c80ef71",
         "body_max_tris": 376,
-        "img": "",
+        "img": "ebc81861fe5e3746__front.webp",
         "mod": "crpfr@1.0",
         "mp": "unit_models/_units/rn_light_lmail/arquebusiers_ug1_lod0.mesh"
       },
@@ -881,7 +881,7 @@
         "key": "faust_infantry",
         "sha": "83ab3a0183b46aade9d2c4f4e2a72eb3c7d217cee0d1af4f698f4ea84681166d",
         "body_max_tris": 376,
-        "img": "",
+        "img": "bc7805e2b50db9b2__front.webp",
         "mod": "thera@4.0",
         "mp": "unit_models/_units/rn_light_lmail/faust_infantry1_lod0.mesh"
       }
@@ -901,7 +901,7 @@
         "key": "aztec_slinger",
         "sha": "a166838b9952916927182ebcbf304d65ae1f9e05af5d66015e627f84baa80122",
         "body_max_tris": 171,
-        "img": "",
+        "img": "4fe32e49c4f67c6a__front.webp",
         "mod": "thera@4.0",
         "mp": "unit_models/_units/az_light/aztec_slinger_lod0.mesh"
       },
@@ -910,7 +910,7 @@
         "key": "hive_thrower",
         "sha": "f2569d025a609045c86ca06d05e408b004bd7e3286babcd0dfb314dfa8fb9b3a",
         "body_max_tris": 171,
-        "img": "",
+        "img": "a4664d09a5a19649__front.webp",
         "mod": "thera@4.0",
         "mp": "unit_models/_units/az_light/hive_thrower_lod0.mesh"
       }
@@ -930,7 +930,7 @@
         "key": "cal_galloglaich",
         "sha": "ffe2479408a50fe9600f046e3045b292fb9081905107e9016e3f4f9962a98c1b",
         "body_max_tris": 286,
-        "img": "",
+        "img": "767605f5e191dae0__front.webp",
         "mod": "thera@4.0",
         "mp": "unit_models/_units/en_highlander/cal_galloglaich_lod0.mesh"
       },
@@ -939,7 +939,7 @@
         "key": "lychen_cross",
         "sha": "2b731b2a177c087ca059df04f4b4ac8b8dba0ec758fa7541fdce07f3d255a32d",
         "body_max_tris": 286,
-        "img": "",
+        "img": "9d4eb60db86b67a6__front.webp",
         "mod": "thera@4.0",
         "mp": "unit_models/_units/en_highlander/lychen_crossbow_lod0.mesh"
       }
@@ -959,7 +959,7 @@
         "key": "ee_ballista_crew_ug1",
         "sha": "16963446e77c16c0e1086edfd32fd9310463a7941cd24a7d2e7a936be6024f35",
         "body_max_tris": 254,
-        "img": "",
+        "img": "5e64c59d1e8a1f18__front.webp",
         "mod": "crpfr@1.0",
         "mp": "unit_models/_units/ee_bekhtera_heavy_lamellar/ee_ballista_crew_ug1_lod0.mesh"
       },
@@ -968,7 +968,7 @@
         "key": "kwarizmian_cavalry",
         "sha": "1990fb48c55115e3377d71b53110f2020c0d3ca7d31b89bf36615058cb5c88ef",
         "body_max_tris": 254,
-        "img": "",
+        "img": "2ca1061a16771691__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/ee_bekhtera_heavy_lamellar/kwarizmian_cavalry_lod0.mesh"
       }
@@ -988,7 +988,7 @@
         "key": "eastern_captain",
         "sha": "760c47778a28a303da2a5fb2648607c2a77201a3bbd9befa11dc83c15baf89e0",
         "body_max_tris": 952,
-        "img": "",
+        "img": "f8fcafc80ab8b7b4__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_generals_and_captains/islamic_captain/eastern_captain_lod0.mesh"
       },
@@ -997,7 +997,7 @@
         "key": "eastern_captain_early_flag",
         "sha": "26e3a96937f3dec46ed203990c565b8b11e081fdd901c2496a1e71beb8a85c58",
         "body_max_tris": 952,
-        "img": "",
+        "img": "4b1df66e93084fad__front.webp",
         "mod": "dlv_ext@6.2",
         "mp": "unit_models/_generals_and_captains/islamic_captain/eastern_captain_early_flag_lod0.mesh"
       }
@@ -1017,7 +1017,7 @@
         "key": "kypchak_elite_horse_archer",
         "sha": "44b48b376f41a8bebc69e22a857b734a0940fb2b7039db9e16cdb5ef18ff6b44",
         "body_max_tris": 498,
-        "img": "",
+        "img": "8eb71a71dd61d8be__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/_units/kypchak/kypchak_elite_bowman_lod0.mesh"
       },
@@ -1026,7 +1026,7 @@
         "key": "kypchak_elite_lancers",
         "sha": "9a0f0c832d39e07d720ae93da0ca1f4aa4f34b47db080f66f33f9c520609133b",
         "body_max_tris": 498,
-        "img": "",
+        "img": "b396e1fa7b140c60__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/_units/kypchak/kypchak_elite_lancers_lod0.mesh"
       }
@@ -1046,7 +1046,7 @@
         "key": "oman_medium_lancers",
         "sha": "5065c6c2f76821b3e0a0d05d95db692ab7bbaaee126553beb4d46b4cfba48618",
         "body_max_tris": 840,
-        "img": "",
+        "img": "9a1ef803405ca833__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/_units/oman/oman_medium_lancers_lod0.mesh"
       },
@@ -1055,7 +1055,7 @@
         "key": "dismounted_arab_cavalry_ug1",
         "sha": "e0069a1cfa9bfabb2844b4e9597f249a0f1ea7e7d9a5053c8b4945e7a21565ac",
         "body_max_tris": 840,
-        "img": "",
+        "img": "095d21f24e22391a__front.webp",
         "mod": "sship@0.99b3",
         "mp": "unit_models/_units/oman/oman_medium_spearmen_ug1_lod0.mesh"
       }
@@ -1074,7 +1074,7 @@
         "key": "ere_jav_cav",
         "sha": "b50b68af4f9742d9507429f6f027eeb38d2e423e102ae0b83c884a22ea47d6fe",
         "body_max_tris": 746,
-        "img": "",
+        "img": "92b68e900c3c8066__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/_units/romans/ere_jav_cav_lod0.mesh"
       },
@@ -1083,7 +1083,7 @@
         "key": "ere_light_ha",
         "sha": "87fec61d90fbfa87ab02d1c9222df3bb1cba2eb5a77a9986be12ce40f2195fcc",
         "body_max_tris": 746,
-        "img": "",
+        "img": "9c4fb65d9ac7c256__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/_units/romans/byz_ha_lod0.mesh"
       }
@@ -1102,7 +1102,7 @@
         "key": "seljuk_heavy_archer",
         "sha": "e70da6a71922353a8d3b241e916f5a0341985c8278bd2c0e8d4073b79f355616",
         "body_max_tris": 680,
-        "img": "",
+        "img": "fbc829b1563d7f9e__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/_units/seljuk/tur_hevy_bow_lod0.mesh"
       },
@@ -1111,7 +1111,7 @@
         "key": "seljuk_heavy_hassa",
         "sha": "3eeffe09f62c25c779fe7c9a5dacb6d03a9fa6478eec3093e591cdb57a54b2e4",
         "body_max_tris": 680,
-        "img": "",
+        "img": "6edd63b6524c69be__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/_units/seljuk/tur_dism_hassa_lod0.mesh"
       }
@@ -1130,7 +1130,7 @@
         "key": "cum_alan_axe",
         "sha": "8b2d4fe89fd142a85ad2057d2d9269b9e3a40cedb36a2c1e805a7c260b26df49",
         "body_max_tris": 700,
-        "img": "",
+        "img": "831fc91891ab0949__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/cumans/models/alan_junior_militia_lod0.mesh"
       },
@@ -1139,7 +1139,7 @@
         "key": "cum_polovec_cav_a_sw_ug0",
         "sha": "1aa2767e3bca90c931036658c5a0f6bdd6e0b1787eeb16d2925531a06db6b7be",
         "body_max_tris": 700,
-        "img": "",
+        "img": "a7505dc9ba7ac392__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/cumans/models/cum_wild_lod0.mesh"
       }
@@ -1158,7 +1158,7 @@
         "key": "flail_knights",
         "sha": "a25e4c7174b668e5ba465623444334494bf3a46466fd897b31298748290682a1",
         "body_max_tris": 1612,
-        "img": "",
+        "img": "f3d8a15836d4e741__front.webp",
         "mod": "hyrule@11.0",
         "mp": "unit_models/_units/hylian/hyl_flail1_lod0.mesh"
       },
@@ -1167,7 +1167,7 @@
         "key": "hyrulean_macemen",
         "sha": "80f9a1d16a2f2d5cca3b2ebcde78e8cec28b8963672390a54fb7a66e85234f0e",
         "body_max_tris": 1612,
-        "img": "",
+        "img": "59073d9bc1334e56__front.webp",
         "mod": "hyrule@11.0",
         "mp": "unit_models/_units/hylian/hyl_maceman_lod0.mesh"
       }
@@ -1186,7 +1186,7 @@
         "key": "faust_guard",
         "sha": "bb3d577df6efadb39baa41f8fd7b5ced77ab7c22d472ba583503492d72261b86",
         "body_max_tris": 838,
-        "img": "",
+        "img": "7696be19c3e689a2__front.webp",
         "mod": "thera@4.0",
         "mp": "unit_models/_units/dragoon/faustian_guardr_lod0.mesh"
       },
@@ -1195,7 +1195,7 @@
         "key": "spanish_dragoon",
         "sha": "2b12b1d73d05dcba1871ea028be695431661d3cbed0c30afee7c9498561c2b59",
         "body_max_tris": 838,
-        "img": "",
+        "img": "f1d281ae3f7245b7__front.webp",
         "mod": "thera@4.0",
         "mp": "unit_models/_units/dragoon/spanish_dragoon_lod0.mesh"
       }
@@ -1214,7 +1214,7 @@
         "key": "pruss_militia_senior_sp_ug1",
         "sha": "042395f50b4e6479919d67458d5d6f50a0a3b435bc492ab7b9b7d0d3f02f9cab",
         "body_max_tris": 706,
-        "img": "",
+        "img": "9cf7ba04eb55af47__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/rus/models/rus_prussian_militia_lod0.mesh"
       },
@@ -1223,7 +1223,7 @@
         "key": "nov_militia_senior_axe2_ug0",
         "sha": "97c6e6930b877c06c34f1da94b29eb51f16622d0e5e94b9d45c8cf8746eacedd",
         "body_max_tris": 706,
-        "img": "",
+        "img": "353f4bc4d0576081__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/rus/models/rus_axe_militia_nov_lod0.mesh"
       }
@@ -1241,7 +1241,7 @@
         "key": "orthodox_knights",
         "sha": "ffe5bb92e271d24bf581ac9ed47c0b901a4793b48a4d5ee0236972f3017e66f4",
         "body_max_tris": 3472,
-        "img": "",
+        "img": "20b332ad35654781__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/orthodox_knights_lod0.mesh"
       },
@@ -1250,7 +1250,7 @@
         "key": "rus_bodyguard_armored_axe",
         "sha": "f51a79ff47ce4c7889b7f0cb9fc8bdef70947d2b3e6e551add95dba304eacecd",
         "body_max_tris": 3472,
-        "img": "",
+        "img": "02ec62f6ea4dcba2__front.webp",
         "mod": "rocss_uno@1.0",
         "mp": "unit_models/_units/rocm/axe_guards_lod0.mesh"
       }
@@ -1268,7 +1268,7 @@
         "key": "orthodox_knights",
         "sha": "ffe5bb92e271d24bf581ac9ed47c0b901a4793b48a4d5ee0236972f3017e66f4",
         "body_max_tris": 3472,
-        "img": "",
+        "img": "20b332ad35654781__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/orthodox_knights_lod0.mesh"
       },
@@ -1277,7 +1277,7 @@
         "key": "rus_bodyguard_armored_dismounted",
         "sha": "2682dfc3c0e6d943a24d23c384c617423eab1b0726d54bc76264be6019f6cdb0",
         "body_max_tris": 3472,
-        "img": "",
+        "img": "375e10ad89e8c36a__front.webp",
         "mod": "rocss_uno@1.0",
         "mp": "unit_models/_units/rocm/dismounted_boyars_ug2_lod0.mesh"
       }
@@ -1295,7 +1295,7 @@
         "key": "rus_bodyguard_armored_axe",
         "sha": "f51a79ff47ce4c7889b7f0cb9fc8bdef70947d2b3e6e551add95dba304eacecd",
         "body_max_tris": 3472,
-        "img": "",
+        "img": "02ec62f6ea4dcba2__front.webp",
         "mod": "rocss_uno@1.0",
         "mp": "unit_models/_units/rocm/axe_guards_lod0.mesh"
       },
@@ -1304,7 +1304,7 @@
         "key": "rus_bodyguard_armored_dismounted",
         "sha": "2682dfc3c0e6d943a24d23c384c617423eab1b0726d54bc76264be6019f6cdb0",
         "body_max_tris": 3472,
-        "img": "",
+        "img": "375e10ad89e8c36a__front.webp",
         "mod": "rocss_uno@1.0",
         "mp": "unit_models/_units/rocm/dismounted_boyars_ug2_lod0.mesh"
       }
@@ -1322,7 +1322,7 @@
         "key": "koj_knights_dismounted_jerusalem",
         "sha": "6bbe74809dca23e84152748ea0fdf0985478ad4c78610435dd926a6afde7539e",
         "body_max_tris": 1266,
-        "img": "",
+        "img": "07cccab2d0cc57d7__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/_units/koj/koj_knights_dismounted_jerusalem_lod0.mesh"
       },
@@ -1331,7 +1331,7 @@
         "key": "koj_knights_dismounted_surcoat",
         "sha": "f601a76ef5edf3bebea03c69884cd2984c897ec818aca43770d64b33197e3895",
         "body_max_tris": 1266,
-        "img": "",
+        "img": "f7b39c7188e739d8__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/_units/koj/koj_knights_dismounted_surcoat_lod0.mesh"
       }
@@ -1349,7 +1349,7 @@
         "key": "koj_knights_dismounted_secular",
         "sha": "2657ec48a89ee5cb197dfc152164cb04eef97e19ee4f5bc91af6d051b6c931b5",
         "body_max_tris": 1266,
-        "img": "",
+        "img": "08d1195d3a06d616__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/_units/koj/koj_knights_dismounted_secular_lod0.mesh"
       },
@@ -1358,7 +1358,7 @@
         "key": "koj_knights_secular",
         "sha": "08a15aaf110623e314109ffef79c456340345ad57fa1e540b5a34bdb446daba7",
         "body_max_tris": 1266,
-        "img": "",
+        "img": "918f8c78ebe463a2__front.webp",
         "mod": "broken_crescent_kingdoms@2.4",
         "mp": "unit_models/_units/koj/koj_knights_secular_lod0.mesh"
       }
@@ -1376,7 +1376,7 @@
         "key": "gaoli_heavy_cav",
         "sha": "d34e79fae42a88d7b52a48d418d46b13a1956fc031c1729a52107870da5f22ec",
         "body_max_tris": 1016,
-        "img": "",
+        "img": "047f4a784f8a157d__front.webp",
         "mod": "rise_of_tang@1.0",
         "mp": "unit_models/_units/song/sanya_heavy_cav_lod0.mesh"
       },
@@ -1385,7 +1385,7 @@
         "key": "tielinjun_heavy_infantry",
         "sha": "65c0b6f2da0345079b7db063d5f2c2991813e7d4ea41610fcafd1110a929e8da",
         "body_max_tris": 1016,
-        "img": "",
+        "img": "91aeeb35e42b480c__front.webp",
         "mod": "rise_of_tang@1.0",
         "mp": "unit_models/_units/song/tielinjun_heavy_infantry_lod0.mesh"
       }
@@ -1403,7 +1403,7 @@
         "key": "dg_onod_european_beech_02_0",
         "sha": "9dda4406d2b3aec396225e3c1848361f1c02a870286a02c3ed2f3b62e77515d7",
         "body_max_tris": 1684,
-        "img": "",
+        "img": "3eb625be318d1f06__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_onod_european_beech_02_0_lod0.mesh"
       },
@@ -1412,7 +1412,7 @@
         "key": "dg_onod_european_beech_02_winter_0",
         "sha": "774f58906c8c5c5b96df5cb7e71e60ce0105a07b5367b1ab3684882807bf0015",
         "body_max_tris": 1684,
-        "img": "",
+        "img": "375d877986643783__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_onod_european_beech_02_winter_0_lod0.mesh"
       }
@@ -1430,7 +1430,7 @@
         "key": "dg_onod_fir01_0",
         "sha": "e2785bcf2c9709eb7939219f4562a712f4f698169facce890498902c9d0994cb",
         "body_max_tris": 1340,
-        "img": "",
+        "img": "00f96bcb2f27d551__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_onod_fir01_0_lod0.mesh"
       },
@@ -1439,7 +1439,7 @@
         "key": "dg_onod_fir02_0",
         "sha": "bd16b3c6de56da4448223aa4020108d05382d9829d87e1d30c61d635240725e5",
         "body_max_tris": 1340,
-        "img": "",
+        "img": "b44a51866b8acbad__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_onod_fir02_0_lod0.mesh"
       }
@@ -1457,7 +1457,7 @@
         "key": "dg_onod_oak_0",
         "sha": "6565ee9bac8daedc37c0c0793f9480ad313d646ccdeed12e87eea4b99ddf419a",
         "body_max_tris": 2314,
-        "img": "",
+        "img": "c4f5d16de0227cd6__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_onod_oak_0_lod0.mesh"
       },
@@ -1466,7 +1466,7 @@
         "key": "dg_onod_oak_winter_0",
         "sha": "56e31dc8014e0fdde005915e8ab328604bd2c4ad45c1df1a98c31f442fadf0f9",
         "body_max_tris": 2314,
-        "img": "",
+        "img": "53b1c0637aad8572__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_onod_oak_winter_0_lod0.mesh"
       }
@@ -1484,7 +1484,7 @@
         "key": "dg_onod_willow_0",
         "sha": "dcb33a0bd6501cc3812142a8d924740687b769d9938e529b5d240b3440163a9c",
         "body_max_tris": 2690,
-        "img": "",
+        "img": "fafc829d0caf6caf__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_onod_willow_0_lod0.mesh"
       },
@@ -1493,7 +1493,7 @@
         "key": "dg_onod_willow_winter_0",
         "sha": "da52e3508cc7868e4bc429146dd49d397ec3c2a82bb5966c4e71d4a7b1343162",
         "body_max_tris": 2690,
-        "img": "",
+        "img": "d83d7abc0702eace__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_onod_willow_winter_0_lod0.mesh"
       }
@@ -1511,7 +1511,7 @@
         "key": "dg_thorncaster_bushy_shrub_0",
         "sha": "95b2ec775bb1d42ac358ac3e39f2ea056201198b99ced93ad6b7183baa0700f9",
         "body_max_tris": 96,
-        "img": "",
+        "img": "fcf1ab7de253e94d__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_bushy_shrub_0_lod0.mesh"
       },
@@ -1520,7 +1520,7 @@
         "key": "dg_thorncaster_bushy_shrub_1",
         "sha": "1ad7f9f195d87ba79e05cec460b73b0143b08aea31d359033237b1e0f0d715b0",
         "body_max_tris": 96,
-        "img": "",
+        "img": "fd37a2d22ec94904__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_bushy_shrub_1_lod0.mesh"
       }
@@ -1538,7 +1538,7 @@
         "key": "dg_thorncaster_bushy_shrub_0",
         "sha": "95b2ec775bb1d42ac358ac3e39f2ea056201198b99ced93ad6b7183baa0700f9",
         "body_max_tris": 96,
-        "img": "",
+        "img": "fcf1ab7de253e94d__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_bushy_shrub_0_lod0.mesh"
       },
@@ -1547,7 +1547,7 @@
         "key": "dg_thorncaster_stckshrb_fat_winter_0",
         "sha": "6beee66aeb8a21cc2ebc4184e0aab9149db499d2cf4e199ee82fb664d0a7fa63",
         "body_max_tris": 96,
-        "img": "",
+        "img": "2f6ebbe5c987329c__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_fat_winter_0_lod0.mesh"
       }
@@ -1565,7 +1565,7 @@
         "key": "dg_thorncaster_bushy_shrub_0",
         "sha": "95b2ec775bb1d42ac358ac3e39f2ea056201198b99ced93ad6b7183baa0700f9",
         "body_max_tris": 96,
-        "img": "",
+        "img": "fcf1ab7de253e94d__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_bushy_shrub_0_lod0.mesh"
       },
@@ -1574,7 +1574,7 @@
         "key": "dg_thorncaster_stckshrb_fat_winter_1",
         "sha": "6cfae22fac9eacae8a8c9c6db07e30ccb3844197976a429e886f41301d49eea3",
         "body_max_tris": 96,
-        "img": "",
+        "img": "59261119558e4588__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_fat_winter_1_lod0.mesh"
       }
@@ -1592,7 +1592,7 @@
         "key": "dg_thorncaster_bushy_shrub_0",
         "sha": "95b2ec775bb1d42ac358ac3e39f2ea056201198b99ced93ad6b7183baa0700f9",
         "body_max_tris": 96,
-        "img": "",
+        "img": "fcf1ab7de253e94d__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_bushy_shrub_0_lod0.mesh"
       },
@@ -1601,7 +1601,7 @@
         "key": "dg_thorncaster_stickshrub_fat_0",
         "sha": "bd22e71f190dea9823903db32152896c3e98ffed3fdc98d7874b794ab5d51048",
         "body_max_tris": 96,
-        "img": "",
+        "img": "552af87bca355aa9__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_fat_0_lod0.mesh"
       }
@@ -1619,7 +1619,7 @@
         "key": "dg_thorncaster_bushy_shrub_0",
         "sha": "95b2ec775bb1d42ac358ac3e39f2ea056201198b99ced93ad6b7183baa0700f9",
         "body_max_tris": 96,
-        "img": "",
+        "img": "fcf1ab7de253e94d__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_bushy_shrub_0_lod0.mesh"
       },
@@ -1628,7 +1628,7 @@
         "key": "dg_thorncaster_stickshrub_fat_1",
         "sha": "82a52b55f5a2ff2f9c5aad7c62f693e841ec0604c9dd200de8992824b0d7e6f3",
         "body_max_tris": 96,
-        "img": "",
+        "img": "3bdbc7be8e11846b__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_fat_1_lod0.mesh"
       }
@@ -1646,7 +1646,7 @@
         "key": "dg_thorncaster_bushy_shrub_1",
         "sha": "1ad7f9f195d87ba79e05cec460b73b0143b08aea31d359033237b1e0f0d715b0",
         "body_max_tris": 96,
-        "img": "",
+        "img": "fd37a2d22ec94904__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_bushy_shrub_1_lod0.mesh"
       },
@@ -1655,7 +1655,7 @@
         "key": "dg_thorncaster_stckshrb_fat_winter_0",
         "sha": "6beee66aeb8a21cc2ebc4184e0aab9149db499d2cf4e199ee82fb664d0a7fa63",
         "body_max_tris": 96,
-        "img": "",
+        "img": "2f6ebbe5c987329c__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_fat_winter_0_lod0.mesh"
       }
@@ -1673,7 +1673,7 @@
         "key": "dg_thorncaster_bushy_shrub_1",
         "sha": "1ad7f9f195d87ba79e05cec460b73b0143b08aea31d359033237b1e0f0d715b0",
         "body_max_tris": 96,
-        "img": "",
+        "img": "fd37a2d22ec94904__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_bushy_shrub_1_lod0.mesh"
       },
@@ -1682,7 +1682,7 @@
         "key": "dg_thorncaster_stckshrb_fat_winter_1",
         "sha": "6cfae22fac9eacae8a8c9c6db07e30ccb3844197976a429e886f41301d49eea3",
         "body_max_tris": 96,
-        "img": "",
+        "img": "59261119558e4588__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_fat_winter_1_lod0.mesh"
       }
@@ -1700,7 +1700,7 @@
         "key": "dg_thorncaster_bushy_shrub_1",
         "sha": "1ad7f9f195d87ba79e05cec460b73b0143b08aea31d359033237b1e0f0d715b0",
         "body_max_tris": 96,
-        "img": "",
+        "img": "fd37a2d22ec94904__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_bushy_shrub_1_lod0.mesh"
       },
@@ -1709,7 +1709,7 @@
         "key": "dg_thorncaster_stickshrub_fat_0",
         "sha": "bd22e71f190dea9823903db32152896c3e98ffed3fdc98d7874b794ab5d51048",
         "body_max_tris": 96,
-        "img": "",
+        "img": "552af87bca355aa9__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_fat_0_lod0.mesh"
       }
@@ -1727,7 +1727,7 @@
         "key": "dg_thorncaster_bushy_shrub_1",
         "sha": "1ad7f9f195d87ba79e05cec460b73b0143b08aea31d359033237b1e0f0d715b0",
         "body_max_tris": 96,
-        "img": "",
+        "img": "fd37a2d22ec94904__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_bushy_shrub_1_lod0.mesh"
       },
@@ -1736,7 +1736,7 @@
         "key": "dg_thorncaster_stickshrub_fat_1",
         "sha": "82a52b55f5a2ff2f9c5aad7c62f693e841ec0604c9dd200de8992824b0d7e6f3",
         "body_max_tris": 96,
-        "img": "",
+        "img": "3bdbc7be8e11846b__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_fat_1_lod0.mesh"
       }
@@ -1754,7 +1754,7 @@
         "key": "dg_thorncaster_spikey_shrub01_0",
         "sha": "f473bef4667a0c1049a0e9d85402f94782c1726b9e466ea2a13427581f4b2519",
         "body_max_tris": 24,
-        "img": "",
+        "img": "cc742db641951abe__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_spikey_shrub01_0_lod0.mesh"
       },
@@ -1763,7 +1763,7 @@
         "key": "dg_thorncaster_spikey_shrub01_1",
         "sha": "e2e21adf5f3708a98f9e30a3443be4f486b65744b349db89222daa57b46771a8",
         "body_max_tris": 24,
-        "img": "",
+        "img": "73ca29f2b9202c1a__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_spikey_shrub01_1_lod0.mesh"
       }
@@ -1781,7 +1781,7 @@
         "key": "dg_thorncaster_stckshrb_fat_winter_0",
         "sha": "6beee66aeb8a21cc2ebc4184e0aab9149db499d2cf4e199ee82fb664d0a7fa63",
         "body_max_tris": 96,
-        "img": "",
+        "img": "2f6ebbe5c987329c__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_fat_winter_0_lod0.mesh"
       },
@@ -1790,7 +1790,7 @@
         "key": "dg_thorncaster_stckshrb_fat_winter_1",
         "sha": "6cfae22fac9eacae8a8c9c6db07e30ccb3844197976a429e886f41301d49eea3",
         "body_max_tris": 96,
-        "img": "",
+        "img": "59261119558e4588__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_fat_winter_1_lod0.mesh"
       }
@@ -1808,7 +1808,7 @@
         "key": "dg_thorncaster_stckshrb_fat_winter_0",
         "sha": "6beee66aeb8a21cc2ebc4184e0aab9149db499d2cf4e199ee82fb664d0a7fa63",
         "body_max_tris": 96,
-        "img": "",
+        "img": "2f6ebbe5c987329c__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_fat_winter_0_lod0.mesh"
       },
@@ -1817,7 +1817,7 @@
         "key": "dg_thorncaster_stickshrub_fat_0",
         "sha": "bd22e71f190dea9823903db32152896c3e98ffed3fdc98d7874b794ab5d51048",
         "body_max_tris": 96,
-        "img": "",
+        "img": "552af87bca355aa9__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_fat_0_lod0.mesh"
       }
@@ -1835,7 +1835,7 @@
         "key": "dg_thorncaster_stckshrb_fat_winter_0",
         "sha": "6beee66aeb8a21cc2ebc4184e0aab9149db499d2cf4e199ee82fb664d0a7fa63",
         "body_max_tris": 96,
-        "img": "",
+        "img": "2f6ebbe5c987329c__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_fat_winter_0_lod0.mesh"
       },
@@ -1844,7 +1844,7 @@
         "key": "dg_thorncaster_stickshrub_fat_1",
         "sha": "82a52b55f5a2ff2f9c5aad7c62f693e841ec0604c9dd200de8992824b0d7e6f3",
         "body_max_tris": 96,
-        "img": "",
+        "img": "3bdbc7be8e11846b__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_fat_1_lod0.mesh"
       }
@@ -1862,7 +1862,7 @@
         "key": "dg_thorncaster_stckshrb_fat_winter_1",
         "sha": "6cfae22fac9eacae8a8c9c6db07e30ccb3844197976a429e886f41301d49eea3",
         "body_max_tris": 96,
-        "img": "",
+        "img": "59261119558e4588__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_fat_winter_1_lod0.mesh"
       },
@@ -1871,7 +1871,7 @@
         "key": "dg_thorncaster_stickshrub_fat_0",
         "sha": "bd22e71f190dea9823903db32152896c3e98ffed3fdc98d7874b794ab5d51048",
         "body_max_tris": 96,
-        "img": "",
+        "img": "552af87bca355aa9__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_fat_0_lod0.mesh"
       }
@@ -1889,7 +1889,7 @@
         "key": "dg_thorncaster_stckshrb_fat_winter_1",
         "sha": "6cfae22fac9eacae8a8c9c6db07e30ccb3844197976a429e886f41301d49eea3",
         "body_max_tris": 96,
-        "img": "",
+        "img": "59261119558e4588__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_fat_winter_1_lod0.mesh"
       },
@@ -1898,7 +1898,7 @@
         "key": "dg_thorncaster_stickshrub_fat_1",
         "sha": "82a52b55f5a2ff2f9c5aad7c62f693e841ec0604c9dd200de8992824b0d7e6f3",
         "body_max_tris": 96,
-        "img": "",
+        "img": "3bdbc7be8e11846b__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_fat_1_lod0.mesh"
       }
@@ -1916,7 +1916,7 @@
         "key": "dg_thorncaster_stckshrb_sml_winter_0",
         "sha": "cc068fb82f15407c9899e0f35ce456348e364714334be0958c09498bfbe0bd01",
         "body_max_tris": 72,
-        "img": "",
+        "img": "dc4337886e022cd8__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_sml_winter_0_lod0.mesh"
       },
@@ -1925,7 +1925,7 @@
         "key": "dg_thorncaster_stckshrb_sml_winter_1",
         "sha": "0726bd605deb9ad49f58060fc145e4ef04ffabcea2f0323f5a4f882b6b1e7346",
         "body_max_tris": 72,
-        "img": "",
+        "img": "f727fa9dc17ebbf6__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_sml_winter_1_lod0.mesh"
       }
@@ -1943,7 +1943,7 @@
         "key": "dg_thorncaster_stckshrb_sml_winter_0",
         "sha": "cc068fb82f15407c9899e0f35ce456348e364714334be0958c09498bfbe0bd01",
         "body_max_tris": 72,
-        "img": "",
+        "img": "dc4337886e022cd8__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_sml_winter_0_lod0.mesh"
       },
@@ -1952,7 +1952,7 @@
         "key": "dg_thorncaster_stickshrub_skinny_0",
         "sha": "53c2ebc068c0967a9bf90285b3ba0c0cdf0ba9ba1008aa62c6d5b493ee0c13e7",
         "body_max_tris": 72,
-        "img": "",
+        "img": "9a9026493ec74fbf__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_skinny_0_lod0.mesh"
       }
@@ -1970,7 +1970,7 @@
         "key": "dg_thorncaster_stckshrb_sml_winter_0",
         "sha": "cc068fb82f15407c9899e0f35ce456348e364714334be0958c09498bfbe0bd01",
         "body_max_tris": 72,
-        "img": "",
+        "img": "dc4337886e022cd8__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_sml_winter_0_lod0.mesh"
       },
@@ -1979,7 +1979,7 @@
         "key": "dg_thorncaster_stickshrub_skinny_1",
         "sha": "72c769b09fcdf8bead7ef396558099bf5f195a126b539768044db9ef937401bd",
         "body_max_tris": 72,
-        "img": "",
+        "img": "128b1b480a42155d__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_skinny_1_lod0.mesh"
       }
@@ -1997,7 +1997,7 @@
         "key": "dg_thorncaster_stckshrb_sml_winter_1",
         "sha": "0726bd605deb9ad49f58060fc145e4ef04ffabcea2f0323f5a4f882b6b1e7346",
         "body_max_tris": 72,
-        "img": "",
+        "img": "f727fa9dc17ebbf6__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_sml_winter_1_lod0.mesh"
       },
@@ -2006,7 +2006,7 @@
         "key": "dg_thorncaster_stickshrub_skinny_0",
         "sha": "53c2ebc068c0967a9bf90285b3ba0c0cdf0ba9ba1008aa62c6d5b493ee0c13e7",
         "body_max_tris": 72,
-        "img": "",
+        "img": "9a9026493ec74fbf__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_skinny_0_lod0.mesh"
       }
@@ -2024,7 +2024,7 @@
         "key": "dg_thorncaster_stckshrb_sml_winter_1",
         "sha": "0726bd605deb9ad49f58060fc145e4ef04ffabcea2f0323f5a4f882b6b1e7346",
         "body_max_tris": 72,
-        "img": "",
+        "img": "f727fa9dc17ebbf6__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stckshrb_sml_winter_1_lod0.mesh"
       },
@@ -2033,7 +2033,7 @@
         "key": "dg_thorncaster_stickshrub_skinny_1",
         "sha": "72c769b09fcdf8bead7ef396558099bf5f195a126b539768044db9ef937401bd",
         "body_max_tris": 72,
-        "img": "",
+        "img": "128b1b480a42155d__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_skinny_1_lod0.mesh"
       }
@@ -2051,7 +2051,7 @@
         "key": "dg_thorncaster_stickshrub_fat_0",
         "sha": "bd22e71f190dea9823903db32152896c3e98ffed3fdc98d7874b794ab5d51048",
         "body_max_tris": 96,
-        "img": "",
+        "img": "552af87bca355aa9__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_fat_0_lod0.mesh"
       },
@@ -2060,7 +2060,7 @@
         "key": "dg_thorncaster_stickshrub_fat_1",
         "sha": "82a52b55f5a2ff2f9c5aad7c62f693e841ec0604c9dd200de8992824b0d7e6f3",
         "body_max_tris": 96,
-        "img": "",
+        "img": "3bdbc7be8e11846b__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_fat_1_lod0.mesh"
       }
@@ -2078,7 +2078,7 @@
         "key": "dg_thorncaster_stickshrub_skinny_0",
         "sha": "53c2ebc068c0967a9bf90285b3ba0c0cdf0ba9ba1008aa62c6d5b493ee0c13e7",
         "body_max_tris": 72,
-        "img": "",
+        "img": "9a9026493ec74fbf__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_skinny_0_lod0.mesh"
       },
@@ -2087,7 +2087,7 @@
         "key": "dg_thorncaster_stickshrub_skinny_1",
         "sha": "72c769b09fcdf8bead7ef396558099bf5f195a126b539768044db9ef937401bd",
         "body_max_tris": 72,
-        "img": "",
+        "img": "128b1b480a42155d__front.webp",
         "mod": "wars_of_beleriand@1.0",
         "mp": "unit_models/_Units/Disguise/dg_thorncaster_stickshrub_skinny_1_lod0.mesh"
       }
@@ -2114,7 +2114,7 @@
         "key": "mongol_heavy_charger",
         "sha": "d995bd332d71d60b356c4b522856a003d626f980c443d6b88f715532f7bd621a",
         "body_max_tris": 688,
-        "img": "",
+        "img": "70668e9defe51998__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/mongol_upg_lod0.mesh"
       },
@@ -2123,7 +2123,7 @@
         "key": "mongol_heavy_foot_archer",
         "sha": "7c8b287a8e289973c3addabaf5f725699d6f1573c9e917bcfd4c42935e1913e2",
         "body_max_tris": 688,
-        "img": "",
+        "img": "a6419279e83ac081__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/mongol_footbow_upg_lod0.mesh"
       }
@@ -2148,7 +2148,7 @@
         "key": "irish_footmen",
         "sha": "a26a807171a24d5103675b78b48e22e286dd80966f31d7ad44ba9a9786a3f48b",
         "body_max_tris": 1150,
-        "img": "",
+        "img": "1d1832689a1c947f__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/irish_knights_dismounted_lod0.mesh"
       },
@@ -2157,7 +2157,7 @@
         "key": "new_ulster_swordsmen_ug1",
         "sha": "b6cb6ea6a041cef1d3bc34227510ab6b833ab44b05fdedfcba33979f6538bc04",
         "body_max_tris": 1150,
-        "img": "",
+        "img": "992027aa11119a74__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/irish_greatswords_upg_lod0.mesh"
       }
@@ -2182,7 +2182,7 @@
         "key": "irish_knights",
         "sha": "5bc21af781a68a004f4c029b6b148ba6785017124607e7a4b38c7391a8513342",
         "body_max_tris": 1150,
-        "img": "",
+        "img": "294e63b90d6ec017__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/irish_knights_lod0.mesh"
       },
@@ -2191,7 +2191,7 @@
         "key": "new_ulster_swordsmen_ug1",
         "sha": "b6cb6ea6a041cef1d3bc34227510ab6b833ab44b05fdedfcba33979f6538bc04",
         "body_max_tris": 1150,
-        "img": "",
+        "img": "992027aa11119a74__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/irish_greatswords_upg_lod0.mesh"
       }
@@ -2213,7 +2213,7 @@
         "key": "arvanite_heavy_lancers_ug1",
         "sha": "4e2556c531aa6f5bdc45886eb07d283039de22c76fb8d49e33ea3da28787a463",
         "body_max_tris": 1850,
-        "img": "",
+        "img": "3ff51018cd571438__front.webp",
         "mod": "fall_of_constantinople@2.0.13",
         "mp": "unit_models/_units/albania/arvanite_heavy_lancers_ug1_lod0.mesh"
       },
@@ -2222,7 +2222,7 @@
         "key": "arvanite_heavy_lancers_ug1",
         "sha": "9c9cf3feeaa57e3a60c11f69a99363d52bf72469dd33361f28c2ec28d937e6d1",
         "body_max_tris": 1850,
-        "img": "",
+        "img": "3e85c7d174fadb06__front.webp",
         "mod": "tsardoms@3.0.15",
         "mp": "unit_models/_units/albania/arvanite_heavy_lancers_ug1_lod0.mesh"
       }
@@ -2242,7 +2242,7 @@
         "key": "kapikulu_sipahis_upg",
         "sha": "f5dcab2133427afd8eb46708f98f167e3172d39a8c9b306b3f7a3caccdecd440",
         "body_max_tris": 1752,
-        "img": "",
+        "img": "db2f99d51c484be1__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/late_ottoman_cavalry_lod0.mesh"
       },
@@ -2251,7 +2251,7 @@
         "key": "late_ottoman_sabre",
         "sha": "af7ddabf46144cb2377fef005299dd5c6e4c654da57159c03f01157b4f5bf4d6",
         "body_max_tris": 1752,
-        "img": "",
+        "img": "6a18d32364daa585__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/late_ottoman_sabre_lod0.mesh"
       }
@@ -2277,7 +2277,7 @@
         "key": "barbant_pikemen_ug0",
         "sha": "7f8d4feb955dfd874096eb7604d5b8d4c7e439c4ca000e21ec019e04ec09640c",
         "body_max_tris": 1592,
-        "img": "",
+        "img": "5f0de9fdf8ac528b__front.webp",
         "mod": "rocss_uno@1.0",
         "mp": "unit_models/_units/rocm/barbant_pikes_lod0.mesh"
       },
@@ -2286,7 +2286,7 @@
         "key": "scot_elite_pikemen_ug0",
         "sha": "21c5224079a71118a48e5e1210f0852cc9240a6047c6f1178892ef120b16582f",
         "body_max_tris": 1592,
-        "img": "",
+        "img": "3d6422bbf509e560__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/scottish_elite_pikes_ug0_lod0.mesh"
       }
@@ -2310,7 +2310,7 @@
         "key": "bulgarian_crossbowmen",
         "sha": "28174115aa7e794b89dd75cb1bf72f638a37c4f9c0b097e99c442ec07c4bb930",
         "body_max_tris": 734,
-        "img": "",
+        "img": "d44ec46bccf84f96__front.webp",
         "mod": "fall_of_constantinople@2.0.13",
         "mp": "unit_models/_units/bulgaria/bul_crossbowmen_lod0.mesh"
       },
@@ -2319,7 +2319,7 @@
         "key": "bulgarian_swordsmen",
         "sha": "bdfe7f1e622df833b740b5fe62e17dac4fa2f24152a5dba8e0b0abbed39a87b8",
         "body_max_tris": 740,
-        "img": "",
+        "img": "9f7773ff6d45fcc4__front.webp",
         "mod": "fall_of_constantinople@2.0.13",
         "mp": "unit_models/_units/bulgaria/bulgarian_swordsmen_lod0.mesh"
       }
@@ -2341,7 +2341,7 @@
         "key": "dismounted_french_knight_ug3",
         "sha": "fb05f02480913405a4c16621610f8e9d20b73526379727c0a8f42f1f4063dcb1",
         "body_max_tris": 1928,
-        "img": "",
+        "img": "b6eedb159f07423b__front.webp",
         "mod": "roc_lma_ix@1.0",
         "mp": "unit_models/_units/rocm/dismounted_french_knight_ug3_lod0.mesh"
       },
@@ -2350,7 +2350,7 @@
         "key": "french_royal_knight",
         "sha": "df9450232a4b001c5c1bc1c85b0ee21e6f7d19efa682f9894f5521a694162315",
         "body_max_tris": 1928,
-        "img": "",
+        "img": "7d1664d8c82939f2__front.webp",
         "mod": "rocss_m2ex@1.00",
         "mp": "unit_models/_units/rocm/french_royal_knight_lod0.mesh"
       }
@@ -2372,7 +2372,7 @@
         "key": "hobilars",
         "sha": "7d40114c2e547e2ce07b7a47b802e9fa44eb3ffd2165fbdb6faa7c9e5107f9fa",
         "body_max_tris": 819,
-        "img": "",
+        "img": "646c96c8ffb6e581__front.webp",
         "mod": "sship@0.99b3",
         "mp": "unit_models/sandy_units/en_peasant_padded/hobilars_lod0.mesh"
       },
@@ -2381,7 +2381,7 @@
         "key": "welsh_spearmen",
         "sha": "e66a0889c926971125075ff7764e434e8010a4733f4b3e18fe3eb92c86b5d6bb",
         "body_max_tris": 819,
-        "img": "",
+        "img": "5ca34474f2347c7d__front.webp",
         "mod": "sship@0.99b3",
         "mp": "unit_models/sandy_units/en_peasant_padded/welsh_spearmen_lod0.mesh"
       }

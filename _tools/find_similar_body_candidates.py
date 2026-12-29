@@ -53,8 +53,8 @@ def _sig_for(sha: str) -> tuple[int, frozenset[tuple[str, int]]] | None:
 
 def _rep_thumb(entry: dict) -> str:
     skins = entry.get("skins") or []
-    if skins and skins[0].get("img"):
-        return str(skins[0]["img"])
+    if skins and skins[0].get("cid"):
+        return f"{skins[0]['cid']}__front.webp"
     return ""
 
 
