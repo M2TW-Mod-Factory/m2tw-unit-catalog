@@ -305,7 +305,7 @@ export default function CodexPage() {
     setEraFilter('');
     setCultureFilter('');
     setArmourFilter('');
-    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229a`)
+    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229b`)
       .then((r) => r.json())
       .then((data) => {
         setMeshes(data);
