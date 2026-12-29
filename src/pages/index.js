@@ -56,10 +56,14 @@ const RIG_TABS = [
 
 const WEAPON_SUBCATS = [
   { id: '', label: 'All Weapons / 全部' },
-  { id: 'melee', label: 'Melee / 近戰主副武器' },
+  { id: 'melee', label: 'Melee / 近戰武器' },
   { id: 'ranged', label: 'Ranged & Gunpowder / 遠程與火器' },
   { id: 'shield', label: 'Shields / 盾牌' },
-  { id: 'quiver_equip', label: 'Quivers & Equip / 箭袋與配件' },
+  { id: 'quiver_ammo', label: 'Quivers & Bolts / 箭袋與弩箭筒' },
+  { id: 'scabbard_holster', label: 'Scabbards & Holsters / 劍鞘與掛具' },
+  { id: 'strap_sling', label: 'Straps & Slings / 背帶與掛繩' },
+  { id: 'banner_flag', label: 'Banners & Flags / 旗幟' },
+  { id: 'equipment', label: 'Other Equip / 其他配件' },
 ];
 
 const FACTION_CULTURE_GROUPS = [
@@ -267,7 +271,7 @@ export default function CodexPage() {
     if (q) setQuery(q);
     if (m === 'anim') setMode('anim');
 
-    const v = '?v=20261229c';
+    const v = '?v=20261229d';
     fetch(manifestUrl + v)
       .then((r) => r.json())
       .then(setManifest)
@@ -305,7 +309,7 @@ export default function CodexPage() {
     setEraFilter('');
     setCultureFilter('');
     setArmourFilter('');
-    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229c`)
+    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229d`)
       .then((r) => r.json())
       .then((data) => {
         setMeshes(data);
