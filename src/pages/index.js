@@ -300,7 +300,9 @@ export default function CodexPage() {
 
   useEffect(() => {
     if (mode !== 'model' || rig === 'stratmap') return;
+    let active = true;
     setLoading(true);
+    setMeshes([]);
     setPage(1);
     setModFilter('');
     setEntityFilter('');
@@ -312,6 +314,7 @@ export default function CodexPage() {
     fetch(`${dataPrefix}rigs/${rig}.json?v=20261229j`)
       .then((r) => r.json())
       .then((data) => {
+        if (!active) return;
         setMeshes(data);
         setLoading(false);
         const params = new URLSearchParams(window.location.search);
@@ -325,7 +328,12 @@ export default function CodexPage() {
           if (found) setSelectedMesh(found);
         }
       })
-      .catch(() => setLoading(false));
+      .catch(() => {
+        if (active) setLoading(false);
+      });
+    return () => {
+      active = false;
+    };
   }, [rig, mode, dataPrefix]);
 
   const activeRigObj = RIG_TABS.find((rt) => rt.id === rig) || RIG_TABS[0];
