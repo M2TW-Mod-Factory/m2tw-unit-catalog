@@ -66,12 +66,12 @@ const FACTION_CULTURE_GROUPS = [
   {
     id: 'n_eu',
     label: '北歐 / Northern Europe',
-    factions: ['denmark', 'norway', 'sweden', 'normans'],
+    factions: ['denmark', 'norway', 'sweden', 'normans', 'kalmar_union', 'svea'],
   },
   {
     id: 'brit',
     label: '不列顛與愛爾蘭 / British Isles',
-    factions: ['england', 'scotland', 'ireland', 'wales'],
+    factions: ['england', 'scotland', 'ireland', 'wales', 'barons'],
   },
   {
     id: 'w_eu',
@@ -81,7 +81,7 @@ const FACTION_CULTURE_GROUPS = [
   {
     id: 'c_eu',
     label: '中歐 / Central Europe',
-    factions: ['hre', 'austria', 'bavaria', 'saxony', 'bohemia', 'switzerland', 'teutonic_order', 'holy_roman_empire', 'saxons'],
+    factions: ['hre', 'austria', 'bavaria', 'saxony', 'bohemia', 'switzerland', 'teutonic_order', 'teutons', 'prussia', 'bayreuth', 'trier', 'wurttemberg', 'cehia', 'holy_roman_empire', 'saxons'],
   },
   {
     id: 'iberia',
@@ -91,22 +91,22 @@ const FACTION_CULTURE_GROUPS = [
   {
     id: 'italy',
     label: '義大利 / Italy',
-    factions: ['milan', 'venice', 'genoa', 'florence', 'sicily', 'naples', 'papal_states', 'repven', 'pisa', 'savoy'],
+    factions: ['milan', 'venice', 'genoa', 'florence', 'ferrara', 'sicily', 'trinacria', 'naples', 'malta', 'papal_states', 'repven', 'pisa', 'savoy'],
   },
   {
     id: 'balkans',
     label: '拜占庭與巴爾幹 / Byzantium & Balkans',
-    factions: ['byzantium', 'serbia', 'wallachia', 'bulgaria', 'croatia'],
+    factions: ['byzantium', 'kantakouzenos', 'achaia', 'athens', 'albania', 'bosnia', 'serbia', 'shadow_serbia', 'wallachia', 'moldova', 'siebenbuergen', 'bulgaria', 'croatia', 'ragusa'],
   },
   {
     id: 'crusader',
     label: '十字軍國家 / Crusader States',
-    factions: ['antioch', 'jerusalem', 'hospitallers', 'templars', 'crusaders'],
+    factions: ['antioch', 'jerusalem', 'hospitallers', 'templars', 'knights_templar', 'crusaders', 'rhodes', 'elo'],
   },
   {
     id: 'e_eu',
     label: '東歐與斯拉夫 / Eastern Europe & Slavic',
-    factions: ['russia', 'novgorod', 'kievan_rus', 'kiev', 'poland', 'lithuania', 'hungary', 'vladimir', 'muscovy', 'galicia'],
+    factions: ['russia', 'novgorod', 'kievan_rus', 'kiev', 'galich', 'polock', 'poland', 'masovia', 'lithuania', 'lit', 'hungary', 'vladimir', 'muscovy', 'galicia'],
   },
   {
     id: 'caucasus',
@@ -116,34 +116,62 @@ const FACTION_CULTURE_GROUPS = [
   {
     id: 'steppe',
     label: '草原 / Steppe',
-    factions: ['cumans', 'mongols', 'timurids'],
+    factions: ['cumans', 'mongols', 'timurids', 'timu', 'tatars', 'zhungeer'],
   },
   {
     id: 'anatolia',
     label: '土耳其 / Anatolian Turkic',
-    factions: ['turks', 'seljuks', 'ottomans'],
+    factions: ['turks', 'seljuks', 'rum', 'ottomans', 'ottoman', 'osmanen', 'aydin', 'karaman'],
   },
   {
     id: 'levant_persia',
     label: '中東與波斯 / Middle East & Persia',
-    factions: ['khwarezm', 'persia', 'safavids', 'abbasids', 'hedjaz', 'emirs'],
+    factions: ['khwarezm', 'kwarezm', 'persia', 'safavids', 'abbasids', 'abbasid', 'hedjaz', 'emirs', 'yemen', 'zenghids', 'zengid'],
   },
   {
     id: 'egypt_na',
     label: '埃及與北非 / Egypt & North Africa',
-    factions: ['moors', 'egypt', 'ayyubids', 'fatimids', 'mamluks', 'algiers', 'morocco', 'tunisia', 'ethiopia'],
+    factions: ['moors', 'egypt', 'ayyubids', 'fatimids', 'mamluks', 'algiers', 'morocco', 'tunisia'],
+  },
+  {
+    id: 'africa',
+    label: '撒哈拉以南非洲 / Sub-Saharan Africa',
+    factions: ['ethiopia', 'zimbabwe'],
   },
   {
     id: 'e_asia',
     label: '東亞 / East Asia',
-    factions: ['tang', 'song', 'ming', 'qing', 'silla', 'tibet', 'japan', 'koryo', 'joseon', 'jin', 'xia', 'liao', 'daxi', 'shun', 'wu', 'yuan', 'manchu'],
+    factions: ['tang', 'song', 'ming', 'qing', 'silla', 'tibet', 'japan', 'koryo', 'joseon', 'jin', 'xia', 'xixia', 'liao', 'xiliao', 'daxi', 'shun', 'wu', 'yuan', 'manchu', 'hanhunb', 'hanhune'],
   },
   {
     id: 'amer',
     label: '美洲 / Mesoamerica',
     factions: ['aztecs', 'mayans', 'apachean', 'chichimeca', 'tlaxcalans', 'tarascans', 'inca'],
   },
+  {
+    id: 'fantasy',
+    label: '奇幻 / Fantasy',
+    factions: ['darknut', 'deku', 'fairy', 'gerudo', 'herooftime', 'hylian', 'ikana', 'kokiri', 'labrynna', 'lanayru', 'lizalfos', 'majora', 'moblin', 'ordona', 'sheikah', 'stalfos', 'subrosian', 'twili', 'wizzrobe', 'zanti', 'zora'],
+  },
+  {
+    id: 'generic',
+    label: '傭兵與叛軍 / Mercenaries & Rebels',
+    factions: ['merc', 'slave'],
+  },
 ];
+
+const SK_DISPLAY_LABELS = {
+  'SK-01': 'SK-01 · 標準人形基準',
+  'SK-05': 'SK-01 (+弩輔助節點 / 原SK-05)',
+  'SK-07': 'SK-01 (+弓弦動態 / 原SK-07)',
+  'SK-08': 'SK-01 (+騎射弩絞盤 / 原SK-08)',
+  'SK-21': 'SK-01 (+步戰弩絞盤 / 原SK-21)',
+  'SK-15': 'SK-01 (+EB弓弦 / 原SK-15)',
+  'SK-19': 'SK-01 (+EB投石索 / 原SK-19)',
+  'SK-22': 'SK-01 (+投石索 / 原SK-22)',
+  'SK-27': 'SK-01 (+EB軍團兵 / 原SK-27)',
+  'SK-41': 'SK-01 (+騎槍擴充 / 原SK-41)',
+};
 
 const FACTION_TO_GROUP = {};
 FACTION_CULTURE_GROUPS.forEach((g) => {
@@ -585,7 +613,9 @@ export default function CodexPage() {
               <option value="">All {activeRigObj.code} Topos / 全部拓樸</option>
               {rigAvailableTopos.map(({ tsha, count, t }) => (
                 <option key={tsha} value={tsha}>
-                  {t ? `${t.sk_code} · ${tsha} (${t.bone_count}b · ${count})` : `${tsha} (${count})`}
+                  {t
+                    ? `${SK_DISPLAY_LABELS[t.sk_code] || t.sk_code} · ${tsha} (${t.bone_count}b · ${count})`
+                    : `${tsha} (${count})`}
                 </option>
               ))}
             </select>
