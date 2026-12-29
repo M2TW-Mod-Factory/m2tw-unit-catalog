@@ -151,6 +151,16 @@ class VaultReader:
             "SELECT sha256 FROM files WHERE mod_id=? AND (lower(rel_path)=? OR lower(rel_path)=?) LIMIT 1",
             (mod_id, p, "data/" + p),
         ).fetchone()
+        if not row and mod_id != "vanilla@m2tw":
+            row = self.cur.execute(
+                "SELECT sha256 FROM files WHERE mod_id='vanilla@m2tw' AND (lower(rel_path)=? OR lower(rel_path)=?) LIMIT 1",
+                (p, "data/" + p),
+            ).fetchone()
+        if not row:
+            row = self.cur.execute(
+                "SELECT sha256 FROM files WHERE lower(rel_path)=? OR lower(rel_path)=? LIMIT 1",
+                (p, "data/" + p),
+            ).fetchone()
         if not row:
             raise FileNotFoundError(f"File not found: {mod_id}:{rel_path}")
         return row[0]

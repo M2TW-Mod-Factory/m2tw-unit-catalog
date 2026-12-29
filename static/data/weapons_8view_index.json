@@ -23,9 +23,9 @@
     0.38,
     0.7
   ],
-  "rendered_count": 4389,
-  "skipped_count": 20,
-  "error_count": 20,
+  "rendered_count": 48,
+  "skipped_count": 4412,
+  "error_count": 1,
   "entries": [
     {
       "m8": "fc31da36",
@@ -788,6 +788,26 @@
       "weapon_triangles": 378
     },
     {
+      "m8": "f34cd14c",
+      "key": "arquebus",
+      "kit_group": "primary_active",
+      "source_mod": "bellum_crucis@7.0",
+      "source_unit": "elephant_crew",
+      "archetype_id": "foot_ranged",
+      "mounted": false,
+      "mannequin_rig": "SK-01",
+      "empty_primary": false,
+      "poses": {
+        "idle": "/images/weapons_8view/f34cd14c_idle_8view.webp",
+        "ready": "/images/weapons_8view/f34cd14c_ready_8view.webp",
+        "hit": "/images/weapons_8view/f34cd14c_hit_8view.webp"
+      },
+      "matched_groups": [
+        "primaryactive0"
+      ],
+      "weapon_triangles": 74
+    },
+    {
       "m8": "297b340f",
       "key": "arquebus1",
       "kit_group": "primary_active",
@@ -926,6 +946,26 @@
         "shield0"
       ],
       "weapon_triangles": 180
+    },
+    {
+      "m8": "1cc1489a",
+      "key": "assegai",
+      "kit_group": "primary_active",
+      "source_mod": "bellum_crucis@7.0",
+      "source_unit": "albanian_cavalry",
+      "archetype_id": "mounted_1h",
+      "mounted": true,
+      "mannequin_rig": "SK-01+SK-MNT",
+      "empty_primary": false,
+      "poses": {
+        "idle": "/images/weapons_8view/1cc1489a_idle_8view.webp",
+        "ready": "/images/weapons_8view/1cc1489a_ready_8view.webp",
+        "hit": "/images/weapons_8view/1cc1489a_hit_8view.webp"
+      },
+      "matched_groups": [
+        "primaryactive0"
+      ],
+      "weapon_triangles": 26
     },
     {
       "m8": "da54d5d2",
@@ -1406,6 +1446,106 @@
         "primaryactive0"
       ],
       "weapon_triangles": 22
+    },
+    {
+      "m8": "e85d4a01",
+      "key": "back_shields01",
+      "kit_group": "shield_base",
+      "source_mod": "bellum_crucis@7.0",
+      "source_unit": "welsh_spearmen",
+      "archetype_id": "foot_1h_shield",
+      "mounted": false,
+      "mannequin_rig": "SK-01",
+      "empty_primary": true,
+      "poses": {
+        "idle": "/images/weapons_8view/e85d4a01_idle_8view.webp",
+        "ready": "/images/weapons_8view/e85d4a01_ready_8view.webp",
+        "hit": "/images/weapons_8view/e85d4a01_hit_8view.webp"
+      },
+      "matched_groups": [
+        "shield0"
+      ],
+      "weapon_triangles": 100
+    },
+    {
+      "m8": "2292cc44",
+      "key": "back_shields02",
+      "kit_group": "shield_base",
+      "source_mod": "bellum_crucis@7.0",
+      "source_unit": "welsh_spearmen",
+      "archetype_id": "foot_1h_shield",
+      "mounted": false,
+      "mannequin_rig": "SK-01",
+      "empty_primary": true,
+      "poses": {
+        "idle": "/images/weapons_8view/2292cc44_idle_8view.webp",
+        "ready": "/images/weapons_8view/2292cc44_ready_8view.webp",
+        "hit": "/images/weapons_8view/2292cc44_hit_8view.webp"
+      },
+      "matched_groups": [
+        "shield0"
+      ],
+      "weapon_triangles": 100
+    },
+    {
+      "m8": "1a8c930d",
+      "key": "back_shields03",
+      "kit_group": "shield_base",
+      "source_mod": "bellum_crucis@7.0",
+      "source_unit": "welsh_spearmen",
+      "archetype_id": "foot_1h_shield",
+      "mounted": false,
+      "mannequin_rig": "SK-01",
+      "empty_primary": true,
+      "poses": {
+        "idle": "/images/weapons_8view/1a8c930d_idle_8view.webp",
+        "ready": "/images/weapons_8view/1a8c930d_ready_8view.webp",
+        "hit": "/images/weapons_8view/1a8c930d_hit_8view.webp"
+      },
+      "matched_groups": [
+        "shield0"
+      ],
+      "weapon_triangles": 100
+    },
+    {
+      "m8": "7a715af5",
+      "key": "back_shields04",
+      "kit_group": "shield_base",
+      "source_mod": "bellum_crucis@7.0",
+      "source_unit": "welsh_spearmen",
+      "archetype_id": "foot_1h_shield",
+      "mounted": false,
+      "mannequin_rig": "SK-01",
+      "empty_primary": true,
+      "poses": {
+        "idle": "/images/weapons_8view/7a715af5_idle_8view.webp",
+        "ready": "/images/weapons_8view/7a715af5_ready_8view.webp",
+        "hit": "/images/weapons_8view/7a715af5_hit_8view.webp"
+      },
+      "matched_groups": [
+        "shield0"
+      ],
+      "weapon_triangles": 100
+    },
+    {
+      "m8": "a83b599f",
+      "key": "back_shields05",
+      "kit_group": "shield_base",
+      "source_mod": "bellum_crucis@7.0",
+      "source_unit": "welsh_spearmen",
+      "archetype_id": "foot_1h_shield",
+      "mounted": false,
+      "mannequin_rig": "SK-01",
+      "empty_primary": true,
+      "poses": {
+        "idle": "/images/weapons_8view/a83b599f_idle_8view.webp",
+        "ready": "/images/weapons_8view/a83b599f_ready_8view.webp",
+        "hit": "/images/weapons_8view/a83b599f_hit_8view.webp"
+      },
+      "matched_groups": [
+        "shield0"
+      ],
+      "weapon_triangles": 100
     },
     {
       "m8": "4f351789",
@@ -13968,6 +14108,26 @@
       "weapon_triangles": 371
     },
     {
+      "m8": "4fac4265",
+      "key": "nafta",
+      "kit_group": "primary_active",
+      "source_mod": "bellum_crucis@7.0",
+      "source_unit": "naffatun",
+      "archetype_id": "foot_1h",
+      "mounted": false,
+      "mannequin_rig": "SK-01",
+      "empty_primary": false,
+      "poses": {
+        "idle": "/images/weapons_8view/4fac4265_idle_8view.webp",
+        "ready": "/images/weapons_8view/4fac4265_ready_8view.webp",
+        "hit": "/images/weapons_8view/4fac4265_hit_8view.webp"
+      },
+      "matched_groups": [
+        "primaryactive0"
+      ],
+      "weapon_triangles": 116
+    },
+    {
       "m8": "a373916e",
       "key": "naginata01",
       "kit_group": "primary_active",
@@ -17848,6 +18008,26 @@
       "weapon_triangles": 72
     },
     {
+      "m8": "42328eba",
+      "key": "ren sword",
+      "kit_group": "primary_active",
+      "source_mod": "thera@4.0",
+      "source_unit": "ne_basilisk_crew",
+      "archetype_id": "foot_1h",
+      "mounted": false,
+      "mannequin_rig": "SK-01",
+      "empty_primary": false,
+      "poses": {
+        "idle": "/images/weapons_8view/42328eba_idle_8view.webp",
+        "ready": "/images/weapons_8view/42328eba_ready_8view.webp",
+        "hit": "/images/weapons_8view/42328eba_hit_8view.webp"
+      },
+      "matched_groups": [
+        "primaryactive0"
+      ],
+      "weapon_triangles": 128
+    },
+    {
       "m8": "ce984291",
       "key": "ren sword primary",
       "kit_group": "primary_active",
@@ -19208,6 +19388,26 @@
       "weapon_triangles": 1392
     },
     {
+      "m8": "376322bb",
+      "key": "sacondary",
+      "kit_group": "primary_active",
+      "source_mod": "broken_crescent_kingdoms@2.4",
+      "source_unit": "boyar_sons",
+      "archetype_id": "mounted_1h",
+      "mounted": true,
+      "mannequin_rig": "SK-01+SK-MNT",
+      "empty_primary": false,
+      "poses": {
+        "idle": "/images/weapons_8view/376322bb_idle_8view.webp",
+        "ready": "/images/weapons_8view/376322bb_ready_8view.webp",
+        "hit": "/images/weapons_8view/376322bb_hit_8view.webp"
+      },
+      "matched_groups": [
+        "primaryactive0"
+      ],
+      "weapon_triangles": 18
+    },
+    {
       "m8": "0d2f99cb",
       "key": "saeble_primary",
       "kit_group": "primary_active",
@@ -19766,6 +19966,66 @@
         "shield0"
       ],
       "weapon_triangles": 621
+    },
+    {
+      "m8": "435a83da",
+      "key": "scudo1",
+      "kit_group": "shield_base",
+      "source_mod": "bellum_crucis@7.0",
+      "source_unit": "latinkon",
+      "archetype_id": "mounted_lance",
+      "mounted": true,
+      "mannequin_rig": "SK-01+SK-MNT",
+      "empty_primary": true,
+      "poses": {
+        "idle": "/images/weapons_8view/435a83da_idle_8view.webp",
+        "ready": "/images/weapons_8view/435a83da_ready_8view.webp",
+        "hit": "/images/weapons_8view/435a83da_hit_8view.webp"
+      },
+      "matched_groups": [
+        "shield0"
+      ],
+      "weapon_triangles": 126
+    },
+    {
+      "m8": "2d8a4cbc",
+      "key": "scudo2",
+      "kit_group": "shield_base",
+      "source_mod": "bellum_crucis@7.0",
+      "source_unit": "latinkon",
+      "archetype_id": "mounted_lance",
+      "mounted": true,
+      "mannequin_rig": "SK-01+SK-MNT",
+      "empty_primary": true,
+      "poses": {
+        "idle": "/images/weapons_8view/2d8a4cbc_idle_8view.webp",
+        "ready": "/images/weapons_8view/2d8a4cbc_ready_8view.webp",
+        "hit": "/images/weapons_8view/2d8a4cbc_hit_8view.webp"
+      },
+      "matched_groups": [
+        "shield0"
+      ],
+      "weapon_triangles": 126
+    },
+    {
+      "m8": "762bda18",
+      "key": "scudo3",
+      "kit_group": "shield_base",
+      "source_mod": "bellum_crucis@7.0",
+      "source_unit": "latinkon",
+      "archetype_id": "mounted_lance",
+      "mounted": true,
+      "mannequin_rig": "SK-01+SK-MNT",
+      "empty_primary": true,
+      "poses": {
+        "idle": "/images/weapons_8view/762bda18_idle_8view.webp",
+        "ready": "/images/weapons_8view/762bda18_ready_8view.webp",
+        "hit": "/images/weapons_8view/762bda18_hit_8view.webp"
+      },
+      "matched_groups": [
+        "shield0"
+      ],
+      "weapon_triangles": 126
     },
     {
       "m8": "e79e0374",
@@ -21428,6 +21688,26 @@
       "weapon_triangles": 220
     },
     {
+      "m8": "868c16f1",
+      "key": "shield_act",
+      "kit_group": "shield_passive",
+      "source_mod": "broken_crescent_kingdoms@2.4",
+      "source_unit": "boyar_sons",
+      "archetype_id": "mounted_1h_shield",
+      "mounted": true,
+      "mannequin_rig": "SK-01+SK-MNT",
+      "empty_primary": true,
+      "poses": {
+        "idle": "/images/weapons_8view/868c16f1_idle_8view.webp",
+        "ready": "/images/weapons_8view/868c16f1_ready_8view.webp",
+        "hit": "/images/weapons_8view/868c16f1_hit_8view.webp"
+      },
+      "matched_groups": [
+        "shield0"
+      ],
+      "weapon_triangles": 78
+    },
+    {
       "m8": "18a2d9da",
       "key": "shield_act02",
       "kit_group": "shield_active",
@@ -22146,6 +22426,26 @@
         "shieldpassive0"
       ],
       "weapon_triangles": 502
+    },
+    {
+      "m8": "caeedc28",
+      "key": "shield_pas",
+      "kit_group": "shield_active",
+      "source_mod": "broken_crescent_kingdoms@2.4",
+      "source_unit": "boyar_sons",
+      "archetype_id": "mounted_1h_shield",
+      "mounted": true,
+      "mannequin_rig": "SK-01+SK-MNT",
+      "empty_primary": true,
+      "poses": {
+        "idle": "/images/weapons_8view/caeedc28_idle_8view.webp",
+        "ready": "/images/weapons_8view/caeedc28_ready_8view.webp",
+        "hit": "/images/weapons_8view/caeedc28_hit_8view.webp"
+      },
+      "matched_groups": [
+        "shield0"
+      ],
+      "weapon_triangles": 78
     },
     {
       "m8": "854a5459",
@@ -26206,6 +26506,26 @@
         "primaryactive0"
       ],
       "weapon_triangles": 242
+    },
+    {
+      "m8": "ac58ae19",
+      "key": "sword_viking03",
+      "kit_group": "primary_active",
+      "source_mod": "bellum_crucis@7.0",
+      "source_unit": "landschneckt_pikemen",
+      "archetype_id": "foot_1h",
+      "mounted": false,
+      "mannequin_rig": "SK-01",
+      "empty_primary": false,
+      "poses": {
+        "idle": "/images/weapons_8view/ac58ae19_idle_8view.webp",
+        "ready": "/images/weapons_8view/ac58ae19_ready_8view.webp",
+        "hit": "/images/weapons_8view/ac58ae19_hit_8view.webp"
+      },
+      "matched_groups": [
+        "primaryactive0"
+      ],
+      "weapon_triangles": 38
     },
     {
       "m8": "75dbdf0f",
