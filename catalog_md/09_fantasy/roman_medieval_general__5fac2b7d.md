@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `5fac2b7d4a4df7cd792cf1f5ec31b9bad96a176bac9a463e0b419e85893a16d9`<br>Diffuse: `83f143b9e78a1266106b5d203b26bbbd5c247f9a23d56f250cd09fb1ebb3ad3a`<br>Attachment: `0d2805c149969d1e84307736dcb06db8e511db90b1672928cd1f06eb955e9e12`<br>Normal: `df6d110e1b75b705b526672760fff0211e26454357bb0d599b8fe6f08d59e9b6` |
 | **出處** | `thera@4.0`/roman_medieval_general(`byzantium`), `thera@4.0`/roman_medieval_general(`hungary`), `thera@4.0`/roman_medieval_general(`merc`) |
 | **皮膚路徑** | `unit_models/_units/roman/textures/roman_medieval_general.texture` |
-| **素體子網格** | `head`: Head_01, `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `segata`: Segata_01, `arm bres`: Arm Bres_01, `sidearm`: Sidearm_01, `flaps`: Flaps_01, `cloack`: Cloack_01 |
+| **素體子網格** | `head`: Head_01, `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `segata`: Segata_01, `arm bres`: Arm Bres_01, `sidearm`: Sidearm_01, `flaps`: Flaps_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (Scabbard_01), `leg shields` (Leg Shields_01), `primaryactive0` (Legionary Sword_01)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legionary_equipment.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (Scabbard_01), `cloack` (Cloack_01), `leg shields` (Leg Shields_01), `primaryactive0` (Legionary Sword_01)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legionary_equipment.texture` |
 
 ---
 
@@ -38,8 +38,8 @@
 | **精準資產 SHA256** | Mesh: `5fac2b7d4a4df7cd792cf1f5ec31b9bad96a176bac9a463e0b419e85893a16d9`<br>Diffuse: `8f9f7e44c546f27cacd098ac2cbea4088728ca3013d8da747c8796ccf6b1ceca`<br>Attachment: `0d2805c149969d1e84307736dcb06db8e511db90b1672928cd1f06eb955e9e12`<br>Normal: `df6d110e1b75b705b526672760fff0211e26454357bb0d599b8fe6f08d59e9b6` |
 | **出處** | `thera@4.0`/roman_medieval_general(`slave`), `thera@4.0`/roman_medieval_general(`svea`) |
 | **皮膚路徑** | `unit_models/_units/roman/textures/slave_medieval_general.texture` |
-| **素體子網格** | `head`: Head_01, `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `segata`: Segata_01, `arm bres`: Arm Bres_01, `sidearm`: Sidearm_01, `flaps`: Flaps_01, `cloack`: Cloack_01 |
+| **素體子網格** | `head`: Head_01, `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `segata`: Segata_01, `arm bres`: Arm Bres_01, `sidearm`: Sidearm_01, `flaps`: Flaps_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (Scabbard_01), `leg shields` (Leg Shields_01), `primaryactive0` (Legionary Sword_01)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legionary_equipment.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (Scabbard_01), `cloack` (Cloack_01), `leg shields` (Leg Shields_01), `primaryactive0` (Legionary Sword_01)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legionary_equipment.texture` |
 
 ---

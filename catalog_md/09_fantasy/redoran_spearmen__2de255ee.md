@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `2de255eec7753e27377b68628b67f8998ccd557ba79e9bac4d065e0bb57de354`<br>Diffuse: `c5417d8cf35cf2e12914542eac3a0d3a1c400c30d3a3e33782a67a0b704d3869`<br>Attachment: `c5417d8cf35cf2e12914542eac3a0d3a1c400c30d3a3e33782a67a0b704d3869`<br>Normal: `ab8f9fde06a311d24abc9afde9652fda1922f04b1e446d6784006cfd55aaa247` |
 | **出處** | `testw@2.02.2`/redoran_spearmen(`france`), `testw@2.02.2`/redoran_spearmen(`poland`), `testw@2.02.2`/redoran_spearmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/redorans/textures/rn_tx.texture` |
-| **素體子網格** | `body`: ln_gothic_body_01, `boots`: Boots, `head`: Tri B_N_Dark Elf_M_Head_02 (+2), `nozny`: nozhny_z_mechom, `neck`: Object01, `arms`: ln_gothic_arms_04, `legs`: ln_gothic_legs_04, `scarf`: scarf_01, `helmet`: Tri A_Bonemold_Gah_Julan_h 0 (+1), `helmetattach`: Tri A_Bonemold_Gah_Julan_h 01, `belt`: Plane01, `legplatesb`: Tri A_Bonemold_Greaves_UL 1, `plates`: Tri A_Bonemold_Gah_Julan_CL 0 (+1), `scarf_attach_b`: Tri chest 6 |
+| **素體子網格** | `body`: ln_gothic_body_01, `boots`: Boots, `head`: Tri B_N_Dark Elf_M_Head_02 (+2), `neck`: Object01, `arms`: ln_gothic_arms_04, `legs`: ln_gothic_legs_04, `scarf`: scarf_01, `helmet`: Tri A_Bonemold_Gah_Julan_h 0 (+1), `helmetattach`: Tri A_Bonemold_Gah_Julan_h 01, `belt`: Plane01, `legplatesb`: Tri A_Bonemold_Greaves_UL 1, `plates`: Tri A_Bonemold_Gah_Julan_CL 0 (+1), `scarf_attach_b`: Tri chest 6 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 167 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Pike03, Pike01), `shield` (Plane03, Plane04)<br>配件貼圖：`unit_models/_Units/redorans/textures/rn_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`nozny` (nozhny_z_mechom), `primaryactive0` (Pike03, Pike01), `shield` (Plane03, Plane04)<br>配件貼圖：`unit_models/_Units/redorans/textures/rn_tx.texture` |
 
 ---

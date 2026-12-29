@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `7d7f9175ed3d5b1f2f9621ce916856a6f9e4329171e2277cf369d2938b3318ee`<br>Diffuse: `d8b7c8bf600d0f68907a1c20ef0e0bf411540b940711c3858c92ab34171251cc`<br>Attachment: `d8b7c8bf600d0f68907a1c20ef0e0bf411540b940711c3858c92ab34171251cc`<br>Normal: `443436153a04c69deb8fa99bbaf7d14edd5ffdb845642e562f5afe37bc0696d5` |
 | **出處** | `hyrule@11.0`/tokay_slingers(`merc`), `hyrule@11.0`/tokay_slingers(`slave`), `hyrule@11.0`/tokay_slingers(`tokay`), `hyrule@4.7`/tokay_slingers(`merc`), `hyrule@4.7`/tokay_slingers(`tokay`) |
 | **皮膚路徑** | `unit_models/_units/npctokay/textures/tok_main1.texture` |
-| **素體子網格** | `body`: body_f1 (+1), `sling`: sling_01 |
+| **素體子網格** | `body`: body_f1 (+1) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Spear_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/_Units/NPCtokay/textures/tok_main1.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sling` (sling_01)<br>配件貼圖：`unit_models/_Units/NPCtokay/textures/tok_main1.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `1685470ce210cde75ca7d978085cae4c2766ee280aa098e1a62bf7fedb9ec046`<br>Diffuse: `47f4f1c44977a87f60ad1d59a4b8a215fdf81847dc1ea39d546561f86ebb7b83`<br>Attachment: `e55516617b479fa20947c73149812d9da826e2f1a5dc0dd57ee00e0a5a3b90e8`<br>Normal: `eb997eaf09d8142a2eff5ad012f76e1d7baa3405ee5173be23d59c2f87944eed` |
 | **出處** | `tsardoms@3.0.15`/tosk_macemen_ug0(`albania`), `tsardoms@3.0.15`/tosk_macemen_ug0(`slave`) |
 | **皮膚路徑** | `unit_models/_units/albania/textures/tosk_macemen.texture` |
-| **素體子網格** | `body`: body_01 (+3), `attachment3`: bag_01 (+1), `head`: head_01 (+2), `helmet`: helmet_02 (+3), `legs`: legs_01 (+1), `coif`: coif_01 (+1), `straps`: straps |
+| **素體子網格** | `body`: body_01 (+3), `attachment3`: bag_01 (+1), `head`: head_01 (+2), `helmet`: helmet_02 (+3), `legs`: legs_01 (+1), `coif`: coif_01 (+1) |
 | **動作清單** | `MTW2_Fast_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (mace_1, mace_2), `shield0` (shield1, shield2, shield3, shield4, shield5, shield6, shield7)<br>配件貼圖：`unit_models/_Units/albania/attachments/tosk_macemen_ats.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps), `primaryactive0` (mace_1, mace_2), `shield0` (shield1, shield2, shield3, shield4, shield5, shield6, shield7)<br>配件貼圖：`unit_models/_Units/albania/attachments/tosk_macemen_ats.texture` |
 
 ---

@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `274ed8752bead613e011b87790729a1c231b6cecdb7fe12d4483c0f195504992`<br>Diffuse: `18d138f51c222008f9590ba09a3aef1b5edf1a7d1a8930977dec7476fdbd0047`<br>Attachment: `18d138f51c222008f9590ba09a3aef1b5edf1a7d1a8930977dec7476fdbd0047`<br>Normal: `c945ad2a3208abdf86bd7767ff11708b060aab25c367e8dd5912fbe5755302cf` |
 | **出處** | `fall_of_constantinople@2.0.13`/croatian_officer(`albania`), `fall_of_constantinople@2.0.13`/croatian_officer(`athens`), `fall_of_constantinople@2.0.13`/croatian_officer(`austria`), `fall_of_constantinople@2.0.13`/croatian_officer(`aydin`), `fall_of_constantinople@2.0.13`/croatian_officer(`bavaria`), `fall_of_constantinople@2.0.13`/croatian_officer(`bohemia`) ...（共 32 處） |
 | **皮膚路徑** | `unit_models/_units/croatia/textures/croatian_officer.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/croatia/textures/croatian_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/croatia/textures/croatian_officer.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `274ed8752bead613e011b87790729a1c231b6cecdb7fe12d4483c0f195504992`<br>Diffuse: `7cec20c1ffea7c7b89f407f18e7cbfaf023424570f65c85a918dd6d0721ba4c4`<br>Attachment: `7de5049318aaaca5cc3672722509aea87d84d61961b038dc8df75cbbad912be1`<br>Normal: `c945ad2a3208abdf86bd7767ff11708b060aab25c367e8dd5912fbe5755302cf` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_officer(`albania`), `fall_of_constantinople@2.0.13`/german_officer(`athens`), `fall_of_constantinople@2.0.13`/german_officer(`aydin`), `fall_of_constantinople@2.0.13`/german_officer(`bosnia`), `fall_of_constantinople@2.0.13`/german_officer(`byzantium`), `fall_of_constantinople@2.0.13`/german_officer(`ferrara`) ...（共 44 處） |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/german_officer.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/german_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/austria/textures/swiss_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/german_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/austria/textures/swiss_officer.texture` |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `274ed8752bead613e011b87790729a1c231b6cecdb7fe12d4483c0f195504992`<br>Diffuse: `7cec20c1ffea7c7b89f407f18e7cbfaf023424570f65c85a918dd6d0721ba4c4`<br>Attachment: `7cec20c1ffea7c7b89f407f18e7cbfaf023424570f65c85a918dd6d0721ba4c4`<br>Normal: `c945ad2a3208abdf86bd7767ff11708b060aab25c367e8dd5912fbe5755302cf` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_officer(`merc`), `fall_of_constantinople@2.0.13`/german_officer(`slave`), `tsardoms@3.0.15`/german_officer_fall(`merc`), `tsardoms@3.0.15`/german_officer_fall(`slave`) |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/german_officer.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/german_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/austria/textures/swiss_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/german_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/austria/textures/swiss_officer.texture` |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `274ed8752bead613e011b87790729a1c231b6cecdb7fe12d4483c0f195504992`<br>Diffuse: `fcb3ddabb89a6764ec0473c6c148f243b17a92f1479908b0eece9a76beffbcf7`<br>Attachment: `7de5049318aaaca5cc3672722509aea87d84d61961b038dc8df75cbbad912be1`<br>Normal: `c945ad2a3208abdf86bd7767ff11708b060aab25c367e8dd5912fbe5755302cf` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_officer(`wurttemberg`), `tsardoms@3.0.15`/german_officer_fall(`wurttemberg`) |
 | **皮膚路徑** | `unit_models/_units/wurttemberg/textures/wurtt_officer.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/german_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/austria/textures/swiss_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/german_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/austria/textures/swiss_officer.texture` |
 
 ---
 
@@ -92,9 +92,9 @@
 | **精準資產 SHA256** | Mesh: `274ed8752bead613e011b87790729a1c231b6cecdb7fe12d4483c0f195504992`<br>Diffuse: `e852058d1f498fef7a65c45a86e2626e1c2260f4b53caceae7dafba1d5a78924`<br>Attachment: `e852058d1f498fef7a65c45a86e2626e1c2260f4b53caceae7dafba1d5a78924`<br>Normal: `c945ad2a3208abdf86bd7767ff11708b060aab25c367e8dd5912fbe5755302cf` |
 | **出處** | `fall_of_constantinople@2.0.13`/hungarian_officer(`bohemia`), `fall_of_constantinople@2.0.13`/hungarian_officer(`slave`) |
 | **皮膚路徑** | `unit_models/_units/hungary/textures/shadow_hungarian_officer.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/hungary/textures/shadow_hungarian_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/hungary/textures/shadow_hungarian_officer.texture` |
 
 ---
 
@@ -110,9 +110,9 @@
 | **精準資產 SHA256** | Mesh: `274ed8752bead613e011b87790729a1c231b6cecdb7fe12d4483c0f195504992`<br>Diffuse: `7de5049318aaaca5cc3672722509aea87d84d61961b038dc8df75cbbad912be1`<br>Attachment: `7de5049318aaaca5cc3672722509aea87d84d61961b038dc8df75cbbad912be1`<br>Normal: `c945ad2a3208abdf86bd7767ff11708b060aab25c367e8dd5912fbe5755302cf` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_officer(`austria`), `fall_of_constantinople@2.0.13`/northern_officer(`austria`), `tsardoms@3.0.15`/german_officer_fall(`austria`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/austrian_officer.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `274ed8752bead613e011b87790729a1c231b6cecdb7fe12d4483c0f195504992`<br>Diffuse: `1eba78de7731f01c1d482c8fc19158178c472c4b330418fcf1b21a41f205a3f1`<br>Attachment: `1eba78de7731f01c1d482c8fc19158178c472c4b330418fcf1b21a41f205a3f1`<br>Normal: `c945ad2a3208abdf86bd7767ff11708b060aab25c367e8dd5912fbe5755302cf` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_officer(`bavaria`), `fall_of_constantinople@2.0.13`/northern_officer(`bavaria`), `tsardoms@3.0.15`/german_officer_fall(`bavaria`) |
 | **皮膚路徑** | `unit_models/_units/bavaria/textures/bavarian_officer.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
 
 ---
 
@@ -146,9 +146,9 @@
 | **精準資產 SHA256** | Mesh: `274ed8752bead613e011b87790729a1c231b6cecdb7fe12d4483c0f195504992`<br>Diffuse: `54c8f86c7a12de1d23e9dc8ee512c7bdb55892233ce01a7ba815039601b57ef4`<br>Attachment: `54c8f86c7a12de1d23e9dc8ee512c7bdb55892233ce01a7ba815039601b57ef4`<br>Normal: `c945ad2a3208abdf86bd7767ff11708b060aab25c367e8dd5912fbe5755302cf` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_officer(`bohemia`), `fall_of_constantinople@2.0.13`/northern_officer(`bohemia`), `tsardoms@3.0.15`/german_officer_fall(`bohemia`) |
 | **皮膚路徑** | `unit_models/_units/bohemia/textures/bohemian_officer.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
 
 ---
 
@@ -164,9 +164,9 @@
 | **精準資產 SHA256** | Mesh: `274ed8752bead613e011b87790729a1c231b6cecdb7fe12d4483c0f195504992`<br>Diffuse: `5877bf555175068ef19466d7592b88417f00aa42afeead1e03641753ccd2a356`<br>Attachment: `5877bf555175068ef19466d7592b88417f00aa42afeead1e03641753ccd2a356`<br>Normal: `c945ad2a3208abdf86bd7767ff11708b060aab25c367e8dd5912fbe5755302cf` |
 | **出處** | `fall_of_constantinople@2.0.13`/northern_officer(`bosnia`) |
 | **皮膚路徑** | `unit_models/_units/bosnia/textures/bosnian_officer.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
 
 ---
 
@@ -182,9 +182,9 @@
 | **精準資產 SHA256** | Mesh: `274ed8752bead613e011b87790729a1c231b6cecdb7fe12d4483c0f195504992`<br>Diffuse: `487479581676a15bf9211e649de8df5dffed21bf5decf4eaceb1791eb3f17f21`<br>Attachment: `487479581676a15bf9211e649de8df5dffed21bf5decf4eaceb1791eb3f17f21`<br>Normal: `c945ad2a3208abdf86bd7767ff11708b060aab25c367e8dd5912fbe5755302cf` |
 | **出處** | `fall_of_constantinople@2.0.13`/northern_officer(`merc`), `fall_of_constantinople@2.0.13`/northern_officer(`slave`) |
 | **皮膚路徑** | `unit_models/_units/slave/textures/rebel_officer.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
 
 ---
 
@@ -200,9 +200,9 @@
 | **精準資產 SHA256** | Mesh: `274ed8752bead613e011b87790729a1c231b6cecdb7fe12d4483c0f195504992`<br>Diffuse: `48cd58c475b087ba91282b6478380cc6d4e3d4137d15f65e672c602efcc938fa`<br>Attachment: `48cd58c475b087ba91282b6478380cc6d4e3d4137d15f65e672c602efcc938fa`<br>Normal: `c945ad2a3208abdf86bd7767ff11708b060aab25c367e8dd5912fbe5755302cf` |
 | **出處** | `fall_of_constantinople@2.0.13`/northern_officer(`ragusa`) |
 | **皮膚路徑** | `unit_models/_units/ragusa/textures/ragusan_officer.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
 
 ---
 
@@ -218,9 +218,9 @@
 | **精準資產 SHA256** | Mesh: `274ed8752bead613e011b87790729a1c231b6cecdb7fe12d4483c0f195504992`<br>Diffuse: `59111e4b55e1dcbcb978c75c3368d0a99494f1940785020537d5668f753d50b4`<br>Attachment: `59111e4b55e1dcbcb978c75c3368d0a99494f1940785020537d5668f753d50b4`<br>Normal: `c945ad2a3208abdf86bd7767ff11708b060aab25c367e8dd5912fbe5755302cf` |
 | **出處** | `fall_of_constantinople@2.0.13`/german_officer(`switzerland`), `fall_of_constantinople@2.0.13`/northern_officer(`switzerland`), `tsardoms@3.0.15`/german_officer_fall(`switzerland`) |
 | **皮膚路徑** | `unit_models/_units/austria/textures/swiss_officer.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
 
 ---
 
@@ -236,9 +236,9 @@
 | **精準資產 SHA256** | Mesh: `274ed8752bead613e011b87790729a1c231b6cecdb7fe12d4483c0f195504992`<br>Diffuse: `fcb3ddabb89a6764ec0473c6c148f243b17a92f1479908b0eece9a76beffbcf7`<br>Attachment: `fcb3ddabb89a6764ec0473c6c148f243b17a92f1479908b0eece9a76beffbcf7`<br>Normal: `c945ad2a3208abdf86bd7767ff11708b060aab25c367e8dd5912fbe5755302cf` |
 | **出處** | `fall_of_constantinople@2.0.13`/northern_officer(`wurttemberg`) |
 | **皮膚路徑** | `unit_models/_units/wurttemberg/textures/wurtt_officer.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/austria/textures/austrian_officer.texture`, `unit_models/_Units/bavaria/textures/bavarian_officer.texture`, `unit_models/_Units/hungary/textures/hungarian_officer.texture`, `unit_models/_Units/bohemia/textures/bohemian_officer.texture`, `unit_models/_Units/croatia/textures/croatian_officer.texture` |
 
 ---
 
@@ -254,8 +254,8 @@
 | **精準資產 SHA256** | Mesh: `274ed8752bead613e011b87790729a1c231b6cecdb7fe12d4483c0f195504992`<br>Diffuse: `c28a1bd691255e59daf933ae4be5874b10e0cfd02d949f77df5a2fa9f696229c`<br>Attachment: `c28a1bd691255e59daf933ae4be5874b10e0cfd02d949f77df5a2fa9f696229c`<br>Normal: `c945ad2a3208abdf86bd7767ff11708b060aab25c367e8dd5912fbe5755302cf` |
 | **出處** | `fall_of_constantinople@2.0.13`/stgeorge_officer(`austria`), `fall_of_constantinople@2.0.13`/stgeorge_officer(`bavaria`), `fall_of_constantinople@2.0.13`/stgeorge_officer(`bohemia`), `fall_of_constantinople@2.0.13`/stgeorge_officer(`croatia`), `fall_of_constantinople@2.0.13`/stgeorge_officer(`slave`), `fall_of_constantinople@2.0.13`/stgeorge_officer(`switzerland`) ...（共 14 處） |
 | **皮膚路徑** | `unit_models/_units/wurttemberg/textures/stgeorge_officer.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `head`: head_01, `belt`: belt_01, `body`: Body_03 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/wurttemberg/textures/stgeorge_officer.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Mace_01, Mace_05, Warhammer_01)<br>配件貼圖：`unit_models/_Units/wurttemberg/textures/stgeorge_officer.texture` |
 
 ---

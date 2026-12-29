@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `1ae0ba39f526c508a4e9c56222ab4c67b33dfd92b0d5767cdc57bcd58559c091`<br>Attachment: `84037a44a5573b7b3434256db6962a82884eb883edc33865bac3071dcde6bc2b`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger2_hat(`bayreuth`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_bayreuth.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger2_england.texture`, `unit_models/AttachmentSets/flagger2_france.texture`, `unit_models/AttachmentSets/flagger2_spain.texture`, `unit_models/AttachmentSets/flagger2_milan.texture`, `unit_models/AttachmentSets/flagger2_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger2_england.texture`, `unit_models/AttachmentSets/flagger2_france.texture`, `unit_models/AttachmentSets/flagger2_spain.texture`, `unit_models/AttachmentSets/flagger2_milan.texture`, `unit_models/AttachmentSets/flagger2_russia.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `386468cb506f1b97bfbef206410195729cfaae88bdd2663d53b1b40cc97eebe0`<br>Attachment: `7c5c9278fae11ea5d87e9aff5d2933429dc25e685ced88f32fbedce95b268e47`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger2_hat(`slave`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_slave.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger2_england.texture`, `unit_models/AttachmentSets/flagger2_france.texture`, `unit_models/AttachmentSets/flagger2_spain.texture`, `unit_models/AttachmentSets/flagger2_milan.texture`, `unit_models/AttachmentSets/flagger2_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger2_england.texture`, `unit_models/AttachmentSets/flagger2_france.texture`, `unit_models/AttachmentSets/flagger2_spain.texture`, `unit_models/AttachmentSets/flagger2_milan.texture`, `unit_models/AttachmentSets/flagger2_russia.texture` |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `8ceb278a3641efd86a9c64db47280c70fc0eb177711a1c9820a00efd3d88224c`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_anhalt(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Anhalt.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Anhalt.texture` |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `7f0a1af8984914d617b5e94cefd1dc91cda284f34f11e3f9fab5906a74dcd14a`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_baden(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Baden.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Baden.texture` |
 
 ---
 
@@ -92,9 +92,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `f88ad5e5138e1d8a70f98ff977fddcdf9e10a050eb6c076406781f22553d67f2`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_bidenhaender(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_bidenhaender.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_bidenhaender.texture` |
 
 ---
 
@@ -110,9 +110,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `5c62b58e5f68c74d683cae790988d407ebec20682c94591431602a136fa309a6`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_bohmen(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Bohmen.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Bohmen.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `e326bbfd9e27d348620ae68b221aec2bc5d12fdc1420c88dfb273d685c3a5c8d`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_brandenburg(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Brandenburg.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Brandenburg.texture` |
 
 ---
 
@@ -146,9 +146,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `7efc5c8b2f3d42ed18d5033dcc5cd1776541bdcff7002ecc4fd340407eac69b6`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_braunschweig(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Braunschweig.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Braunschweig.texture` |
 
 ---
 
@@ -164,9 +164,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `0ddca8ebf8468688adf0e910dc0bf380359042016dba2f7f1a3261ae7abcf6a9`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_bremen(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Bremen.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Bremen.texture` |
 
 ---
 
@@ -182,9 +182,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `386468cb506f1b97bfbef206410195729cfaae88bdd2663d53b1b40cc97eebe0`<br>Attachment: `ab64da1dddb22a4148b4f5107ae2da136a955e79c0dd0116e0bae1a5ab777f22`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_brigadepiken_blau(`slave`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_slave.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england_brigade_blau.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england_brigade_blau.texture` |
 
 ---
 
@@ -200,9 +200,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `386468cb506f1b97bfbef206410195729cfaae88bdd2663d53b1b40cc97eebe0`<br>Attachment: `8c553ca414fe0f794568f650dd2855d008bb1ac8ced75bca9411aff3d41ef71a`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_brigadepiken_gelb(`slave`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_slave.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england_brigade_gelb.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england_brigade_gelb.texture` |
 
 ---
 
@@ -218,9 +218,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `386468cb506f1b97bfbef206410195729cfaae88bdd2663d53b1b40cc97eebe0`<br>Attachment: `8fd56eac516f9a5e795a5f73b35540882d2407d69a5d92fe99bbf10eebe0de1f`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_brigadepiken_rot(`slave`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_slave.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england_brigade_rot.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england_brigade_rot.texture` |
 
 ---
 
@@ -236,9 +236,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `d5f63c7d17883c8db8b3e7bc3a01c08c92283c18972c1ea85b1a6db704ea540f`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_burgund(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Burgund.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Burgund.texture` |
 
 ---
 
@@ -254,9 +254,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `91fd13daae23882df62eb1061e79839feec3de7640aad4e579069190ea55882b`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_danzig(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Danzig.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Danzig.texture` |
 
 ---
 
@@ -272,9 +272,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `315ee1c235ea4bae2942161c65fb7f0b713dec095ff893883f86e15ca06dbd86`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_dithmarschen(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Dithmarschen.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Dithmarschen.texture` |
 
 ---
 
@@ -290,9 +290,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `c07fa548fa409634af45d4582c30c0b88e6beb56aa6b4b9465089e7b01eb423a`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_eidgenossen(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Eidgenossen.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Eidgenossen.texture` |
 
 ---
 
@@ -308,9 +308,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `183064bc57404c38e31567f9f97ea42b70ff1e480bfcddfd45ee7249ad97be66`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_essen(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Essen.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Essen.texture` |
 
 ---
 
@@ -326,9 +326,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `6284d4c86dfafb9308299f64dcc57619b4d1e18873fffbc30c828eb9c1589208`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_flandern(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Flandern.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Flandern.texture` |
 
 ---
 
@@ -344,9 +344,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `94b27ee5a1c26156a1dd50b3bfe4879edd7a420eb6bbf101afdd9f044c0faa40`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_fussknecht_piken(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_fussknecht.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_fussknecht.texture` |
 
 ---
 
@@ -362,9 +362,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `67e49f0f8e7bbccdf09cc6d4652d2ed63d8123b86f7938a71ef7cf0dceaad793`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_gotland(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Gotland.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Gotland.texture` |
 
 ---
 
@@ -380,9 +380,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `777e4acfea5a186516a2482612c4a467a033f87a71f96f09508e5d27b167c18d`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_graubunden(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Graubunden.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Graubunden.texture` |
 
 ---
 
@@ -398,9 +398,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `eb3ec4929b52f3b444031ce6a733d183d9509a2c2e783291a46e98fbe8708bdd`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_grosspolen(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Grosspolen.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Grosspolen.texture` |
 
 ---
 
@@ -416,9 +416,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `386468cb506f1b97bfbef206410195729cfaae88bdd2663d53b1b40cc97eebe0`<br>Attachment: `5cdc777bc1f698eef2f119163cf52b6ca66f2a1c978f2d3ae149c11afee9da4f`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_hamiltons(`slave`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_slave.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england_hamiltons.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england_hamiltons.texture` |
 
 ---
 
@@ -434,9 +434,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `1ae0ba39f526c508a4e9c56222ab4c67b33dfd92b0d5767cdc57bcd58559c091`<br>Attachment: `d3c3561bc15bc15f61a6cd2924fd3e800232d1910440469a3f6b19e2d8b40b6e`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_hat(`bayreuth`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_bayreuth.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -452,9 +452,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `a00b35d1fad24e9c62a257468177ed7663db3b4aad41634c349e54fa1b12fc7e`<br>Attachment: `26b97a3bac92bf0042c87c6887145cfc97ed92e39a79d61eb348f2f6d9d25e16`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger2_hat(`aztecs`), `1648_thirty_years_of_war@2.0`/flagger2_hat(`malta`), `1648_thirty_years_of_war@2.0`/flagger_hat(`aztecs`), `1648_thirty_years_of_war@2.0`/flagger_hat(`malta`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_malta.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -470,9 +470,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `f9768470a7b832d376f54813f393d90aa89765199e98950a24a0c8f65917fb24`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger2_hat(`merc`), `1648_thirty_years_of_war@2.0`/flagger_hat(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -488,9 +488,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `460131b1abe7d5578ead92da72b6f3cb916e4e54833b14af75a6d740547255c4`<br>Attachment: `00391d5f11ee73478c698fc41fcf21816f98caeb58f0390c1efd74c24684baf8`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger2_hat(`siebenbuergen`), `1648_thirty_years_of_war@2.0`/flagger_hat(`siebenbuergen`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_siebenbuergen.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -506,9 +506,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `386468cb506f1b97bfbef206410195729cfaae88bdd2663d53b1b40cc97eebe0`<br>Attachment: `c2a3020afb3e07f3cb75170be58bd4bb9aede5b9d57ec06ec18a2fe2ac193f85`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_hat(`slave`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_slave.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -524,9 +524,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `1e86810bb3c1960428d48768077d02b9ed4eaea64764bf92bab1b219d04dc565`<br>Attachment: `d9619dd2b46a824158903a5abfbeb12887249cf0b45531a9f327c2980dd2eaec`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger2_hat(`trier`), `1648_thirty_years_of_war@2.0`/flagger_hat(`trier`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_trier.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -542,9 +542,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `625f022b5ce292277647c808740995e615cfa8ff131f882bec3984da76452ad3`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_hennegau(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Hennegau.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Hennegau.texture` |
 
 ---
 
@@ -560,9 +560,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `2595bd3d40deaf5d7f86c27fe8cc41993c7fa5b2076e039f59149b8230d47949`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_hessen(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Hessen.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Hessen.texture` |
 
 ---
 
@@ -578,9 +578,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `ffc63c869444e764cebaa2ebe14d3274cbe1c09c2bced4d354319264c0dc50c8`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_hinterpommern(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Hinterpommern.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Hinterpommern.texture` |
 
 ---
 
@@ -596,9 +596,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `2857f919614831490cd404e5d0232ab9a329dea193d257c31b25027725bd05c0`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_hohenzollern(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Hohenzollern.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Hohenzollern.texture` |
 
 ---
 
@@ -614,9 +614,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `7731fdc78d1435a934d4011556a749b1e60fc0a6129d62afd7460a88adefd3e1`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_holland(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Holland.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Holland.texture` |
 
 ---
 
@@ -632,9 +632,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `d9efba6f51b455f08ea53bc224f3372843dfd723ccd518b382812c339fe53617`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_hoya(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Hoya.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Hoya.texture` |
 
 ---
 
@@ -650,9 +650,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `85f7b6e6736e743a7a887f4acf0b781791f0f07529de085898ced47610aa1ce8`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_jutland(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Jutland.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Jutland.texture` |
 
 ---
 
@@ -668,9 +668,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `386468cb506f1b97bfbef206410195729cfaae88bdd2663d53b1b40cc97eebe0`<br>Attachment: `bd37b1a5c0c84a45d6f3c44ca437b07f95ed3f5c4cd59bc7f995e77c18e03ad9`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_kamisarden_musket(`slave`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_slave.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_france_kamisarden.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_france_kamisarden.texture` |
 
 ---
 
@@ -686,9 +686,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `a0879e3d3857aa342e55efcd1a312787653c394819652dfdde4c8fd154bb4ccb`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_koln(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Koln.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Koln.texture` |
 
 ---
 
@@ -704,9 +704,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `962271ffe59f8310fe363e27ea5a2ff00d495aa219254954760337c1d8fab9ec`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_kurpfalz(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Kurpfalz.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Kurpfalz.texture` |
 
 ---
 
@@ -722,9 +722,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `eff51f4d3df6653eea8001d05befb2d66dada6a984812540c392b1e555926c77`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_lothringen(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Lothringen.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Lothringen.texture` |
 
 ---
 
@@ -740,9 +740,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `be4301032e52d438a5b9c152df2b8a45ee32f7a2355be4dba1e57fdf3e2c1d25`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_mainz(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Mainz.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Mainz.texture` |
 
 ---
 
@@ -758,9 +758,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `386468cb506f1b97bfbef206410195729cfaae88bdd2663d53b1b40cc97eebe0`<br>Attachment: `ea67424a9c2f96a564abff8037676b7199db301d6ffb8665367eb145f0d4bf3e`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_muintir(`slave`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_slave.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england_muintir.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england_muintir.texture` |
 
 ---
 
@@ -776,9 +776,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `8619dafb5e9b82c148ec35b298611fe3f6de981642923f437192a4db23261b53`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_nurnberg(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Nurnberg.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Nurnberg.texture` |
 
 ---
 
@@ -794,9 +794,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `e1e00c41723f4187cb5fd2c35d54067724d30c468088c683b5e416f698a685ea`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_ostfriesland(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Ostfriesland.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Ostfriesland.texture` |
 
 ---
 
@@ -812,9 +812,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `54c8304b5ca03476bdcd92e70993ff235737b219599636c0ae377021acd70f4c`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_rabenbruder(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Rabenbruder.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Rabenbruder.texture` |
 
 ---
 
@@ -830,9 +830,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `f19cdebe55baa10bba03991df4d7a3045db1b755ba0664bfac871c7336070bc6`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_reg_breuner(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_breuner.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_breuner.texture` |
 
 ---
 
@@ -848,9 +848,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `cc157c2d7837f3111865fd30f4b4d0ce4dd6a937eabe5f3d17418630940be2f6`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_reg_comargo(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_comargo.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_comargo.texture` |
 
 ---
 
@@ -866,9 +866,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `31ac6752aabf02330fbe4c4c2b9abf98324a34b2e9d98e43f79761d24d5c68e4`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_reg_fuerstenberg(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_fuerstenberg.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_fuerstenberg.texture` |
 
 ---
 
@@ -884,9 +884,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `b97f9a2b2808d0fad1ab3bb2208bc30485c5acb19417e997af339b7b8394204f`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_reg_grana(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_grana.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_grana.texture` |
 
 ---
 
@@ -902,9 +902,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `7e6d3e3d88f915f172d6d4f8920ee0171561b96fb4e231eaedc287bc9a2d60fb`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_reg_lippe(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_lippe.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_lippe.texture` |
 
 ---
 
@@ -920,9 +920,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `cb63f199bebbeae0bc3f5d2da92996867b5fccc40e605a8e55d7d8a60204087e`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_reg_ostpreussen(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_ostpreussen.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_ostpreussen.texture` |
 
 ---
 
@@ -938,9 +938,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `b5d3f8ce58af1671c9f9286f972c076c46346b54474cfbe9e7f159b47a2988a1`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_reg_verdugo(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_verdugo.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_verdugo.texture` |
 
 ---
 
@@ -956,9 +956,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `e13359d80675847139964e58ed128e92c102c2bccea9ef4ea904311f607a9ec5`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_reg_vohenstein(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_vohenstein.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_vohenstein.texture` |
 
 ---
 
@@ -974,9 +974,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `d9559e60c44ec72ba40e0b2c5c43861676f9b6ec8244f8a399c99c0b254ebed7`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_reg_weimar(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_weimar.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_weimar.texture` |
 
 ---
 
@@ -992,9 +992,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `5ba34f5b4860ba9a982cdbce8ff7e2e15e94693d07a37ebcf326183e9b505243`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_reg_wolkenstein(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_wolkenstein.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_soeldner_reg_wolkenstein.texture` |
 
 ---
 
@@ -1010,9 +1010,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `b66998d30c1caefb5f3b423d8b18cc54883984823f8c76762f1febc440045273`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_salzburg(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Salzburg.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Salzburg.texture` |
 
 ---
 
@@ -1028,9 +1028,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `17c973a574d64277089cdf8cc70def90df7ae851f9128a359b2b9c4f29f5f010`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_schlesien(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Schlesien.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Schlesien.texture` |
 
 ---
 
@@ -1046,9 +1046,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `171f2131d041570376a4582d2a118a90effc73b2592d585058658f5387a6c4e9`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_slawonien(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Slawonien.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Slawonien.texture` |
 
 ---
 
@@ -1064,9 +1064,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `4c418e291f0004d3625a85f3461b7e8ce9d22c79fc307e2f48c90da425b51536`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_smolensker(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_smolensker.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/AttachmentSets/flagger_smolensker.texture` |
 
 ---
 
@@ -1082,9 +1082,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `5a24e13f16fd56ebdc97b64d929f555a8693fde8fe1e6a38fdfe7a3dcc846f55`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_strassburg(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Strassburg.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Strassburg.texture` |
 
 ---
 
@@ -1100,9 +1100,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `c61231a44d44e3e5dcce5ac6ba11ca39e2a0c30a2b45ac5b092bd69f406c336a`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_tirol(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Tirol.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Tirol.texture` |
 
 ---
 
@@ -1118,9 +1118,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `96ea8eb34fdfcef54a6675e1e715d4a3b9469500dbeb3503fa81bdbc8e7244bf`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_trier(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Trier.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Trier.texture` |
 
 ---
 
@@ -1136,9 +1136,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `f0c9b0bcc24438ff9649b724e46275d2fc8dd164eac657de92d21ec98680da36`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_ulm(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Ulm.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Ulm.texture` |
 
 ---
 
@@ -1154,9 +1154,9 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `6754e59c2b3831cdfe7a481a10bf15d3d3554f1d8b50845ecbaabc78cf582a1a`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_ungarn(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Ungarn.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Ungarn.texture` |
 
 ---
 
@@ -1172,8 +1172,8 @@
 | **精準資產 SHA256** | Mesh: `c23ba07870101d4fd6bc9746b0c7deedd8a5ffd875aaa5cd82237f50df32c511`<br>Diffuse: `f98fb24d7595e4ecc965f87dacdce7ae9e1fad5d4b0e95fcbcd8bdb360cc1f70`<br>Attachment: `bdcc4cab2351166c1bb8f13957359d47d739d980debbd1664f1dd5fcafa9f9b1`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/flagger_unterosterreich(`merc`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_mercs.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `bandolier_02`: bandolier_02, `hat`: Hat_01 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `handbag`: handbag_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Flagger` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 115 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword_new` (`attack_mid_centre_1`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1`, `die_backward_2`, `die_falling_cycle` 等 64 項)<br>`MTW2_Sword_Primary_new` |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Unterosterreich.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `primaryactive0` (sword primary), `sword_base` (sword_base_sec), `shield0` (big_flag)<br>配件貼圖：`unit_models/_units/flagger_regional/flagger_Unterosterreich.texture` |
 
 ---

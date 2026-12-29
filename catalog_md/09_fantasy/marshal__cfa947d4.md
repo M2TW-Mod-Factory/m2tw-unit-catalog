@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `cfa947d456830249b5048fb9604d46def245fd4f9ebed56e5327a433f360184f`<br>Diffuse: `11fee47ef85a1a8160a32826e0f8490a9d9747ef7f6ba191d4da48d5f6782fb0`<br>Attachment: `dbb8870a81de17232da93b7fe980a8a9fd666c4d7aa9007bb1deec0012bf8941`<br>Normal: `b66cc8bdddf810e5abbfc8f79f640ad21feb24c4f69bce9b7b9026b577c5bb63` |
 | **出處** | `hyrule@4.7`/marshal(`lanayru`), `hyrule@4.7`/marshal(`majora`), `hyrule@4.7`/marshal(`slave`), `hyrule@4.7`/marshal_mounted(`lanayru`), `hyrule@4.7`/marshal_mounted(`majora`), `hyrule@4.7`/marshal_mounted(`slave`) |
 | **皮膚路徑** | `unit_models/_units/lanayru/textures/lan_main1.texture` |
-| **素體子網格** | `belt`: belt_01, `dress`: dress_01, `outfit`: outfit_01, `sword`: weap_01, `body`: body_01 (+2) |
+| **素體子網格** | `belt`: belt_01, `dress`: dress_01, `outfit`: outfit_01, `body`: body_01 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield_01)<br>配件貼圖：`unit_models/_Units/lanayru/textures/lan_main2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sword` (weap_01), `shield` (shield_01)<br>配件貼圖：`unit_models/_Units/lanayru/textures/lan_main2.texture` |
 
 ---

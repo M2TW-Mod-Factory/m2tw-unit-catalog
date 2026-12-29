@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `bc2d20282d31638fb8255e6e308a1b7c4d36a0531e2153fe6ff53c20d3652eaf`<br>Diffuse: `131cab7c571c92eeb357d9dab01667a63095a75de34f6212ff5210c7beae8c2a`<br>Attachment: `521b5e6528db4ef095d06189ef218dffcf221c0068190d916cd3dad677593682`<br>Normal: `914581473bb3d605deba4125ec58651d58ccbad8bd5f2d90a01dfa0b2a5ef113` |
 | **出處** | `fall_of_constantinople@2.0.13`/italian_knights_ug2(`athens`) |
 | **皮膚路徑** | `unit_models/_units/epirus/textures/epirus_knights_ug2.texture` |
-| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs, `straps`: straps1 |
+| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05), `straps` (straps1)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `bc2d20282d31638fb8255e6e308a1b7c4d36a0531e2153fe6ff53c20d3652eaf`<br>Diffuse: `f1d68ec3fd58a00f4a91a435b76805c37af2db9c17c51be0eddf9ad7efa5f99c`<br>Attachment: `0dc3ccce6ba956feac02f44541b53ae8d6e490ab8b04230734df72db01fa3f26`<br>Normal: `914581473bb3d605deba4125ec58651d58ccbad8bd5f2d90a01dfa0b2a5ef113` |
 | **出處** | `fall_of_constantinople@2.0.13`/italian_knights_ug2(`ferrara`) |
 | **皮膚路徑** | `unit_models/_units/ferrara/textures/ferrara_knights_ug2.texture` |
-| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs, `straps`: straps1 |
+| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05), `straps` (straps1)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `bc2d20282d31638fb8255e6e308a1b7c4d36a0531e2153fe6ff53c20d3652eaf`<br>Diffuse: `fd34ea2ea6411bd6eb0c529408501f75ddab12c482aac01fa9ca83e5ffda8969`<br>Attachment: `dd7ee2b2fa1b0bd4deead39189fae10dc3a8e395f2d26620456967e8e534fd81`<br>Normal: `914581473bb3d605deba4125ec58651d58ccbad8bd5f2d90a01dfa0b2a5ef113` |
 | **出處** | `fall_of_constantinople@2.0.13`/italian_knights_ug2(`florence`) |
 | **皮膚路徑** | `unit_models/_units/florence/textures/florence_knights_ug2.texture` |
-| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs, `straps`: straps1 |
+| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05), `straps` (straps1)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `bc2d20282d31638fb8255e6e308a1b7c4d36a0531e2153fe6ff53c20d3652eaf`<br>Diffuse: `fb3495ce3c572121a29892dac2ce7f872d1e45b5000008c19849131665a98157`<br>Attachment: `0587a16245e934e8927f4d9afbda326f65127ffbc076ae7665d5b2f3dbbf7b07`<br>Normal: `914581473bb3d605deba4125ec58651d58ccbad8bd5f2d90a01dfa0b2a5ef113` |
 | **出處** | `fall_of_constantinople@2.0.13`/italian_knights_ug2(`genoa`) |
 | **皮膚路徑** | `unit_models/_units/genoa/textures/genoa_knights_ug2.texture` |
-| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs, `straps`: straps1 |
+| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05), `straps` (straps1)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
 
 ---
 
@@ -92,9 +92,9 @@
 | **精準資產 SHA256** | Mesh: `bc2d20282d31638fb8255e6e308a1b7c4d36a0531e2153fe6ff53c20d3652eaf`<br>Diffuse: `f103aa07f005988ecd0699bf309b15850938d41bff2bdfa043cf5a21f5578a45`<br>Attachment: `38489f5c681dc0dee637c1bb44ac781c58a681b6d35ab7d1fddb1899e30e995d`<br>Normal: `914581473bb3d605deba4125ec58651d58ccbad8bd5f2d90a01dfa0b2a5ef113` |
 | **出處** | `fall_of_constantinople@2.0.13`/italian_knights_ug2(`merc`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/sforza_knights_ug1.texture` |
-| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs, `straps`: straps1 |
+| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05), `straps` (straps1)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
 
 ---
 
@@ -110,9 +110,9 @@
 | **精準資產 SHA256** | Mesh: `bc2d20282d31638fb8255e6e308a1b7c4d36a0531e2153fe6ff53c20d3652eaf`<br>Diffuse: `186fb8acd5181b788c8856ca843738b17f0d5e044d8ca9be9622a59849d29201`<br>Attachment: `d18d066308e99c396411cea501cef7bee51ce3053bb1cb08f9f0f4ae83e910d7`<br>Normal: `914581473bb3d605deba4125ec58651d58ccbad8bd5f2d90a01dfa0b2a5ef113` |
 | **出處** | `fall_of_constantinople@2.0.13`/italian_knights_ug2(`milan`) |
 | **皮膚路徑** | `unit_models/_units/milan/textures/milan_knights_ug2.texture` |
-| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs, `straps`: straps1 |
+| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05), `straps` (straps1)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `bc2d20282d31638fb8255e6e308a1b7c4d36a0531e2153fe6ff53c20d3652eaf`<br>Diffuse: `e098b044ae3b6b6a4bb1843d4a727ba691e0f91715243a3d25f4223915401083`<br>Attachment: `b3d94ee159710c9f2c0a52ca8adcc03dbea25766a7170cfc063222a75f19ee91`<br>Normal: `914581473bb3d605deba4125ec58651d58ccbad8bd5f2d90a01dfa0b2a5ef113` |
 | **出處** | `fall_of_constantinople@2.0.13`/italian_knights_ug2(`papal_states`) |
 | **皮膚路徑** | `unit_models/_units/papal_states/textures/papal_knights_ug2.texture` |
-| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs, `straps`: straps1 |
+| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05), `straps` (straps1)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
 
 ---
 
@@ -146,9 +146,9 @@
 | **精準資產 SHA256** | Mesh: `bc2d20282d31638fb8255e6e308a1b7c4d36a0531e2153fe6ff53c20d3652eaf`<br>Diffuse: `c44e65bb55f27fe0970024ccf46de81728e1b3dc568d591030fb37b69e0db9dc`<br>Attachment: `796d7310e8042572008cb2763b42375e03280fe3f5654188f44753e048f9ca70`<br>Normal: `914581473bb3d605deba4125ec58651d58ccbad8bd5f2d90a01dfa0b2a5ef113` |
 | **出處** | `fall_of_constantinople@2.0.13`/italian_knights_ug2(`slave`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/italian_knights_ug2.texture` |
-| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs, `straps`: straps1 |
+| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05), `straps` (straps1)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
 
 ---
 
@@ -164,8 +164,8 @@
 | **精準資產 SHA256** | Mesh: `bc2d20282d31638fb8255e6e308a1b7c4d36a0531e2153fe6ff53c20d3652eaf`<br>Diffuse: `b09dbb9fe93281116db83a6e41da0085e3689ea3bc86f3615edc570067d617c8`<br>Attachment: `9486d4a80f62392a3010d3cf42d8ece3a018c36d98567d6388882b4291255901`<br>Normal: `914581473bb3d605deba4125ec58651d58ccbad8bd5f2d90a01dfa0b2a5ef113` |
 | **出處** | `fall_of_constantinople@2.0.13`/italian_knights_ug2(`venice`) |
 | **皮膚路徑** | `unit_models/_units/venice/textures/venice_knights_ug2.texture` |
-| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs, `straps`: straps1 |
+| **素體子網格** | `head`: Head_01, `body`: White_harness_dress (+2), `spur`: golden_spurs |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lanza), `secondaryactive0` (Hammer, Longsword), `scabbard` (Scabbard_01), `shield` (Targha_01, Targha_02, Targha_03, Targha_04, Targha_05), `straps` (straps1)<br>配件貼圖：`unit_models/_Units/papal_states/attachments/papal_knights_ug2_att.texture`, `unit_models/_Units/florence/attachments/florence_knights_ug2_att.texture`, `unit_models/_Units/genoa/attachments/genoa_knights_ug2_att.texture`, `unit_models/_Units/milan/attachments/milan_knights_ug2_att.texture`, `unit_models/_Units/ferrara/attachments/ferrara_knights_ug2_att.texture` |
 
 ---

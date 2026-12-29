@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a75844a4e443d6d7897eead214ea89ba7b6449b7d0072bbeb117ab4e16219da0`<br>Diffuse: `c8cf7b5470be4cf8c4f1c571cb3278111a1aa3574d160199661db39ff33b11db`<br>Attachment: `8bf5ca79b9d7987ba44497793b8f472dda76db22ca591bf132602981c07f4463`<br>Normal: `6e81d58a21a2021bbf7b179e05af75d5677a535407b0c0c0fb44d2805c7fef4e` |
 | **出處** | `thera@4.0`/roman_medieval_praetoriangun(`byzantium`), `thera@4.0`/roman_medieval_praetoriangun(`slave`) |
 | **皮膚路徑** | `unit_models/_units/roman/textures/roman_medieval_praetoriangun.texture` |
-| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `hands`: Hands_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `segata`: Segata_01, `arm bres`: Arm Bres_01, `sidearm`: Sidearm_01, `flaps`: Flaps_01, `cloack`: Cloack_01 |
+| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `hands`: Hands_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `segata`: Segata_01, `arm bres`: Arm Bres_01, `sidearm`: Sidearm_01, `flaps`: Flaps_01 |
 | **動作清單** | `MTW2_Fast_Arquebus` (`default`, `run`, `stand_a_idle`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`leg shields` (Leg Shields_01), `secondaryactive0` (Legionary Sword_01), `shieldactive0` (Legionary Shield_01), `shieldpassive0` (Legionary Shield_02), `primaryactive0` (arquebus_32), `equipment20` (powderbag_43)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legionary_equipmentgun.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`leg shields` (Leg Shields_01), `cloack` (Cloack_01), `secondaryactive0` (Legionary Sword_01), `shieldactive0` (Legionary Shield_01), `shieldpassive0` (Legionary Shield_02), `primaryactive0` (arquebus_32), `equipment20` (powderbag_43)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legionary_equipmentgun.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `115983a394150b20894b0a64643bc0860865037f09d6441164b6a82b2c4d0b22`<br>Diffuse: `df91ae151cc1a7c896ae9f77043e56f1d47faec6144a3d01d11dd18489ef2a4e`<br>Attachment: `df91ae151cc1a7c896ae9f77043e56f1d47faec6144a3d01d11dd18489ef2a4e`<br>Normal: `cb23d74c2e3eb6d9f23c9783fd2b1e1aefb5396f3feea5ef827ca19eb1468c55` |
 | **出處** | `testw@2.02.2`/auxilly_swordsmen(`england`), `testw@2.02.2`/auxilly_swordsmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/imperial/textures/eaui_tx.texture` |
-| **素體子網格** | `legs`: Legs 2, `body`: Body 5, `arms`: Arms 2-2 (+1), `boots`: Plane03, `gauntles`: Plane04, `helmet`: Helmet, `head`: Head_01 (+3), `plates`: Box03, `kkk`: Plane01, `koltsanaheade`: Head 6, `caimaforshield`: Caima |
+| **素體子網格** | `legs`: Legs 2, `body`: Body 5, `arms`: Arms 2-2 (+1), `boots`: Plane03, `gauntles`: Plane04, `helmet`: Helmet, `head`: Head_01 (+3), `plates`: Box03, `kkk`: Plane01, `koltsanaheade`: Head 6 |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive` (sword primary_29), `shield` (shield1, shield02)<br>配件貼圖：`unit_models/_Units/imperial/textures/eaui_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive` (sword primary_29), `shield` (shield1, shield02), `caimaforshield` (Caima)<br>配件貼圖：`unit_models/_Units/imperial/textures/eaui_tx.texture` |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `58cf2982001d79f91223f9caad3b27cbf123f91b5bdb8c6961764540b2c6c38e`<br>Diffuse: `8966348fd4d9b6e62fde3d0717c1d1e344ddf2ce99ce0ed00a7d1f18b95128a3`<br>Attachment: `8966348fd4d9b6e62fde3d0717c1d1e344ddf2ce99ce0ed00a7d1f18b95128a3`<br>Normal: `e1809d6c93920a8002a91c2d367b71a92968abff2f68c7346a0e46133117c421` |
 | **出處** | `testw@2.02.2`/elsweyr_peasant_throwers(`egypt`), `testw@2.02.2`/elsweyr_peasant_throwers(`slave`) |
 | **皮膚路徑** | `unit_models/_units/elsweyrs/textures/pe_tx.texture` |
-| **素體子網格** | `fingers`: hands_01 (+1), `legs`: Legs_tights, `head`: Tri B_N_Khajiit_M_Head_03 (+3), `body`: peasent_body_03 (+2), `tabard`: Tabard03, `hands`: Hands01 (+3), `tale`: Tale, `nadshield`: Plane01 (+1), `helmet`: Tyurban03 (+1) |
+| **素體子網格** | `fingers`: hands_01 (+1), `legs`: Legs_tights, `head`: Tri B_N_Khajiit_M_Head_03 (+3), `body`: peasent_body_03 (+2), `tabard`: Tabard03, `hands`: Hands01 (+3), `tale`: Tale, `helmet`: Tyurban03 (+1) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (Plane03), `primaryactive0` (Spear01), `secondaryactive0` (SpearSec)<br>配件貼圖：`unit_models/_Units/elsweyrs/textures/pe_tx.texture`, `unit_models/_Units/elsweyrs/textures/pet_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`nadshield` (Plane01, Plane02), `shield` (Plane03), `primaryactive0` (Spear01), `secondaryactive0` (SpearSec)<br>配件貼圖：`unit_models/_Units/elsweyrs/textures/pe_tx.texture`, `unit_models/_Units/elsweyrs/textures/pet_tx.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `58cf2982001d79f91223f9caad3b27cbf123f91b5bdb8c6961764540b2c6c38e`<br>Diffuse: `10559ed60b3626ec26d17d2e45d20fa449f82d7318c0c4c97b4fac8d468145c1`<br>Attachment: `10559ed60b3626ec26d17d2e45d20fa449f82d7318c0c4c97b4fac8d468145c1`<br>Normal: `e1809d6c93920a8002a91c2d367b71a92968abff2f68c7346a0e46133117c421` |
 | **出處** | `testw@2.02.2`/elsweyr_peasant_throwers(`turks`) |
 | **皮膚路徑** | `unit_models/_units/elsweyrs/textures/pet_tx.texture` |
-| **素體子網格** | `fingers`: hands_01 (+1), `legs`: Legs_tights, `head`: Tri B_N_Khajiit_M_Head_03 (+3), `body`: peasent_body_03 (+2), `tabard`: Tabard03, `hands`: Hands01 (+3), `tale`: Tale, `nadshield`: Plane01 (+1), `helmet`: Tyurban03 (+1) |
+| **素體子網格** | `fingers`: hands_01 (+1), `legs`: Legs_tights, `head`: Tri B_N_Khajiit_M_Head_03 (+3), `body`: peasent_body_03 (+2), `tabard`: Tabard03, `hands`: Hands01 (+3), `tale`: Tale, `helmet`: Tyurban03 (+1) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (Plane03), `primaryactive0` (Spear01), `secondaryactive0` (SpearSec)<br>配件貼圖：`unit_models/_Units/elsweyrs/textures/pe_tx.texture`, `unit_models/_Units/elsweyrs/textures/pet_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`nadshield` (Plane01, Plane02), `shield` (Plane03), `primaryactive0` (Spear01), `secondaryactive0` (SpearSec)<br>配件貼圖：`unit_models/_Units/elsweyrs/textures/pe_tx.texture`, `unit_models/_Units/elsweyrs/textures/pet_tx.texture` |
 
 ---

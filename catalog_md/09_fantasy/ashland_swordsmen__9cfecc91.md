@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `9cfecc91099b79534d054fabe0502c5c6f883fa39d715ab9ef1882afba99c751`<br>Diffuse: `8682ea8bfa77ecc6aaafa01821887f417af721c2d3a8ba6198914a7faa7f985e`<br>Attachment: `8682ea8bfa77ecc6aaafa01821887f417af721c2d3a8ba6198914a7faa7f985e`<br>Normal: `64ac87fc2b8447ee4ddba9dd419f1c95b053829a337258348cee28077e451942` |
 | **出處** | `testw@2.02.2`/ashland_swordsmen(`aztecs`), `testw@2.02.2`/ashland_swordsmen(`merc`), `testw@2.02.2`/ashland_swordsmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/danmer/textures/dm_tx.texture` |
-| **素體子網格** | `body`: ln_gothic_body_01, `arms`: ln_gothic_arms_03 (+3), `legs`: ln_gothic_legs_03 (+3), `boots`: Boots, `greaves 1`: Chitin_Greaves, `greaves 2`: Chitin_Greaves_01, `pauldron`: Chitin-Plates, `plates`: chitin_plate_armor, `bracers`: Bracers, `belt`: Belt, `head`: Tri B_N_Dark Elf_M_Head_02 (+3), `hair`: Tri B_N_Dark Elf_M_Hair_02 0 (+4), `nozny`: nozhny_z_mechom, `neck`: Object01, `helmet`: scarf_01 |
+| **素體子網格** | `body`: ln_gothic_body_01, `arms`: ln_gothic_arms_03 (+3), `legs`: ln_gothic_legs_03 (+3), `boots`: Boots, `greaves 1`: Chitin_Greaves, `greaves 2`: Chitin_Greaves_01, `pauldron`: Chitin-Plates, `plates`: chitin_plate_armor, `bracers`: Bracers, `belt`: Belt, `head`: Tri B_N_Dark Elf_M_Head_02 (+3), `hair`: Tri B_N_Dark Elf_M_Hair_02 0 (+4), `neck`: Object01, `helmet`: scarf_01 |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (Shield_01, Shield_02), `primaryactive0` (sword primary_01)<br>配件貼圖：`unit_models/_Units/danmer/textures/dm_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (Shield_01, Shield_02), `nozny` (nozhny_z_mechom), `primaryactive0` (sword primary_01)<br>配件貼圖：`unit_models/_Units/danmer/textures/dm_tx.texture` |
 
 ---

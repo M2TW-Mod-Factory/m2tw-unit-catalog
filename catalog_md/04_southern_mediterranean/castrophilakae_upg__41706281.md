@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `41706281c17e4150ccfa8cc7cc74a0bb21753b34cb45e6e0262adcf958ebd0a6`<br>Diffuse: `26015cfeb301c1bb4214b39343f528b8f2eca538a8f69946ae3a5c4dda49ce82`<br>Attachment: `c1938f9119834244af32f2899bda7f0d7206dd06b15028130faa472e3cb8959f`<br>Normal: `86855a81d3773eb1920593ce62d2011f42c19f6b75de252ecdd4d15893e91740` |
 | **出處** | `roc_lma_ix@1.0`/castrophilakae_upg(`byzantium`), `roc_lma_ix@1.0`/castrophilakae_upg(`slave`), `rocss_m2ex@1.00`/castrophilakae_upg(`byzantium`), `rocss_m2ex@1.00`/castrophilakae_upg(`slave`), `rocss_uno@1.0`/castrophilakae_upg(`byzantium`), `rocss_uno@1.0`/castrophilakae_upg(`slave`) |
 | **皮膚路徑** | `unit_models/_units/byzantium/textures/menaulatoi_pikemen.texture` |
-| **素體子網格** | `head`: head01 (+4), `neck`: Neck_02, `legs`: legs_01 (+2), `scabard`: scabard_01 (+3), `helmet`: Helmet_01 (+5), `belt`: belt_02, `body`: Body_01 (+2) |
+| **素體子網格** | `head`: head01 (+4), `neck`: Neck_02, `legs`: legs_01 (+2), `helmet`: Helmet_01 (+5), `belt`: belt_02, `body`: Body_01 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (Shield_070, Shield_07, Shield_06, Shield_05, Shield_04, Shield_03, Shield_02, Shield_01), `sword` (sword02, sword01)<br>配件貼圖：`unit_models/_Units/rocm/textures/castrophilakae_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`scabard` (scabard_01, scabard_02, scabard_03, scabard_04), `shield` (Shield_070, Shield_07, Shield_06, Shield_05, Shield_04, Shield_03, Shield_02, Shield_01), `sword` (sword02, sword01)<br>配件貼圖：`unit_models/_Units/rocm/textures/castrophilakae_att.texture` |
 
 ---

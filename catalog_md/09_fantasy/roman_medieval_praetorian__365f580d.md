@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `365f580d242998de1fb62a8c7360998a04e164bd5ed0789d2ae03d252701a521`<br>Diffuse: `900696166a4de22088e6b9ccee31d9a4723ccaa679f0062527bf03b6590fc75c`<br>Attachment: `8bf5ca79b9d7987ba44497793b8f472dda76db22ca591bf132602981c07f4463`<br>Normal: `e9fa2893ddf42a8b5488f1cb01b3cf41b0415cf31a05037179cdeddb918d402d` |
 | **出處** | `thera@4.0`/roman_medieval_praetorian(`slave`), `thera@4.0`/roman_medieval_praetorian(`venice`) |
 | **皮膚路徑** | `unit_models/_units/roman/textures/roman_medieval_praetorian.texture` |
-| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `segata`: Segata_01, `sidearm`: Sidearm_01, `flaps`: Flaps_01, `cloack`: Cloack_01 |
+| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `segata`: Segata_01, `sidearm`: Sidearm_01, `flaps`: Flaps_01 |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Testudo` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 153 項)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`leg shields` (Leg Shields_01), `scabbard` (Scabbard_01), `primaryactive0` (Legionary Pilum_01), `secondaryactive0` (Legionary Sword_01), `shield0` (Legionary Shield_01)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legionary_equipmentgun.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`leg shields` (Leg Shields_01), `scabbard` (Scabbard_01), `cloack` (Cloack_01), `primaryactive0` (Legionary Pilum_01), `secondaryactive0` (Legionary Sword_01), `shield0` (Legionary Shield_01)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legionary_equipmentgun.texture` |
 
 ---

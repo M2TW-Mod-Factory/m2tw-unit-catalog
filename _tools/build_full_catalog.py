@@ -138,6 +138,9 @@ _EXTRA_EXCLUDE_GRP_PREFIXES = (
     "pole",
     "stirrup",
     "saddle",
+    "cloack",
+    "scabard",
+    "primarryactive",
 )
 _STRUCTURAL_KEEP_KEYWORDS = (
     "teeth",

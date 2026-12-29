@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `83253e41b30c43067625093dd2557af57405195c6bc71badf371855ed7a84bd3`<br>Diffuse: `19aad94cb439f63daa01bc3bd46e2d0e4e0c72670957e36e291223d818379b8e`<br>Attachment: `19aad94cb439f63daa01bc3bd46e2d0e4e0c72670957e36e291223d818379b8e`<br>Normal: `87f4ce189a2d60f51c3ee86bf23a5befe82d7dba2e1e918a349e085675dc5858` |
 | **出處** | `testw@2.02.2`/empire_billmen(`england`), `testw@2.02.2`/empire_billmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/imperial/textures/es_tx.texture` |
-| **素體子網格** | `legs`: Legs 2, `body`: Body 5, `arms`: Arms 2-2 (+1), `boots`: Plane03, `gauntles`: Plane04, `helmet`: Helmet, `head`: Head_01 (+3), `koltsanaheade`: Head 6, `iubka`: Box05, `caimaforshield`: Caima |
+| **素體子網格** | `legs`: Legs 2, `body`: Body 5, `arms`: Arms 2-2 (+1), `boots`: Plane03, `gauntles`: Plane04, `helmet`: Helmet, `head`: Head_01 (+3), `koltsanaheade`: Head 6, `iubka`: Box05 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 167 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield1, shield02, shield03), `primaryactive` (sword primary_29)<br>配件貼圖：`unit_models/_Units/imperial/textures/es_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield1, shield02, shield03), `caimaforshield` (Caima), `primaryactive` (sword primary_29)<br>配件貼圖：`unit_models/_Units/imperial/textures/es_tx.texture` |
 
 ---

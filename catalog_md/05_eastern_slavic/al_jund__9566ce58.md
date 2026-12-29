@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `9566ce58a926f2d727e374b45b0638a31d77227ac39d8d9e23c18d08076cb204`<br>Diffuse: `b5cf0e52bc0bb274287e8d8f3e416ba755acd799c69f7e0dbbf94022b5d2b81f`<br>Attachment: `bfd3cef65ce460c0747fba96a265366bd91cb5423a9652df0d4ab2b841dff0ac`<br>Normal: `1fece13685932f585736d1a438758658f842717638c6a2b9808a12b41a16a48c` |
 | **出處** | `broken_crescent_kingdoms@2.4`/al_jund(`merc`), `broken_crescent_kingdoms@2.4`/al_jund(`normans`), `broken_crescent_kingdoms@2.4`/al_jund(`slave`) |
 | **皮膚路徑** | `unit_models/_units/bahrain/textures/al_jund_bahrain.texture` |
-| **素體子網格** | `body`: body_01  (+2), `legs`: Legs_01 , `hands`: gloves_01 , `head`: islamic_head1 (+4), `helmet`: helmet_05 (+7), `strap_scbrd`: strap |
+| **素體子網格** | `body`: body_01  (+2), `legs`: Legs_01 , `hands`: gloves_01 , `head`: islamic_head1 (+4), `helmet`: helmet_05 (+7) |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbards` (scabb2 ), `primaryactive0` (kltr_arab_sword_01), `shield0` (conical_back_1 , conical_back_2 , conical_back_3 , conical_back_4 , conical_back_5 , conical_back_6 ), `knife` (Knife_01 , Knife_02 )<br>配件貼圖：`unit_models/_Units/bahrain/textures/Final bahrain_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`scabbards` (scabb2 ), `strap_scbrd` (strap), `primaryactive0` (kltr_arab_sword_01), `shield0` (conical_back_1 , conical_back_2 , conical_back_3 , conical_back_4 , conical_back_5 , conical_back_6 ), `knife` (Knife_01 , Knife_02 )<br>配件貼圖：`unit_models/_Units/bahrain/textures/Final bahrain_diff.texture` |
 
 ---

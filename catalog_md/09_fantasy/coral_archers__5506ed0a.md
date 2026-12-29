@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `5506ed0ac4be3e577e34179cf269a51fb6a5c88e8bd23053b30112af7998858c`<br>Diffuse: `11fee47ef85a1a8160a32826e0f8490a9d9747ef7f6ba191d4da48d5f6782fb0`<br>Attachment: `dbb8870a81de17232da93b7fe980a8a9fd666c4d7aa9007bb1deec0012bf8941`<br>Normal: `b66cc8bdddf810e5abbfc8f79f640ad21feb24c4f69bce9b7b9026b577c5bb63` |
 | **出處** | `hyrule@4.7`/coral_archers(`lanayru`), `hyrule@4.7`/coral_archers(`majora`), `hyrule@4.7`/coral_archers(`slave`), `hyrule@4.7`/mounted_coral_archers(`lanayru`), `hyrule@4.7`/mounted_coral_archers(`majora`), `hyrule@4.7`/mounted_coral_archers(`slave`) |
 | **皮膚路徑** | `unit_models/_units/lanayru/textures/lan_main1.texture` |
-| **素體子網格** | `arms`: shirt_01, `dress`: dress_01, `body`: body_01 (+1), `legs`: belt_01 (+1), `head`: eyes_01 (+2), `helmet`: ear_01 (+2), `bow`: weap_01, `cape`: cape_01, `pauldron`: pauld_01 |
+| **素體子網格** | `arms`: shirt_01, `dress`: dress_01, `body`: body_01 (+1), `legs`: belt_01 (+1), `head`: eyes_01 (+2), `helmet`: ear_01 (+2), `cape`: cape_01, `pauldron`: pauld_01 |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：無<br>配件貼圖：`unit_models/_Units/lanayru/textures/lan_main2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bow` (weap_01)<br>配件貼圖：`unit_models/_Units/lanayru/textures/lan_main2.texture` |
 
 ---

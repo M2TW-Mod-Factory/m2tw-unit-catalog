@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `8ae2361928344fd6e684b4db3b65dff083e040ff1e184d457785f29fea65e1b6`<br>Diffuse: `140247bba842d64b2b522f76cef7a9ab72bf7d6eb3ef8da9ae220c1728674667`<br>Attachment: `140247bba842d64b2b522f76cef7a9ab72bf7d6eb3ef8da9ae220c1728674667`<br>Normal: `33224e00f9ae0bfb5603972b27796d94b20791b9daaf62d75c467e089c0ea402` |
 | **出處** | `testw@2.02.2`/dreamers(`portugal`), `testw@2.02.2`/dreamers(`slave`) |
 | **皮膚路徑** | `unit_models/_units/dagoth/textures/dr_tx.texture` |
-| **素體子網格** | `body`: ln_gothic_body_01, `arms`: ln_gothic_arms_03 (+3), `legs`: ln_gothic_legs_03 (+3), `boots`: Boots, `greaves 1`: Chitin_Greaves, `greaves 2`: Chitin_Greaves_01, `pauldron`: Chitin-Plates, `plates`: chitin_plate_armor, `bracers`: Bracers, `belt`: Belt, `head`: Tri B_N_Dark Elf_M_Head_02 (+3), `hair`: Tri B_N_Dark Elf_M_Hair_02 0 (+4), `nozny`: nozhny_z_mechom, `scarf`: scarf_01 (+1), `neck`: Object01 |
+| **素體子網格** | `body`: ln_gothic_body_01, `arms`: ln_gothic_arms_03 (+3), `legs`: ln_gothic_legs_03 (+3), `boots`: Boots, `greaves 1`: Chitin_Greaves, `greaves 2`: Chitin_Greaves_01, `pauldron`: Chitin-Plates, `plates`: chitin_plate_armor, `bracers`: Bracers, `belt`: Belt, `head`: Tri B_N_Dark Elf_M_Head_02 (+3), `hair`: Tri B_N_Dark Elf_M_Hair_02 0 (+4), `scarf`: scarf_01 (+1), `neck`: Object01 |
 | **動作清單** | `MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (Shield_01, Shield_02), `primaryactive` (sword primary_01)<br>配件貼圖：`unit_models/_Units/dagoth/textures/dr_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (Shield_01, Shield_02), `nozny` (nozhny_z_mechom), `primaryactive` (sword primary_01)<br>配件貼圖：`unit_models/_Units/dagoth/textures/dr_tx.texture` |
 
 ---

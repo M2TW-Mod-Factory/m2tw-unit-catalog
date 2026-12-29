@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `3861f1ef94b59cb6a2d7669193c2f163f63127b5da432088d403154e6541c046`<br>Diffuse: `19b02c8fc9e827f2478edd717e8f67cab91c994269f6f60846df4e8affc3c5fc`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `e9d54077715d8182249b35bb72cece4d3f6e25a201eaee8eb4f257a686b4b627` |
 | **出處** | `1648_thirty_years_of_war@2.0`/grenadiere(`denmark`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug2_denmark.texture` |
-| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_light_01 (+1), `helmet`: rn_half_plate_helmet_02 (+1), `bandolier_01`: bandolier_01, `bandolier_02`: bandolier_02, `reserve_01`: Reserve_01, `reserve_02`: Reserve_02, `reserve_03`: Reserve_03, `body`: Body_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_light_01 (+1), `helmet`: rn_half_plate_helmet_02 (+1), `reserve_01`: Reserve_01, `reserve_02`: Reserve_02, `reserve_03`: Reserve_03, `body`: Body_01 (+2) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary_01), `sword` (sword_base), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary_01), `sword` (sword_base), `bandolier_01` (bandolier_01), `bandolier_02` (bandolier_02), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `3861f1ef94b59cb6a2d7669193c2f163f63127b5da432088d403154e6541c046`<br>Diffuse: `1ce98cb4d4e6defdfc396bc0f584c29445f807adb42bb171f28637ce49eebbf7`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `e9d54077715d8182249b35bb72cece4d3f6e25a201eaee8eb4f257a686b4b627` |
 | **出處** | `1648_thirty_years_of_war@2.0`/grenadiere(`england`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug2_england.texture` |
-| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_light_01 (+1), `helmet`: rn_half_plate_helmet_02 (+1), `bandolier_01`: bandolier_01, `bandolier_02`: bandolier_02, `reserve_01`: Reserve_01, `reserve_02`: Reserve_02, `reserve_03`: Reserve_03, `body`: Body_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_light_01 (+1), `helmet`: rn_half_plate_helmet_02 (+1), `reserve_01`: Reserve_01, `reserve_02`: Reserve_02, `reserve_03`: Reserve_03, `body`: Body_01 (+2) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary_01), `sword` (sword_base), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary_01), `sword` (sword_base), `bandolier_01` (bandolier_01), `bandolier_02` (bandolier_02), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `3861f1ef94b59cb6a2d7669193c2f163f63127b5da432088d403154e6541c046`<br>Diffuse: `ddd0ad2b3b32f995fd395ccd9ee914e95ff55c8e3ecc53e292d3960f2cd31242`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `e9d54077715d8182249b35bb72cece4d3f6e25a201eaee8eb4f257a686b4b627` |
 | **出處** | `1648_thirty_years_of_war@2.0`/grenadiere(`france`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug2_france.texture` |
-| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_light_01 (+1), `helmet`: rn_half_plate_helmet_02 (+1), `bandolier_01`: bandolier_01, `bandolier_02`: bandolier_02, `reserve_01`: Reserve_01, `reserve_02`: Reserve_02, `reserve_03`: Reserve_03, `body`: Body_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_light_01 (+1), `helmet`: rn_half_plate_helmet_02 (+1), `reserve_01`: Reserve_01, `reserve_02`: Reserve_02, `reserve_03`: Reserve_03, `body`: Body_01 (+2) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary_01), `sword` (sword_base), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary_01), `sword` (sword_base), `bandolier_01` (bandolier_01), `bandolier_02` (bandolier_02), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `3861f1ef94b59cb6a2d7669193c2f163f63127b5da432088d403154e6541c046`<br>Diffuse: `a0ab724c37559d396a458be2eee90f4e541d73a5c7b8b4252848a69a307e37e5`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `e9d54077715d8182249b35bb72cece4d3f6e25a201eaee8eb4f257a686b4b627` |
 | **出處** | `1648_thirty_years_of_war@2.0`/grenadiere(`hre`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug2_hre.texture` |
-| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_light_01 (+1), `helmet`: rn_half_plate_helmet_02 (+1), `bandolier_01`: bandolier_01, `bandolier_02`: bandolier_02, `reserve_01`: Reserve_01, `reserve_02`: Reserve_02, `reserve_03`: Reserve_03, `body`: Body_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_light_01 (+1), `helmet`: rn_half_plate_helmet_02 (+1), `reserve_01`: Reserve_01, `reserve_02`: Reserve_02, `reserve_03`: Reserve_03, `body`: Body_01 (+2) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary_01), `sword` (sword_base), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary_01), `sword` (sword_base), `bandolier_01` (bandolier_01), `bandolier_02` (bandolier_02), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `3861f1ef94b59cb6a2d7669193c2f163f63127b5da432088d403154e6541c046`<br>Diffuse: `9348d4a4f0b107415c8dafbba5158a68d4bf8b37bf768d03e127420b96a1097b`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `e9d54077715d8182249b35bb72cece4d3f6e25a201eaee8eb4f257a686b4b627` |
 | **出處** | `1648_thirty_years_of_war@2.0`/grenadiere(`normans`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug2_normans.texture` |
-| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_light_01 (+1), `helmet`: rn_half_plate_helmet_02 (+1), `bandolier_01`: bandolier_01, `bandolier_02`: bandolier_02, `reserve_01`: Reserve_01, `reserve_02`: Reserve_02, `reserve_03`: Reserve_03, `body`: Body_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_light_01 (+1), `helmet`: rn_half_plate_helmet_02 (+1), `reserve_01`: Reserve_01, `reserve_02`: Reserve_02, `reserve_03`: Reserve_03, `body`: Body_01 (+2) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary_01), `sword` (sword_base), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary_01), `sword` (sword_base), `bandolier_01` (bandolier_01), `bandolier_02` (bandolier_02), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `3861f1ef94b59cb6a2d7669193c2f163f63127b5da432088d403154e6541c046`<br>Diffuse: `af98787e79f86210cdc9c97279dbb394b9800acf2a358549f8ba90e590c7de3f`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `e9d54077715d8182249b35bb72cece4d3f6e25a201eaee8eb4f257a686b4b627` |
 | **出處** | `1648_thirty_years_of_war@2.0`/grenadiere(`saxons`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug2_saxons.texture` |
-| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_light_01 (+1), `helmet`: rn_half_plate_helmet_02 (+1), `bandolier_01`: bandolier_01, `bandolier_02`: bandolier_02, `reserve_01`: Reserve_01, `reserve_02`: Reserve_02, `reserve_03`: Reserve_03, `body`: Body_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_light_01 (+1), `helmet`: rn_half_plate_helmet_02 (+1), `reserve_01`: Reserve_01, `reserve_02`: Reserve_02, `reserve_03`: Reserve_03, `body`: Body_01 (+2) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary_01), `sword` (sword_base), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary_01), `sword` (sword_base), `bandolier_01` (bandolier_01), `bandolier_02` (bandolier_02), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -149,8 +149,8 @@
 | **精準資產 SHA256** | Mesh: `3861f1ef94b59cb6a2d7669193c2f163f63127b5da432088d403154e6541c046`<br>Diffuse: `4939007d0e6e7b9d211ab59d10dc96df7437a460f823a6e2e2e011e15c57a4ae`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `e9d54077715d8182249b35bb72cece4d3f6e25a201eaee8eb4f257a686b4b627` |
 | **出處** | `1648_thirty_years_of_war@2.0`/grenadiere(`scotland`) |
 | **皮膚路徑** | `unit_models/_units/1648_crew/textures/1648_crew_ug2_scotland.texture` |
-| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_light_01 (+1), `helmet`: rn_half_plate_helmet_02 (+1), `bandolier_01`: bandolier_01, `bandolier_02`: bandolier_02, `reserve_01`: Reserve_01, `reserve_02`: Reserve_02, `reserve_03`: Reserve_03, `body`: Body_01 (+2) |
+| **素體子網格** | `head`: head_01 (+4), `legs`: Legs_light_01 (+1), `helmet`: rn_half_plate_helmet_02 (+1), `reserve_01`: Reserve_01, `reserve_02`: Reserve_02, `reserve_03`: Reserve_03, `body`: Body_01 (+2) |
 | **動作清單** | `MTW2_Fast_Javelin` (`default`, `run`)<br>`MTW2_Non_Shield_Fast` (`default`, `run`)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary_01), `sword` (sword_base), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary_01), `sword` (sword_base), `bandolier_01` (bandolier_01), `bandolier_02` (bandolier_02), `primaryactive0` (nahptha bomb_43)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---

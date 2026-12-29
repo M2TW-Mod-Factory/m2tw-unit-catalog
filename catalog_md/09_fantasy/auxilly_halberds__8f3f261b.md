@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `8f3f261be2a5967a197b80e0ad8e5c7335bdf4e0e7d77286e1bf1e74630d3de0`<br>Diffuse: `df91ae151cc1a7c896ae9f77043e56f1d47faec6144a3d01d11dd18489ef2a4e`<br>Attachment: `df91ae151cc1a7c896ae9f77043e56f1d47faec6144a3d01d11dd18489ef2a4e`<br>Normal: `cb23d74c2e3eb6d9f23c9783fd2b1e1aefb5396f3feea5ef827ca19eb1468c55` |
 | **出處** | `testw@2.02.2`/auxilly_halberds(`england`), `testw@2.02.2`/auxilly_halberds(`slave`) |
 | **皮膚路徑** | `unit_models/_units/imperial/textures/eaui_tx.texture` |
-| **素體子網格** | `legs`: Legs 2, `body`: Body 5, `arms`: Arms 2-2 (+1), `boots`: Plane03, `gauntles`: Plane04, `helmet`: Helmet, `head`: Head_01 (+3), `plates`: Box03, `kkk`: Plane01, `koltsanaheade`: Head 6, `caimaforshield`: Caima |
+| **素體子網格** | `legs`: Legs 2, `body`: Body 5, `arms`: Arms 2-2 (+1), `boots`: Plane03, `gauntles`: Plane04, `helmet`: Helmet, `head`: Head_01 (+3), `plates`: Box03, `kkk`: Plane01, `koltsanaheade`: Head 6 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 167 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield1, shield02), `primaryactive` (sword primary_29)<br>配件貼圖：`unit_models/_Units/imperial/textures/eaui_tx.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield1, shield02), `caimaforshield` (Caima), `primaryactive` (sword primary_29)<br>配件貼圖：`unit_models/_Units/imperial/textures/eaui_tx.texture` |
 
 ---

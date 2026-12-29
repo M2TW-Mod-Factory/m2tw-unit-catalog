@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `8b56a59a1821c5f63b564094f6daeafc2655cbf5b2d69c959906ccb0ebb53467`<br>Diffuse: `1223a403686b88f509619cdb3fd6b25b8aaa748b65fce8578a84fba2946a8400`<br>Attachment: `dba1eb5d4996138c9a2401c1f6fb77209506ed4a14323735d430c1efe2e2fa81`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/drummer_hat(`hungary`), `1648_thirty_years_of_war@2.0`/drummer_helm(`hungary`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_hungary.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `bandolier_02`: bandolier_02, `kloeppel_r`: kloeppel_R, `kloeppel_l`: kloeppel_L, `trommel`: trommel_01, `attachment`: handbag_01, `hats`: hat_03 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `kloeppel_r`: kloeppel_R, `kloeppel_l`: kloeppel_L, `trommel`: trommel_01, `attachment`: handbag_01, `hats`: hat_03 |
 | **動作清單** | `MTW2_Drummer` (`default`, `walk`)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success`, `eager_attack_centre_mid_a_push_fail`, `eager_attack_centre_mid_a_push_success` 等 28 項)<br>`MTW2_Drummer_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary), `sword_base` (sword_base_sec)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `secondaryactive0` (sword_secondary), `sword_base` (sword_base_sec)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `8b56a59a1821c5f63b564094f6daeafc2655cbf5b2d69c959906ccb0ebb53467`<br>Diffuse: `e34d57834224cc877606c04264dca7f1d7b86f154b77a50d25ff976398771d7e`<br>Attachment: `d38d9e0f52dde4e6698101530dfab5fc94a1236b38f310625a2241659fef007a`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/drummer_hat(`poland`), `1648_thirty_years_of_war@2.0`/drummer_helm(`poland`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_poland.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `bandolier_02`: bandolier_02, `kloeppel_r`: kloeppel_R, `kloeppel_l`: kloeppel_L, `trommel`: trommel_01, `attachment`: handbag_01, `hats`: hat_03 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `kloeppel_r`: kloeppel_R, `kloeppel_l`: kloeppel_L, `trommel`: trommel_01, `attachment`: handbag_01, `hats`: hat_03 |
 | **動作清單** | `MTW2_Drummer` (`default`, `walk`)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success`, `eager_attack_centre_mid_a_push_fail`, `eager_attack_centre_mid_a_push_success` 等 28 項)<br>`MTW2_Drummer_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary), `sword_base` (sword_base_sec)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `secondaryactive0` (sword_secondary), `sword_base` (sword_base_sec)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---
 
@@ -56,8 +56,8 @@
 | **精準資產 SHA256** | Mesh: `8b56a59a1821c5f63b564094f6daeafc2655cbf5b2d69c959906ccb0ebb53467`<br>Diffuse: `a627826cee6aeebbe4a2e2b42dea3c570640e205fb815e8c125b118142c3211a`<br>Attachment: `4042ae6f211ec9985fa973150c341d40c73a0ff44ec253763773f28d0fedf21a`<br>Normal: `a7e52f57b6716e04d0821a146c9b7fca4658599522d565f1af7d2ccd362d011e` |
 | **出處** | `1648_thirty_years_of_war@2.0`/drummer_hat(`russia`), `1648_thirty_years_of_war@2.0`/drummer_helm(`russia`) |
 | **皮膚路徑** | `unit_models/officers/textures/trommler_russia.texture` |
-| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `bandolier_02`: bandolier_02, `kloeppel_r`: kloeppel_R, `kloeppel_l`: kloeppel_L, `trommel`: trommel_01, `attachment`: handbag_01, `hats`: hat_03 |
+| **素體子網格** | `head`: head_01, `body`: Body_01, `legs`: Legs_01, `kloeppel_r`: kloeppel_R, `kloeppel_l`: kloeppel_L, `trommel`: trommel_01, `attachment`: handbag_01, `hats`: hat_03 |
 | **動作清單** | `MTW2_Drummer` (`default`, `walk`)<br>`MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success`, `eager_attack_centre_mid_a_push_fail`, `eager_attack_centre_mid_a_push_success` 等 28 項)<br>`MTW2_Drummer_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword_secondary), `sword_base` (sword_base_sec)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bandolier_02` (bandolier_02), `secondaryactive0` (sword_secondary), `sword_base` (sword_base_sec)<br>配件貼圖：`unit_models/AttachmentSets/flagger_england.texture`, `unit_models/AttachmentSets/flagger_france.texture`, `unit_models/AttachmentSets/flagger_spain.texture`, `unit_models/AttachmentSets/flagger_milan.texture`, `unit_models/AttachmentSets/flagger_russia.texture` |
 
 ---

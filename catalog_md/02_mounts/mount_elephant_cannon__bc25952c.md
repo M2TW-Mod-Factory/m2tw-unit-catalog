@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `bc25952cb431542ddf7e03faaf1c457ae1c2cd4372a539f05ba6ac22a1ff13af`<br>Diffuse: `495213690edd5024259beafdd306d376f90d6ee97ef25b2b75c25057d7e7f657`<br>Normal: `8f90a6e16a4fd2a2810c9a50421cde5c0a49201096e6a6db0db78117730065f4` |
 | **出處** | `hansoul_totalwar@1.0`/mount_elephant_cannon(`aztecs`), `hansoul_totalwar@1.0`/mount_elephant_cannon(`hre`), `hansoul_totalwar@1.0`/mount_elephant_cannon(`merc`), `hansoul_totalwar@1.0`/mount_elephant_cannon(`normans`) |
 | **皮膚路徑** | `unit_models/mounts/elephant/textures/elephant.texture` |
-| **素體子網格** | `body`: Elephant_01, `steuer`: Steuer01, `baskets`: Basketgeruest, `stangen`: Stangen01, `tusks`: Tusks01, `strapings`: strapings01, `basketsd`: Baskets04, `basketsc`: Baskets03, `basketsb`: Baskets02, `basketsa`: Baskets01 |
+| **素體子網格** | `body`: Elephant_01, `steuer`: Steuer01, `baskets`: Basketgeruest, `stangen`: Stangen01, `tusks`: Tusks01, `basketsd`: Baskets04, `basketsc`: Baskets03, `basketsb`: Baskets02, `basketsa`: Baskets01 |
 | **動作清單** | `fs_african_elephant` (`attack_mid_centre_1`, `attack_mid_high_1`, `attack_mid_low_1`, `charge`, `charge_attack`, `default`, `die_backward_1`, `die_forward_1` 等 31 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`legspikes` (Leg_spikes01, Duplicate00), `tuskspikes` (Tusk_spikes01)<br>配件貼圖：無 |
+| **武裝清單（已隱藏）** | Mesh 內建：`legspikes` (Leg_spikes01, Duplicate00), `tuskspikes` (Tusk_spikes01), `strapings` (strapings01)<br>配件貼圖：無 |
 
 ---

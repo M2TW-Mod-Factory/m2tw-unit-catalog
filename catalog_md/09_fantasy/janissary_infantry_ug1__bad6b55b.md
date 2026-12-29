@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `bad6b55ba328713c52f4be99e7f9af54e077736be3d54a4b8ada3c34b6a1c017`<br>Diffuse: `f9bc62e5ab65f35ca1461e606e146165c0a2eabcd0dc9232a736cb43510e9be3`<br>Attachment: `428eae66448bcc2695febd519008b36f1b926f7aa9c71867b2454d931f536829`<br>Normal: `bd5186f7a65b930b1adf2513af793535f1ff696e0accca103dc93bdb76203a7d` |
 | **出處** | `thera@4.0`/janissary_infantry_ug1(`merc`), `thera@4.0`/janissary_infantry_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/me_mail_plate_hvy_mplate/textures/me_mail_plate_chain_mail_egypt.texture` |
-| **素體子網格** | `body`: me_mail_plate_body_01 (+2), `helmet`: helmet_02 (+1), `arms`: me_mail_plate_arms_01 (+2), `legs`: me_mail_plate_legs_01 (+2), `head`: head_03, `sword`: Regroup01, `alien`: Alien, `eyes`: Eyes |
+| **素體子網格** | `body`: me_mail_plate_body_01 (+2), `helmet`: helmet_02 (+1), `arms`: me_mail_plate_arms_01 (+2), `legs`: me_mail_plate_legs_01 (+2), `head`: head_03, `alien`: Alien, `eyes`: Eyes |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Aspis_01)<br>配件貼圖：`unit_models/AttachmentSets/hoplite_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Aspis_01), `sword` (Regroup01)<br>配件貼圖：`unit_models/AttachmentSets/hoplite_diff.texture` |
 
 ---

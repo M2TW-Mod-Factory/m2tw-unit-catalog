@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `ffdfc280e8d333e76b0172a1a88ffac20fea78f82e6baa04e06f80e43546e082`<br>Diffuse: `1eb02b4e2d9c8dd8b2b1aff38fb61075436fde2b9a4afaed79a340ebf48e967b`<br>Attachment: `0e88ec4b96867faf4bc8cea1705888fb75f61bb7d427609faa36f7efb3e01158`<br>Normal: `88201532f22e3ee3b8f687c7714dbf63907d3d2aa92de0aac21863fb4645c60e` |
 | **出處** | `fall_of_constantinople@2.0.13`/serragenti(`florence`), `fall_of_constantinople@2.0.13`/serragenti(`genoa`), `fall_of_constantinople@2.0.13`/serragenti(`milan`), `fall_of_constantinople@2.0.13`/serragenti(`papal_states`), `fall_of_constantinople@2.0.13`/serragenti(`slave`), `fall_of_constantinople@2.0.13`/serragenti(`venice`) |
 | **皮膚路徑** | `unit_models/_units/italians/textures/serragenti.texture` |
-| **素體子網格** | `arms`: Arms_01, `body`: body_med1 (+3), `head`: Head_01 (+4), `facialhair`: facialhair_03 (+2), `straps`: Straps_01, `legs`: Legs_01 (+1), `feet`: Feet_01 |
+| **素體子網格** | `arms`: Arms_01, `body`: body_med1 (+3), `head`: Head_01 (+4), `facialhair`: facialhair_03 (+2), `legs`: Legs_01 (+1), `feet`: Feet_01 |
 | **動作清單** | `MTW2_2H_Poleaxe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (Scabbard_Falchion, Scabbard_Falchion_02), `primaryactive0` (poleaxe_01, maul, guisarm)<br>配件貼圖：`unit_models/_units/italians/attachments/serragenti_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (Straps_01), `scabbard` (Scabbard_Falchion, Scabbard_Falchion_02), `primaryactive0` (poleaxe_01, maul, guisarm)<br>配件貼圖：`unit_models/_units/italians/attachments/serragenti_att.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `ffdfc280e8d333e76b0172a1a88ffac20fea78f82e6baa04e06f80e43546e082`<br>Diffuse: `1eb02b4e2d9c8dd8b2b1aff38fb61075436fde2b9a4afaed79a340ebf48e967b`<br>Attachment: `2b35c75ed7de6fee4b547cb683c70673fb3e490daacd39cf907e26b7eeedb906`<br>Normal: `88201532f22e3ee3b8f687c7714dbf63907d3d2aa92de0aac21863fb4645c60e` |
 | **出處** | `roc_lma_ix@1.0`/serragenti(`jerusalem`), `roc_lma_ix@1.0`/serragenti(`milan`), `roc_lma_ix@1.0`/serragenti(`papal_states`), `roc_lma_ix@1.0`/serragenti(`sicily`), `roc_lma_ix@1.0`/serragenti(`slave`), `roc_lma_ix@1.0`/serragenti(`venice`) ...（共 29 處） |
 | **皮膚路徑** | `unit_models/_units/italians/textures/serragenti.texture` |
-| **素體子網格** | `arms`: Arms_01, `body`: body_med1 (+3), `head`: Head_01 (+4), `facialhair`: facialhair_03 (+2), `straps`: Straps_01, `legs`: Legs_01 (+1), `feet`: Feet_01 |
+| **素體子網格** | `arms`: Arms_01, `body`: body_med1 (+3), `head`: Head_01 (+4), `facialhair`: facialhair_03 (+2), `legs`: Legs_01 (+1), `feet`: Feet_01 |
 | **動作清單** | `MTW2_2H_Poleaxe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready` 等 164 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (Scabbard_Falchion, Scabbard_Falchion_02), `primaryactive0` (poleaxe_01, maul, guisarm)<br>配件貼圖：`unit_models/_units/italians/attachments/serragenti_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (Straps_01), `scabbard` (Scabbard_Falchion, Scabbard_Falchion_02), `primaryactive0` (poleaxe_01, maul, guisarm)<br>配件貼圖：`unit_models/_units/italians/attachments/serragenti_att.texture` |
 
 ---

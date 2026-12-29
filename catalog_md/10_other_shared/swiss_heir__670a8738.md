@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `670a87386de2c5cae4942ccd7ec62ade4a9c711462ae5e95a54147a0bf9d62f8`<br>Diffuse: `17ace5f2cc86e7456ba2c9403a617c7b84aa278081123edfe1f6dbd26f34a13c`<br>Attachment: `efa24a7ad8e2cd5ff7a1c38f0e7590eb87e3ded307fb5d10e08deb3e84ef37f8`<br>Normal: `b236da8bcc0fda694356fe91afe539bd80d1a1ad3999ee64a0416732abe9768c` |
 | **出處** | `fall_of_constantinople@2.0.13`/swiss_heir(`switzerland`), `tsardoms@3.0.15`/swiss_heir(`switzerland`) |
 | **皮膚路徑** | `unit_models/_units/swiss/textures/swiss_heir.texture` |
-| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `belt`: belt_01, `body`: Body_03, `straps`: straps1, `hat`: helm_9, `helmet`: helmet1, `head`: head1 |
+| **素體子網格** | `hands`: Hands_01, `gloves`: Gloves_01, `belt`: belt_01, `body`: Body_03, `hat`: helm_9, `helmet`: helmet1, `head`: head1 |
 | **動作清單** | `MTW2_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_Elephant_Crew` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `attack_missile_reload_extended` 等 199 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (pavese-1), `primaryactive0` (Warhammer_01)<br>配件貼圖：`unit_models/_Units/swiss/textures/swiss_crossbowmen_ug2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`straps` (straps1), `shield` (pavese-1), `primaryactive0` (Warhammer_01)<br>配件貼圖：`unit_models/_Units/swiss/textures/swiss_crossbowmen_ug2.texture` |
 
 ---

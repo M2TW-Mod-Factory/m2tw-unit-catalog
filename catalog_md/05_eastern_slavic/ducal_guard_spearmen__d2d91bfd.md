@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `d2d91bfdfa604f2b6e67b10efaa5fa2d8d75a1690b73ef1969b1aaeceafd16ae`<br>Diffuse: `357ff8e2f126159cf87d40562ae91035882f5148fa377cc836327dfc29741e81`<br>Attachment: `df43c2436aace1b8e445b8263b5d06190f729756e9475a975c9bd8875e2c5960`<br>Normal: `a0c7813e9131c9cfbd8bdb0c34b579bf365c88ae3a577e39499b693735d3b02c` |
 | **出處** | `fall_of_constantinople@2.0.13`/ducal_guard_spearmen(`kiev`), `fall_of_constantinople@2.0.13`/ducal_guard_spearmen(`slave`) |
 | **皮膚路徑** | `unit_models/_units/tatars/textures/russian_vityaz_cavalry.texture` |
-| **素體子網格** | `head`: head_01 (+6), `legs`: leg_01 (+2), `body`: body_01 (+3), `straps1`: straps |
+| **素體子網格** | `head`: head_01 (+6), `legs`: leg_01 (+2), `body`: body_01 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 183 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`equipment1` (sword_01, sword_02), `shield0` (kaplevidniy_shit_05, kaplevidniy_shit_06, kaplevidniy_shit_10, treugolniy_shit_01, treugolniy_shit_05, paveza_shit_06, paveza_shit_07, paveza_shit_08, paveza_shit_09, paveza_shit_10, paveza_shit_05), `primaryactive0` (spear_02, spear_01)<br>配件貼圖：`unit_models/_Units/kiev/attachments/ducal_guard_spearmen_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`equipment1` (sword_01, sword_02), `shield0` (kaplevidniy_shit_05, kaplevidniy_shit_06, kaplevidniy_shit_10, treugolniy_shit_01, treugolniy_shit_05, paveza_shit_06, paveza_shit_07, paveza_shit_08, paveza_shit_09, paveza_shit_10, paveza_shit_05), `straps1` (straps), `primaryactive0` (spear_02, spear_01)<br>配件貼圖：`unit_models/_Units/kiev/attachments/ducal_guard_spearmen_att.texture` |
 
 ---

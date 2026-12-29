@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `e191dd04dfd38c727fa475129bc8dba095a779262e91de46a8d28bb307635155`<br>Diffuse: `e34afd934187943fcdc26bd95521c4a2fc5649ea5f2085a44b2f9800c0c5c91f`<br>Attachment: `675d3ca153bf4a232ed21472f3a9e57c6c6eaed30d23ac31911b194350a78c9a`<br>Normal: `cc477a066d2862dd050903bf5d4b884ffee447edf69dc0bd6d64bb356957c6ef` |
 | **出處** | `thera@4.0`/hoplite_dominion_ug1(`hungary`) |
 | **皮膚路徑** | `unit_models/_units/greek/textures/hopldom02.texture` |
-| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `hands`: Hands_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `plume`: Plume_01, `arm bres`: Arm Bres_01, `cloack`: Cloack_01, `chain mail pads`: Chain Mail Pads_01 |
+| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `hands`: Hands_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `plume`: Plume_01, `arm bres`: Arm Bres_01, `chain mail pads`: Chain Mail Pads_01 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`leg shields` (Leg Shields_01), `primaryactive0` (Short Spear_01), `shield0` (Aspis_01, Aspis_02, Aspis_03, Aspis_04)<br>配件貼圖：`unit_models/AttachmentSets/hopliteDM1_diff.texture`, `unit_models/AttachmentSets/hopliteSL1_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`leg shields` (Leg Shields_01), `cloack` (Cloack_01), `primaryactive0` (Short Spear_01), `shield0` (Aspis_01, Aspis_02, Aspis_03, Aspis_04)<br>配件貼圖：`unit_models/AttachmentSets/hopliteDM1_diff.texture`, `unit_models/AttachmentSets/hopliteSL1_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `e191dd04dfd38c727fa475129bc8dba095a779262e91de46a8d28bb307635155`<br>Diffuse: `e34afd934187943fcdc26bd95521c4a2fc5649ea5f2085a44b2f9800c0c5c91f`<br>Attachment: `e913724db200d75ff9b82fde922b187bc519504634b5c49ed75e57a8d0218cb3`<br>Normal: `cc477a066d2862dd050903bf5d4b884ffee447edf69dc0bd6d64bb356957c6ef` |
 | **出處** | `thera@4.0`/hoplite_dominion_ug1(`slave`) |
 | **皮膚路徑** | `unit_models/_units/greek/textures/hopldom02.texture` |
-| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `hands`: Hands_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `plume`: Plume_01, `arm bres`: Arm Bres_01, `cloack`: Cloack_01, `chain mail pads`: Chain Mail Pads_01 |
+| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `hands`: Hands_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `plume`: Plume_01, `arm bres`: Arm Bres_01, `chain mail pads`: Chain Mail Pads_01 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`leg shields` (Leg Shields_01), `primaryactive0` (Short Spear_01), `shield0` (Aspis_01, Aspis_02, Aspis_03, Aspis_04)<br>配件貼圖：`unit_models/AttachmentSets/hopliteDM1_diff.texture`, `unit_models/AttachmentSets/hopliteSL1_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`leg shields` (Leg Shields_01), `cloack` (Cloack_01), `primaryactive0` (Short Spear_01), `shield0` (Aspis_01, Aspis_02, Aspis_03, Aspis_04)<br>配件貼圖：`unit_models/AttachmentSets/hopliteDM1_diff.texture`, `unit_models/AttachmentSets/hopliteSL1_diff.texture` |
 
 ---
