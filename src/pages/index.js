@@ -62,6 +62,103 @@ const WEAPON_SUBCATS = [
   { id: 'quiver_equip', label: 'Quivers & Equip / 箭袋與配件' },
 ];
 
+const FACTION_CULTURE_GROUPS = [
+  {
+    id: 'n_eu',
+    label: '北歐 / Northern Europe',
+    factions: ['denmark', 'norway', 'sweden', 'normans'],
+  },
+  {
+    id: 'brit',
+    label: '不列顛與愛爾蘭 / British Isles',
+    factions: ['england', 'scotland', 'ireland', 'wales'],
+  },
+  {
+    id: 'w_eu',
+    label: '西歐 / Western Europe',
+    factions: ['france', 'flanders', 'brabant', 'burgundy'],
+  },
+  {
+    id: 'c_eu',
+    label: '中歐 / Central Europe',
+    factions: ['hre', 'austria', 'bavaria', 'saxony', 'bohemia', 'switzerland', 'teutonic_order', 'holy_roman_empire', 'saxons'],
+  },
+  {
+    id: 'iberia',
+    label: '伊比利 / Iberia',
+    factions: ['spain', 'castile', 'aragon', 'portugal', 'new_spain', 'granada'],
+  },
+  {
+    id: 'italy',
+    label: '義大利 / Italy',
+    factions: ['milan', 'venice', 'genoa', 'florence', 'sicily', 'naples', 'papal_states', 'repven', 'pisa', 'savoy'],
+  },
+  {
+    id: 'balkans',
+    label: '拜占庭與巴爾幹 / Byzantium & Balkans',
+    factions: ['byzantium', 'serbia', 'wallachia', 'bulgaria', 'croatia'],
+  },
+  {
+    id: 'crusader',
+    label: '十字軍國家 / Crusader States',
+    factions: ['antioch', 'jerusalem', 'hospitallers', 'templars', 'crusaders'],
+  },
+  {
+    id: 'e_eu',
+    label: '東歐與斯拉夫 / Eastern Europe & Slavic',
+    factions: ['russia', 'novgorod', 'kievan_rus', 'kiev', 'poland', 'lithuania', 'hungary', 'vladimir', 'muscovy', 'galicia'],
+  },
+  {
+    id: 'caucasus',
+    label: '高加索 / Caucasus',
+    factions: ['georgia', 'armenia'],
+  },
+  {
+    id: 'steppe',
+    label: '草原 / Steppe',
+    factions: ['cumans', 'mongols', 'timurids'],
+  },
+  {
+    id: 'anatolia',
+    label: '土耳其 / Anatolian Turkic',
+    factions: ['turks', 'seljuks', 'ottomans'],
+  },
+  {
+    id: 'levant_persia',
+    label: '中東與波斯 / Middle East & Persia',
+    factions: ['khwarezm', 'persia', 'safavids', 'abbasids', 'hedjaz', 'emirs'],
+  },
+  {
+    id: 'egypt_na',
+    label: '埃及與北非 / Egypt & North Africa',
+    factions: ['moors', 'egypt', 'ayyubids', 'fatimids', 'mamluks', 'algiers', 'morocco', 'tunisia', 'ethiopia'],
+  },
+  {
+    id: 'e_asia',
+    label: '東亞 / East Asia',
+    factions: ['tang', 'song', 'ming', 'qing', 'silla', 'tibet', 'japan', 'koryo', 'joseon', 'jin', 'xia', 'liao', 'daxi', 'shun', 'wu', 'yuan', 'manchu'],
+  },
+  {
+    id: 'amer',
+    label: '美洲 / Mesoamerica',
+    factions: ['aztecs', 'mayans', 'apachean', 'chichimeca', 'tlaxcalans', 'tarascans', 'inca'],
+  },
+];
+
+const FACTION_TO_GROUP = {};
+FACTION_CULTURE_GROUPS.forEach((g) => {
+  g.factions.forEach((f) => {
+    FACTION_TO_GROUP[f] = g.label;
+  });
+});
+
+function inferEntityType(m, catId) {
+  const labels = m.labels || [];
+  if (catId === '01_female' || m.source_cat === '01_female' || labels.includes('female')) return 'female';
+  if (catId === '03_fantasy_nonhuman' || m.source_cat === '03_fantasy_nonhuman' || catId === '02_mounts' || m.source_cat === '02_mounts') return 'nonhuman';
+  return 'male';
+}
+
 function CopyBtn({ label, value }) {
   const [copied, setCopied] = useState(false);
   if (!value) return null;
@@ -104,6 +201,8 @@ export default function CodexPage() {
   const [loading, setLoading] = useState(true);
   const [query, setQuery] = useState('');
   const [modFilter, setModFilter] = useState('');
+  const [entityFilter, setEntityFilter] = useState(''); // '' | 'female' | 'male' | 'nonhuman'
+  const [factionFilter, setFactionFilter] = useState('');
   const [labelFilter, setLabelFilter] = useState('');
   const [eraFilter, setEraFilter] = useState('');
   const [cultureFilter, setCultureFilter] = useState('');
@@ -171,6 +270,8 @@ export default function CodexPage() {
     setLoading(true);
     setPage(1);
     setModFilter('');
+    setEntityFilter('');
+    setFactionFilter('');
     setLabelFilter('');
     setEraFilter('');
     setCultureFilter('');
@@ -286,6 +387,21 @@ export default function CodexPage() {
     return Array.from(s).sort();
   }, [meshes]);
 
+  const availableFactionGroups = useMemo(() => {
+    const s = new Set();
+    meshes.forEach((m) => m.skins.forEach((sk) => sk.fac && s.add(String(sk.fac).toLowerCase())));
+    const grouped = {};
+    Array.from(s)
+      .sort()
+      .forEach((fac) => {
+        const gLabel = FACTION_TO_GROUP[fac] || '其他與奇幻 / Fantasy & Other';
+        if (!grouped[gLabel]) grouped[gLabel] = [];
+        grouped[gLabel].push(fac);
+      });
+    const order = [...FACTION_CULTURE_GROUPS.map((g) => g.label), '其他與奇幻 / Fantasy & Other'];
+    return order.filter((lbl) => grouped[lbl]?.length).map((lbl) => ({ label: lbl, factions: grouped[lbl] }));
+  }, [meshes]);
+
   const availableLabels = useMemo(() => {
     const s = new Set();
     meshes.forEach((m) =>
@@ -334,6 +450,8 @@ export default function CodexPage() {
     const list = meshes.filter((m) => {
       if (cat === '13_weapons_shields' && weaponSub && m.subcat !== weaponSub) return false;
       if (modFilter && !m.skins.some((s) => s.mod === modFilter)) return false;
+      if (entityFilter && inferEntityType(m, cat) !== entityFilter) return false;
+      if (factionFilter && !m.skins.some((s) => String(s.fac || '').toLowerCase() === factionFilter)) return false;
       if (labelFilter && !(m.labels || []).includes(labelFilter)) return false;
       if (eraFilter && m.era !== eraFilter) return false;
       if (cultureFilter && m.culture_region !== cultureFilter) return false;
@@ -387,7 +505,7 @@ export default function CodexPage() {
       }
     }
     return folded;
-  }, [meshes, query, modFilter, labelFilter, eraFilter, cultureFilter, armourFilter, curatedFilter, cat, weaponSub, topoFilter, skelNameToTopo, foldSameBody, bodyClusters]);
+  }, [meshes, query, modFilter, entityFilter, factionFilter, labelFilter, eraFilter, cultureFilter, armourFilter, curatedFilter, cat, weaponSub, topoFilter, skelNameToTopo, foldSameBody, bodyClusters]);
 
   const matchAnimFilter = (a, q) => {
     if (a.rig !== rig) return false;
@@ -441,47 +559,115 @@ export default function CodexPage() {
   return (
     <Layout title="M2TW Visual Codex" description="M2TW Unit, Mount, Weapon & Animation Visual Codex">
       <div className="codex-wrap">
-        {/* Tier 1: Top-level Skeleton / Rig Family */}
-        <div className="codex-tabs" style={{ marginBottom: 8 }}>
-          {RIG_TABS.map((rt) => (
-            <button
-              key={rt.id}
-              type="button"
-              className={`codex-tab ${rig === rt.id ? 'active' : ''}`}
-              onClick={() => selectRig(rt.id)}
-            >
-              <span>{rt.label}</span>
-            </button>
-          ))}
-        </div>
-
-        {/* Tier 1B: Exact Skeleton Topology Tabs (topo_sha256) under selected SK-* */}
-        {rigAvailableTopos.length > 0 && (
-          <div className="codex-tabs" style={{ marginBottom: 8 }}>
-            <button
-              type="button"
-              className={`codex-tab ${topoFilter === '' ? 'active' : ''}`}
-              onClick={() => selectTopo('')}
-            >
-              <span>All {activeRigObj.code} Topos / 全部拓樸</span>
-            </button>
-            {rigAvailableTopos.map(({ tsha, count, t }) => (
-              <button
-                key={tsha}
-                type="button"
-                className={`codex-tab ${topoFilter === tsha ? 'active' : ''}`}
-                onClick={() => selectTopo(tsha)}
-                title={t ? `Bones: ${t.bones_preview.join(', ')}` : tsha}
-              >
-                <span>{t ? `${t.sk_code} · ${tsha}` : tsha}</span>
-                <span className="codex-badge">
-                  {t ? `${t.bone_count}b · ` : ''}
-                  {count}
-                </span>
-              </button>
+        {/* Primary 4-Filter Dropdown Bar (Skeleton / Gender-Species / Faction by Culture / Source Mod) */}
+        <div className="codex-toolbar" style={{ marginBottom: 8 }}>
+          <select
+            className="codex-select"
+            value={rig}
+            onChange={(e) => selectRig(e.target.value)}
+            title="1. 骨架類型 / Skeleton Family"
+          >
+            {RIG_TABS.map((rt) => (
+              <option key={rt.id} value={rt.id}>
+                骨架: {rt.label}
+              </option>
             ))}
-          </div>
-        )}
+          </select>
+
+          {rigAvailableTopos.length > 0 && (
+            <select
+              className="codex-select"
+              value={topoFilter}
+              onChange={(e) => selectTopo(e.target.value)}
+              title="精確骨架拓樸 / Exact Skeleton Topology"
+            >
+              <option value="">All {activeRigObj.code} Topos / 全部拓樸</option>
+              {rigAvailableTopos.map(({ tsha, count, t }) => (
+                <option key={tsha} value={tsha}>
+                  {t ? `${t.sk_code} · ${tsha} (${t.bone_count}b · ${count})` : `${tsha} (${count})`}
+                </option>
+              ))}
+            </select>
+          )}
+
+          {mode === 'model' && (
+            <select
+              className="codex-select"
+              value={entityFilter}
+              onChange={(e) => {
+                setEntityFilter(e.target.value);
+                setPage(1);
+              }}
+              title="2. 男女非人 / Gender & Species"
+            >
+              <option value="">男女非人: All / 全部</option>
+              <option value="female">女性 / Female</option>
+              <option value="male">男性 / Male</option>
+              <option value="nonhuman">非人與坐騎 / Non-Human & Mount</option>
+            </select>
+          )}
+
+          {mode === 'model' && availableFactionGroups.length > 0 && (
+            <select
+              className="codex-select"
+              value={factionFilter}
+              onChange={(e) => {
+                setFactionFilter(e.target.value);
+                setPage(1);
+              }}
+              title="3. 勢力（依文化分類） / Faction by Culture"
+            >
+              <option value="">勢力: All Factions / 全部勢力</option>
+              {availableFactionGroups.map((grp) => (
+                <optgroup key={grp.label} label={grp.label}>
+                  {grp.factions.map((fac) => (
+                    <option key={fac} value={fac}>
+                      {fac}
+                    </option>
+                  ))}
+                </optgroup>
+              ))}
+            </select>
+          )}
+
+          {mode === 'model' && (
+            <select
+              className="codex-select"
+              value={modFilter}
+              onChange={(e) => {
+                setModFilter(e.target.value);
+                setPage(1);
+              }}
+              title="4. 來源模組 / Source Mod"
+            >
+              <option value="">來源模組: All Mods ({availableMods.length})</option>
+              {availableMods.map((mod) => (
+                <option key={mod} value={mod}>
+                  {mod}
+                </option>
+              ))}
+            </select>
+          )}
+
+          {mode === 'model' && rigManifestCats.length > 1 && (
+            <select
+              className="codex-select"
+              value={cat}
+              onChange={(e) => {
+                setCat(e.target.value);
+                setSelectedMesh(null);
+                setPage(1);
+              }}
+              title="資料分桶 / Category Bucket"
+            >
+              {rigManifestCats.map((c) => (
+                <option key={c.id} value={c.id}>
+                  {c.label} ({c.meshes})
+                </option>
+              ))}
+            </select>
+          )}
+        </div>
 
         {/* Tier 2: Model Codex vs Animation Codex */}
         {rig !== 'weapons' && rig !== 'stratmap' && (
@@ -506,27 +692,6 @@ export default function CodexPage() {
             >
               Animation Codex / 動作圖鑑 ({filteredAnims.length})
             </button>
-          </div>
-        )}
-
-        {/* Tier 3: Subcategories (Culture / Weapon Subcat / Primary vs Secondary) */}
-        {mode === 'model' && rigManifestCats.length > 1 && (
-          <div className="codex-tabs">
-            {rigManifestCats.map((c) => (
-              <button
-                key={c.id}
-                type="button"
-                className={`codex-tab ${cat === c.id ? 'active' : ''}`}
-                onClick={() => {
-                  setCat(c.id);
-                  setSelectedMesh(null);
-                  setPage(1);
-                }}
-              >
-                <span>{c.label}</span>
-                <span className="codex-badge">{c.meshes}</span>
-              </button>
-            ))}
           </div>
         )}
 
@@ -650,23 +815,6 @@ export default function CodexPage() {
               setPage(1);
             }}
           />
-          {mode === 'model' && (
-            <select
-              className="codex-select"
-              value={modFilter}
-              onChange={(e) => {
-                setModFilter(e.target.value);
-                setPage(1);
-              }}
-            >
-              <option value="">All Mods ({availableMods.length})</option>
-              {availableMods.map((mod) => (
-                <option key={mod} value={mod}>
-                  {mod}
-                </option>
-              ))}
-            </select>
-          )}
           {mode === 'model' && availableEras.length > 0 && (
             <select
               className="codex-select"
