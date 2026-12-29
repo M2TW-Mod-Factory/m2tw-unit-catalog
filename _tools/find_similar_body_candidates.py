@@ -142,7 +142,7 @@ def main() -> int:
                     )
 
     candidates.sort(key=lambda c: (c["score"], c["jaccard"], len(c["shared_groups"])), reverse=True)
-    top = candidates[:80]
+    top = candidates
     OUT_JSON.write_text(
         json.dumps(
             {

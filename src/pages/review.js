@@ -5,12 +5,14 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 const STORAGE_KEY = 'm2tw_similar_body_decisions_v1';
 
 export default function ReviewCandidates() {
-  const dataUrl = useBaseUrl('/data/similar_candidates_review.json?v=20261229g');
+  const dataUrl = useBaseUrl('/data/similar_candidates_review.json?v=20261229h');
   const imgPrefix = useBaseUrl('/images/');
   const [payload, setPayload] = useState(null);
   const [decisions, setDecisions] = useState({});
   const [filter, setFilter] = useState('all');
+  const [page, setPage] = useState(1);
   const [copied, setCopied] = useState(false);
+  const PAGE_SIZE = 50;
 
   useEffect(() => {
     try {
@@ -51,13 +53,20 @@ export default function ReviewCandidates() {
     return { approved, rejected, pending: candidates.length - approved - rejected };
   }, [candidates, decisions]);
 
-  const visible = useMemo(() => {
+  const visibleAll = useMemo(() => {
     return candidates.filter((c) => {
       const k = `${c.a.sha}:${c.b.sha}`;
       const d = decisions[k] || 'pending';
       return filter === 'all' || filter === d;
     });
   }, [candidates, decisions, filter]);
+
+  const totalPages = Math.max(1, Math.ceil(visibleAll.length / PAGE_SIZE));
+  const curPage = Math.min(page, totalPages);
+  const visible = useMemo(
+    () => visibleAll.slice((curPage - 1) * PAGE_SIZE, curPage * PAGE_SIZE),
+    [visibleAll, curPage]
+  );
 
   const copyApproved = () => {
     const approved = candidates
@@ -83,7 +92,7 @@ export default function ReviewCandidates() {
             </h1>
             <div style={{ fontSize: '0.85rem', opacity: 0.78, marginTop: 4 }}>
               {payload
-                ? `Top ${candidates.length} of ${payload.total_candidates_found.toLocaleString()} unmerged candidates · Approved: ${counts.approved} · Rejected: ${counts.rejected} · Pending: ${counts.pending}`
+                ? `All ${candidates.length.toLocaleString()} unmerged candidates · Approved: ${counts.approved} · Rejected: ${counts.rejected} · Pending: ${counts.pending}`
                 : 'Loading candidates...'}
             </div>
           </div>
@@ -113,7 +122,7 @@ export default function ReviewCandidates() {
               key={id}
               type="button"
               className={`button button--sm ${filter === id ? 'button--primary' : 'button--outline button--secondary'}`}
-              onClick={() => setFilter(id)}
+              onClick={() => { setFilter(id); setPage(1); }}
             >
               {label}
             </button>
@@ -142,7 +151,7 @@ export default function ReviewCandidates() {
               >
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 10 }}>
                   <div style={{ fontSize: '0.84rem' }}>
-                    <b>#{idx + 1}</b> · Score <code>{c.score.toFixed(2)}</code> · Jaccard <code>{c.jaccard.toFixed(2)}</code>
+                    <b>#{(curPage - 1) * PAGE_SIZE + idx + 1}</b> · Score <code>{c.score.toFixed(2)}</code> · Jaccard <code>{c.jaccard.toFixed(2)}</code>
                     {c.body_diff_pct !== null && (
                       <>
                         {' '}
@@ -215,6 +224,28 @@ export default function ReviewCandidates() {
               </div>
             );
           })}
+        </div>
+
+        <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 12, marginTop: 24 }}>
+          <button
+            type="button"
+            className="button button--secondary button--sm"
+            disabled={curPage <= 1}
+            onClick={() => { setPage((p) => Math.max(1, p - 1)); window.scrollTo(0, 0); }}
+          >
+            ← Prev
+          </button>
+          <span style={{ fontSize: '0.88rem' }}>
+            Page {curPage} / {totalPages} ({visibleAll.length.toLocaleString()} pairs)
+          </span>
+          <button
+            type="button"
+            className="button button--secondary button--sm"
+            disabled={curPage >= totalPages}
+            onClick={() => { setPage((p) => Math.min(totalPages, p + 1)); window.scrollTo(0, 0); }}
+          >
+            Next →
+          </button>
         </div>
       </main>
     </Layout>
