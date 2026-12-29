@@ -271,7 +271,7 @@ export default function CodexPage() {
     if (q) setQuery(q);
     if (m === 'anim') setMode('anim');
 
-    const v = '?v=20261229e';
+    const v = '?v=20261229i';
     fetch(manifestUrl + v)
       .then((r) => r.json())
       .then(setManifest)
