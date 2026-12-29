@@ -9,7 +9,7 @@ export default function ReviewCandidates() {
   const imgPrefix = useBaseUrl('/images/');
   const [payload, setPayload] = useState(null);
   const [decisions, setDecisions] = useState({});
-  const [filter, setFilter] = useState('all');
+  const [filter, setFilter] = useState('pending');
   const [page, setPage] = useState(1);
   const [copied, setCopied] = useState(false);
   const PAGE_SIZE = 50;
