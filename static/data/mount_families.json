@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "family_count": 203,
+  "family_count": 196,
   "mesh_total": 261,
-  "collapsed_diff": 58,
+  "collapsed_diff": 65,
   "families": [
     {
       "family_id": "MNT-001",
@@ -253,27 +253,6 @@
     },
     {
       "family_id": "MNT-013",
-      "base_mesh_name": "byzantium_royal_horse.mesh",
-      "unified_rig": "SK-MNT",
-      "anim_sets": [
-        "fs_heavy_horse_marka_charger"
-      ],
-      "variant_count": 1,
-      "total_skins": 1,
-      "variants": [
-        {
-          "msha": "c6b4dc4c792bd0cf0739392240bbddf64290912ed3fa115b2ed5dbf6d3a93447",
-          "key": "ere_mount_full_kat",
-          "source_mod": "rocss_m2ex@1.00",
-          "skels": [
-            "fs_heavy_horse_marka_charger"
-          ],
-          "skin_count": 1
-        }
-      ]
-    },
-    {
-      "family_id": "MNT-014",
       "base_mesh_name": "cavallo_berbero.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -294,7 +273,7 @@
       ]
     },
     {
-      "family_id": "MNT-015",
+      "family_id": "MNT-014",
       "base_mesh_name": "cavallo_bulgaro.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -315,7 +294,7 @@
       ]
     },
     {
-      "family_id": "MNT-016",
+      "family_id": "MNT-015",
       "base_mesh_name": "cavallo_persiano.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -336,7 +315,7 @@
       ]
     },
     {
-      "family_id": "MNT-017",
+      "family_id": "MNT-016",
       "base_mesh_name": "chinese_mount.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -357,7 +336,7 @@
       ]
     },
     {
-      "family_id": "MNT-018",
+      "family_id": "MNT-017",
       "base_mesh_name": "cillian_armoured_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -378,7 +357,7 @@
       ]
     },
     {
-      "family_id": "MNT-019",
+      "family_id": "MNT-018",
       "base_mesh_name": "cold_one.mesh",
       "unified_rig": "SK-CML",
       "anim_sets": [
@@ -399,28 +378,7 @@
       ]
     },
     {
-      "family_id": "MNT-020",
-      "base_mesh_name": "comtur_mailed_horse.mesh",
-      "unified_rig": "SK-MNT",
-      "anim_sets": [
-        "fs_horse_marka"
-      ],
-      "variant_count": 1,
-      "total_skins": 2,
-      "variants": [
-        {
-          "msha": "85fb3d276c358c583b5f2a9cca3ca78a029e9bfb63eea9073ef2a2477c9e89b6",
-          "key": "comtur_mailed_horse",
-          "source_mod": "rocex@0.72",
-          "skels": [
-            "fs_horse_marka"
-          ],
-          "skin_count": 2
-        }
-      ]
-    },
-    {
-      "family_id": "MNT-021",
+      "family_id": "MNT-019",
       "base_mesh_name": "crusader_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -441,7 +399,7 @@
       ]
     },
     {
-      "family_id": "MNT-022",
+      "family_id": "MNT-020",
       "base_mesh_name": "dar_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -462,7 +420,7 @@
       ]
     },
     {
-      "family_id": "MNT-023",
+      "family_id": "MNT-021",
       "base_mesh_name": "dar_lynelbod.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -483,7 +441,7 @@
       ]
     },
     {
-      "family_id": "MNT-024",
+      "family_id": "MNT-022",
       "base_mesh_name": "dek_manhandla1.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -504,7 +462,7 @@
       ]
     },
     {
-      "family_id": "MNT-025",
+      "family_id": "MNT-023",
       "base_mesh_name": "dek_manhandlite.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -525,7 +483,7 @@
       ]
     },
     {
-      "family_id": "MNT-026",
+      "family_id": "MNT-024",
       "base_mesh_name": "dek_orhat.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -546,7 +504,7 @@
       ]
     },
     {
-      "family_id": "MNT-027",
+      "family_id": "MNT-025",
       "base_mesh_name": "dek_orhat1.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -567,7 +525,7 @@
       ]
     },
     {
-      "family_id": "MNT-028",
+      "family_id": "MNT-026",
       "base_mesh_name": "dek_orhatbig1.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -588,7 +546,7 @@
       ]
     },
     {
-      "family_id": "MNT-029",
+      "family_id": "MNT-027",
       "base_mesh_name": "dek_plower.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -609,7 +567,7 @@
       ]
     },
     {
-      "family_id": "MNT-030",
+      "family_id": "MNT-028",
       "base_mesh_name": "dragon_bull.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [],
@@ -626,7 +584,7 @@
       ]
     },
     {
-      "family_id": "MNT-031",
+      "family_id": "MNT-029",
       "base_mesh_name": "dragon_bull_great.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [],
@@ -643,7 +601,7 @@
       ]
     },
     {
-      "family_id": "MNT-032",
+      "family_id": "MNT-030",
       "base_mesh_name": "dwarven_chariot.mesh",
       "unified_rig": "SK-CHR",
       "anim_sets": [
@@ -664,15 +622,25 @@
       ]
     },
     {
-      "family_id": "MNT-033",
+      "family_id": "MNT-031",
       "base_mesh_name": "ere_mount_full_kat.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
+        "fs_heavy_horse_marka_charger",
         "fs_horse"
       ],
-      "variant_count": 1,
-      "total_skins": 1,
+      "variant_count": 2,
+      "total_skins": 2,
       "variants": [
+        {
+          "msha": "c6b4dc4c792bd0cf0739392240bbddf64290912ed3fa115b2ed5dbf6d3a93447",
+          "key": "ere_mount_full_kat",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 1
+        },
         {
           "msha": "f0ebee2150b99fe39b2c5bf312bbe904ab92759a15e753968e5ad277a499e45a",
           "key": "ere_mount_full_kat",
@@ -685,7 +653,7 @@
       ]
     },
     {
-      "family_id": "MNT-034",
+      "family_id": "MNT-032",
       "base_mesh_name": "ere_mount_half_kat.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -706,25 +674,15 @@
       ]
     },
     {
-      "family_id": "MNT-035",
+      "family_id": "MNT-033",
       "base_mesh_name": "european_armoured_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
-        "fs_heavy_horse_marka_charger",
         "fs_heavy_horse_marka_lancer_and_HA"
       ],
-      "variant_count": 2,
-      "total_skins": 16,
+      "variant_count": 1,
+      "total_skins": 1,
       "variants": [
-        {
-          "msha": "11bf1e62766a2743087a6724ad3f5543ac2227f8af5edb6de657c464bec14996",
-          "key": "mount_european_armoured_horse_charger",
-          "source_mod": "fall_of_constantinople@2.0.13",
-          "skels": [
-            "fs_heavy_horse_marka_charger"
-          ],
-          "skin_count": 15
-        },
         {
           "msha": "bb829f012113d24993d340c04dd84a2295921b4b83b239e654b4668581a3146e",
           "key": "mount_european_armoured_horse_lancer",
@@ -737,7 +695,56 @@
       ]
     },
     {
-      "family_id": "MNT-036",
+      "family_id": "MNT-034",
+      "base_mesh_name": "european_gothic_armoured_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_brawler",
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 4,
+      "total_skins": 50,
+      "variants": [
+        {
+          "msha": "11bf1e62766a2743087a6724ad3f5543ac2227f8af5edb6de657c464bec14996",
+          "key": "mount_european_armoured_horse_charger",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 15
+        },
+        {
+          "msha": "ed312e20e58a24a9f257943ee491428f6225613cb52792e997795c587cc75536",
+          "key": "mount_gothic_armoured_horse_brawler",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_brawler"
+          ],
+          "skin_count": 17
+        },
+        {
+          "msha": "c352e207fff5d5d02b1d460ad0e6db1ec9fe657767a6f72cd0e50995f653fdc6",
+          "key": "mount_gothic_armoured_horse_brawler2",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_brawler"
+          ],
+          "skin_count": 2
+        },
+        {
+          "msha": "1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d",
+          "key": "mount_gothic_armoured_horse_charger",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 16
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-035",
       "base_mesh_name": "fai_dezaia.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -767,7 +774,7 @@
       ]
     },
     {
-      "family_id": "MNT-037",
+      "family_id": "MNT-036",
       "base_mesh_name": "fai_strider.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -788,7 +795,7 @@
       ]
     },
     {
-      "family_id": "MNT-038",
+      "family_id": "MNT-037",
       "base_mesh_name": "fai_tarm.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -809,7 +816,7 @@
       ]
     },
     {
-      "family_id": "MNT-039",
+      "family_id": "MNT-038",
       "base_mesh_name": "fallen_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -830,7 +837,7 @@
       ]
     },
     {
-      "family_id": "MNT-040",
+      "family_id": "MNT-039",
       "base_mesh_name": "garter_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -851,7 +858,7 @@
       ]
     },
     {
-      "family_id": "MNT-041",
+      "family_id": "MNT-040",
       "base_mesh_name": "ger_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -872,7 +879,7 @@
       ]
     },
     {
-      "family_id": "MNT-042",
+      "family_id": "MNT-041",
       "base_mesh_name": "goh_acidsprayer.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -902,7 +909,7 @@
       ]
     },
     {
-      "family_id": "MNT-043",
+      "family_id": "MNT-042",
       "base_mesh_name": "goh_armogohma.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -932,7 +939,7 @@
       ]
     },
     {
-      "family_id": "MNT-044",
+      "family_id": "MNT-043",
       "base_mesh_name": "goh_hivenode.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -962,7 +969,7 @@
       ]
     },
     {
-      "family_id": "MNT-045",
+      "family_id": "MNT-044",
       "base_mesh_name": "goh_keeper.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -992,7 +999,7 @@
       ]
     },
     {
-      "family_id": "MNT-046",
+      "family_id": "MNT-045",
       "base_mesh_name": "goh_longlegs.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -1022,7 +1029,7 @@
       ]
     },
     {
-      "family_id": "MNT-047",
+      "family_id": "MNT-046",
       "base_mesh_name": "goh_matriarch.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -1052,7 +1059,7 @@
       ]
     },
     {
-      "family_id": "MNT-048",
+      "family_id": "MNT-047",
       "base_mesh_name": "goh_pincer.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -1073,7 +1080,7 @@
       ]
     },
     {
-      "family_id": "MNT-049",
+      "family_id": "MNT-048",
       "base_mesh_name": "goh_shield.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -1094,7 +1101,7 @@
       ]
     },
     {
-      "family_id": "MNT-050",
+      "family_id": "MNT-049",
       "base_mesh_name": "goh_tankgohma.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -1124,7 +1131,7 @@
       ]
     },
     {
-      "family_id": "MNT-051",
+      "family_id": "MNT-050",
       "base_mesh_name": "gongzhang_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1145,7 +1152,7 @@
       ]
     },
     {
-      "family_id": "MNT-052",
+      "family_id": "MNT-051",
       "base_mesh_name": "gor_biggoron1.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -1176,7 +1183,7 @@
       ]
     },
     {
-      "family_id": "MNT-053",
+      "family_id": "MNT-052",
       "base_mesh_name": "gor_dodongo2.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -1197,70 +1204,7 @@
       ]
     },
     {
-      "family_id": "MNT-054",
-      "base_mesh_name": "gothic_armoured_horse.mesh",
-      "unified_rig": "SK-MNT",
-      "anim_sets": [
-        "fs_heavy_horse_marka_charger"
-      ],
-      "variant_count": 1,
-      "total_skins": 16,
-      "variants": [
-        {
-          "msha": "1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d",
-          "key": "mount_gothic_armoured_horse_charger",
-          "source_mod": "fall_of_constantinople@2.0.13",
-          "skels": [
-            "fs_heavy_horse_marka_charger"
-          ],
-          "skin_count": 16
-        }
-      ]
-    },
-    {
-      "family_id": "MNT-055",
-      "base_mesh_name": "gothic_armoured_horse2.mesh",
-      "unified_rig": "SK-MNT",
-      "anim_sets": [
-        "fs_heavy_horse_marka_brawler"
-      ],
-      "variant_count": 1,
-      "total_skins": 17,
-      "variants": [
-        {
-          "msha": "ed312e20e58a24a9f257943ee491428f6225613cb52792e997795c587cc75536",
-          "key": "mount_gothic_armoured_horse_brawler",
-          "source_mod": "fall_of_constantinople@2.0.13",
-          "skels": [
-            "fs_heavy_horse_marka_brawler"
-          ],
-          "skin_count": 17
-        }
-      ]
-    },
-    {
-      "family_id": "MNT-056",
-      "base_mesh_name": "gothic_armoured_horse3.mesh",
-      "unified_rig": "SK-MNT",
-      "anim_sets": [
-        "fs_heavy_horse_marka_brawler"
-      ],
-      "variant_count": 1,
-      "total_skins": 2,
-      "variants": [
-        {
-          "msha": "c352e207fff5d5d02b1d460ad0e6db1ec9fe657767a6f72cd0e50995f653fdc6",
-          "key": "mount_gothic_armoured_horse_brawler2",
-          "source_mod": "fall_of_constantinople@2.0.13",
-          "skels": [
-            "fs_heavy_horse_marka_brawler"
-          ],
-          "skin_count": 2
-        }
-      ]
-    },
-    {
-      "family_id": "MNT-057",
+      "family_id": "MNT-053",
       "base_mesh_name": "gothic_barded_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1281,7 +1225,7 @@
       ]
     },
     {
-      "family_id": "MNT-058",
+      "family_id": "MNT-054",
       "base_mesh_name": "grail_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1302,7 +1246,7 @@
       ]
     },
     {
-      "family_id": "MNT-059",
+      "family_id": "MNT-055",
       "base_mesh_name": "griffin_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1323,7 +1267,7 @@
       ]
     },
     {
-      "family_id": "MNT-060",
+      "family_id": "MNT-056",
       "base_mesh_name": "haladin_chariot.mesh",
       "unified_rig": "SK-CHR",
       "anim_sets": [
@@ -1344,7 +1288,7 @@
       ]
     },
     {
-      "family_id": "MNT-061",
+      "family_id": "MNT-057",
       "base_mesh_name": "half_armoured_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1365,7 +1309,7 @@
       ]
     },
     {
-      "family_id": "MNT-062",
+      "family_id": "MNT-058",
       "base_mesh_name": "hd_eastern_armored_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1386,7 +1330,7 @@
       ]
     },
     {
-      "family_id": "MNT-063",
+      "family_id": "MNT-059",
       "base_mesh_name": "heavy_chariot.mesh",
       "unified_rig": "SK-CHR",
       "anim_sets": [
@@ -1407,7 +1351,7 @@
       ]
     },
     {
-      "family_id": "MNT-064",
+      "family_id": "MNT-060",
       "base_mesh_name": "heavy_horse_marka.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1428,7 +1372,7 @@
       ]
     },
     {
-      "family_id": "MNT-065",
+      "family_id": "MNT-061",
       "base_mesh_name": "horse_armour_carthage.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1449,7 +1393,7 @@
       ]
     },
     {
-      "family_id": "MNT-066",
+      "family_id": "MNT-062",
       "base_mesh_name": "horse_unarmoured.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1470,7 +1414,7 @@
       ]
     },
     {
-      "family_id": "MNT-067",
+      "family_id": "MNT-063",
       "base_mesh_name": "horse_unarmoured_gandhara.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1491,28 +1435,7 @@
       ]
     },
     {
-      "family_id": "MNT-068",
-      "base_mesh_name": "hospital_knights_horse.mesh",
-      "unified_rig": "SK-MNT",
-      "anim_sets": [
-        "fs_horse_marka"
-      ],
-      "variant_count": 1,
-      "total_skins": 58,
-      "variants": [
-        {
-          "msha": "6b7c077e8fe010ff5bc5f4f0de6628186fe52dbd4bcf0012460e97d0fbaf9a59",
-          "key": "hospital_knights_horse",
-          "source_mod": "rocex@0.72",
-          "skels": [
-            "fs_horse_marka"
-          ],
-          "skin_count": 58
-        }
-      ]
-    },
-    {
-      "family_id": "MNT-069",
+      "family_id": "MNT-064",
       "base_mesh_name": "hospitaller_barded_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1543,7 +1466,7 @@
       ]
     },
     {
-      "family_id": "MNT-070",
+      "family_id": "MNT-065",
       "base_mesh_name": "hungary_barded_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1564,7 +1487,7 @@
       ]
     },
     {
-      "family_id": "MNT-071",
+      "family_id": "MNT-066",
       "base_mesh_name": "hydra.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -1585,7 +1508,7 @@
       ]
     },
     {
-      "family_id": "MNT-072",
+      "family_id": "MNT-067",
       "base_mesh_name": "hyl_arhorse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1606,7 +1529,7 @@
       ]
     },
     {
-      "family_id": "MNT-073",
+      "family_id": "MNT-068",
       "base_mesh_name": "hyl_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1627,7 +1550,7 @@
       ]
     },
     {
-      "family_id": "MNT-074",
+      "family_id": "MNT-069",
       "base_mesh_name": "jin_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1648,7 +1571,7 @@
       ]
     },
     {
-      "family_id": "MNT-075",
+      "family_id": "MNT-070",
       "base_mesh_name": "junier_elephant.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -1669,7 +1592,7 @@
       ]
     },
     {
-      "family_id": "MNT-076",
+      "family_id": "MNT-071",
       "base_mesh_name": "kok_dekutree.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -1699,7 +1622,7 @@
       ]
     },
     {
-      "family_id": "MNT-077",
+      "family_id": "MNT-072",
       "base_mesh_name": "kok_wolfos.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -1729,7 +1652,7 @@
       ]
     },
     {
-      "family_id": "MNT-078",
+      "family_id": "MNT-073",
       "base_mesh_name": "lab_bear.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1750,7 +1673,7 @@
       ]
     },
     {
-      "family_id": "MNT-079",
+      "family_id": "MNT-074",
       "base_mesh_name": "lan_battlecrab.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1771,7 +1694,7 @@
       ]
     },
     {
-      "family_id": "MNT-080",
+      "family_id": "MNT-075",
       "base_mesh_name": "lan_battlecrabold.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -1792,7 +1715,7 @@
       ]
     },
     {
-      "family_id": "MNT-081",
+      "family_id": "MNT-076",
       "base_mesh_name": "lan_horse1.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1813,7 +1736,7 @@
       ]
     },
     {
-      "family_id": "MNT-082",
+      "family_id": "MNT-077",
       "base_mesh_name": "liz_helmasaur1.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -1834,7 +1757,7 @@
       ]
     },
     {
-      "family_id": "MNT-083",
+      "family_id": "MNT-078",
       "base_mesh_name": "maj_eye.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -1855,7 +1778,7 @@
       ]
     },
     {
-      "family_id": "MNT-084",
+      "family_id": "MNT-079",
       "base_mesh_name": "marka_mamluk_barded_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1886,7 +1809,7 @@
       ]
     },
     {
-      "family_id": "MNT-085",
+      "family_id": "MNT-080",
       "base_mesh_name": "medium_horse_marka.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1907,7 +1830,7 @@
       ]
     },
     {
-      "family_id": "MNT-086",
+      "family_id": "MNT-081",
       "base_mesh_name": "meng_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1928,14 +1851,15 @@
       ]
     },
     {
-      "family_id": "MNT-087",
-      "base_mesh_name": "mengma.mesh",
+      "family_id": "MNT-082",
+      "base_mesh_name": "mengma_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
-        "fs_heavy_horse"
+        "fs_heavy_horse",
+        "fs_horse"
       ],
-      "variant_count": 1,
-      "total_skins": 1,
+      "variant_count": 2,
+      "total_skins": 2,
       "variants": [
         {
           "msha": "c0e34face1ba6d63bbea7a76db7a8fd113e8a11fab8654adca3f6ee9f3da81ad",
@@ -1945,11 +1869,20 @@
             "fs_heavy_horse"
           ],
           "skin_count": 1
+        },
+        {
+          "msha": "5c385786f31bd4c061b24422ab9895857f61bebbda2a8332a8b3cbbcc03d513c",
+          "key": "meng_mid_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
         }
       ]
     },
     {
-      "family_id": "MNT-088",
+      "family_id": "MNT-083",
       "base_mesh_name": "mengzhongma.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -1980,7 +1913,7 @@
       ]
     },
     {
-      "family_id": "MNT-089",
+      "family_id": "MNT-084",
       "base_mesh_name": "merc_moldorm1.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -2001,7 +1934,7 @@
       ]
     },
     {
-      "family_id": "MNT-090",
+      "family_id": "MNT-085",
       "base_mesh_name": "ming_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2022,7 +1955,7 @@
       ]
     },
     {
-      "family_id": "MNT-091",
+      "family_id": "MNT-086",
       "base_mesh_name": "mob_boar1.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -2052,7 +1985,7 @@
       ]
     },
     {
-      "family_id": "MNT-092",
+      "family_id": "MNT-087",
       "base_mesh_name": "mob_demiseimp.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -2073,28 +2006,7 @@
       ]
     },
     {
-      "family_id": "MNT-093",
-      "base_mesh_name": "mon_xiongjia.mesh",
-      "unified_rig": "SK-MNT",
-      "anim_sets": [
-        "fs_horse"
-      ],
-      "variant_count": 1,
-      "total_skins": 1,
-      "variants": [
-        {
-          "msha": "5c385786f31bd4c061b24422ab9895857f61bebbda2a8332a8b3cbbcc03d513c",
-          "key": "meng_mid_horse",
-          "source_mod": "rise_of_tang@1.0",
-          "skels": [
-            "fs_horse"
-          ],
-          "skin_count": 1
-        }
-      ]
-    },
-    {
-      "family_id": "MNT-094",
+      "family_id": "MNT-088",
       "base_mesh_name": "mongol_armored_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2115,7 +2027,7 @@
       ]
     },
     {
-      "family_id": "MNT-095",
+      "family_id": "MNT-089",
       "base_mesh_name": "mongol_elite_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2136,7 +2048,7 @@
       ]
     },
     {
-      "family_id": "MNT-096",
+      "family_id": "MNT-090",
       "base_mesh_name": "morgoth.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -2161,7 +2073,7 @@
       ]
     },
     {
-      "family_id": "MNT-097",
+      "family_id": "MNT-091",
       "base_mesh_name": "mount_adv_english_armoured_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2182,7 +2094,7 @@
       ]
     },
     {
-      "family_id": "MNT-098",
+      "family_id": "MNT-092",
       "base_mesh_name": "mount_adv_english_barded_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2203,7 +2115,7 @@
       ]
     },
     {
-      "family_id": "MNT-099",
+      "family_id": "MNT-093",
       "base_mesh_name": "mount_adv_french_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2224,7 +2136,7 @@
       ]
     },
     {
-      "family_id": "MNT-100",
+      "family_id": "MNT-094",
       "base_mesh_name": "mount_arabian_bron.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2245,7 +2157,7 @@
       ]
     },
     {
-      "family_id": "MNT-101",
+      "family_id": "MNT-095",
       "base_mesh_name": "mount_arabian_polubron.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2266,7 +2178,7 @@
       ]
     },
     {
-      "family_id": "MNT-102",
+      "family_id": "MNT-096",
       "base_mesh_name": "mount_arabian_warhorse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2287,7 +2199,7 @@
       ]
     },
     {
-      "family_id": "MNT-103",
+      "family_id": "MNT-097",
       "base_mesh_name": "mount_armored_warg.mesh",
       "unified_rig": "SK-CML",
       "anim_sets": [
@@ -2308,7 +2220,7 @@
       ]
     },
     {
-      "family_id": "MNT-104",
+      "family_id": "MNT-098",
       "base_mesh_name": "mount_armoured.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2329,7 +2241,7 @@
       ]
     },
     {
-      "family_id": "MNT-105",
+      "family_id": "MNT-099",
       "base_mesh_name": "mount_armoured_feanor.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2350,7 +2262,7 @@
       ]
     },
     {
-      "family_id": "MNT-106",
+      "family_id": "MNT-100",
       "base_mesh_name": "mount_armoured_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2391,7 +2303,7 @@
       ]
     },
     {
-      "family_id": "MNT-107",
+      "family_id": "MNT-101",
       "base_mesh_name": "mount_barded_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2476,7 +2388,7 @@
       ]
     },
     {
-      "family_id": "MNT-108",
+      "family_id": "MNT-102",
       "base_mesh_name": "mount_barded_horse3.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2497,7 +2409,7 @@
       ]
     },
     {
-      "family_id": "MNT-109",
+      "family_id": "MNT-103",
       "base_mesh_name": "mount_barded_marka.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2518,7 +2430,7 @@
       ]
     },
     {
-      "family_id": "MNT-110",
+      "family_id": "MNT-104",
       "base_mesh_name": "mount_black_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2539,7 +2451,7 @@
       ]
     },
     {
-      "family_id": "MNT-111",
+      "family_id": "MNT-105",
       "base_mesh_name": "mount_bosmer_deer.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2560,7 +2472,7 @@
       ]
     },
     {
-      "family_id": "MNT-112",
+      "family_id": "MNT-106",
       "base_mesh_name": "mount_camel.mesh",
       "unified_rig": "SK-CML",
       "anim_sets": [
@@ -2591,7 +2503,7 @@
       ]
     },
     {
-      "family_id": "MNT-113",
+      "family_id": "MNT-107",
       "base_mesh_name": "mount_caragor.mesh",
       "unified_rig": "SK-CML",
       "anim_sets": [
@@ -2612,28 +2524,7 @@
       ]
     },
     {
-      "family_id": "MNT-114",
-      "base_mesh_name": "mount_dark_elven_horse.mesh",
-      "unified_rig": "SK-MNT",
-      "anim_sets": [
-        "fs_horse_marka"
-      ],
-      "variant_count": 1,
-      "total_skins": 1,
-      "variants": [
-        {
-          "msha": "72ca7632756492aa87a8fa53dc57a032dae1eced572e878ebaab87f7df267981",
-          "key": "mount_dark_elven_horse",
-          "source_mod": "wars_of_beleriand@1.0",
-          "skels": [
-            "fs_horse_marka"
-          ],
-          "skin_count": 1
-        }
-      ]
-    },
-    {
-      "family_id": "MNT-115",
+      "family_id": "MNT-108",
       "base_mesh_name": "mount_dinos.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2654,7 +2545,7 @@
       ]
     },
     {
-      "family_id": "MNT-116",
+      "family_id": "MNT-109",
       "base_mesh_name": "mount_dodongo.mesh",
       "unified_rig": "SK-CML",
       "anim_sets": [
@@ -2675,7 +2566,7 @@
       ]
     },
     {
-      "family_id": "MNT-117",
+      "family_id": "MNT-110",
       "base_mesh_name": "mount_eastern_armoured_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2705,7 +2596,7 @@
       ]
     },
     {
-      "family_id": "MNT-118",
+      "family_id": "MNT-111",
       "base_mesh_name": "mount_elephant.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -2753,7 +2644,7 @@
       ]
     },
     {
-      "family_id": "MNT-119",
+      "family_id": "MNT-112",
       "base_mesh_name": "mount_elephant_archers.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -2774,7 +2665,7 @@
       ]
     },
     {
-      "family_id": "MNT-120",
+      "family_id": "MNT-113",
       "base_mesh_name": "mount_elephant_cannon.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -2804,7 +2695,7 @@
       ]
     },
     {
-      "family_id": "MNT-121",
+      "family_id": "MNT-114",
       "base_mesh_name": "mount_elephant_rocket.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -2825,7 +2716,7 @@
       ]
     },
     {
-      "family_id": "MNT-122",
+      "family_id": "MNT-115",
       "base_mesh_name": "mount_elephantm.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -2846,28 +2737,7 @@
       ]
     },
     {
-      "family_id": "MNT-123",
-      "base_mesh_name": "mount_elven_horse.mesh",
-      "unified_rig": "SK-MNT",
-      "anim_sets": [
-        "fs_horse_marka"
-      ],
-      "variant_count": 1,
-      "total_skins": 11,
-      "variants": [
-        {
-          "msha": "95ffbf3b3b23432ca82d7d7d8cd8a3ed44e622b99409b63fd4e68edc3e6c6b32",
-          "key": "mount_elven_horse",
-          "source_mod": "wars_of_beleriand@1.0",
-          "skels": [
-            "fs_horse_marka"
-          ],
-          "skin_count": 11
-        }
-      ]
-    },
-    {
-      "family_id": "MNT-124",
+      "family_id": "MNT-116",
       "base_mesh_name": "mount_epona.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2888,28 +2758,7 @@
       ]
     },
     {
-      "family_id": "MNT-125",
-      "base_mesh_name": "mount_faithful_horse.mesh",
-      "unified_rig": "SK-MNT",
-      "anim_sets": [
-        "fs_horse_marka"
-      ],
-      "variant_count": 1,
-      "total_skins": 1,
-      "variants": [
-        {
-          "msha": "8d26f01da045917804e7b23a03a0238a4baeb9660b883eca07b7a759c8d3fb23",
-          "key": "mount_faithful_horse",
-          "source_mod": "wars_of_beleriand@1.0",
-          "skels": [
-            "fs_horse_marka"
-          ],
-          "skin_count": 1
-        }
-      ]
-    },
-    {
-      "family_id": "MNT-126",
+      "family_id": "MNT-117",
       "base_mesh_name": "mount_felt_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2930,7 +2779,7 @@
       ]
     },
     {
-      "family_id": "MNT-127",
+      "family_id": "MNT-118",
       "base_mesh_name": "mount_frison_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2951,7 +2800,7 @@
       ]
     },
     {
-      "family_id": "MNT-128",
+      "family_id": "MNT-119",
       "base_mesh_name": "mount_georgian_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -2972,7 +2821,7 @@
       ]
     },
     {
-      "family_id": "MNT-129",
+      "family_id": "MNT-120",
       "base_mesh_name": "mount_griffon.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -3002,7 +2851,7 @@
       ]
     },
     {
-      "family_id": "MNT-130",
+      "family_id": "MNT-121",
       "base_mesh_name": "mount_hobelar.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3023,7 +2872,7 @@
       ]
     },
     {
-      "family_id": "MNT-131",
+      "family_id": "MNT-122",
       "base_mesh_name": "mount_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3083,7 +2932,7 @@
       ]
     },
     {
-      "family_id": "MNT-132",
+      "family_id": "MNT-123",
       "base_mesh_name": "mount_horse_jurchen.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3104,7 +2953,7 @@
       ]
     },
     {
-      "family_id": "MNT-133",
+      "family_id": "MNT-124",
       "base_mesh_name": "mount_horse_marka.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3145,7 +2994,7 @@
       ]
     },
     {
-      "family_id": "MNT-134",
+      "family_id": "MNT-125",
       "base_mesh_name": "mount_horse_marka_big.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3166,7 +3015,7 @@
       ]
     },
     {
-      "family_id": "MNT-135",
+      "family_id": "MNT-126",
       "base_mesh_name": "mount_horse_marka_e.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3187,7 +3036,7 @@
       ]
     },
     {
-      "family_id": "MNT-136",
+      "family_id": "MNT-127",
       "base_mesh_name": "mount_horse_tibetan.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3217,7 +3066,7 @@
       ]
     },
     {
-      "family_id": "MNT-137",
+      "family_id": "MNT-128",
       "base_mesh_name": "mount_horse_viet.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3238,7 +3087,7 @@
       ]
     },
     {
-      "family_id": "MNT-138",
+      "family_id": "MNT-129",
       "base_mesh_name": "mount_lindon_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3259,7 +3108,7 @@
       ]
     },
     {
-      "family_id": "MNT-139",
+      "family_id": "MNT-130",
       "base_mesh_name": "mount_mailed_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3289,7 +3138,7 @@
       ]
     },
     {
-      "family_id": "MNT-140",
+      "family_id": "MNT-131",
       "base_mesh_name": "mount_mailed_horse2.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3310,7 +3159,7 @@
       ]
     },
     {
-      "family_id": "MNT-141",
+      "family_id": "MNT-132",
       "base_mesh_name": "mount_mamluk_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3331,7 +3180,7 @@
       ]
     },
     {
-      "family_id": "MNT-142",
+      "family_id": "MNT-133",
       "base_mesh_name": "mount_mammoth.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -3352,7 +3201,7 @@
       ]
     },
     {
-      "family_id": "MNT-143",
+      "family_id": "MNT-134",
       "base_mesh_name": "mount_medium.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3373,7 +3222,7 @@
       ]
     },
     {
-      "family_id": "MNT-144",
+      "family_id": "MNT-135",
       "base_mesh_name": "mount_merchant_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3394,7 +3243,7 @@
       ]
     },
     {
-      "family_id": "MNT-145",
+      "family_id": "MNT-136",
       "base_mesh_name": "mount_nazgul_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3415,7 +3264,7 @@
       ]
     },
     {
-      "family_id": "MNT-146",
+      "family_id": "MNT-137",
       "base_mesh_name": "mount_numidian_pony.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3436,7 +3285,7 @@
       ]
     },
     {
-      "family_id": "MNT-147",
+      "family_id": "MNT-138",
       "base_mesh_name": "mount_order_barded_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3457,7 +3306,7 @@
       ]
     },
     {
-      "family_id": "MNT-148",
+      "family_id": "MNT-139",
       "base_mesh_name": "mount_order_mailed_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3488,7 +3337,7 @@
       ]
     },
     {
-      "family_id": "MNT-149",
+      "family_id": "MNT-140",
       "base_mesh_name": "mount_order_test.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3509,7 +3358,7 @@
       ]
     },
     {
-      "family_id": "MNT-150",
+      "family_id": "MNT-141",
       "base_mesh_name": "mount_ordini.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3530,7 +3379,7 @@
       ]
     },
     {
-      "family_id": "MNT-151",
+      "family_id": "MNT-142",
       "base_mesh_name": "mount_ordini1.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3551,7 +3400,7 @@
       ]
     },
     {
-      "family_id": "MNT-152",
+      "family_id": "MNT-143",
       "base_mesh_name": "mount_pony.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3646,7 +3495,7 @@
       ]
     },
     {
-      "family_id": "MNT-153",
+      "family_id": "MNT-144",
       "base_mesh_name": "mount_roman_marka.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3667,7 +3516,7 @@
       ]
     },
     {
-      "family_id": "MNT-154",
+      "family_id": "MNT-145",
       "base_mesh_name": "mount_royal_marka.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3688,7 +3537,7 @@
       ]
     },
     {
-      "family_id": "MNT-155",
+      "family_id": "MNT-146",
       "base_mesh_name": "mount_saka_armoured.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3709,7 +3558,7 @@
       ]
     },
     {
-      "family_id": "MNT-156",
+      "family_id": "MNT-147",
       "base_mesh_name": "mount_scout_marka.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3730,7 +3579,7 @@
       ]
     },
     {
-      "family_id": "MNT-157",
+      "family_id": "MNT-148",
       "base_mesh_name": "mount_sicilian_armoured_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3751,7 +3600,7 @@
       ]
     },
     {
-      "family_id": "MNT-158",
+      "family_id": "MNT-149",
       "base_mesh_name": "mount_simple_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3772,7 +3621,7 @@
       ]
     },
     {
-      "family_id": "MNT-159",
+      "family_id": "MNT-150",
       "base_mesh_name": "mount_viet_elephant.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -3793,7 +3642,7 @@
       ]
     },
     {
-      "family_id": "MNT-160",
+      "family_id": "MNT-151",
       "base_mesh_name": "mount_warg_camel_converted.mesh",
       "unified_rig": "SK-CML",
       "anim_sets": [
@@ -3814,7 +3663,46 @@
       ]
     },
     {
-      "family_id": "MNT-161",
+      "family_id": "MNT-152",
+      "base_mesh_name": "nazgul_elven_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 3,
+      "total_skins": 13,
+      "variants": [
+        {
+          "msha": "72ca7632756492aa87a8fa53dc57a032dae1eced572e878ebaab87f7df267981",
+          "key": "mount_dark_elven_horse",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "95ffbf3b3b23432ca82d7d7d8cd8a3ed44e622b99409b63fd4e68edc3e6c6b32",
+          "key": "mount_elven_horse",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 11
+        },
+        {
+          "msha": "8d26f01da045917804e7b23a03a0238a4baeb9660b883eca07b7a759c8d3fb23",
+          "key": "mount_faithful_horse",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-153",
       "base_mesh_name": "new_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3835,7 +3723,7 @@
       ]
     },
     {
-      "family_id": "MNT-162",
+      "family_id": "MNT-154",
       "base_mesh_name": "new_warhorse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3856,7 +3744,7 @@
       ]
     },
     {
-      "family_id": "MNT-163",
+      "family_id": "MNT-155",
       "base_mesh_name": "nogrod_chariot.mesh",
       "unified_rig": "SK-CHR",
       "anim_sets": [
@@ -3886,7 +3774,7 @@
       ]
     },
     {
-      "family_id": "MNT-164",
+      "family_id": "MNT-156",
       "base_mesh_name": "ooc_emissary1.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -3907,7 +3795,7 @@
       ]
     },
     {
-      "family_id": "MNT-165",
+      "family_id": "MNT-157",
       "base_mesh_name": "oprychina_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3928,7 +3816,7 @@
       ]
     },
     {
-      "family_id": "MNT-166",
+      "family_id": "MNT-158",
       "base_mesh_name": "ord_eldergoat.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -3949,7 +3837,7 @@
       ]
     },
     {
-      "family_id": "MNT-167",
+      "family_id": "MNT-159",
       "base_mesh_name": "ord_goat1.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -3970,7 +3858,7 @@
       ]
     },
     {
-      "family_id": "MNT-168",
+      "family_id": "MNT-160",
       "base_mesh_name": "ord_goat1old.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -3991,7 +3879,7 @@
       ]
     },
     {
-      "family_id": "MNT-169",
+      "family_id": "MNT-161",
       "base_mesh_name": "ord_goat2.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4012,7 +3900,7 @@
       ]
     },
     {
-      "family_id": "MNT-170",
+      "family_id": "MNT-162",
       "base_mesh_name": "ord_horse1.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4033,7 +3921,37 @@
       ]
     },
     {
-      "family_id": "MNT-171",
+      "family_id": "MNT-163",
+      "base_mesh_name": "order_hospital_comtur_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 2,
+      "total_skins": 60,
+      "variants": [
+        {
+          "msha": "85fb3d276c358c583b5f2a9cca3ca78a029e9bfb63eea9073ef2a2477c9e89b6",
+          "key": "comtur_mailed_horse",
+          "source_mod": "rocex@0.72",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 2
+        },
+        {
+          "msha": "6b7c077e8fe010ff5bc5f4f0de6628186fe52dbd4bcf0012460e97d0fbaf9a59",
+          "key": "hospital_knights_horse",
+          "source_mod": "rocex@0.72",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 58
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-164",
       "base_mesh_name": "partial_armor_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4054,7 +3972,7 @@
       ]
     },
     {
-      "family_id": "MNT-172",
+      "family_id": "MNT-165",
       "base_mesh_name": "plated_mailed_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4084,7 +4002,7 @@
       ]
     },
     {
-      "family_id": "MNT-173",
+      "family_id": "MNT-166",
       "base_mesh_name": "roman_horse_armored.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4105,7 +4023,7 @@
       ]
     },
     {
-      "family_id": "MNT-174",
+      "family_id": "MNT-167",
       "base_mesh_name": "roman_horse_barded.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4126,7 +4044,7 @@
       ]
     },
     {
-      "family_id": "MNT-175",
+      "family_id": "MNT-168",
       "base_mesh_name": "sauron.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -4151,7 +4069,7 @@
       ]
     },
     {
-      "family_id": "MNT-176",
+      "family_id": "MNT-169",
       "base_mesh_name": "sench.mesh",
       "unified_rig": "SK-CML",
       "anim_sets": [
@@ -4172,7 +4090,7 @@
       ]
     },
     {
-      "family_id": "MNT-177",
+      "family_id": "MNT-170",
       "base_mesh_name": "she_devoured1.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4193,7 +4111,7 @@
       ]
     },
     {
-      "family_id": "MNT-178",
+      "family_id": "MNT-171",
       "base_mesh_name": "siam_elephant.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -4214,7 +4132,7 @@
       ]
     },
     {
-      "family_id": "MNT-179",
+      "family_id": "MNT-172",
       "base_mesh_name": "siam_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4235,7 +4153,7 @@
       ]
     },
     {
-      "family_id": "MNT-180",
+      "family_id": "MNT-173",
       "base_mesh_name": "siam_regular_elephant.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -4256,7 +4174,7 @@
       ]
     },
     {
-      "family_id": "MNT-181",
+      "family_id": "MNT-174",
       "base_mesh_name": "skirmish_chariot.mesh",
       "unified_rig": "SK-CHR",
       "anim_sets": [
@@ -4277,7 +4195,7 @@
       ]
     },
     {
-      "family_id": "MNT-182",
+      "family_id": "MNT-175",
       "base_mesh_name": "song_daquanzhuang_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4307,7 +4225,7 @@
       ]
     },
     {
-      "family_id": "MNT-183",
+      "family_id": "MNT-176",
       "base_mesh_name": "song_full_cat_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4328,7 +4246,7 @@
       ]
     },
     {
-      "family_id": "MNT-184",
+      "family_id": "MNT-177",
       "base_mesh_name": "song_heav_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4358,7 +4276,7 @@
       ]
     },
     {
-      "family_id": "MNT-185",
+      "family_id": "MNT-178",
       "base_mesh_name": "song_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4379,7 +4297,7 @@
       ]
     },
     {
-      "family_id": "MNT-186",
+      "family_id": "MNT-179",
       "base_mesh_name": "spider_lc.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -4400,7 +4318,7 @@
       ]
     },
     {
-      "family_id": "MNT-187",
+      "family_id": "MNT-180",
       "base_mesh_name": "spider_mount.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [],
@@ -4417,7 +4335,7 @@
       ]
     },
     {
-      "family_id": "MNT-188",
+      "family_id": "MNT-181",
       "base_mesh_name": "sta_hound1.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -4438,7 +4356,7 @@
       ]
     },
     {
-      "family_id": "MNT-189",
+      "family_id": "MNT-182",
       "base_mesh_name": "sta_stallord.mesh",
       "unified_rig": "SK-ELE",
       "anim_sets": [
@@ -4469,7 +4387,7 @@
       ]
     },
     {
-      "family_id": "MNT-190",
+      "family_id": "MNT-183",
       "base_mesh_name": "sw_mount_barded_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4490,7 +4408,7 @@
       ]
     },
     {
-      "family_id": "MNT-191",
+      "family_id": "MNT-184",
       "base_mesh_name": "tielin_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4511,7 +4429,7 @@
       ]
     },
     {
-      "family_id": "MNT-192",
+      "family_id": "MNT-185",
       "base_mesh_name": "timurid_armored_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4532,7 +4450,7 @@
       ]
     },
     {
-      "family_id": "MNT-193",
+      "family_id": "MNT-186",
       "base_mesh_name": "unicorn.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4553,7 +4471,7 @@
       ]
     },
     {
-      "family_id": "MNT-194",
+      "family_id": "MNT-187",
       "base_mesh_name": "urush_abom.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [],
@@ -4570,7 +4488,7 @@
       ]
     },
     {
-      "family_id": "MNT-195",
+      "family_id": "MNT-188",
       "base_mesh_name": "western_armoured_horse.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4601,7 +4519,7 @@
       ]
     },
     {
-      "family_id": "MNT-196",
+      "family_id": "MNT-189",
       "base_mesh_name": "wild.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4622,7 +4540,7 @@
       ]
     },
     {
-      "family_id": "MNT-197",
+      "family_id": "MNT-190",
       "base_mesh_name": "wild_moldarach.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -4643,7 +4561,7 @@
       ]
     },
     {
-      "family_id": "MNT-198",
+      "family_id": "MNT-191",
       "base_mesh_name": "yakant_mailed_cav.mesh",
       "unified_rig": "SK-MNT",
       "anim_sets": [
@@ -4664,7 +4582,7 @@
       ]
     },
     {
-      "family_id": "MNT-199",
+      "family_id": "MNT-192",
       "base_mesh_name": "zol_broodmother.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -4685,7 +4603,7 @@
       ]
     },
     {
-      "family_id": "MNT-200",
+      "family_id": "MNT-193",
       "base_mesh_name": "zol_cueball.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -4706,7 +4624,7 @@
       ]
     },
     {
-      "family_id": "MNT-201",
+      "family_id": "MNT-194",
       "base_mesh_name": "zor_bigocto.mesh",
       "unified_rig": "SK-CML",
       "anim_sets": [
@@ -4737,7 +4655,7 @@
       ]
     },
     {
-      "family_id": "MNT-202",
+      "family_id": "MNT-195",
       "base_mesh_name": "zor_hugeocto.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [
@@ -4758,7 +4676,7 @@
       ]
     },
     {
-      "family_id": "MNT-203",
+      "family_id": "MNT-196",
       "base_mesh_name": "zor_siegeocto.mesh",
       "unified_rig": "SK-NON",
       "anim_sets": [

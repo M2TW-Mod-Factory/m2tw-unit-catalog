@@ -3,7 +3,7 @@ import Layout from '@theme/Layout';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 const PAGE_SIZE = 36;
-const IMG_CACHE_BUST = '?v=20261229v';
+const IMG_CACHE_BUST = '?v=20261229w';
 
 function formatWeaponTitle(m) {
   const k = String(m.key || '').trim();
@@ -213,7 +213,9 @@ function inferMountSpecies(m) {
   const sk = (m.skels || []).join(' ').toLowerCase();
   const t = `${k} ${mp} ${sk}`;
   if (/chariot/.test(t)) return 'chariot';
-  if (/deer|stag|elk|moose|reindeer/.test(t)) return 'deer';
+  if (/deer|stag|elk|moose|reindeer|valinor\/wild/.test(t)) return 'deer';
+  if (/bear/.test(t)) return 'bear';
+  if (/lynel|devoured/.test(t)) return 'fantasy_other';
   if (/elephant|oliphant|mumak|mammoth|dodongo|mastodon/.test(t)) return 'elephant';
   if (/camel|dromedary/.test(t)) return 'camel';
   if (/spider|gohma|beetle|scorpion|moldarach|moldorm|battlecrab|orhat/.test(t)) return 'spider_insect';
@@ -864,6 +866,7 @@ export default function CodexPage() {
               <option value="">物種: All / 全部 ({meshes.length})</option>
               <option value="horse">馬 / Horse ({meshes.filter((m) => inferMountSpecies(m) === 'horse').length})</option>
               <option value="deer">鹿 / Deer ({meshes.filter((m) => inferMountSpecies(m) === 'deer').length})</option>
+              <option value="bear">熊 / Bear ({meshes.filter((m) => inferMountSpecies(m) === 'bear').length})</option>
               <option value="elephant">象 / Elephant ({meshes.filter((m) => inferMountSpecies(m) === 'elephant').length})</option>
               <option value="camel">駱駝 / Camel ({meshes.filter((m) => inferMountSpecies(m) === 'camel').length})</option>
               <option value="chariot">戰車 / Chariot ({meshes.filter((m) => inferMountSpecies(m) === 'chariot').length})</option>
