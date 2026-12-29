@@ -5,7 +5,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 const STORAGE_KEY = 'm2tw_similar_body_decisions_v1';
 
 export default function ReviewCandidates() {
-  const dataUrl = useBaseUrl('/data/similar_candidates_review.json?v=20261229m');
+  const dataUrl = useBaseUrl('/data/similar_candidates_review.json?v=20261229o');
   const imgPrefix = useBaseUrl('/images/');
   const [payload, setPayload] = useState(null);
   const [decisions, setDecisions] = useState({});

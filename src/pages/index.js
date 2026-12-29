@@ -278,7 +278,7 @@ export default function CodexPage() {
     if (q) setQuery(q);
     if (m === 'anim') setMode('anim');
 
-    const v = '?v=20261229n';
+    const v = '?v=20261229o';
     fetch(manifestUrl + v)
       .then((r) => r.json())
       .then(setManifest)
@@ -318,7 +318,7 @@ export default function CodexPage() {
     setEraFilter('');
     setCultureFilter('');
     setArmourFilter('');
-    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229n`)
+    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229o`)
       .then((r) => r.json())
       .then((data) => {
         if (!active) return;
