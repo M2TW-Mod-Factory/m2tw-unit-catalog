@@ -267,7 +267,7 @@ export default function CodexPage() {
     if (q) setQuery(q);
     if (m === 'anim') setMode('anim');
 
-    const v = '?v=20261216c';
+    const v = '?v=20261229c';
     fetch(manifestUrl + v)
       .then((r) => r.json())
       .then(setManifest)
@@ -305,7 +305,7 @@ export default function CodexPage() {
     setEraFilter('');
     setCultureFilter('');
     setArmourFilter('');
-    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229b`)
+    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229c`)
       .then((r) => r.json())
       .then((data) => {
         setMeshes(data);
@@ -518,6 +518,13 @@ export default function CodexPage() {
       );
     });
     if (!foldSameBody || !Object.keys(bodyClusters).length) return list;
+    const parseUgLevel = (k) => {
+      const s = String(k || '').toLowerCase();
+      const m = s.match(/(?:^|[_-])ug(?:p|rade)?[_-]?(\d+)/i);
+      if (m) return parseInt(m[1], 10);
+      if (/(?:^|[_-])upg(?:rade)?(?:$|[_-])/i.test(s)) return 1;
+      return 0;
+    };
     const seenCid = new Map();
     const folded = [];
     for (const m of list) {
@@ -527,11 +534,36 @@ export default function CodexPage() {
         continue;
       }
       if (!seenCid.has(info.cid)) {
-        const entry = { ...m, _bodyCid: info.cid, _bodyFamilySize: info.size, _bodyMembers: info.members, _foldedHere: 1 };
+        const entry = {
+          ...m,
+          _bodyCid: info.cid,
+          _bodyFamilySize: info.size,
+          _bodyMembers: info.members,
+          _foldedHere: 1,
+          _ugLevel: parseUgLevel(m.key),
+        };
         seenCid.set(info.cid, entry);
         folded.push(entry);
       } else {
-        seenCid.get(info.cid)._foldedHere += 1;
+        const cur = seenCid.get(info.cid);
+        const curIdx = folded.indexOf(cur);
+        const nextCount = cur._foldedHere + 1;
+        const candUg = parseUgLevel(m.key);
+        const curUg = cur._ugLevel ?? 0;
+        if (candUg > curUg || (candUg === curUg && (m.skins?.length || 0) > (cur.skins?.length || 0))) {
+          const updated = {
+            ...m,
+            _bodyCid: info.cid,
+            _bodyFamilySize: info.size,
+            _bodyMembers: info.members,
+            _foldedHere: nextCount,
+            _ugLevel: candUg,
+          };
+          seenCid.set(info.cid, updated);
+          if (curIdx >= 0) folded[curIdx] = updated;
+        } else {
+          cur._foldedHere = nextCount;
+        }
       }
     }
     return folded;
@@ -1117,20 +1149,87 @@ export default function CodexPage() {
                   </div>
                   {selectedMesh._bodyMembers && selectedMesh._bodyMembers.length > 1 && (
                     <div style={{ marginTop: 8, padding: '8px 10px', background: 'rgba(255,215,120,0.08)', border: '1px solid rgba(255,215,120,0.35)', borderRadius: 6 }}>
-                      <div style={{ fontSize: '0.78rem', marginBottom: 4 }}>
-                        <b>Same-Body Family / 同身體家族</b> <code>{selectedMesh._bodyCid}</code> ({selectedMesh._bodyMembers.length} meshes)
+                      <div style={{ fontSize: '0.78rem', marginBottom: 6, display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                        <span>
+                          <b>Same-Body / UG Family · 同身體升級家族</b> <code>{selectedMesh._bodyCid}</code> ({selectedMesh._bodyMembers.length} meshes)
+                        </span>
+                        <select
+                          value={selectedMesh.msha}
+                          aria-label="Switch UG level or family member"
+                          onChange={(e) => {
+                            const nextSha = e.target.value;
+                            const found = meshes.find((x) => x.msha === nextSha);
+                            if (found) {
+                              setSelectedHeadKey('');
+                              setSelectedMesh({
+                                ...found,
+                                _bodyCid: selectedMesh._bodyCid,
+                                _bodyFamilySize: selectedMesh._bodyFamilySize,
+                                _bodyMembers: selectedMesh._bodyMembers,
+                                _foldedHere: selectedMesh._foldedHere,
+                              });
+                            }
+                          }}
+                          style={{
+                            fontSize: '0.76rem',
+                            padding: '2px 6px',
+                            borderRadius: 4,
+                            border: '1px solid var(--ifm-color-emphasis-400)',
+                            background: 'var(--ifm-background-surface-color)',
+                            color: 'var(--ifm-font-color-base)',
+                          }}
+                        >
+                          {[...selectedMesh._bodyMembers]
+                            .sort((a, b) => {
+                              const lv = (k) => {
+                                const m = String(k || '').toLowerCase().match(/(?:^|[_-])ug(?:p|rade)?[_-]?(\d+)/i);
+                                if (m) return parseInt(m[1], 10);
+                                if (/(?:^|[_-])upg(?:rade)?(?:$|[_-])/i.test(String(k || ''))) return 1;
+                                return 0;
+                              };
+                              return lv(b.key) - lv(a.key) || String(a.key).localeCompare(String(b.key));
+                            })
+                            .map((mem) => {
+                              const exists = meshes.some((x) => x.msha === mem.sha);
+                              return (
+                                <option key={mem.sha} value={mem.sha} disabled={!exists}>
+                                  {mem.key} ({mem.mod.split('@')[0]}, {mem.sha.slice(0, 6)}, h={mem.h}){exists ? '' : ' [not in current rig]'}
+                                </option>
+                              );
+                            })}
+                        </select>
                       </div>
                       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
                         {selectedMesh._bodyMembers.map((mem) => (
-                          <span
+                          <button
                             key={mem.sha}
+                            type="button"
                             className="codex-copy-btn"
-                            style={{ fontSize: '0.7rem' }}
-                            title={mem.sha}
-                            onClick={() => navigator.clipboard?.writeText(mem.sha)}
+                            style={{
+                              fontSize: '0.7rem',
+                              fontWeight: mem.sha === selectedMesh.msha ? 700 : 400,
+                              borderColor: mem.sha === selectedMesh.msha ? 'var(--ifm-color-primary)' : undefined,
+                            }}
+                            title={`Click to view ${mem.key} (${mem.sha})`}
+                            onClick={() => {
+                              const found = meshes.find((x) => x.msha === mem.sha);
+                              if (found) {
+                                setSelectedHeadKey('');
+                                setSelectedMesh({
+                                  ...found,
+                                  _bodyCid: selectedMesh._bodyCid,
+                                  _bodyFamilySize: selectedMesh._bodyFamilySize,
+                                  _bodyMembers: selectedMesh._bodyMembers,
+                                  _foldedHere: selectedMesh._foldedHere,
+                                });
+                              } else {
+                                navigator.clipboard?.writeText(mem.sha);
+                              }
+                            }}
                           >
+                            {mem.sha === selectedMesh.msha ? '▸ ' : ''}
                             {mem.mod.split('@')[0]}/{mem.key} ({mem.sha.slice(0, 6)}, h={mem.h})
-                          </span>
+                          </button>
                         ))}
                       </div>
                     </div>
