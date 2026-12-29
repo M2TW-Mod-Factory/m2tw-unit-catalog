@@ -44,6 +44,40 @@ def load_dds(cur: sqlite3.Cursor, sha: str) -> Image.Image:
     return Image.open(io.BytesIO(raw[idx:])).convert("RGBA")
 
 
+def pick_best_variant(items: list[dict], uv: list[float], im: Image.Image) -> dict:
+    """Pick the submesh variant that best matches the texture (fewest pure-black/transparent samples)."""
+    if len(items) == 1:
+        return items[0]
+    tw, th = im.size
+    px = im.load()
+    best_item = items[0]
+    best_score = (-1.0, -1)
+    for it in items:
+        idxs = it["indices"]
+        tris = len(idxs) // 3
+        if tris == 0:
+            continue
+        step = max(1, tris // 120)
+        good = 0
+        total = 0
+        for t in range(0, tris, step):
+            i0, i1, i2 = idxs[t * 3], idxs[t * 3 + 1], idxs[t * 3 + 2]
+            u = ((uv[i0 * 2] + uv[i1 * 2] + uv[i2 * 2]) / 3.0) % 1.0
+            v = ((uv[i0 * 2 + 1] + uv[i1 * 2 + 1] + uv[i2 * 2 + 1]) / 3.0) % 1.0
+            x = min(tw - 1, max(0, int(u * (tw - 1))))
+            y = min(th - 1, max(0, int(v * (th - 1))))
+            r, g, b, a = px[x, y]
+            total += 1
+            if a >= 96 and (r + g + b) > 24:
+                good += 1
+        cov = (good / total) if total else 0.0
+        score = (round(cov, 3), tris)
+        if score > best_score:
+            best_score = score
+            best_item = it
+    return best_item
+
+
 def build_base_payload(geom: dict, im0: Image.Image, im1: Image.Image | None) -> bytearray:
     pos = geom["positions"]
     uv = list(geom["uvs"])
@@ -52,10 +86,14 @@ def build_base_payload(geom: dict, im0: Image.Image, im1: Image.Image | None) ->
     tslots: list[int] = []
     scaled: set[int] = set()
     has_t1 = im1 is not None
-    for items in geom["groups"].values():
+    for grp, items in geom["groups"].items():
         if not items:
             continue
-        idxs = items[0]["indices"]
+        if len(items) > 1 and any(k in grp.lower() for k in ("barding", "bardatura", "harnais", "attach")):
+            chosen = pick_best_variant(items, uv, im0)
+        else:
+            chosen = items[0]
+        idxs = chosen["indices"]
         slot = 0
         if has_t1:
             u_min = min(uv[i * 2] for i in idxs)
