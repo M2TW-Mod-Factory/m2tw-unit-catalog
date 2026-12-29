@@ -1,0 +1,4791 @@
+{
+  "schema_version": 1,
+  "family_count": 203,
+  "mesh_total": 261,
+  "collapsed_diff": 58,
+  "families": [
+    {
+      "family_id": "MNT-001",
+      "base_mesh_name": "anc_loftwing1.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_loftwing"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "2ce50a053fac22342e035f8197c4dd60bd6bf486a2fe0735fbda3a8ba0d53cc7",
+          "key": "mount_loftwing",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_loftwing"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-002",
+      "base_mesh_name": "arabo_pesante.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_fast_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "a8865968d45379c12e5725d97585d14de65ad86d965d683a0591b21411793597",
+          "key": "mount_arabo_pesante",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_fast_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-003",
+      "base_mesh_name": "armored_deer.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "c69a6389e62f14e6975c10f5f5fa2fa2fe152fb983a8c7a93cf33ce3352e2035",
+          "key": "armored_deer",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-004",
+      "base_mesh_name": "barbarian_chariot.mesh",
+      "unified_rig": "SK-CHR",
+      "anim_sets": [
+        "fs_chariot"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "f4ee65ffc70d099eaf0549550ebae3226b9b71a9ceb30177fe1f27aab5fe4461",
+          "key": "banzai_mount_scythed_chariot_seleucid",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_chariot"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-005",
+      "base_mesh_name": "barded_horse_west.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka_brawler"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "940ff8cb87961c58cf9e7df0399885825198b763423ece1ebdd6b71ed927e342",
+          "key": "barded_horse_catalon",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_horse_marka_brawler"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-006",
+      "base_mesh_name": "bfme2_spider.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "382a3c1fc4098bd8d767679362fa0e65b60c32fb677cac38297189f9c5c9f4ef",
+          "key": "mount_bfme2_spider",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-007",
+      "base_mesh_name": "bfme2_spider_great.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "6a87a5c49c536c904de84b312c9e7e3964cbba15c5dfd90f9be4a026c3fa178c",
+          "key": "mount_bfme2_spider_great",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-008",
+      "base_mesh_name": "boss_trinexx.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_african_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "39cc9d32e7977f4904ac084b02bd82b5122f5592a13cc57f98ff6238d74125ec",
+          "key": "trinexx",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-009",
+      "base_mesh_name": "broodmother.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_african_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "ba234d89a98800ba32ca84b4d75c5ed65d9eff4d5df74382315203a666953c24",
+          "key": "Mount_Elephant_Cannon",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-010",
+      "base_mesh_name": "bull_chariot2.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "7aad827a4b8e59cb445d330ee73f7ae19751efaad874d503a9bd1a6214bf4561",
+          "key": "mount_bull_chariot_heavy",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [],
+          "skin_count": 1
+        },
+        {
+          "msha": "0aa7134303334293e561461b9204cf061dcc04fa18ebaedccc7cad9d5e25c658",
+          "key": "mount_bull_chariot_skirmish",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-011",
+      "base_mesh_name": "burma_elephant.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_african_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "ada35f8e5fb669188558f7e592caf5ecb4ffaca639af20ec2f84b953f22cafce",
+          "key": "burma_elephant",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-012",
+      "base_mesh_name": "burma_regular_elephant.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_asian_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "ec693169e939178b7e7b3b93e5d2d3acc6d7216fc45a29107db002a9f69ce3aa",
+          "key": "burma_cannon_elephant",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_asian_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-013",
+      "base_mesh_name": "byzantium_royal_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "c6b4dc4c792bd0cf0739392240bbddf64290912ed3fa115b2ed5dbf6d3a93447",
+          "key": "ere_mount_full_kat",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-014",
+      "base_mesh_name": "cavallo_berbero.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "968267639bc44fd4d5ce7ab39371bfefd4eaf432624c406361a6b98ba12e0d08",
+          "key": "mount_berbero_horse",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-015",
+      "base_mesh_name": "cavallo_bulgaro.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "e664fe79aab1394a9587c39bb527e83883aa0630bb7f6b4785006f5e73fdb9ac",
+          "key": "mount_horse_bulgaro",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-016",
+      "base_mesh_name": "cavallo_persiano.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "6df9c87532ed256efca128d66a24515313e8ea15d8c831cbd4fc17df3b15674d",
+          "key": "mount_persiano_horse",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-017",
+      "base_mesh_name": "chinese_mount.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "5f435ee6004a06d3239d1a1df558849110bacd1d4a234134a837af034772c15f",
+          "key": "chinese_mount",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-018",
+      "base_mesh_name": "cillian_armoured_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_brawler"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "fc56e9d44c120f3e9c7a90a832adde11a4dfc88341cf66e4f5e5c1fbbef6928d",
+          "key": "mount_cillian_armoured_horse_brawler",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_brawler"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-019",
+      "base_mesh_name": "cold_one.mesh",
+      "unified_rig": "SK-CML",
+      "anim_sets": [
+        "fs_camel_warg"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "7d385527acce7eb9280907f188374a416d57fa84950596c200f9bbb03331a655",
+          "key": "mount_cold_one",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_camel_warg"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-020",
+      "base_mesh_name": "comtur_mailed_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "85fb3d276c358c583b5f2a9cca3ca78a029e9bfb63eea9073ef2a2477c9e89b6",
+          "key": "comtur_mailed_horse",
+          "source_mod": "rocex@0.72",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-021",
+      "base_mesh_name": "crusader_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_brawler"
+      ],
+      "variant_count": 1,
+      "total_skins": 4,
+      "variants": [
+        {
+          "msha": "3b9ae73097880e4543ac0b88c3716346529b551853e31ebfabd317176a09f04d",
+          "key": "crusader_horse_hospitaller",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_heavy_horse_brawler"
+          ],
+          "skin_count": 4
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-022",
+      "base_mesh_name": "dar_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "fd1db35065ce918459c951e866d29f203198f5aba5ee964d914868ec6b0ae703",
+          "key": "mount_darknut",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-023",
+      "base_mesh_name": "dar_lynelbod.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "4a7a46e6528ac2a1798625010aaff15c6fc41b02ac253eea652b614e05a7c8a5",
+          "key": "mount_lynel",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-024",
+      "base_mesh_name": "dek_manhandla1.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_manhandlite"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "a299cbb318fbd99913aae0625aa1f3550d2af0ca3b076eccdb0db0dfaebfd889",
+          "key": "mount_manhandla",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_manhandlite"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-025",
+      "base_mesh_name": "dek_manhandlite.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_manhandlite"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "db242900b6f6617b8afbd9b65babc7c83147e18edc2fef60571adc1403162acb",
+          "key": "mount_manhandlite",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_manhandlite"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-026",
+      "base_mesh_name": "dek_orhat.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_gohma_big_spider"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "a620459e7cf38bf950f52fd93acd5d1f743b008c4c4f2ef1391b5f977de1c5f8",
+          "key": "mount_orhat",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_gohma_big_spider"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-027",
+      "base_mesh_name": "dek_orhat1.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_beetle"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "3790b30670b6ca18520b00fc56473a869f794bb51a004d8c2b24bcbb93a8426c",
+          "key": "mount_orhatsmall",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_beetle"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-028",
+      "base_mesh_name": "dek_orhatbig1.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_giantorhat"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "7fe85359b1bee86a2ea2cbd9187380310315fc44fa585268fb3a92e9b3c22c0f",
+          "key": "mount_orhat",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_giantorhat"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-029",
+      "base_mesh_name": "dek_plower.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_small_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "8ab08c5ac4632806bfbf6aaf6a986f5259cde8162454ea5afc4ed3a824c53b0d",
+          "key": "mount_plowers",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_small_elephant"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-030",
+      "base_mesh_name": "dragon_bull.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "61f88027248683900f24b1a9b80eb3c2d0beec3131c2fc5815cbf55540a0f3f5",
+          "key": "mount_dragon_bull",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-031",
+      "base_mesh_name": "dragon_bull_great.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "954e12b83530f89440700fe695da400b48676731383379d632e63f19f16894c3",
+          "key": "mount_dragon_bull_great",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-032",
+      "base_mesh_name": "dwarven_chariot.mesh",
+      "unified_rig": "SK-CHR",
+      "anim_sets": [
+        "fs_chariot"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "3102f5d0b0baefd686094e9111245ce74be97a138ac171d8bc2458c6ca0c815e",
+          "key": "goat_chariot",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_chariot"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-033",
+      "base_mesh_name": "ere_mount_full_kat.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "f0ebee2150b99fe39b2c5bf312bbe904ab92759a15e753968e5ad277a499e45a",
+          "key": "ere_mount_full_kat",
+          "source_mod": "broken_crescent_kingdoms@2.4",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-034",
+      "base_mesh_name": "ere_mount_half_kat.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "adf6d3165e673bf6c207ffa6dd6c3543cc8da1fbf4e9e62d62278a5b041b792e",
+          "key": "ere_mount_half_kat",
+          "source_mod": "broken_crescent_kingdoms@2.4",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-035",
+      "base_mesh_name": "european_armoured_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_charger",
+        "fs_heavy_horse_marka_lancer_and_HA"
+      ],
+      "variant_count": 2,
+      "total_skins": 16,
+      "variants": [
+        {
+          "msha": "11bf1e62766a2743087a6724ad3f5543ac2227f8af5edb6de657c464bec14996",
+          "key": "mount_european_armoured_horse_charger",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 15
+        },
+        {
+          "msha": "bb829f012113d24993d340c04dd84a2295921b4b83b239e654b4668581a3146e",
+          "key": "mount_european_armoured_horse_lancer",
+          "source_mod": "tsardoms@3.0.15",
+          "skels": [
+            "fs_heavy_horse_marka_lancer_and_HA"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-036",
+      "base_mesh_name": "fai_dezaia.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_dezaia"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "781c37cdfa7fef21c10a3835f2e289714ba253a3d60c2a17921546854e86a5b4",
+          "key": "mount_dezaia",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_dezaia"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "bfafef7523652d60b492031015fc0179353c5afd9f30f261d7907eb2110eb7a7",
+          "key": "mount_dezaia",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_dezaia"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-037",
+      "base_mesh_name": "fai_strider.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_dezaia"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "5544670720d604017f5f8b648db70f412ab79dc08ecb2f34065c77c84c926c45",
+          "key": "mount_strider",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_dezaia"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-038",
+      "base_mesh_name": "fai_tarm.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_super_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "abcdaf22cf636f2456e8be5066d739d84b3c521357bccb9a00659223b26de3a0",
+          "key": "mount_tarm",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_super_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-039",
+      "base_mesh_name": "fallen_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "824833aa50a7e1179c4151a15851bc6950834d52d93dad84c77c9dcaab78b33d",
+          "key": "fallen_templar_horse",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-040",
+      "base_mesh_name": "garter_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka_brawler"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "ff55d926f85efeb69170ba39faf7b2007b954ef397bde688b7bdb9fec4a1bf6e",
+          "key": "garter_armored_horse",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_horse_marka_brawler"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-041",
+      "base_mesh_name": "ger_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "bb0d071c1c137ce9905bf63ef6b7e71c576f2ec2a825d0c887f77b6a6a82c1f3",
+          "key": "mount_gerudo",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-042",
+      "base_mesh_name": "goh_acidsprayer.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_gohma_big_spider"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "caadcd4899f362d661134ee1d50fd6447bbb36bacdc3e774d37262b0ebf7ee38",
+          "key": "mount_acidsprayer",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_gohma_big_spider"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "f0ef7f5296afecd569431919e03f72ac259934683a5cca92c3441dd77e810c02",
+          "key": "mount_acidsprayer",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_gohma_big_spider"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-043",
+      "base_mesh_name": "goh_armogohma.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_gohma_big_spider"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "1a3285eb9a39ffbc6ac93ac806d6040166bf30e62d93fdcc48cb7cf6e0f7a947",
+          "key": "mount_armogohma",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_gohma_big_spider"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "f154345622180d139ebaeb3da59b5cef9a83b9e7c9e4d18c9c179f03a0286fa7",
+          "key": "mount_armogohma",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_gohma_big_spider"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-044",
+      "base_mesh_name": "goh_hivenode.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_gohma_big_spider"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "3a282bbd39dc0c9b1e93b0e2e051f3af26221bea55fbd51c983a58cb63f97436",
+          "key": "mount_hivenode",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_gohma_big_spider"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "d7753fb08392017addcfae0c68004703daa6bdf5ee8516efaedd3ed5362937ae",
+          "key": "mount_hivenode",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_gohma_big_spider"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-045",
+      "base_mesh_name": "goh_keeper.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_gohma_big_spider"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "1eab4b995f97ee42ca81b45c670281c472f2c6f68449e163846455554c0ffe01",
+          "key": "mount_keeper",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_gohma_big_spider"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "2f8e89c748cf615d63784c94b4ee7ca9ac9001f7bb9c55390646fcc9e5fd1f9c",
+          "key": "mount_keeper",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_gohma_big_spider"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-046",
+      "base_mesh_name": "goh_longlegs.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_gohma_longlegs"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "34631fc2f20388c0d8394e16641662cc0bb6e6758c74b028cd1c5b0a4aaa2d6c",
+          "key": "mount_longlegs",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_gohma_longlegs"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "ac974db97474747c7720fc968be09ffe6a507a01effe014d3643060ae8ec5bed",
+          "key": "mount_longlegs",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_gohma_longlegs"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-047",
+      "base_mesh_name": "goh_matriarch.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_gohma_big_spider"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "63b328d4104d7081448a383119ee0f42ed899f7fdf52b8cf922ed0494aa832ad",
+          "key": "mount_matriarch",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_gohma_big_spider"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "68499b6c47425b2a38040860e94a2ddcae46e1abcdda622daad247af9c57bc78",
+          "key": "mount_matriarch",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_gohma_big_spider"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-048",
+      "base_mesh_name": "goh_pincer.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_gohma"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "f1a3cbf34068072081615ccabc128e69034aed83e58dc394a1a44ea6c400cb37",
+          "key": "mount_pincergohma",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_gohma"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-049",
+      "base_mesh_name": "goh_shield.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_gohma"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "f671b8c764d7b49084edb6b73c1e38a2f053721d14bb6678de76221cdbf7a641",
+          "key": "mount_shieldgohma",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_gohma"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-050",
+      "base_mesh_name": "goh_tankgohma.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_gohma_big_spider"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "7652f93c36f6b0b4ea48fd3229e91d1cdad545fa71b138d2ed1bf017b13bdb10",
+          "key": "mount_tankgohma",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_gohma_big_spider"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "e3c59765f0923c79400f74284732b070ba7703d27c449c54cffdb2dece7c21c7",
+          "key": "mount_tankgohma",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_gohma_big_spider"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-051",
+      "base_mesh_name": "gongzhang_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_fast_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "03b583f5101cd96c8488e180ff7615ddf830e62692191c654e65849e6215e0ae",
+          "key": "pishi_horse",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_fast_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-052",
+      "base_mesh_name": "gor_biggoron1.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "MTW2_LargemanB",
+        "fs_biggoron"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "7152b5d72a178dbdc9202be77d5898978b2a5cf2c1df6bfa5d605c4336d465cb",
+          "key": "mount_biggoron",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_biggoron"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "a38d4ca70be1f05246ca4175aba9e1993bd73c56cd6fc39e53f5e816b52b0e7a",
+          "key": "mount_biggoron",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "MTW2_LargemanB"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-053",
+      "base_mesh_name": "gor_dodongo2.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_dodongo"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "0072762801eb1ac53279f59ff5c7f51b47df918760ff4e47d2158bfb95cfc35b",
+          "key": "mount_dodongo",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_dodongo"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-054",
+      "base_mesh_name": "gothic_armoured_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 1,
+      "total_skins": 16,
+      "variants": [
+        {
+          "msha": "1c67a8c81d76856044b301855d5a2cbc7946c769dc0d4fa7a654f2935acdb00d",
+          "key": "mount_gothic_armoured_horse_charger",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 16
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-055",
+      "base_mesh_name": "gothic_armoured_horse2.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_brawler"
+      ],
+      "variant_count": 1,
+      "total_skins": 17,
+      "variants": [
+        {
+          "msha": "ed312e20e58a24a9f257943ee491428f6225613cb52792e997795c587cc75536",
+          "key": "mount_gothic_armoured_horse_brawler",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_brawler"
+          ],
+          "skin_count": 17
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-056",
+      "base_mesh_name": "gothic_armoured_horse3.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_brawler"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "c352e207fff5d5d02b1d460ad0e6db1ec9fe657767a6f72cd0e50995f653fdc6",
+          "key": "mount_gothic_armoured_horse_brawler2",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_brawler"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-057",
+      "base_mesh_name": "gothic_barded_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 1,
+      "total_skins": 17,
+      "variants": [
+        {
+          "msha": "71e7e2cdc661880640e554243bafd33ba812f0556461b7a1b2dcec8d5d8f3bf0",
+          "key": "gothic_horse_charger",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 17
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-058",
+      "base_mesh_name": "grail_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_brawler"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "cb69a0b0b2a685ecccc7b84fe7406be133e80475066f96d1ac19bcc974620620",
+          "key": "grail_horse",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_heavy_horse_brawler"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-059",
+      "base_mesh_name": "griffin_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "0d913dbc5365f7daa29b1f32629e74c8f4c23c6f6ab5375f437ac933bca40c94",
+          "key": "griffin_horse",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-060",
+      "base_mesh_name": "haladin_chariot.mesh",
+      "unified_rig": "SK-CHR",
+      "anim_sets": [
+        "fs_chariot"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "ed1188e4609f957ea6517c395b534ad923badae3370431a0a2070126525d5ad5",
+          "key": "haleth_chariot",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_chariot"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-061",
+      "base_mesh_name": "half_armoured_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "007b110cde8cd79d81f7c8424d8c1d9dffa562a836a8e75254fca91426707a54",
+          "key": "half_armoured_horse",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-062",
+      "base_mesh_name": "hd_eastern_armored_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 1,
+      "total_skins": 3,
+      "variants": [
+        {
+          "msha": "34db98224668a65d65672f0e6677521ad28ae8da000f73797a100c052aefb373",
+          "key": "mount_eastern_armoured_horse_charger",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 3
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-063",
+      "base_mesh_name": "heavy_chariot.mesh",
+      "unified_rig": "SK-CHR",
+      "anim_sets": [
+        "fs_chariot"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "5490eb4fdcfa48f7afeaaab8f299dba56af90ad4460c5202b68bebfdd6394d37",
+          "key": "glaurung_melee_chariot",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_chariot"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-064",
+      "base_mesh_name": "heavy_horse_marka.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "3baf747b2be9672ea8d277062d0a3229c6109df0026b9d474e077492924d8304",
+          "key": "mount_late_heavy_horse",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-065",
+      "base_mesh_name": "horse_armour_carthage.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "32528a8bb34a1f4926815671d17a9da9cc0854ce679a7a06e8cc28d80b284b3b",
+          "key": "mount_horse_heavy_armour_carthage",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-066",
+      "base_mesh_name": "horse_unarmoured.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "5c77584763c90e081286269330ddc3876ddeac931b6ac205bfefb38ed49b0928",
+          "key": "mount_horse_unarmoured",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-067",
+      "base_mesh_name": "horse_unarmoured_gandhara.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "40610885bcb4872567df7bd4ce0af802620725720aa3c0b376b20ed82e1822a5",
+          "key": "mount_horse_unarmoured_gandhara",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-068",
+      "base_mesh_name": "hospital_knights_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 58,
+      "variants": [
+        {
+          "msha": "6b7c077e8fe010ff5bc5f4f0de6628186fe52dbd4bcf0012460e97d0fbaf9a59",
+          "key": "hospital_knights_horse",
+          "source_mod": "rocex@0.72",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 58
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-069",
+      "base_mesh_name": "hospitaller_barded_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_brawler",
+        "fs_horse_marka_charger"
+      ],
+      "variant_count": 2,
+      "total_skins": 66,
+      "variants": [
+        {
+          "msha": "95fcfd51733ffa77f6f2e625098b0dc198e599d77a8a6dd27d4805cbf298a0bd",
+          "key": "barded_horse_brawler",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_brawler"
+          ],
+          "skin_count": 33
+        },
+        {
+          "msha": "a60aeb0fa701b924525e3afc21f3fcb172f27eaa37384167e2f823f94906ac25",
+          "key": "barded_horse_charger",
+          "source_mod": "tsardoms@3.0.15",
+          "skels": [
+            "fs_horse_marka_charger"
+          ],
+          "skin_count": 33
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-070",
+      "base_mesh_name": "hungary_barded_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_brawler"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "9880219de7539b7f60a2949550608d1c020e5b00df0c56b696fad6f0e511ec6a",
+          "key": "hungary_horse_brawler",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_brawler"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-071",
+      "base_mesh_name": "hydra.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_botet_hydra"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "170ceafeda50a6aa72d6a1aa7f3bf8980878bebd460436124f6e77303da85eac",
+          "key": "mount_hydra",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_botet_hydra"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-072",
+      "base_mesh_name": "hyl_arhorse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "5892c2fc43bf8ce2324e74c6882f80222989911538e9af7b8348f0f511444aa5",
+          "key": "mount_hylian_ar",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-073",
+      "base_mesh_name": "hyl_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "3abb55263677c0d7ec926b9476c16a992f89461b55bf06939806f1af0df48f32",
+          "key": "mount_hylian",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-074",
+      "base_mesh_name": "jin_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "841176e61c7e44f9888bf401eea429e4f1dfc556f67fee6435e62127dffa2555",
+          "key": "jin_full_cat_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-075",
+      "base_mesh_name": "junier_elephant.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_asian_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "f7a2b3cda323b1e0ccdef7933bea3d151b838d8f837a2fa2fe39499b34972a8e",
+          "key": "junier_elephant",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_asian_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-076",
+      "base_mesh_name": "kok_dekutree.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_dekutree"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "664229bfda9266d1fdd904e29ae99fa74d75fe2502fe745d9c1f9e222e2893a7",
+          "key": "mount_dekutree",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_dekutree"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "cda9ce00e0b0ab496173a7c1b4e7d89604d225f9002258df990ef0b2ddeaf71b",
+          "key": "mount_dekutree",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_dekutree"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-077",
+      "base_mesh_name": "kok_wolfos.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_wolfos"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "790e1db98558ae1b42d0ed551d2878d09814dc9ae689464bb3196344e8e0ac82",
+          "key": "mount_wolfos",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_wolfos"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "e64e82a729f30020846620c58b9bdaac26a0d9579987980258dffc86257ad7f0",
+          "key": "mount_wolfos",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_wolfos"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-078",
+      "base_mesh_name": "lab_bear.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "0f91f9f4025893ad2b13118f102990e05da48d8cd15936e65024e5aece973a5d",
+          "key": "mount_bluebear",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-079",
+      "base_mesh_name": "lan_battlecrab.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "e515a2f010d6f31308efce5dac89655bb1ebcdafce6f15a1a815c1edd9dc8112",
+          "key": "mount_battlecrabsad1",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-080",
+      "base_mesh_name": "lan_battlecrabold.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_gohma_longlegs"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "f773373600d705838d59ba6bafbeb3229d34f10f9f32f3745f51914809483d18",
+          "key": "mount_battlecrab",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_gohma_longlegs"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-081",
+      "base_mesh_name": "lan_horse1.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "95835b7034a3e007f17e12662337252b3faf6cc587027a345be0057cfd0621d2",
+          "key": "mount_barded_horse",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-082",
+      "base_mesh_name": "liz_helmasaur1.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_helma"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "54413e8ed9dc95c83cdc233f8fed81bb14d38833afb6aef1662c97450951c1cf",
+          "key": "mount_helmasaur",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_helma"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-083",
+      "base_mesh_name": "maj_eye.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_gohma_big_spider"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "6d4fa0867f5453f38ec8bf02d76415e513fb294d8afb7b44915fcfb8a88a5017",
+          "key": "majora_eye",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_gohma_big_spider"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-084",
+      "base_mesh_name": "marka_mamluk_barded_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_brawler",
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "ad99d2e090e2bab2fa92f597ca5d510ac7633e77a15fdebf2e7103adf95a7c4c",
+          "key": "eastern_barded_horse_brawler",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_brawler"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "4d7f1203d34f22bc92c2ef94a1ec1a05614724fba76fbfe71e702e9f335c8a64",
+          "key": "eastern_barded_horse_charger",
+          "source_mod": "roc_lma_ix@1.0",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-085",
+      "base_mesh_name": "medium_horse_marka.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka_lancer_and_HA"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "7ded288c608238207bcffae8b8a4fecaa60565533cea540ce84f85704d2b5d11",
+          "key": "mount_heavy_horse_marka",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_horse_marka_lancer_and_HA"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-086",
+      "base_mesh_name": "meng_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "e10c353f7ba6c21c0af8863b1db641f6322b6c163847615bbf2409df898a0e2f",
+          "key": "meng_horse",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-087",
+      "base_mesh_name": "mengma.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "c0e34face1ba6d63bbea7a76db7a8fd113e8a11fab8654adca3f6ee9f3da81ad",
+          "key": "meng_ma",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-088",
+      "base_mesh_name": "mengzhongma.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse",
+        "fs_horse"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "362cf19e17acad7e3aeddb2317759bbc302fac8d153fae3eaa1a546c6e2f5033",
+          "key": "meng_heavy_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "8c729e80aac9dde449dee6117e6cc792a9cd8b4826469ab881aee3d79fedabb7",
+          "key": "mount_eastern_barded_horse",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-089",
+      "base_mesh_name": "merc_moldorm1.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_gohma"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "e3f21acd6fbdc0e1a33bb3b3ef8677954bd22e7d0143b1ab9bd37115764d55b7",
+          "key": "mount_moldorm",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_gohma"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-090",
+      "base_mesh_name": "ming_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "59b36056ba1a973649139e4170e7778028af0493bf800d1b85ce1042a7a8eae1",
+          "key": "ming_horse",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-091",
+      "base_mesh_name": "mob_boar1.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_boar"
+      ],
+      "variant_count": 2,
+      "total_skins": 3,
+      "variants": [
+        {
+          "msha": "d8448a060c55664b2d3eacfac31dedf9e43ddf7d5dff7f5d498e711ccd081be6",
+          "key": "mount_boar",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_boar"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "e657e89942019bbd48109d1a105be4380da8a9c1a3713e50216c8476c5b3b31f",
+          "key": "mount_boar",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_boar"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-092",
+      "base_mesh_name": "mob_demiseimp.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_demise"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "996f30acda7e7d9a5a74e2c285de230c57eb06cb216645966f632ae562a91f75",
+          "key": "mount_demise",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_demise"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-093",
+      "base_mesh_name": "mon_xiongjia.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "5c385786f31bd4c061b24422ab9895857f61bebbda2a8332a8b3cbbcc03d513c",
+          "key": "meng_mid_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-094",
+      "base_mesh_name": "mongol_armored_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka_brawler"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "fb774e98c0ad8b221fa3da8eea5beb6636831dbcada95bb410604fc7e664e9ea",
+          "key": "mongol_new_armoured_horse",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_horse_marka_brawler"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-095",
+      "base_mesh_name": "mongol_elite_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka_brawler"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "b0cd142d1faeff2c323f91b23e5e9c9eab5951ad6866cf362553c080f68aacc6",
+          "key": "mongol_new_barded_horse",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_horse_marka_brawler"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-096",
+      "base_mesh_name": "morgoth.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "MTW2_Mace_Primary",
+        "fs_sauron_elephant",
+        "fs_test_shield"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "8381be4f4b467f764d7ddbfcebaf5682a372a5574a454ca6d46a29038d010f30",
+          "key": "mount_morgoth",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_sauron_elephant",
+            "MTW2_Mace_Primary",
+            "fs_test_shield"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-097",
+      "base_mesh_name": "mount_adv_english_armoured_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 56,
+      "variants": [
+        {
+          "msha": "9703b90719a1d4ffc0ce306ab5cb7b56045d3851396416def3f61c192f18bc70",
+          "key": "mount_adv_english_armoured_horse",
+          "source_mod": "crpfr@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 56
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-098",
+      "base_mesh_name": "mount_adv_english_barded_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 48,
+      "variants": [
+        {
+          "msha": "015d0c42d3e28418f749ab525c456d7373618d378c52d99cf89e055b9b5cb245",
+          "key": "mount_adv_english_barded_horse",
+          "source_mod": "crpfr@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 48
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-099",
+      "base_mesh_name": "mount_adv_french_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 49,
+      "variants": [
+        {
+          "msha": "a3d2a6231d9ad0089052073c19a0f3011067c18c40247d57c4e72ee0f4fd9a87",
+          "key": "mount_adv_french_heavy_horse",
+          "source_mod": "crpfr@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 49
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-100",
+      "base_mesh_name": "mount_arabian_bron.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 34,
+      "variants": [
+        {
+          "msha": "eca0995cd4c7217fcaedc9140656c342326aed7890364c5059f6e4e9ea03e524",
+          "key": "mount_arabian_bron",
+          "source_mod": "rocex@0.72",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 34
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-101",
+      "base_mesh_name": "mount_arabian_polubron.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 22,
+      "variants": [
+        {
+          "msha": "035f50e875e307f29610d42a82a75dbf71ffe531c79cbbf0455a6206cb8d5e28",
+          "key": "mount_arabian_polubron",
+          "source_mod": "rocex@0.72",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 22
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-102",
+      "base_mesh_name": "mount_arabian_warhorse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 20,
+      "variants": [
+        {
+          "msha": "e96ea297f6f4e7dab64af7a91a230d14593d96d19ee1cba87f5912ce3e5ce468",
+          "key": "mount_arabian_warhorse",
+          "source_mod": "rocex@0.72",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 20
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-103",
+      "base_mesh_name": "mount_armored_warg.mesh",
+      "unified_rig": "SK-CML",
+      "anim_sets": [
+        "fs_camel_warg"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "7c54979be96351c7c49488ec6e83443d1ce60b58b2e6db1b67a2485e1315f265",
+          "key": "mount_armored_warg",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_camel_warg"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-104",
+      "base_mesh_name": "mount_armoured.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "9ff2e6f34e787bb952283432e29986187a053375415a400ddccb130f9c9dfbc9",
+          "key": "mount_armoured_heavy",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-105",
+      "base_mesh_name": "mount_armoured_feanor.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "24ff809c6def4fa48d7542834263ca9de41e040cc525bc552906490a5414e7e6",
+          "key": "mount_armoured_feanor",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-106",
+      "base_mesh_name": "mount_armoured_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse",
+        "fs_heavy_horse_marka_charger",
+        "fs_horse"
+      ],
+      "variant_count": 3,
+      "total_skins": 20,
+      "variants": [
+        {
+          "msha": "412e8e75c141cec3cd60873d944d32cb57f3fe89b460b376118a85a9afaeae48",
+          "key": "mount_armoured_horse",
+          "source_mod": "testw@2.02.2",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 13
+        },
+        {
+          "msha": "77b90765006b1a8c9f492c1ce0d971c10dba6002129941472e009c8768f897c1",
+          "key": "mount_armoured_horse_charger",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 6
+        },
+        {
+          "msha": "75bfad2407f9e29ee8c0000755dbea900ab711a2bcbf36ee749dcdd809a8ab55",
+          "key": "mount_mongol_cat",
+          "source_mod": "rocss_uno@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-107",
+      "base_mesh_name": "mount_barded_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse",
+        "fs_horse_marka"
+      ],
+      "variant_count": 8,
+      "total_skins": 87,
+      "variants": [
+        {
+          "msha": "5ac0b57a6e13704837b7daa23443a6ff63a19dc4bef4afe380d92ab94311d19d",
+          "key": "mount_barded_horse",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 9
+        },
+        {
+          "msha": "6a838ae255e84407d37f99c7b05e40be90e91e94964feacb67de62cd5f81d9e6",
+          "key": "mount_barded_horse",
+          "source_mod": "1648_thirty_years_of_war@2.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "9e667c737b6a065c494ab2e8723d6984dbe61921f11854b2f622ec23f95b7bcf",
+          "key": "mount_barded_horse",
+          "source_mod": "dlv_ext@6.2",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 56
+        },
+        {
+          "msha": "c1d8eac085f9bd2c3fc619425d5c3b99fdb485345121b52d0aa8f0aaa0e7d44f",
+          "key": "mount_barded_horse",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 2
+        },
+        {
+          "msha": "e6205cc5e75fd212d2356afb4ada0e9db7612efd94df405e59707eb19d6fc29d",
+          "key": "mount_barded_horse",
+          "source_mod": "roc_lma_ix@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 16
+        },
+        {
+          "msha": "1054317ab912cc6a6132a2db416e510000a522e9ac3a057610816e2afb300b8f",
+          "key": "mount_bc_templar_horse",
+          "source_mod": "roc_lma_ix@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "15ef73489972b958e0816993226ae20e9631e5aabde3cc60a0bc2ed848f2c76e",
+          "key": "mount_bc_templar_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "1d60df06499e42f60c0d52b662b098781138eac76dcc614ff71a1df7a47399db",
+          "key": "mount_barded_horse",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-108",
+      "base_mesh_name": "mount_barded_horse3.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "2125120e2d92c109b2c1e4376483bce9169eb41ad5379ed2ac5f54adfc2271d0",
+          "key": "mount_barded_horse3",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-109",
+      "base_mesh_name": "mount_barded_marka.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 21,
+      "variants": [
+        {
+          "msha": "a36389659c10a132d4bfd940b2a39b46e590a649c03e43094bceaff0d3a4fed2",
+          "key": "mount_barded_marka",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 21
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-110",
+      "base_mesh_name": "mount_black_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "e1b18714431539f0d94558088d45b73391e4f3ab2d689b79e2b26d9b67088d14",
+          "key": "mount_bc_black_heavy_horse",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-111",
+      "base_mesh_name": "mount_bosmer_deer.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "be8fb8abcb493895c4c7d53670a0d039ed8735bbe5fbb91e97b94dd4854a9ab8",
+          "key": "bosmer_deer",
+          "source_mod": "testw@2.02.2",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-112",
+      "base_mesh_name": "mount_camel.mesh",
+      "unified_rig": "SK-CML",
+      "anim_sets": [
+        "fs_camel",
+        "fs_camel_brawler"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "281dfa946f27d7fa3c2f6641e0a858177d0cd7011bc308e37dd3216a269c1af3",
+          "key": "mount_camel",
+          "source_mod": "testw@2.02.2",
+          "skels": [
+            "fs_camel"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "2ee44ead6a2a5a591784d29bf6700287ac6ddb1189c68cf9f481e295885436c8",
+          "key": "mount_camel",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_camel_brawler"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-113",
+      "base_mesh_name": "mount_caragor.mesh",
+      "unified_rig": "SK-CML",
+      "anim_sets": [
+        "fs_camel_warg"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "04f128011f9be4a0d571a344ebe132450124279d9a3abd11c9c07715e1abcb26",
+          "key": "mount_caragor",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_camel_warg"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-114",
+      "base_mesh_name": "mount_dark_elven_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "72ca7632756492aa87a8fa53dc57a032dae1eced572e878ebaab87f7df267981",
+          "key": "mount_dark_elven_horse",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-115",
+      "base_mesh_name": "mount_dinos.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_fast_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "cc4ee05dbdc5b88cbe15f35e59bdc5a7f75b2cb88423a8d8ab406bceda652ea8",
+          "key": "mount_dinos",
+          "source_mod": "thera@4.0",
+          "skels": [
+            "fs_fast_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-116",
+      "base_mesh_name": "mount_dodongo.mesh",
+      "unified_rig": "SK-CML",
+      "anim_sets": [
+        "fs_camel"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "c61f697ce03f9fb94923c082226444f74ea8436dd02ebb60d84e38907e21f51e",
+          "key": "mount_dodongo_new",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_camel"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-117",
+      "base_mesh_name": "mount_eastern_armoured_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 2,
+      "total_skins": 37,
+      "variants": [
+        {
+          "msha": "0cd5676102b650f37c6706d81a2244029a2b457b72a71afb6f3f4d380f8158cf",
+          "key": "mount_eastern_armoured_horse",
+          "source_mod": "crpfr@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 19
+        },
+        {
+          "msha": "cb92bac2e1f3980cb949d6488a2ac293223a1413f3f0eb9b8dceb6366dfd77f4",
+          "key": "mount_eastern_armoured_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 18
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-118",
+      "base_mesh_name": "mount_elephant.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_african_elephant"
+      ],
+      "variant_count": 4,
+      "total_skins": 9,
+      "variants": [
+        {
+          "msha": "20e74622af8601d6e4e8fec93853edebcf8951a7901ba82928b66b4d3402d095",
+          "key": "mount_elephant",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 3
+        },
+        {
+          "msha": "2ff5bcfb39df6703e448fcbf006e9df6da9b56963baaa4d64e797d6194033080",
+          "key": "mount_elephant",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "3764e5ae9a15902c8011ac07bb252416938617577061312bdb35d952caea4b62",
+          "key": "mount_elephant",
+          "source_mod": "thera@4.0",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 4
+        },
+        {
+          "msha": "ef631ed09938501ae25aca5b2cf34adf50ed3b00265de86a2e38d81eef815b87",
+          "key": "mount_elephant",
+          "source_mod": "testw@2.02.2",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-119",
+      "base_mesh_name": "mount_elephant_archers.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_african_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "ffc29ff546a32062bdb878e701bfeb1e86efa1064dfc3ade145bc50c741556e1",
+          "key": "mount_elephant_archers",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-120",
+      "base_mesh_name": "mount_elephant_cannon.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_african_elephant"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "9ff3937702d9740cf8824cf40c05143587ee61d85314759469483246a67b1daf",
+          "key": "mount_elephant_cannon",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "bc25952cb431542ddf7e03faaf1c457ae1c2cd4372a539f05ba6ac22a1ff13af",
+          "key": "mount_elephant_cannon",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-121",
+      "base_mesh_name": "mount_elephant_rocket.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_african_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "54f6a0ac0feb2b34dabec678de6c2f69faad1044d1021fdbabe329b1cf6a4979",
+          "key": "mount_elephant_rocket",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-122",
+      "base_mesh_name": "mount_elephantm.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_african_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "8e208b311549f0ff99901dd36c400c27139c28290465ac13a0fc27a13e37f49c",
+          "key": "mount_elephantm",
+          "source_mod": "thera@4.0",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-123",
+      "base_mesh_name": "mount_elven_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 11,
+      "variants": [
+        {
+          "msha": "95ffbf3b3b23432ca82d7d7d8cd8a3ed44e622b99409b63fd4e68edc3e6c6b32",
+          "key": "mount_elven_horse",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 11
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-124",
+      "base_mesh_name": "mount_epona.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_fast_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "8e5a26960c6732124fe30e1aa3b8adf697bf82a978e21a06d3d5e86a70f6f7fb",
+          "key": "mount_epona",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_fast_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-125",
+      "base_mesh_name": "mount_faithful_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "8d26f01da045917804e7b23a03a0238a4baeb9660b883eca07b7a759c8d3fb23",
+          "key": "mount_faithful_horse",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-126",
+      "base_mesh_name": "mount_felt_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 8,
+      "variants": [
+        {
+          "msha": "241959412bfdb71bd6e1d46ce22275fed29f30932155f46386436f94a4295083",
+          "key": "mount_bc_felt_horse",
+          "source_mod": "broken_crescent_kingdoms@2.4",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 8
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-127",
+      "base_mesh_name": "mount_frison_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 3,
+      "variants": [
+        {
+          "msha": "fd1c81c93342cbd353a6548801b85dad91f28b3881b946d98d93e3d9d84003cc",
+          "key": "mount_frison_horse",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 3
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-128",
+      "base_mesh_name": "mount_georgian_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "aab17d7d179048bb3f1bf445f0bf5af094a5cf9bda57eb02fabebbe8574ae282",
+          "key": "mount_georgia_barded_horse",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-129",
+      "base_mesh_name": "mount_griffon.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_elgassus"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "3253d6e5631ca36407cc300ff78f80ef3b7ff8ca22caee8dc4b1e8a1955b375d",
+          "key": "mount_griffon",
+          "source_mod": "testw@2.02.2",
+          "skels": [
+            "fs_elgassus"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "c1dad8c3d5d64ab99629d99ccc27a831cbbb359dabfed571da5ec61fe8e0d183",
+          "key": "mount_griffon",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_elgassus"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-130",
+      "base_mesh_name": "mount_hobelar.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_fast_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 30,
+      "variants": [
+        {
+          "msha": "08d8effd490b23438b015b56baa34f6175c533da11ed7528455c687ef103b187",
+          "key": "mount_hobby_charger",
+          "source_mod": "rocex@0.72",
+          "skels": [
+            "fs_fast_horse_marka"
+          ],
+          "skin_count": 30
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-131",
+      "base_mesh_name": "mount_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse",
+        "fs_horse",
+        "fs_horse_marka"
+      ],
+      "variant_count": 5,
+      "total_skins": 58,
+      "variants": [
+        {
+          "msha": "53b3f2cec20a47494e43ba1de3d11a85fff7f197e7123c68253fdfc6528e3321",
+          "key": "mount_heavy_horse",
+          "source_mod": "testw@2.02.2",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "dce0bed0dbebfa55a561fe250fa182205f2ee9b004de73cce6eee9b651a16cd6",
+          "key": "mount_heavy_horse",
+          "source_mod": "1648_thirty_years_of_war@2.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "e7e7f15ce8f9fa07b265c5d9d583ee07ad8e4fbe55456e38378db3c5793870bd",
+          "key": "mount_heavy_horse",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_horse",
+            "fs_heavy_horse"
+          ],
+          "skin_count": 18
+        },
+        {
+          "msha": "ea9e974949e5c2b9e69cc6f697afd99ac9c1ab8f3f8cd4e3330279917745ad9d",
+          "key": "mount_heavy_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 37
+        },
+        {
+          "msha": "588b144189459968c2d3d098d505a4f5d33c3a1f44a691463c9f78af67b61373",
+          "key": "mount_kahvi_arab_heavy_horse",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-132",
+      "base_mesh_name": "mount_horse_jurchen.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "663161ff311788fa91cc56b890beaeaff1567e4ef1494d662a6723312bad6b78",
+          "key": "mount_jurchen_light_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-133",
+      "base_mesh_name": "mount_horse_marka.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_fast_horse_marka",
+        "fs_heavy_horse_marka",
+        "fs_horse_marka"
+      ],
+      "variant_count": 3,
+      "total_skins": 57,
+      "variants": [
+        {
+          "msha": "1070468541547b27b873f7abe7b650c741f9dc918d2d8b74f7edc44edfd7c28e",
+          "key": "mount_heavy_horse_marka",
+          "source_mod": "broken_crescent_kingdoms@2.4",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 28
+        },
+        {
+          "msha": "661960b040b2b5db22ee6db25efd38229de428c11145a01cd754e5cfb566c1a5",
+          "key": "mount_medium_horse_marka",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_fast_horse_marka"
+          ],
+          "skin_count": 26
+        },
+        {
+          "msha": "2dcafa34c1540af6e861561fa674f7eccfadcd5dce6400967424483956661554",
+          "key": "mount_russian_barded_horse",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_heavy_horse_marka"
+          ],
+          "skin_count": 3
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-134",
+      "base_mesh_name": "mount_horse_marka_big.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 11,
+      "variants": [
+        {
+          "msha": "fcea11736ebd6d4aa63ad9475b496f3d9a726c36062f0a1cdbfce5e41a1eca18",
+          "key": "mount_horse_marka_byz",
+          "source_mod": "rocex@0.72",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 11
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-135",
+      "base_mesh_name": "mount_horse_marka_e.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "75942d999691c9f6b2b998b1f9d54e366284d13710794641a57eb88155214fe7",
+          "key": "mount_horse_marka_e",
+          "source_mod": "testw@2.02.2",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-136",
+      "base_mesh_name": "mount_horse_tibetan.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_jurchen"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "e0599c0e9576503aa3b232c5ef0aa4a5c1a238383f633243494219954ecb3d96",
+          "key": "mount_tibetan_heavy_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_horse_jurchen"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "84278c38bfc9b2486385d61147903d99b352b705b0fa7e8f74f8c8f489fbb2b7",
+          "key": "mount_tibetan_light_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_horse_jurchen"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-137",
+      "base_mesh_name": "mount_horse_viet.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "4a086b1daffbd6388c9dc53e57567e7b5c3cf05dfb2c3a40311d447202e03663",
+          "key": "mount_viet_light_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-138",
+      "base_mesh_name": "mount_lindon_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "b89460752af94d964c312dc1beaedd2c8a52ddf4c423634d2ad154d8ba83a245",
+          "key": "mount_lindon_horse",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-139",
+      "base_mesh_name": "mount_mailed_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 2,
+      "total_skins": 56,
+      "variants": [
+        {
+          "msha": "14127cc1c744d1593936c58a59771ba035d3c5e7c0c91cd57b1444230afcf273",
+          "key": "mount_mailed_horse",
+          "source_mod": "crpfr@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 41
+        },
+        {
+          "msha": "ddbd15791acd026cbfd3ecb3e7e43b77a1b2481abaca615243da7cbe500fd64d",
+          "key": "mount_mailed_horse",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 15
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-140",
+      "base_mesh_name": "mount_mailed_horse2.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_brawler"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "4997e2f8f5e2bc6a43516710eac56c821275f8770cf635c7df31061bca85460f",
+          "key": "mount_mailed_horse2x",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_horse_brawler"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-141",
+      "base_mesh_name": "mount_mamluk_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 3,
+      "variants": [
+        {
+          "msha": "8af9396d59879049017596bc5829db53d8a1d004a8d1dc68af87c2c02c4861e0",
+          "key": "mount_mamluk_horse",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 3
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-142",
+      "base_mesh_name": "mount_mammoth.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_african_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "79d2d724c89497c6359e2a5ef091ac8c0eb9acb3381e2fbf69418abff39cb436",
+          "key": "mount_mammoth",
+          "source_mod": "testw@2.02.2",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-143",
+      "base_mesh_name": "mount_medium.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 83,
+      "variants": [
+        {
+          "msha": "d39bd60fae24cdc29d5b93876a752113ab0b2262bbc4697b485eb33d7e437007",
+          "key": "mount_heavy_stallion_charger",
+          "source_mod": "rocex@0.72",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 83
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-144",
+      "base_mesh_name": "mount_merchant_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 4,
+      "variants": [
+        {
+          "msha": "12f3bca050d13a4e56199adc7171a5716ab3a3cf3a7829baf8eea54f82d8a4a7",
+          "key": "mount_merchant_horse",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 4
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-145",
+      "base_mesh_name": "mount_nazgul_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "808afd2d936a0d2e7448ce25f60f0d3f12223065e64dddaabd1bca24b95b4fa1",
+          "key": "mount_nazgul_horse",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-146",
+      "base_mesh_name": "mount_numidian_pony.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "2e5f0e3d01966dca00f7098522569a360659fe96ad16fa769deb749f19abaa52",
+          "key": "mount_heavy_horse",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-147",
+      "base_mesh_name": "mount_order_barded_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 20,
+      "variants": [
+        {
+          "msha": "4366c6593544edb424a0cba6a656d0930deaad8e10753c49bc2c3343dcdd9273",
+          "key": "mount_hospi_barded_horse",
+          "source_mod": "dlv_ext@6.2",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 20
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-148",
+      "base_mesh_name": "mount_order_mailed_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse",
+        "fs_horse_marka"
+      ],
+      "variant_count": 2,
+      "total_skins": 23,
+      "variants": [
+        {
+          "msha": "5524461a4441c09ca9a4c05627e0518bb5e15509db5607bfef6f3e829b5fe21c",
+          "key": "mount_hospi_mailed_horse",
+          "source_mod": "dlv_ext@6.2",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 22
+        },
+        {
+          "msha": "532cc3332d6a377df52087f38da66ac1a507ec45f1402b15f337d754cf636a50",
+          "key": "mount_montesa_mailed_horse",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-149",
+      "base_mesh_name": "mount_order_test.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 5,
+      "variants": [
+        {
+          "msha": "6d31608746b1068c28afe65103c93ea87ce0a878d955f723be61d14128fa2547",
+          "key": "mount_hospital_marka",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 5
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-150",
+      "base_mesh_name": "mount_ordini.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "171dda674f7f6e42512aa0a162ee7d6794398f0678d6b9e34b6582f1ab7b12c3",
+          "key": "mount_hospit_horse",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-151",
+      "base_mesh_name": "mount_ordini1.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "b701bf991deada6347e56fcb8cae07d53c919fb19137b79a4706d78f42195f39",
+          "key": "mount_lazzar_horse",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-152",
+      "base_mesh_name": "mount_pony.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_fast_horse",
+        "fs_fast_horse_marka",
+        "fs_horse"
+      ],
+      "variant_count": 9,
+      "total_skins": 166,
+      "variants": [
+        {
+          "msha": "7a01ab41648705f85e7de0a2156411b93edb5e34bf1f21f1100b33862bc285b8",
+          "key": "mount_fast_pony",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_fast_horse_marka"
+          ],
+          "skin_count": 3
+        },
+        {
+          "msha": "d8e135a18a6df4eaaf5f234a658202b580d14fee4646b37b7a975aba0b9d09a0",
+          "key": "mount_fast_pony",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_fast_horse"
+          ],
+          "skin_count": 15
+        },
+        {
+          "msha": "e8ac042d55f6614e0efdf4613d046de0c9b2e05dac95b47d439830c3a815932f",
+          "key": "mount_fast_pony",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_fast_horse"
+          ],
+          "skin_count": 27
+        },
+        {
+          "msha": "e99483829dc1944269bf54b1ca7d5ca9f928b2deaf4175021b85d6283fd73c7c",
+          "key": "mount_fast_pony",
+          "source_mod": "1648_thirty_years_of_war@2.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "47a5e418e8d2ea09fa4726f01da96e857ccb97315540e8cafc0db21c93ca1028",
+          "key": "mount_pony",
+          "source_mod": "crpfr@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 77
+        },
+        {
+          "msha": "6b934557a7a9f971beb3da84bf9e246dc1ee08cd97fd08f04dc8f111240468e2",
+          "key": "mount_pony",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_fast_horse_marka"
+          ],
+          "skin_count": 3
+        },
+        {
+          "msha": "90ea90745bc19ad2a965e40e9eb50e0a910a826fa137c31582c0f06dfa206673",
+          "key": "mount_pony",
+          "source_mod": "1648_thirty_years_of_war@2.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "cb6ce040907fae88e3fffc4d53bfc5b2a81099c4ee97f04bbfb2d1e243889623",
+          "key": "mount_pony",
+          "source_mod": "testw@2.02.2",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 23
+        },
+        {
+          "msha": "eed49f38dcd4775fab5d40e4be5ca91238aed61cb30dd9d5028a5da8664a54df",
+          "key": "mount_pony",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 16
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-153",
+      "base_mesh_name": "mount_roman_marka.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 3,
+      "variants": [
+        {
+          "msha": "df3c177c9527d39c5d11b5986e25e78d2af18036e031097e37469f34da163405",
+          "key": "mount_roman_horse",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_heavy_horse_marka"
+          ],
+          "skin_count": 3
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-154",
+      "base_mesh_name": "mount_royal_marka.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 21,
+      "variants": [
+        {
+          "msha": "a7d8650053e155c70f9d0d951e5c63b013f94de2206cd831968a4ec1658f5ecc",
+          "key": "mount_royal_marka",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 21
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-155",
+      "base_mesh_name": "mount_saka_armoured.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "dd20da27e0ba1ee2a996e592fd8b2a28a45df227911da0d8821299278fc3ccf0",
+          "key": "mount_steppe_armoured_horse",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-156",
+      "base_mesh_name": "mount_scout_marka.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_fast_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 3,
+      "variants": [
+        {
+          "msha": "d6c6865a96b49925dcb70cc17fc63ac192eb916ce22a63aef82a395312a402a3",
+          "key": "mount_scout_horse_marka",
+          "source_mod": "sship@0.99b3",
+          "skels": [
+            "fs_fast_horse_marka"
+          ],
+          "skin_count": 3
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-157",
+      "base_mesh_name": "mount_sicilian_armoured_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "630d66aac6fccbe85214f35f00b41f3a2c033a33b9551742e4cefae712057cba",
+          "key": "mount_sicilian_horse_charger",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-158",
+      "base_mesh_name": "mount_simple_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 15,
+      "variants": [
+        {
+          "msha": "a6989f99be025c39c556f3ed41ed8942e268b39daf60411213a2dbd6b0d15435",
+          "key": "mount_simple_horse",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 15
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-159",
+      "base_mesh_name": "mount_viet_elephant.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_african_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "142cdd98342f4ece5f416455d225c9b4f2b5dc61b78f37681f48d6fde0935b93",
+          "key": "viet_elephant",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-160",
+      "base_mesh_name": "mount_warg_camel_converted.mesh",
+      "unified_rig": "SK-CML",
+      "anim_sets": [
+        "fs_camel_warg"
+      ],
+      "variant_count": 1,
+      "total_skins": 6,
+      "variants": [
+        {
+          "msha": "de377a18d09de2aab00ac98ffa7d1cd0afc7a11b1b2a80f8a428285ea358ac56",
+          "key": "mount_warg_camel",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_camel_warg"
+          ],
+          "skin_count": 6
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-161",
+      "base_mesh_name": "new_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka"
+      ],
+      "variant_count": 1,
+      "total_skins": 5,
+      "variants": [
+        {
+          "msha": "2ea41d343f1505a827b94afedd455fb026714fb9e7147b81f276e14350d5f9d6",
+          "key": "northern_heavy_horse",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_horse_marka"
+          ],
+          "skin_count": 5
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-162",
+      "base_mesh_name": "new_warhorse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 1,
+      "total_skins": 5,
+      "variants": [
+        {
+          "msha": "7cc6c2c4ebf9051c7bc863c109fe660f410d2d685fbb291267710ac158f192a0",
+          "key": "mount_late_european_horse",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 5
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-163",
+      "base_mesh_name": "nogrod_chariot.mesh",
+      "unified_rig": "SK-CHR",
+      "anim_sets": [
+        "fs_chariot"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "dea605f0f980b07476943674b079b37fe0796e2450db1389c3ea7e579aa141ea",
+          "key": "nogrod_chariot",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_chariot"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "c1de3ac3f51d5980966072687869e24285c9fd97b7eb253a1f70822166215ace",
+          "key": "nogrod_light_chariot",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_chariot"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-164",
+      "base_mesh_name": "ooc_emissary1.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_goat"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "d6a49f1ec9c78b2f189f565fd50407ea6c339a2587b767eabb4f41a0641d50f4",
+          "key": "oocca_emissary1",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_goat"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-165",
+      "base_mesh_name": "oprychina_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "cf7a529f0cfda76177ae2106f020c41278c25bc70e03bdb61569f141aa5e8e8e",
+          "key": "mount_oprychina_horse",
+          "source_mod": "thera@4.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-166",
+      "base_mesh_name": "ord_eldergoat.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_african_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "059d41c7df24badc1ac77956af56126cf9ea5739209beae12189d88fa8fc907d",
+          "key": "elder_goat",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-167",
+      "base_mesh_name": "ord_goat1.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "3057988869259ba467e5db75a92fd37416a31559e24af3b902127e6a855dcb31",
+          "key": "ordon_goat3",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-168",
+      "base_mesh_name": "ord_goat1old.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_goat"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "d68f4ec61e77215e498a92a9bfe16c5e1fe2322160ea8ecbe6de3a1c5620c2d3",
+          "key": "ordon_goat",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_goat"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-169",
+      "base_mesh_name": "ord_goat2.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "be998ab0d43dc55baebae0e1905046b3db81d5ca637bcf95a2c417bc16534e44",
+          "key": "ordon_goat2",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-170",
+      "base_mesh_name": "ord_horse1.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_fast_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "70d84bbf868972c17641fb79466dd2da462720f375129b7d273e667ccdf8ee05",
+          "key": "mount_ordona",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_fast_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-171",
+      "base_mesh_name": "partial_armor_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "166d34e7e19032dc0a1dc9fe2f3fa6b72088c5d8dcde20e86ac8f146598c48be",
+          "key": "partial_armor_horse",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-172",
+      "base_mesh_name": "plated_mailed_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_charger"
+      ],
+      "variant_count": 2,
+      "total_skins": 4,
+      "variants": [
+        {
+          "msha": "b3e98d6f4124e504db8d128f44fb5834e8cb138193dd574587ed8a66cd0c3d24",
+          "key": "mount_eastern_armoured_horse",
+          "source_mod": "roc_lma_ix@1.0",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "5fcfc410922e007c7cb4663d8fb380bf2b1e7ef05c8bf2034844af8c1d5039f4",
+          "key": "mount_late_eastern_armoured_horse_charger",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_charger"
+          ],
+          "skin_count": 3
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-173",
+      "base_mesh_name": "roman_horse_armored.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_brawler"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "08f1e1238476e2ff821a6913fbe153b6d34b4b51cbc4c6b2095f28592e777a02",
+          "key": "roman_horse_armored",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_brawler"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-174",
+      "base_mesh_name": "roman_horse_barded.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse_marka_lancer_and_HA"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "7d64b3b495c2d544eb31eb64fd423549aadf0468a7c463a5d95c5fdd9f1b3d40",
+          "key": "roman_horse_barded_lancer",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_horse_marka_lancer_and_HA"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-175",
+      "base_mesh_name": "sauron.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "MTW2_Mace_Primary",
+        "fs_sauron_elephant",
+        "fs_test_shield"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "d855afd4856b5ec6ba246d1e04006381b2564186942c92655765b4cc0c4e668e",
+          "key": "mount_sauron",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_sauron_elephant",
+            "MTW2_Mace_Primary",
+            "fs_test_shield"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-176",
+      "base_mesh_name": "sench.mesh",
+      "unified_rig": "SK-CML",
+      "anim_sets": [
+        "fs_camel"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "063bd86ff44e5a4ff752a0d2c0981fe3838d3520862b0d22e6c34c5ad7620565",
+          "key": "sench",
+          "source_mod": "testw@2.02.2",
+          "skels": [
+            "fs_camel"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-177",
+      "base_mesh_name": "she_devoured1.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "3a7adcf2d8bbabc87535aa42cccaa4a54cf34cc9b78f81867c4878883480a1a2",
+          "key": "mount_devoured",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-178",
+      "base_mesh_name": "siam_elephant.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_asian_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "698899593f7cf88917f50e34255673dab4ac0393a32b80996dd4630646d5ed71",
+          "key": "siam_elephant",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_asian_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-179",
+      "base_mesh_name": "siam_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "82690a06722f60561d9ed702c53323903bd7bc2a82b445699715b3e250e4dc72",
+          "key": "burma_horse",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-180",
+      "base_mesh_name": "siam_regular_elephant.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_asian_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "c2a85da4091520914aa79ae814cfbd71d60f6139073a9b0595eb53291eccd594",
+          "key": "siam_regular_elephant",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_asian_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-181",
+      "base_mesh_name": "skirmish_chariot.mesh",
+      "unified_rig": "SK-CHR",
+      "anim_sets": [
+        "fs_chariot"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "bf67c00b7601282c75905503e83458e7fe13d54aa9d6a928ab9ad3623c7f5bbd",
+          "key": "glaurung_skirmish_chariot",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_chariot"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-182",
+      "base_mesh_name": "song_daquanzhuang_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "9a1760cc16ec645cb1bac4c89fb69f4448f66b979157b04f29351dbbe3dae235",
+          "key": "song_daquanzhuang_horse",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "e1273dbd38c0b6f6483e4645b5f9bc6e984f5464952bc19775b374ab92588215",
+          "key": "song_daquanzhuang_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-183",
+      "base_mesh_name": "song_full_cat_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "e446338b03d2fb02a502cd2232c86f8acd3d1bea7ebb847cbdb508eab6f9f04d",
+          "key": "song_full_cat_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-184",
+      "base_mesh_name": "song_heav_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "e61fdde8977977305e8825d5293af2e793e80c356eeed21e1865682507f87f65",
+          "key": "mount_eastern_armoured_horse",
+          "source_mod": "sigh_of_empire@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "92aa86cb51172754028c34f58845c4f8ad3ac668558b5e218db70de2826a4885",
+          "key": "song_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-185",
+      "base_mesh_name": "song_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "3e4cf270f4ffbf027754b3ed521d4b58e316f1af1f996b7ce83658004e5bd92d",
+          "key": "song_light_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-186",
+      "base_mesh_name": "spider_lc.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_african_elephant"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "96b85cb2aa9a7c8da09d400cb640488fc4ee152792e3723ffdb6fd11d89086ef",
+          "key": "mount_hungering_maw",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-187",
+      "base_mesh_name": "spider_mount.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "b493d79a1b5cf446498bb334e9e51caf638d6f1c6d7db5c26fe197c839a44314",
+          "key": "mount_spider",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-188",
+      "base_mesh_name": "sta_hound1.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_stalhound"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "05ca7b38ef3dca5421991b6614e9f2a17e1a826d8521da415e064a5ef94427c6",
+          "key": "stalhound",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_stalhound"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-189",
+      "base_mesh_name": "sta_stallord.mesh",
+      "unified_rig": "SK-ELE",
+      "anim_sets": [
+        "fs_african_elephant",
+        "fs_stallord"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "2bcb33746d720b06207999862cee9a3f788873f8817e3cdd2ea5b3b0472cca01",
+          "key": "mount_stallord",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_african_elephant"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "62df39a59a6350e2f690e61e6874a2788b3e024ec25476bb04d53ab32c9f4314",
+          "key": "mount_stallord",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_stallord"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-190",
+      "base_mesh_name": "sw_mount_barded_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "6cdd2741889eaeda0e822330df762d6fb8f3a3ac8f7bf5488770110e8d05a82a",
+          "key": "swabian_barded_horse",
+          "source_mod": "bellum_crucis@7.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-191",
+      "base_mesh_name": "tielin_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "20eb8b87596555690a868a5c43b14c76f9323ac2b1e2738930c802b4d516c0cf",
+          "key": "tielin_horse",
+          "source_mod": "rise_of_tang@1.0",
+          "skels": [
+            "fs_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-192",
+      "base_mesh_name": "timurid_armored_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_marka_lancer_and_HA"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "3560eec87e8b54d8cafb30e3fc99d2e8dad4eda5d0f817411ab7f8580990361b",
+          "key": "mount_timur",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_lancer_and_HA"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-193",
+      "base_mesh_name": "unicorn.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "bf1e20117ac505d794b6c83653fe3f3f87267bcff43650e9a59a263baa94989b",
+          "key": "mount_mailed_horse2x",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-194",
+      "base_mesh_name": "urush_abom.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "8ea5d5e34c2e2074818c7acae71c87a80ac77eb76a7fa18f1fa65bcc4c8f9285",
+          "key": "mount_abomination",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-195",
+      "base_mesh_name": "western_armoured_horse.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse_brawler",
+        "fs_heavy_horse_marka_brawler"
+      ],
+      "variant_count": 2,
+      "total_skins": 10,
+      "variants": [
+        {
+          "msha": "c0f00808f89f686c4dc16a055922403df3e1d3d990be7f10601749f0e3c48541",
+          "key": "mount_armoured_horse_brawler",
+          "source_mod": "fall_of_constantinople@2.0.13",
+          "skels": [
+            "fs_heavy_horse_marka_brawler"
+          ],
+          "skin_count": 9
+        },
+        {
+          "msha": "fc3fbdf61981760b398f3c5aa425cd1263a5863236d54c1b4612eec5d4d24eed",
+          "key": "mount_western_armoured_horse_lancer",
+          "source_mod": "rocss_m2ex@1.00",
+          "skels": [
+            "fs_heavy_horse_brawler"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-196",
+      "base_mesh_name": "wild.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "fc62d782560c88fd8151eac2bab6e4a377b1a0f976eef5b2d50c538b736b0018",
+          "key": "wild_mount",
+          "source_mod": "wars_of_beleriand@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 2
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-197",
+      "base_mesh_name": "wild_moldarach.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "MTW2_Scorpionbig"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "f23aebb30275c9a8f33936f0c50909fcf3388f0666b31b68fe959a53257a616b",
+          "key": "mount_moldarach",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "MTW2_Scorpionbig"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-198",
+      "base_mesh_name": "yakant_mailed_cav.mesh",
+      "unified_rig": "SK-MNT",
+      "anim_sets": [
+        "fs_heavy_horse"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "54a4a13c1596bd3bfe3f6b56843ce692d7f118c4a6e08b0bdfe3896fd2bb86bc",
+          "key": "yakant_mailed_cav",
+          "source_mod": "hansoul_totalwar@1.0",
+          "skels": [
+            "fs_heavy_horse"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-199",
+      "base_mesh_name": "zol_broodmother.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_hugeocto"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "30f08e12cdea559ad0b3bd90c0ae5b264b48b9cbad971cb464c39cba2d4fee8e",
+          "key": "mount_broodmother",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_hugeocto"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-200",
+      "base_mesh_name": "zol_cueball.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_bigocto"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "43842bb2c2ed051b072f8b2e3e03e9816104fce9622a24d622552745435b4147",
+          "key": "mount_cueball",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_bigocto"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-201",
+      "base_mesh_name": "zor_bigocto.mesh",
+      "unified_rig": "SK-CML",
+      "anim_sets": [
+        "fs_bigocto",
+        "fs_camel"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "40e7abc48647da2b6291572e94dc29a983d68f0cfe441887e25799b680b8c465",
+          "key": "mount_bigocto",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_camel"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "641fff16585ed14267da986ca124bde740606fc4183ce17a8a5d83f9787fb0db",
+          "key": "mount_bigocto",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_bigocto"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-202",
+      "base_mesh_name": "zor_hugeocto.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_hugeocto"
+      ],
+      "variant_count": 1,
+      "total_skins": 1,
+      "variants": [
+        {
+          "msha": "2eae1593482ab3b9dd1db426d57e41257df8fb2b937b31477ee4bd70ffcc8798",
+          "key": "mount_hugeocto",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_hugeocto"
+          ],
+          "skin_count": 1
+        }
+      ]
+    },
+    {
+      "family_id": "MNT-203",
+      "base_mesh_name": "zor_siegeocto.mesh",
+      "unified_rig": "SK-NON",
+      "anim_sets": [
+        "fs_hugeocto"
+      ],
+      "variant_count": 2,
+      "total_skins": 2,
+      "variants": [
+        {
+          "msha": "9e199deaf74e25962219c679b0058c69cba9d249fa20d3ef17c28015d633dfe4",
+          "key": "mount_siegeocto",
+          "source_mod": "hyrule@11.0",
+          "skels": [
+            "fs_hugeocto"
+          ],
+          "skin_count": 1
+        },
+        {
+          "msha": "a225371b575d837fa30a84812ac809b944d3dcbc40c356579cacee6fffbdc1d1",
+          "key": "mount_siegeocto",
+          "source_mod": "hyrule@4.7",
+          "skels": [
+            "fs_hugeocto"
+          ],
+          "skin_count": 1
+        }
+      ]
+    }
+  ]
+}

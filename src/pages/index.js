@@ -3,7 +3,7 @@ import Layout from '@theme/Layout';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 const PAGE_SIZE = 36;
-const IMG_CACHE_BUST = '?v=20261229u';
+const IMG_CACHE_BUST = '?v=20261229v';
 
 function formatWeaponTitle(m) {
   const k = String(m.key || '').trim();
@@ -259,6 +259,7 @@ export default function CodexPage() {
   const weaponItemTypesUrl = useBaseUrl('/data/weapon_item_types.json');
   const weaponFamiliesUrl = useBaseUrl('/data/weapon_families.json');
   const weaponsDualModeUrl = useBaseUrl('/data/weapons_dual_mode_index.json');
+  const mountFamiliesUrl = useBaseUrl('/data/mount_families.json');
   const dataPrefix = useBaseUrl('/data/');
   const imgPrefix = useBaseUrl('/images/');
 
@@ -293,6 +294,7 @@ export default function CodexPage() {
   const [weaponItemTypeMap, setWeaponItemTypeMap] = useState({});
   const [weaponFamilies, setWeaponFamilies] = useState([]);
   const [weaponDualModeMap, setWeaponDualModeMap] = useState({});
+  const [mountFamilies, setMountFamilies] = useState([]);
   const [selectedVariantM8, setSelectedVariantM8] = useState('');
   const [weaponPose, setWeaponPose] = useState('idle');
   const [weaponModeView, setWeaponModeView] = useState('foot');
@@ -374,7 +376,11 @@ export default function CodexPage() {
       .then((r) => r.json())
       .then((doc) => setWeaponDualModeMap(doc?.entries || {}))
       .catch(() => {});
-  }, [manifestUrl, animUrl, orphanUrl, topoUrl, catTopoUrl, bodyClustersUrl, weapons8ViewUrl, weaponItemTypesUrl, weaponFamiliesUrl, weaponsDualModeUrl]);
+    fetch(mountFamiliesUrl + v)
+      .then((r) => r.json())
+      .then((doc) => setMountFamilies(doc?.families || []))
+      .catch(() => {});
+  }, [manifestUrl, animUrl, orphanUrl, topoUrl, catTopoUrl, bodyClustersUrl, weapons8ViewUrl, weaponItemTypesUrl, weaponFamiliesUrl, weaponsDualModeUrl, mountFamiliesUrl]);
 
   useEffect(() => {
     if (mode !== 'model' || rig === 'stratmap') return;
@@ -729,7 +735,27 @@ export default function CodexPage() {
     return map;
   }, [weaponFamilies]);
 
+  const mountFamilyByMsha = useMemo(() => {
+    const map = {};
+    mountFamilies.forEach((f) => {
+      (f.variants || []).forEach((v) => { map[v.msha] = f; });
+    });
+    return map;
+  }, [mountFamilies]);
+
   const foldedWeaponList = useMemo(() => {
+    if (rig === 'mount' && foldSameBody && mountFamilies.length > 0) {
+      const seenFam = new Set();
+      const out = [];
+      for (const m of filteredMeshes) {
+        const fam = mountFamilyByMsha[m.msha];
+        if (!fam) { out.push(m); continue; }
+        if (seenFam.has(fam.family_id)) continue;
+        seenFam.add(fam.family_id);
+        out.push({ ...m, _mountFamily: fam, _foldedHere: fam.variant_count });
+      }
+      return out;
+    }
     if (rig !== 'weapons' || weaponFamilies.length === 0) return filteredMeshes;
     const seenFam = new Set();
     const out = [];
@@ -741,7 +767,7 @@ export default function CodexPage() {
       out.push({ ...m, _weaponFamily: fam, _foldedHere: fam.variant_count });
     }
     return out;
-  }, [rig, weaponFamilies, weaponFamilyByM8, filteredMeshes]);
+  }, [rig, foldSameBody, mountFamilies, mountFamilyByMsha, weaponFamilies, weaponFamilyByM8, filteredMeshes]);
 
   const activeList = mode === 'model' ? foldedWeaponList : showOrphans ? filteredOrphans : filteredAnims;
   const totalPages = Math.max(1, Math.ceil(activeList.length / PAGE_SIZE));
@@ -1376,7 +1402,7 @@ export default function CodexPage() {
                       </>
                     )}
                   </div>
-                  {selectedMesh._bodyMembers && selectedMesh._bodyMembers.length > 1 && (
+                  {rig !== 'weapons' && rig !== 'mount' && selectedMesh._bodyMembers && selectedMesh._bodyMembers.length > 1 && (
                     <div style={{ marginTop: 8, padding: '8px 10px', background: 'rgba(255,215,120,0.08)', border: '1px solid rgba(255,215,120,0.35)', borderRadius: 6 }}>
                       <div style={{ fontSize: '0.78rem', marginBottom: 6, display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
                         <span>
@@ -1553,6 +1579,35 @@ export default function CodexPage() {
 
                   return (
                     <>
+                      {rig === 'mount' && (() => {
+                        const mf = mountFamilyByMsha[selectedMesh.msha] || selectedMesh._mountFamily;
+                        if (!mf || mf.variants.length <= 1) return null;
+                        return (
+                          <div style={{ marginBottom: 14, padding: '8px 12px', borderRadius: 6, background: 'rgba(154,160,166,0.12)', border: '1px solid rgba(154,160,166,0.3)', display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center', fontSize: 12 }}>
+                            <span>坐騎家族：<strong>{mf.family_id}</strong>（<code>{mf.base_mesh_name}</code>）</span>
+                            <span>· 統一骨架：<code>{mf.unified_rig}</code></span>
+                            <span>· 動作組：<code>{(mf.anim_sets || []).join(', ')}</code></span>
+                            <label style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+                              <span>變體 ({mf.variants.length})：</span>
+                              <select
+                                className="codex-select"
+                                style={{ padding: '2px 8px', fontSize: 12 }}
+                                value={selectedMesh.msha}
+                                onChange={(e) => {
+                                  const next = meshes.find((mm) => mm.msha === e.target.value);
+                                  if (next) openMesh(next);
+                                }}
+                              >
+                                {mf.variants.map((v, vi) => (
+                                  <option key={v.msha} value={v.msha}>
+                                    #{vi + 1} · {v.key} ({v.source_mod})
+                                  </option>
+                                ))}
+                              </select>
+                            </label>
+                          </div>
+                        );
+                      })()}
                       {headList.length > 1 && (
                         <div style={{ marginBottom: 18, paddingBottom: 14, borderBottom: '1px solid var(--ifm-color-emphasis-300)' }}>
                           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
