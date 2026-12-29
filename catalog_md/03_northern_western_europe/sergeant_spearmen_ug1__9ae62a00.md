@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `9ae62a00de7fb9ece81426f518ea56462337adc87d78e965caf9a529948b4680`<br>Diffuse: `f46a287b28fb3ae4bc2ea416e40c2b7ad51c99c2a667cfdb7e37c84c8d7ec853`<br>Attachment: `20e277c0c28e0070c6dc9a880429c880d6b531281e1c3616c3dec7461f4046e5`<br>Normal: `8ac0b8e5cb590d58694b4678f1378e52f901c75e080c0139f596c2ce2bb751a4` |
 | **出處** | `bellum_crucis@7.0`/sergeant_spearmen_ug1(`denmark`) |
 | **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_denmark.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `head`: head_02 (+4), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `attachments3`: teeth, `body`: Padded_body_01 (+2), `lacci`: Lacci, `helmet`: elmo1 (+3) |
+| **素體子網格** | `hands`: hands_01 (+1), `head`: head_02 (+4), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `attachments3`: teeth, `body`: Padded_body_01 (+2), `helmet`: elmo1 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive1` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_france_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `primaryactive1` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_france_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `9ae62a00de7fb9ece81426f518ea56462337adc87d78e965caf9a529948b4680`<br>Diffuse: `72a7546b616acc6176d692a379b5995bdd8da3b56e3f47b86b4e7fba040535db`<br>Attachment: `20e277c0c28e0070c6dc9a880429c880d6b531281e1c3616c3dec7461f4046e5`<br>Normal: `8ac0b8e5cb590d58694b4678f1378e52f901c75e080c0139f596c2ce2bb751a4` |
 | **出處** | `bellum_crucis@7.0`/sergeant_spearmen_ug1(`france`) |
 | **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_france.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `head`: head_02 (+4), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `attachments3`: teeth, `body`: Padded_body_01 (+2), `lacci`: Lacci, `helmet`: elmo1 (+3) |
+| **素體子網格** | `hands`: hands_01 (+1), `head`: head_02 (+4), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `attachments3`: teeth, `body`: Padded_body_01 (+2), `helmet`: elmo1 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive1` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_france_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `primaryactive1` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_france_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `9ae62a00de7fb9ece81426f518ea56462337adc87d78e965caf9a529948b4680`<br>Diffuse: `395f5c620d7b20129c608dc120b941155af99c94db75d6936f851249f0f4d0c5`<br>Attachment: `20e277c0c28e0070c6dc9a880429c880d6b531281e1c3616c3dec7461f4046e5`<br>Normal: `8ac0b8e5cb590d58694b4678f1378e52f901c75e080c0139f596c2ce2bb751a4` |
 | **出處** | `bellum_crucis@7.0`/sergeant_spearmen_ug1(`hre`) |
 | **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_hre.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `head`: head_02 (+4), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `attachments3`: teeth, `body`: Padded_body_01 (+2), `lacci`: Lacci, `helmet`: elmo1 (+3) |
+| **素體子網格** | `hands`: hands_01 (+1), `head`: head_02 (+4), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `attachments3`: teeth, `body`: Padded_body_01 (+2), `helmet`: elmo1 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive1` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_france_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `primaryactive1` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_france_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `9ae62a00de7fb9ece81426f518ea56462337adc87d78e965caf9a529948b4680`<br>Diffuse: `6c481fca0450ecb58233af8c7bb4d5bea3e81dcf9ed4fb3a6d0b9c8fafc26264`<br>Attachment: `20e277c0c28e0070c6dc9a880429c880d6b531281e1c3616c3dec7461f4046e5`<br>Normal: `c73b80cfddddbc35a54ed66a9f14f5719cf730b97e2ae410087f82a83016b01f` |
 | **出處** | `bellum_crucis@7.0`/sergeant_spearmen_ug1(`normans`) |
 | **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_jerusa.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `head`: head_02 (+4), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `attachments3`: teeth, `body`: Padded_body_01 (+2), `lacci`: Lacci, `helmet`: elmo1 (+3) |
+| **素體子網格** | `hands`: hands_01 (+1), `head`: head_02 (+4), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `attachments3`: teeth, `body`: Padded_body_01 (+2), `helmet`: elmo1 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive1` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_france_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `primaryactive1` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_france_diff.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `9ae62a00de7fb9ece81426f518ea56462337adc87d78e965caf9a529948b4680`<br>Diffuse: `986b0b3753f2be1ce9bf6c1be0cae5bf136b02ae52ca93071d07edffecea6771`<br>Attachment: `20e277c0c28e0070c6dc9a880429c880d6b531281e1c3616c3dec7461f4046e5`<br>Normal: `8ac0b8e5cb590d58694b4678f1378e52f901c75e080c0139f596c2ce2bb751a4` |
 | **出處** | `bellum_crucis@7.0`/sergeant_spearmen_ug1(`saxons`) |
 | **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_norway.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `head`: head_02 (+4), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `attachments3`: teeth, `body`: Padded_body_01 (+2), `lacci`: Lacci, `helmet`: elmo1 (+3) |
+| **素體子網格** | `hands`: hands_01 (+1), `head`: head_02 (+4), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `attachments3`: teeth, `body`: Padded_body_01 (+2), `helmet`: elmo1 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive1` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_france_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `primaryactive1` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_france_diff.texture` |
 
 ---
 
@@ -128,8 +128,8 @@
 | **精準資產 SHA256** | Mesh: `9ae62a00de7fb9ece81426f518ea56462337adc87d78e965caf9a529948b4680`<br>Diffuse: `98f3a27b309f8ad45eb054e072de091039340a12486a454be64337691ca0de25`<br>Attachment: `20e277c0c28e0070c6dc9a880429c880d6b531281e1c3616c3dec7461f4046e5`<br>Normal: `8ac0b8e5cb590d58694b4678f1378e52f901c75e080c0139f596c2ce2bb751a4` |
 | **出處** | `bellum_crucis@7.0`/sergeant_spearmen_ug1(`scotland`) |
 | **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_scotland.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `head`: head_02 (+4), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `attachments3`: teeth, `body`: Padded_body_01 (+2), `lacci`: Lacci, `helmet`: elmo1 (+3) |
+| **素體子網格** | `hands`: hands_01 (+1), `head`: head_02 (+4), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `attachments3`: teeth, `body`: Padded_body_01 (+2), `helmet`: elmo1 (+3) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive1` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_france_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `primaryactive1` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_france_diff.texture` |
 
 ---

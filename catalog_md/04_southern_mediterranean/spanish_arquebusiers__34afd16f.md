@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `34afd16f47590d695d3d6092be0c5142beed392bb7543b14ba8f2bdf02941d00`<br>Diffuse: `6a56f03d6ffaf8788f75b9da6b3e28246d18d6ee24791ac05a713f431268442c`<br>Attachment: `d12e4ace47e0814841e94744226ed5f68bcc165a3681608469e609f95eb969bb`<br>Normal: `332c3c4989741df55a21f7b319622ba72e19a332fc0129c6e8960dc6dd205585` |
 | **出處** | `roc_lma_ix@1.0`/spanish_arquebusiers(`aragon`), `roc_lma_ix@1.0`/spanish_arquebusiers(`portugal`), `roc_lma_ix@1.0`/spanish_arquebusiers(`spain`), `rocss_m2ex@1.00`/spanish_arquebusiers(`aragon`), `rocss_m2ex@1.00`/spanish_arquebusiers(`portugal`), `rocss_m2ex@1.00`/spanish_arquebusiers(`spain`) ...（共 12 處） |
 | **皮膚路徑** | `unit_models/_units/athens/textures/spanish_arquebusiers.texture` |
-| **素體子網格** | `bag`: bag1, `arms`: arms1, `shoes`: shoes1, `neck`: neck1, `body`: body_1 (+5), `attachmnets97`: powderbag_43, `head`: head_01 (+6) |
+| **素體子網格** | `arms`: arms1, `shoes`: shoes1, `neck`: neck1, `body`: body_1 (+5), `attachmnets97`: powderbag_43, `head`: head_01 (+6) |
 | **動作清單** | `MTW2_Fast_Arquebus` (`default`, `run`, `stand_a_idle`)<br>`MTW2_Fast_Non_Shield_Swordsman` (`default`, `run`)<br>`MTW2_Arquebus_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`ramrod0` (hand_ramrod_42), `primaryactive0` (arquebus), `secondaryactive0` (Bastard_sword_01, Bastard_sword_02)<br>配件貼圖：`unit_models/_Units/Athens/attachments/spanish_arquebusiers_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bag` (bag1), `ramrod0` (hand_ramrod_42), `primaryactive0` (arquebus), `secondaryactive0` (Bastard_sword_01, Bastard_sword_02)<br>配件貼圖：`unit_models/_Units/Athens/attachments/spanish_arquebusiers_att.texture` |
 
 ---

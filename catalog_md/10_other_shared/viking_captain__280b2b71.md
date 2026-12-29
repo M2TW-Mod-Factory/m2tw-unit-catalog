@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `280b2b711f7daaafdbf6ce0f3c615aaae0f3b75d1fd2f69cccb38c9e7e14a142`<br>Diffuse: `acfab8009a9415b1396de229dd3fd28270355fd60533960d5db9c805243a5657`<br>Attachment: `acfab8009a9415b1396de229dd3fd28270355fd60533960d5db9c805243a5657`<br>Normal: `a8ceb931c43068f55ef1785ed0d456f5bb7f9be8d1c7a8bfa9f550b0923df992` |
 | **出處** | `bellum_crucis@7.0`/viking_captain(`merc`), `bellum_crucis@7.0`/viking_captain(`slave`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_scandinavi_norreni.texture` |
-| **素體子網格** | `head`: head_03 (+1), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01 (+1), `lacci`: Lacci, `helm`: helm_01, `visiera`: visiera_01 |
+| **素體子網格** | `head`: head_03 (+1), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01 (+1), `helm`: helm_01, `visiera`: visiera_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round fancy_01), `primaryactive0` (1h axe primary_14)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_danimarca.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_norvegia.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_norreni.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round fancy_01), `lacci` (Lacci), `primaryactive0` (1h axe primary_14)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_danimarca.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_norvegia.texture`, `unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_norreni.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `280b2b711f7daaafdbf6ce0f3c615aaae0f3b75d1fd2f69cccb38c9e7e14a142`<br>Diffuse: `2a0d4ac93aad5d555dcc32de80f929de57c9822f9f84f3692955533ef5976827`<br>Attachment: `2a0d4ac93aad5d555dcc32de80f929de57c9822f9f84f3692955533ef5976827`<br>Normal: `c17a8cccb2e64957fe3843d94e0e596f17160afa1e1575cc38a41a96e4be58c1` |
 | **出處** | `bellum_crucis@7.0`/viking_captain_kalmar(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_scandinavi_kalmar.texture` |
-| **素體子網格** | `head`: head_03 (+1), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01 (+1), `lacci`: Lacci, `helm`: helm_01, `visiera`: visiera_01 |
+| **素體子網格** | `head`: head_03 (+1), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01 (+1), `helm`: helm_01, `visiera`: visiera_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round fancy_01), `primaryactive0` (1h axe primary_14)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_kalmar.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round fancy_01), `lacci` (Lacci), `primaryactive0` (1h axe primary_14)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_kalmar.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `280b2b711f7daaafdbf6ce0f3c615aaae0f3b75d1fd2f69cccb38c9e7e14a142`<br>Diffuse: `365a73bcf9cddab929bc38b2331eb2f5b6487e118f0fbf5d2fbab5f3016faa50`<br>Attachment: `365a73bcf9cddab929bc38b2331eb2f5b6487e118f0fbf5d2fbab5f3016faa50`<br>Normal: `6bc36434121bc7c39cfca561e1e993d1ebcef3c94fc3203d03b8412b3d336ff2` |
 | **出處** | `bellum_crucis@7.0`/viking_captain_skovde(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_scandinavi_skovde.texture` |
-| **素體子網格** | `head`: head_03 (+1), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01 (+1), `lacci`: Lacci, `helm`: helm_01, `visiera`: visiera_01 |
+| **素體子網格** | `head`: head_03 (+1), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01 (+1), `helm`: helm_01, `visiera`: visiera_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round fancy_01), `primaryactive0` (1h axe primary_14)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_skovde.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round fancy_01), `lacci` (Lacci), `primaryactive0` (1h axe primary_14)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_skovde.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `280b2b711f7daaafdbf6ce0f3c615aaae0f3b75d1fd2f69cccb38c9e7e14a142`<br>Diffuse: `b7f9eabbdd22cf88637ccf1d1edfe4850d0e7c9fbec8221a85ba97131f44b1e5`<br>Attachment: `b7f9eabbdd22cf88637ccf1d1edfe4850d0e7c9fbec8221a85ba97131f44b1e5`<br>Normal: `8b811963136f4f32a85385145081c673a18e6de45702d84cd1872c96ea71ec11` |
 | **出處** | `bellum_crucis@7.0`/viking_captain_vastergotland(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_scandinavi_vastergotland.texture` |
-| **素體子網格** | `head`: head_03 (+1), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01 (+1), `lacci`: Lacci, `helm`: helm_01, `visiera`: visiera_01 |
+| **素體子網格** | `head`: head_03 (+1), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01 (+1), `helm`: helm_01, `visiera`: visiera_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round fancy_01), `primaryactive0` (1h axe primary_14)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_vastergotland.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round fancy_01), `lacci` (Lacci), `primaryactive0` (1h axe primary_14)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_vastergotland.texture` |
 
 ---
 
@@ -107,8 +107,8 @@
 | **精準資產 SHA256** | Mesh: `280b2b711f7daaafdbf6ce0f3c615aaae0f3b75d1fd2f69cccb38c9e7e14a142`<br>Diffuse: `4374dcf7b0f2c8f103231fe5fe02aa9f49d9968ac76d7c8265aab5072b5b6c21`<br>Attachment: `4374dcf7b0f2c8f103231fe5fe02aa9f49d9968ac76d7c8265aab5072b5b6c21`<br>Normal: `63360e87f86f287f8742bc3997d8cea9beb8f2806abba9522e0fcf77a52727c8` |
 | **出處** | `bellum_crucis@7.0`/viking_captain_venedi(`merc`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/ufficiali_scandinavi_venedi.texture` |
-| **素體子網格** | `head`: head_03 (+1), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01 (+1), `lacci`: Lacci, `helm`: helm_01, `visiera`: visiera_01 |
+| **素體子網格** | `head`: head_03 (+1), `body`: Body2, `hands`: hands_01, `legs`: legs_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `barba`: barba_01 (+1), `helm`: helm_01, `visiera`: visiera_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round fancy_01), `primaryactive0` (1h axe primary_14)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_venedi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (arab round fancy_01), `lacci` (Lacci), `primaryactive0` (1h axe primary_14)<br>配件貼圖：`unit_models/_Generals_and_Captains/textures/ufficiali_scandinavi_venedi.texture` |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `58bb51ee03bf80469e65e3ee687014b781d76f7b514527670bba1681fb2db003`<br>Diffuse: `09d539240913ff86b5d46bb668d366892a5e68ecd806d9dbe670418988e94cb0`<br>Attachment: `965169951e18403b29a0605b3f59432a30dea6c26c12e7f5ed39a8b63ef24775`<br>Normal: `48eee392fae55d764a735dd1011187c47046d3119df7a95d141bf8d60f4568e9` |
 | **出處** | `bellum_crucis@7.0`/alcantara_knights(`merc`) |
 | **皮膚路徑** | `unit_models/crociati/textures/tuniche_crociate5_diff.texture` |
-| **素體子網格** | `head_protection`: head_protection_02, `hands`: hands_01 (+1), `legs`: legs_01 (+1), `lacci`: Lacci, `helmet`: Helmet1 (+4), `body`: Body2 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `head_protection`: head_protection_02, `hands`: hands_01 (+1), `legs`: legs_01 (+1), `helmet`: Helmet1 (+4), `body`: Body2 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword primary_28, sword primary_29, sword primary_30), `shield0` (Heater_Templ_02, Heater_Templ_04, Heater_Templ_01, Heater_Templ_03), `primaryactive0` (light lance_1, light lance_2, light lance_3, light lance_4)<br>配件貼圖：`unit_models/AttachmentSets/Scudi_crociatiALC_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `secondaryactive0` (sword primary_28, sword primary_29, sword primary_30), `shield0` (Heater_Templ_02, Heater_Templ_04, Heater_Templ_01, Heater_Templ_03), `primaryactive0` (light lance_1, light lance_2, light lance_3, light lance_4)<br>配件貼圖：`unit_models/AttachmentSets/Scudi_crociatiALC_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `58bb51ee03bf80469e65e3ee687014b781d76f7b514527670bba1681fb2db003`<br>Diffuse: `debee1b02cb23041582d439fad1dd16a490628d07e4282dbb67c0c097c341ddb`<br>Attachment: `ea72c025f0b68bd585426bef7596a4e27c607b2b631afb8b0f42eb4422ca3dd5`<br>Normal: `48eee392fae55d764a735dd1011187c47046d3119df7a95d141bf8d60f4568e9` |
 | **出處** | `bellum_crucis@7.0`/calatrava_knights(`merc`) |
 | **皮膚路徑** | `unit_models/crociati/textures/tuniche_crociate4_diff.texture` |
-| **素體子網格** | `head_protection`: head_protection_02, `hands`: hands_01 (+1), `legs`: legs_01 (+1), `lacci`: Lacci, `helmet`: Helmet1 (+4), `body`: Body2 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `head_protection`: head_protection_02, `hands`: hands_01 (+1), `legs`: legs_01 (+1), `helmet`: Helmet1 (+4), `body`: Body2 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword primary_28, sword primary_29, sword primary_30), `shield0` (Heater_Templ_02, Heater_Templ_04, Heater_Templ_01, Heater_Templ_03), `primaryactive0` (light lance_1, light lance_2, light lance_3, light lance_4)<br>配件貼圖：`unit_models/AttachmentSets/Scudi_crociatiCAL_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `secondaryactive0` (sword primary_28, sword primary_29, sword primary_30), `shield0` (Heater_Templ_02, Heater_Templ_04, Heater_Templ_01, Heater_Templ_03), `primaryactive0` (light lance_1, light lance_2, light lance_3, light lance_4)<br>配件貼圖：`unit_models/AttachmentSets/Scudi_crociatiCAL_diff.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `58bb51ee03bf80469e65e3ee687014b781d76f7b514527670bba1681fb2db003`<br>Diffuse: `1d5f61e3d2ade5fde2639a6f220daff47a2a27d5b847b61b625dffdf037fcc50`<br>Attachment: `b24181d932e92686c2ae9d42339be69d41e202e67268da5c0d516e16514b5ce7`<br>Normal: `48eee392fae55d764a735dd1011187c47046d3119df7a95d141bf8d60f4568e9` |
 | **出處** | `bellum_crucis@7.0`/kmontesa(`merc`) |
 | **皮膚路徑** | `unit_models/crociati/textures/tuniche_crociate3_diff.texture` |
-| **素體子網格** | `head_protection`: head_protection_02, `hands`: hands_01 (+1), `legs`: legs_01 (+1), `lacci`: Lacci, `helmet`: Helmet1 (+4), `body`: Body2 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `head_protection`: head_protection_02, `hands`: hands_01 (+1), `legs`: legs_01 (+1), `helmet`: Helmet1 (+4), `body`: Body2 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword primary_28, sword primary_29, sword primary_30), `shield0` (Heater_Templ_02, Heater_Templ_04, Heater_Templ_01, Heater_Templ_03), `primaryactive0` (light lance_1, light lance_2, light lance_3, light lance_4)<br>配件貼圖：`unit_models/AttachmentSets/Scudi_crociatic_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `secondaryactive0` (sword primary_28, sword primary_29, sword primary_30), `shield0` (Heater_Templ_02, Heater_Templ_04, Heater_Templ_01, Heater_Templ_03), `primaryactive0` (light lance_1, light lance_2, light lance_3, light lance_4)<br>配件貼圖：`unit_models/AttachmentSets/Scudi_crociatic_diff.texture` |
 
 ---

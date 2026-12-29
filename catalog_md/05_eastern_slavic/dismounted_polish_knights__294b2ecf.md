@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `294b2ecf1fbf1ee51b4eeb9d0cf1ff989bf7741180acf15ab1b78d9d9fa8d5b0`<br>Diffuse: `8a822bc66757f3449b4216421c1655144a5899277eaee338bbb4c791ff4a53ed`<br>Attachment: `a1f6b0367531ad7e59d42887fa3e276692fc7de2a60b5442033de176064f42f1`<br>Normal: `fa85e9a40d7850d2534bc5d1c54567303118671357e34e31a91d2955ce8766ee` |
 | **出處** | `bellum_crucis@7.0`/dismounted_polish_knights(`barons`), `bellum_crucis@7.0`/dismounted_polish_knights(`poland`) |
 | **皮膚路徑** | `unit_models/_units/en_pplate_plate/textures/mtw2_en_pplate_poland.texture` |
-| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `legs`: Legs_01 (+3), `helmetc`: Object01, `helmet`: dog faced helms_79 (+5), `lacci`: Lacci |
+| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `legs`: Legs_01 (+3), `helmetc`: Object01, `helmet`: dog faced helms_79 (+5) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_21, sword primary_22, sword primary_23), `primaryactive1` (sword primary_27, sword primary_28, sword primary_29), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_poland_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_21, sword primary_22, sword primary_23), `primaryactive1` (sword primary_27, sword primary_28, sword primary_29), `lacci` (Lacci), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_poland_diff.texture` |
 
 ---

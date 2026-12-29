@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `5b052a290e2e7dc55d950c63cfb5f1a78ecde91d8fe48b51dd8109386befadb0`<br>Diffuse: `cbbf69c707f8b16299c3eefa8b25b360b94ac5df162b49fd40509c2313f433e5`<br>Attachment: `25492373729343594f50662908182dbd56fadde505f16dd006a8b9d4ab0beca8`<br>Normal: `33b0024bc0144c775ad391e92d2442218e557a7c74c8286a601b708427dde825` |
 | **出處** | `bellum_crucis@7.0`/ee_hunters(`merc`) |
 | **皮膚路徑** | `unit_models/russ/textures/en_mail_novgorod_diff.texture` |
-| **素體子網格** | `helmet`: russian_helmet_light_01 (+2), `body`: Body 08 (+2), `legs`: legs 08 (+2), `arms`: Arms09 (+2), `hands`: hands_06, `lacci`: Lacci, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `collo`: collo, `barba`: barba_01 (+1) |
+| **素體子網格** | `helmet`: russian_helmet_light_01 (+2), `body`: Body 08 (+2), `legs`: legs 08 (+2), `arms`: Arms09 (+2), `hands`: hands_06, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `collo`: collo, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Knifeman` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_5, composite bow_6), `primaryactive1` (composite bow_7), `equipment0` (side quiver_36, side quiver_37, side quiver_38), `secondaryactive0` (long spear_39), `shieldactive0` (spear_40)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_russia_diff.texture`, `unit_models/AttachmentSets/Final European Archer_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_5, composite bow_6), `primaryactive1` (composite bow_7), `equipment0` (side quiver_36, side quiver_37, side quiver_38), `secondaryactive0` (long spear_39), `shieldactive0` (spear_40), `lacci` (Lacci)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_russia_diff.texture`, `unit_models/AttachmentSets/Final European Archer_slave_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `5b052a290e2e7dc55d950c63cfb5f1a78ecde91d8fe48b51dd8109386befadb0`<br>Diffuse: `cbbf69c707f8b16299c3eefa8b25b360b94ac5df162b49fd40509c2313f433e5`<br>Attachment: `029e2a1f90794b203475ced214b5b4834bab50f10777a0959d197944ea93a979`<br>Normal: `33b0024bc0144c775ad391e92d2442218e557a7c74c8286a601b708427dde825` |
 | **出處** | `bellum_crucis@7.0`/ee_hunters(`slave`) |
 | **皮膚路徑** | `unit_models/russ/textures/en_mail_novgorod_diff.texture` |
-| **素體子網格** | `helmet`: russian_helmet_light_01 (+2), `body`: Body 08 (+2), `legs`: legs 08 (+2), `arms`: Arms09 (+2), `hands`: hands_06, `lacci`: Lacci, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `collo`: collo, `barba`: barba_01 (+1) |
+| **素體子網格** | `helmet`: russian_helmet_light_01 (+2), `body`: Body 08 (+2), `legs`: legs 08 (+2), `arms`: Arms09 (+2), `hands`: hands_06, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `collo`: collo, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Knifeman` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_5, composite bow_6), `primaryactive1` (composite bow_7), `equipment0` (side quiver_36, side quiver_37, side quiver_38), `secondaryactive0` (long spear_39), `shieldactive0` (spear_40)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_russia_diff.texture`, `unit_models/AttachmentSets/Final European Archer_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_5, composite bow_6), `primaryactive1` (composite bow_7), `equipment0` (side quiver_36, side quiver_37, side quiver_38), `secondaryactive0` (long spear_39), `shieldactive0` (spear_40), `lacci` (Lacci)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_russia_diff.texture`, `unit_models/AttachmentSets/Final European Archer_slave_diff.texture` |
 
 ---

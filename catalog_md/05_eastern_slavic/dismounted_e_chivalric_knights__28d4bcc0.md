@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `28d4bcc0a78a1dadd1bf1e1a94dd209bc191cb6a41f5f3c9dd795dc0d9728af0`<br>Diffuse: `195657737db605bac24bd30b0fea10db2162802b37244a5edb14ab2553ee0798`<br>Attachment: `bff366c07e9ac0eaf34b03ddf7bf84f9e3b9d180a2550215e396841e4050ca5a`<br>Normal: `fa85e9a40d7850d2534bc5d1c54567303118671357e34e31a91d2955ce8766ee` |
 | **出處** | `bellum_crucis@7.0`/dismounted_e_chivalric_knights(`hungary`) |
 | **皮膚路徑** | `unit_models/_units/en_pplate_plate/textures/mtw2_en_pplate_hungary.texture` |
-| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `legs`: Legs 01 (+4), `cosocollo`: Object01, `head_protection`: head_protection_02, `lacci`: Lacci, `helmet`: russian_helmet_light_03 (+2), `mantello`: mantello_01 (+1), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
+| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `legs`: Legs 01 (+4), `cosocollo`: Object01, `head_protection`: head_protection_02, `helmet`: russian_helmet_light_03 (+2), `mantello`: mantello_01 (+1), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_27, sword primary_28, sword primary_29), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_hungary_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_27, sword primary_28, sword primary_29), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88), `lacci` (Lacci)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_hungary_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `28d4bcc0a78a1dadd1bf1e1a94dd209bc191cb6a41f5f3c9dd795dc0d9728af0`<br>Diffuse: `eca93b03dcf5054b2eba3b0213231bc25f8ca2edcb6356bcd099714bcbb127ae`<br>Attachment: `bff366c07e9ac0eaf34b03ddf7bf84f9e3b9d180a2550215e396841e4050ca5a`<br>Normal: `fa85e9a40d7850d2534bc5d1c54567303118671357e34e31a91d2955ce8766ee` |
 | **出處** | `bellum_crucis@7.0`/dismounted_e_chivalric_knights(`slave`) |
 | **皮膚路徑** | `unit_models/_units/en_pplate_plate/textures/mtw2_en_pplate_rebels.texture` |
-| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `legs`: Legs 01 (+4), `cosocollo`: Object01, `head_protection`: head_protection_02, `lacci`: Lacci, `helmet`: russian_helmet_light_03 (+2), `mantello`: mantello_01 (+1), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
+| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `legs`: Legs 01 (+4), `cosocollo`: Object01, `head_protection`: head_protection_02, `helmet`: russian_helmet_light_03 (+2), `mantello`: mantello_01 (+1), `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba_01 (+1) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_27, sword primary_28, sword primary_29), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_hungary_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_27, sword primary_28, sword primary_29), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88), `lacci` (Lacci)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_hungary_diff.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `bb67494f5ff01a699334b8247188869ef678f67240500accc3ea0cfdc0935b99`<br>Diffuse: `e4bcdfdc2259bf269c7d5f3d3e9ea0103216a6ed9066f6562170ea6e7f48bcb4`<br>Attachment: `8e47cdfda8868a514cad0bfe1853fcc53bd122b70127c04170b8775c39593d6c`<br>Normal: `8418eb89b47c565cf1038a8a2ea6b6fa1a26afaa0e5bdc3678e1ede123a89b04` |
 | **出處** | `bellum_crucis@7.0`/steppe_swords(`cumans`), `bellum_crucis@7.0`/steppe_swords(`slave`) |
 | **皮膚路徑** | `unit_models/russ/textures/ee_steppe_cuman.texture` |
-| **素體子網格** | `hands`: hands_01, `legs`: legs_02 (+1), `helmet`: russian_helmet_light_01 (+3), `body`: L_mail_body_01 (+2), `lacci`: Lacci, `headprotection`: headprotection_01 (+2), `barba`: barba_01 (+1), `faccia`: faccia, `o1`: o1, `o2`: o2 |
+| **素體子網格** | `hands`: hands_01, `legs`: legs_02 (+1), `helmet`: russian_helmet_light_01 (+3), `body`: L_mail_body_01 (+2), `headprotection`: headprotection_01 (+2), `barba`: barba_01 (+1), `faccia`: faccia, `o1`: o1, `o2`: o2 |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_23, sword primary_24), `shield0` (viking patterned_59, viking patterned_60, viking patterned_61, viking patterned_62, viking patterned_63)<br>配件貼圖：`unit_models/AttachmentSets/final steppe_hungary_diff.texture`, `unit_models/AttachmentSets/final steppe_cuman_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_23, sword primary_24), `lacci` (Lacci), `shield0` (viking patterned_59, viking patterned_60, viking patterned_61, viking patterned_62, viking patterned_63)<br>配件貼圖：`unit_models/AttachmentSets/final steppe_hungary_diff.texture`, `unit_models/AttachmentSets/final steppe_cuman_diff.texture` |
 
 ---

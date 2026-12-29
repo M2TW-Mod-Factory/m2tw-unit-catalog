@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `e1961d8d3c57889b2fc05e44fb22ff203dce99e893529198ce5911beea1441ab`<br>Diffuse: `6683b7b2d700eb0bdf3ece1472cd89bdbb6ea52a50a97e09b13192d5a32748ae`<br>Attachment: `306ff6a9029cc94facf0aa3f7e3880c1eb4a22946096f7a5d721e44d3e877154`<br>Normal: `5486fbd174c01fd848f1f1f1ec87c787e883b91588c7d4a793830d923a0f019b` |
 | **出處** | `sship@0.99b3`/levy_crossbowmen_ug2(`abbasid`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_milan.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5), `sangle`: sangle_01 (+1) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_Fast_Crossbow_String` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 148 項)<br>`MTW2_Fast_Knifeman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_03, arrows_04), `primaryactive0` (crossbow_01, crossbow_02), `secondaryactive0` (axe, machette)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_crossbow.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_03, arrows_04), `sangle` (sangle_01, sangle_02), `primaryactive0` (crossbow_01, crossbow_02), `secondaryactive0` (axe, machette)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_crossbow.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `e1961d8d3c57889b2fc05e44fb22ff203dce99e893529198ce5911beea1441ab`<br>Diffuse: `3085cdabd828a90b2bd562314e584d3f7f600ad918e6cecb3ee16f7ae2cc3a25`<br>Attachment: `306ff6a9029cc94facf0aa3f7e3880c1eb4a22946096f7a5d721e44d3e877154`<br>Normal: `5486fbd174c01fd848f1f1f1ec87c787e883b91588c7d4a793830d923a0f019b` |
 | **出處** | `sship@0.99b3`/levy_crossbowmen_ug2(`georgia`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_armenia.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5), `sangle`: sangle_01 (+1) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_Fast_Crossbow_String` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 148 項)<br>`MTW2_Fast_Knifeman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_03, arrows_04), `primaryactive0` (crossbow_01, crossbow_02), `secondaryactive0` (axe, machette)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_crossbow.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_03, arrows_04), `sangle` (sangle_01, sangle_02), `primaryactive0` (crossbow_01, crossbow_02), `secondaryactive0` (axe, machette)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_crossbow.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `e1961d8d3c57889b2fc05e44fb22ff203dce99e893529198ce5911beea1441ab`<br>Diffuse: `64135780158d2d4b36b7ad0cd2832b67a61d26eb70652e0a99cf77e1ebee8abd`<br>Attachment: `306ff6a9029cc94facf0aa3f7e3880c1eb4a22946096f7a5d721e44d3e877154`<br>Normal: `5486fbd174c01fd848f1f1f1ec87c787e883b91588c7d4a793830d923a0f019b` |
 | **出處** | `sship@0.99b3`/levy_crossbowmen_ug2(`pisa`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_pisa.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5), `sangle`: sangle_01 (+1) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_Fast_Crossbow_String` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 148 項)<br>`MTW2_Fast_Knifeman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_03, arrows_04), `primaryactive0` (crossbow_01, crossbow_02), `secondaryactive0` (axe, machette)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_crossbow.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_03, arrows_04), `sangle` (sangle_01, sangle_02), `primaryactive0` (crossbow_01, crossbow_02), `secondaryactive0` (axe, machette)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_crossbow.texture` |
 
 ---
 
@@ -86,8 +86,8 @@
 | **精準資產 SHA256** | Mesh: `e1961d8d3c57889b2fc05e44fb22ff203dce99e893529198ce5911beea1441ab`<br>Diffuse: `a27a12b19ffaaf81162a36544ee74853cded214a16f1955147085cafc009b279`<br>Attachment: `306ff6a9029cc94facf0aa3f7e3880c1eb4a22946096f7a5d721e44d3e877154`<br>Normal: `5486fbd174c01fd848f1f1f1ec87c787e883b91588c7d4a793830d923a0f019b` |
 | **出處** | `sship@0.99b3`/levy_crossbowmen_ug2(`slave`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_rebels.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5), `sangle`: sangle_01 (+1) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_Fast_Crossbow_String` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 148 項)<br>`MTW2_Fast_Knifeman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Crossbow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_03, arrows_04), `primaryactive0` (crossbow_01, crossbow_02), `secondaryactive0` (axe, machette)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_crossbow.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_03, arrows_04), `sangle` (sangle_01, sangle_02), `primaryactive0` (crossbow_01, crossbow_02), `secondaryactive0` (axe, machette)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_crossbow.texture` |
 
 ---

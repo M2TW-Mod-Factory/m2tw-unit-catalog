@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `06fd0a5802e74ce9e0e8567717e249404cd48888249ba8123c63f998359f6b94`<br>Diffuse: `7231dbcbab3ff814ba25c235100db062f9f9837381c08381dcf6c64b5b91ac5c`<br>Attachment: `029e2a1f90794b203475ced214b5b4834bab50f10777a0959d197944ea93a979`<br>Normal: `32da9a38f83d1d778ec06ec8a841199821e4f837e5a814aef4bfd2529e5b912e` |
 | **出處** | `bellum_crucis@7.0`/medium_archers(`hungary`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/en_lmail_hmail_hungary.texture` |
-| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `helmet`: Helmet 1 (+3), `lacci`: Lacci, `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `helmet`: Helmet 1 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Fast_Bowman` (`default`, `run`)<br>`MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Bowman_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword primary_22, sword primary_23), `shield0` (RoundByz_01, RoundByz_02, RoundByz_03, RoundByz_04), `primaryactive0` (self bow_43, self bow_44), `equipment0` (quiver_67, quiver_68, quiver_69)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (sword primary_22, sword primary_23), `lacci` (Lacci), `shield0` (RoundByz_01, RoundByz_02, RoundByz_03, RoundByz_04), `primaryactive0` (self bow_43, self bow_44), `equipment0` (quiver_67, quiver_68, quiver_69)<br>配件貼圖：`unit_models/AttachmentSets/Final European Archer_slave_diff.texture` |
 
 ---

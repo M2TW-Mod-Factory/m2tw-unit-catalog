@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ba0aa5878a969b4167760a4946ff7af37fcf0fc58670ccc4c3927416cf1361d1`<br>Diffuse: `a70aa6a600fe146b9cb90ce09463a32c3d7463acac4247fca6e63ac1bc0bcb07`<br>Attachment: `27efb67784c14428d814d0b7ecac5b9dc0a94d27f6bafa1c01eaeb91ab4178b6`<br>Normal: `c73b80cfddddbc35a54ed66a9f14f5719cf730b97e2ae410087f82a83016b01f` |
 | **出處** | `bellum_crucis@7.0`/levy_spearmen(`england`) |
 | **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_england.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `head`: head_02 (+4), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `attachments3`: teeth, `body`: Padded_body_01 (+2), `helmet`: elmo1 (+1), `lacci`: Lacci |
+| **素體子網格** | `hands`: hands_01 (+1), `head`: head_02 (+4), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `attachments3`: teeth, `body`: Padded_body_01 (+2), `helmet`: elmo1 (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_39, long spear_40, long spear_41), `shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_base_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_39, long spear_40, long spear_41), `shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `lacci` (Lacci)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_base_diff.texture` |
 
 ---

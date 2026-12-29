@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `108bf153c9cd45d1ee286d24751439071453f79d2015d1ede1a3a043b8a2b17a`<br>Diffuse: `114757f13b83afbb84e0ea868bef98ced0c10c8f432fdc110af8c7e84737bab0`<br>Attachment: `114757f13b83afbb84e0ea868bef98ced0c10c8f432fdc110af8c7e84737bab0`<br>Normal: `9b0aa86ea7358191b41eb4a230aae54a4bec87187aa191133d8fb50f74a69638` |
 | **出處** | `bellum_crucis@7.0`/greco_latin_knights(`merc`) |
 | **皮膚路徑** | `unit_models/lithuania/textures/greco_latin_knights.texture` |
-| **素體子網格** | `body`: L_mail_body_01 (+5), `legs`: legs_01 (+1), `hands`: hands_01, `laccio`: laccio, `collo`: collo_01 (+1), `att_collo`: att_collo, `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helm`: helm_01 (+4), `interno`: interno, `lacci`: Lacci |
+| **素體子網格** | `body`: L_mail_body_01 (+5), `legs`: legs_01 (+1), `hands`: hands_01, `collo`: collo_01 (+1), `att_collo`: att_collo, `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `helm`: helm_01 (+4), `interno`: interno |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (mazza, scure, sword primary_23), `shield0` (Heater_Latin_01, Heater_Latin_02, Heater_Latin_03, Heater_Latin_04, Heater_Latin_05, Heater_Latin_06, Heater_Latin_07, Heater_Latin_08, Heater_Latin_09, Heater_Latin_10)<br>配件貼圖：`unit_models/lithuania/textures/greco_latin_knights.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`laccio` (laccio), `primaryactive0` (mazza, scure, sword primary_23), `shield0` (Heater_Latin_01, Heater_Latin_02, Heater_Latin_03, Heater_Latin_04, Heater_Latin_05, Heater_Latin_06, Heater_Latin_07, Heater_Latin_08, Heater_Latin_09, Heater_Latin_10), `lacci` (Lacci)<br>配件貼圖：`unit_models/lithuania/textures/greco_latin_knights.texture` |
 
 ---

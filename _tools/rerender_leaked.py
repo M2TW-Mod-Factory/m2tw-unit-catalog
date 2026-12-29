@@ -29,7 +29,7 @@ sys.path.insert(0, str(HERE))
 import build_full_catalog as bfc  # noqa: E402
 
 LEAK_PAT = re.compile(
-    r"`(buegel\w*|stirrup\w*|flask\w*|rapier\w*|ski_\w*)`:\s*([^\n,|]+)",
+    r"`(lacci\w*|sangle\w*|arrows\w*|bag\w*|sidearm\w*|kite\w*|madeng\w*)`:\s*([^\n,|]+)",
     re.I,
 )
 BLOCK_COMBO_RE = re.compile(r"\*\*組合 SHA256\*\*：`([0-9a-f]{64})`")

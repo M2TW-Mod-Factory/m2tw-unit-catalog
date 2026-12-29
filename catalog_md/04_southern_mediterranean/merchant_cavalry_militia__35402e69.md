@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `35402e69483ded02c2403d00e33015b11eaf8251790112e64cbf9ce8c114c950`<br>Diffuse: `1a556fbbe6ed1dfdf0b690b7348870ff398a1ac6ca692d759bc1b5c9079b1979`<br>Attachment: `f8c855d0b418a6c0471d1a61d4209554e3a15fccc8ba25c77943a44279314061`<br>Normal: `5486fbd174c01fd848f1f1f1ec87c787e883b91588c7d4a793830d923a0f019b` |
 | **出處** | `sship@0.99b3`/merchant_cavalry_militia(`aragon`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_fland.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5), `sangle`: sangle_01 (+1) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 101 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (longsword_01, longsword_02, longsword_03, axe_01, mace_01), `shield0` (heater_shield_03, heater_shield_06, kite_shield_01, kite_shield_02, kite_shield_06)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/ka_attachments_england.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_scotland.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_denmark.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sangle` (sangle_01, sangle_02), `primaryactive0` (longsword_01, longsword_02, longsword_03, axe_01, mace_01), `shield0` (heater_shield_03, heater_shield_06, kite_shield_01, kite_shield_02, kite_shield_06)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/ka_attachments_england.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_scotland.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_denmark.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `35402e69483ded02c2403d00e33015b11eaf8251790112e64cbf9ce8c114c950`<br>Diffuse: `a1f16add0bbdedbb82566548799f573391fbae3753861c9aefd852cf34f7311d`<br>Attachment: `dfe19fc6ae347c26000b78acb02ee4d59a13f7527448201c0f833e7cabdf3a8d`<br>Normal: `5486fbd174c01fd848f1f1f1ec87c787e883b91588c7d4a793830d923a0f019b` |
 | **出處** | `sship@0.99b3`/merchant_cavalry_militia(`jerusalem`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_cruzad.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5), `sangle`: sangle_01 (+1) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 101 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (longsword_01, longsword_02, longsword_03, axe_01, mace_01), `shield0` (heater_shield_03, heater_shield_06, kite_shield_01, kite_shield_02, kite_shield_06)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/ka_attachments_england.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_scotland.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_denmark.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sangle` (sangle_01, sangle_02), `primaryactive0` (longsword_01, longsword_02, longsword_03, axe_01, mace_01), `shield0` (heater_shield_03, heater_shield_06, kite_shield_01, kite_shield_02, kite_shield_06)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/ka_attachments_england.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_scotland.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_denmark.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `35402e69483ded02c2403d00e33015b11eaf8251790112e64cbf9ce8c114c950`<br>Diffuse: `d542ff910daf11c13e55e470c8497297333e58d791df776a65ad1e257e20e11e`<br>Attachment: `26f9e7647ef23f04fcfb3a1d85ec7ffffb0409197de6aad297266e97f330a423`<br>Normal: `5486fbd174c01fd848f1f1f1ec87c787e883b91588c7d4a793830d923a0f019b` |
 | **出處** | `sship@0.99b3`/merchant_cavalry_militia(`portugal`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_portugal.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5), `sangle`: sangle_01 (+1) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 101 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (longsword_01, longsword_02, longsword_03, axe_01, mace_01), `shield0` (heater_shield_03, heater_shield_06, kite_shield_01, kite_shield_02, kite_shield_06)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/ka_attachments_england.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_scotland.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_denmark.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sangle` (sangle_01, sangle_02), `primaryactive0` (longsword_01, longsword_02, longsword_03, axe_01, mace_01), `shield0` (heater_shield_03, heater_shield_06, kite_shield_01, kite_shield_02, kite_shield_06)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/ka_attachments_england.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_scotland.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_denmark.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `35402e69483ded02c2403d00e33015b11eaf8251790112e64cbf9ce8c114c950`<br>Diffuse: `a27a12b19ffaaf81162a36544ee74853cded214a16f1955147085cafc009b279`<br>Attachment: `43b0844bee82be7a34f12d286d50fd01f45e77e9dafd7718e969511699917bd3`<br>Normal: `5486fbd174c01fd848f1f1f1ec87c787e883b91588c7d4a793830d923a0f019b` |
 | **出處** | `sship@0.99b3`/merchant_cavalry_militia(`slave`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_rebels.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5), `sangle`: sangle_01 (+1) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 101 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (longsword_01, longsword_02, longsword_03, axe_01, mace_01), `shield0` (heater_shield_03, heater_shield_06, kite_shield_01, kite_shield_02, kite_shield_06)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/ka_attachments_england.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_scotland.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_denmark.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sangle` (sangle_01, sangle_02), `primaryactive0` (longsword_01, longsword_02, longsword_03, axe_01, mace_01), `shield0` (heater_shield_03, heater_shield_06, kite_shield_01, kite_shield_02, kite_shield_06)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/ka_attachments_england.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_scotland.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_denmark.texture` |
 
 ---
 
@@ -107,8 +107,8 @@
 | **精準資產 SHA256** | Mesh: `35402e69483ded02c2403d00e33015b11eaf8251790112e64cbf9ce8c114c950`<br>Diffuse: `2e4e9fa4223ccfe0b096e48e4e504caf6dbd44066cea344bb69abccb38230bb7`<br>Attachment: `2df2b11569d75d61475d96129be65e756c66c52596cb6738854db10e3a1d2b89`<br>Normal: `5486fbd174c01fd848f1f1f1ec87c787e883b91588c7d4a793830d923a0f019b` |
 | **出處** | `sship@0.99b3`/merchant_cavalry_militia(`spain`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_spain.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5), `sangle`: sangle_01 (+1) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `body`: body_01 (+4), `legs`: legs_01 (+2), `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 101 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (longsword_01, longsword_02, longsword_03, axe_01, mace_01), `shield0` (heater_shield_03, heater_shield_06, kite_shield_01, kite_shield_02, kite_shield_06)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/ka_attachments_england.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_scotland.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_denmark.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sangle` (sangle_01, sangle_02), `primaryactive0` (longsword_01, longsword_02, longsword_03, axe_01, mace_01), `shield0` (heater_shield_03, heater_shield_06, kite_shield_01, kite_shield_02, kite_shield_06)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/ka_attachments_england.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_scotland.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/ka_attachments_denmark.texture` |
 
 ---

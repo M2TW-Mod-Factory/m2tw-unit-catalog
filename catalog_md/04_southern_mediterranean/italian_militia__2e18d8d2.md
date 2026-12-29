@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `2e18d8d2e5f6589d854f9ea6f85dfad0fa72b3bd4aef8628b5fe16aaec5d7619`<br>Diffuse: `ae00443c0a075c3015f12ae5fa4349317696c5387335073e6d9f556d9ef0c255`<br>Attachment: `6c967ef0c48ddac40420e2ab675f834b6695da12c14063a207d1a901a4177ce2`<br>Normal: `8ac0b8e5cb590d58694b4678f1378e52f901c75e080c0139f596c2ce2bb751a4` |
 | **出處** | `bellum_crucis@7.0`/italian_militia(`milan`) |
 | **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_genova.texture` |
-| **素體子網格** | `body`: peasent_body_01 (+2), `hands`: hands_01 (+1), `head`: head_02 (+1), `arms`: Arms_01 (+3), `legs`: Legs_skin, `lacci`: Lacci, `helmet`: Helmet_03, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `body`: peasent_body_01 (+2), `hands`: hands_01 (+1), `head`: head_02 (+1), `arms`: Arms_01 (+3), `legs`: Legs_skin, `helmet`: Helmet_03, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_42), `lacci` (Lacci), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `2e18d8d2e5f6589d854f9ea6f85dfad0fa72b3bd4aef8628b5fe16aaec5d7619`<br>Diffuse: `f485e38e1976df1145c7c35f5ff12f652247292dbac6e9ef02c130820764d6d4`<br>Attachment: `4d37f76193f155f159cd3a2feab111637f547d1fcd16752fb7364280edbb5d7f`<br>Normal: `8ac0b8e5cb590d58694b4678f1378e52f901c75e080c0139f596c2ce2bb751a4` |
 | **出處** | `bellum_crucis@7.0`/italian_militia(`papal_states`) |
 | **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_papal_states.texture` |
-| **素體子網格** | `body`: peasent_body_01 (+2), `hands`: hands_01 (+1), `head`: head_02 (+1), `arms`: Arms_01 (+3), `legs`: Legs_skin, `lacci`: Lacci, `helmet`: Helmet_03, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `body`: peasent_body_01 (+2), `hands`: hands_01 (+1), `head`: head_02 (+1), `arms`: Arms_01 (+3), `legs`: Legs_skin, `helmet`: Helmet_03, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_42), `lacci` (Lacci), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `2e18d8d2e5f6589d854f9ea6f85dfad0fa72b3bd4aef8628b5fe16aaec5d7619`<br>Diffuse: `972c79841f7a2e8e2253c2748610206b4bde593da30b1b89d378902d916ad728`<br>Attachment: `b8bb4b3f5980cd0468ec41addadbcbd28f3152b3430bf5c51aeeda239889139d`<br>Normal: `8ac0b8e5cb590d58694b4678f1378e52f901c75e080c0139f596c2ce2bb751a4` |
 | **出處** | `bellum_crucis@7.0`/italian_militia(`pisa`) |
 | **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_pisan.texture` |
-| **素體子網格** | `body`: peasent_body_01 (+2), `hands`: hands_01 (+1), `head`: head_02 (+1), `arms`: Arms_01 (+3), `legs`: Legs_skin, `lacci`: Lacci, `helmet`: Helmet_03, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `body`: peasent_body_01 (+2), `hands`: hands_01 (+1), `head`: head_02 (+1), `arms`: Arms_01 (+3), `legs`: Legs_skin, `helmet`: Helmet_03, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_42), `lacci` (Lacci), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `2e18d8d2e5f6589d854f9ea6f85dfad0fa72b3bd4aef8628b5fe16aaec5d7619`<br>Diffuse: `12c2cd9555ec452bd8c85b498d5feb4343c1fe50ba38a2f4be4cea550dc43097`<br>Attachment: `629c500c79397e4cee6bcf0a6ab325c6fb1b428c49675a07a59bb33065b16702`<br>Normal: `8ac0b8e5cb590d58694b4678f1378e52f901c75e080c0139f596c2ce2bb751a4` |
 | **出處** | `bellum_crucis@7.0`/italian_militia(`sicily`) |
 | **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_sicily.texture` |
-| **素體子網格** | `body`: peasent_body_01 (+2), `hands`: hands_01 (+1), `head`: head_02 (+1), `arms`: Arms_01 (+3), `legs`: Legs_skin, `lacci`: Lacci, `helmet`: Helmet_03, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `body`: peasent_body_01 (+2), `hands`: hands_01 (+1), `head`: head_02 (+1), `arms`: Arms_01 (+3), `legs`: Legs_skin, `helmet`: Helmet_03, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_42), `lacci` (Lacci), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `2e18d8d2e5f6589d854f9ea6f85dfad0fa72b3bd4aef8628b5fe16aaec5d7619`<br>Diffuse: `1c1e614ba6bd27289331015c162c4c227247430eb258186fa00a2b8d8364e02b`<br>Attachment: `aa89732a7855cfb5e57b703fce0645255a740eda37de1e89f3e61d4e56b05992`<br>Normal: `8ac0b8e5cb590d58694b4678f1378e52f901c75e080c0139f596c2ce2bb751a4` |
 | **出處** | `bellum_crucis@7.0`/italian_militia(`slave`) |
 | **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_milan.texture` |
-| **素體子網格** | `body`: peasent_body_01 (+2), `hands`: hands_01 (+1), `head`: head_02 (+1), `arms`: Arms_01 (+3), `legs`: Legs_skin, `lacci`: Lacci, `helmet`: Helmet_03, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `body`: peasent_body_01 (+2), `hands`: hands_01 (+1), `head`: head_02 (+1), `arms`: Arms_01 (+3), `legs`: Legs_skin, `helmet`: Helmet_03, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_42), `lacci` (Lacci), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
 
 ---
 
@@ -128,8 +128,8 @@
 | **精準資產 SHA256** | Mesh: `2e18d8d2e5f6589d854f9ea6f85dfad0fa72b3bd4aef8628b5fe16aaec5d7619`<br>Diffuse: `c7942e117531d60c71e9babc021f479c87b037ef746f671eac8e534b80ce1bb6`<br>Attachment: `3a9e6b602ec7781352f6c27702f9c1f0679c6380c144ce7fef351ae363227b17`<br>Normal: `8ac0b8e5cb590d58694b4678f1378e52f901c75e080c0139f596c2ce2bb751a4` |
 | **出處** | `bellum_crucis@7.0`/italian_militia(`venice`) |
 | **皮膚路徑** | `unit_models/_units/en_peasant_padded/textures/en_peasant_padded_venice.texture` |
-| **素體子網格** | `body`: peasent_body_01 (+2), `hands`: hands_01 (+1), `head`: head_02 (+1), `arms`: Arms_01 (+3), `legs`: Legs_skin, `lacci`: Lacci, `helmet`: Helmet_03, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `body`: peasent_body_01 (+2), `hands`: hands_01 (+1), `head`: head_02 (+1), `arms`: Arms_01 (+3), `legs`: Legs_skin, `helmet`: Helmet_03, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_42), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (long spear_42), `lacci` (Lacci), `shield0` (kite simple_01, kite simple_02, kite simple_03, kite simple_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
 
 ---

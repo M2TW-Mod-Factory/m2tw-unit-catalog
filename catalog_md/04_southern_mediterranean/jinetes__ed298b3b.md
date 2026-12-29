@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ed298b3b8e8ab04671f0aa8de8885ec8c2db31ccdb82cf5dab2c25c0a76d6254`<br>Diffuse: `06337ee9fc7a99fa866a7fce910d8356dc34d74c5f49a7c68dc2ed493ea7c24f`<br>Attachment: `b8f9e4774b7bbb2f040fa019e1e302cbeb3c5fb44fddc1f00c585c98ca1832da`<br>Normal: `33732a91eb17b0eb42dedc81e41c112042de55f43561601f1587f705543fde4c` |
 | **出處** | `fall_of_constantinople@2.0.13`/jinetes(`athens`), `fall_of_constantinople@2.0.13`/jinetes(`byzantium`), `fall_of_constantinople@2.0.13`/jinetes(`slave`), `roc_lma_ix@1.0`/dismounted_jinetes(`portugal`), `roc_lma_ix@1.0`/dismounted_jinetes(`slave`), `roc_lma_ix@1.0`/dismounted_jinetes(`spain`) ...（共 41 處） |
 | **皮膚路徑** | `unit_models/_units/athens/textures/jinetes.texture` |
-| **素體子網格** | `arms`: arms, `bag`: bag, `legs`: legs-1 (+2), `head`: head_01 (+3), `body`: body_2 (+2), `shoes`: shoes, `helmet`: bascinet_01 (+2) |
+| **素體子網格** | `arms`: arms, `legs`: legs-1 (+2), `head`: head_01 (+3), `body`: body_2 (+2), `shoes`: shoes, `helmet`: bascinet_01 (+2) |
 | **動作清單** | `MTW2_HR_Javelin` (`attack_mid_centre_1`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack` 等 80 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Javelin_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (Bastard_sword_01 , Bastard_sword_02 ), `primaryactive0` (javelins), `shield0` (adarge heart_40, adarge heart_41, adarge heart_42, adarge heart_43, adarge heart_44)<br>配件貼圖：`unit_models/_Units/Athens/attachments/jinetes_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bag` (bag), `secondaryactive0` (Bastard_sword_01 , Bastard_sword_02 ), `primaryactive0` (javelins), `shield0` (adarge heart_40, adarge heart_41, adarge heart_42, adarge heart_43, adarge heart_44)<br>配件貼圖：`unit_models/_Units/Athens/attachments/jinetes_att.texture` |
 
 ---

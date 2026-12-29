@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `8e00a62e62e3557f23f37ae1138760a71d66687b46c0b5dc84bd02edcd6ae75d`<br>Diffuse: `41bd5e11c0f1ab5afc88c3cfc887b9ce34d6585410b14d51b966d2ddb34d120f`<br>Attachment: `b8303434232f47d56f3068e4ba62cabec78f1218fb26601757c2478067b337e1`<br>Normal: `0a4ae256e51cd8f0c9fd40b7d80b981f80824ae060adc2763038ef46773d1b34` |
 | **出處** | `bellum_crucis@7.0`/armored_sergeants(`barons`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/en_smail_smail_rebels.texture` |
-| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `lacci`: Lacci, `helmet`: Helmet 3 (+3), `head_protection`: head_protection_02, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `helmet`: Helmet 3 (+3), `head_protection`: head_protection_02, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `primaryactive0` (long spear_39, long spear_40, long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_france_diff.texture`, `unit_models/AttachmentSets/Final Kite_hre_diff.texture`, `unit_models/AttachmentSets/Final Kite_milan_diff.texture`, `unit_models/AttachmentSets/Final Kite_pisan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `lacci` (Lacci), `primaryactive0` (long spear_39, long spear_40, long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_france_diff.texture`, `unit_models/AttachmentSets/Final Kite_hre_diff.texture`, `unit_models/AttachmentSets/Final Kite_milan_diff.texture`, `unit_models/AttachmentSets/Final Kite_pisan_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `8e00a62e62e3557f23f37ae1138760a71d66687b46c0b5dc84bd02edcd6ae75d`<br>Diffuse: `d6c4b386b7f5e1f4094f9ea27c88d0fc99c64f3948e334b3fd5a331c8a1ea00c`<br>Attachment: `68f6aee8483d609dcde72cf34266858a412b545a69d397ea484f90fe0896fd88`<br>Normal: `0a4ae256e51cd8f0c9fd40b7d80b981f80824ae060adc2763038ef46773d1b34` |
 | **出處** | `bellum_crucis@7.0`/armored_sergeants(`milan`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/en_smail_smail_milan.texture` |
-| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `lacci`: Lacci, `helmet`: Helmet 3 (+3), `head_protection`: head_protection_02, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `helmet`: Helmet 3 (+3), `head_protection`: head_protection_02, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `primaryactive0` (long spear_39, long spear_40, long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_france_diff.texture`, `unit_models/AttachmentSets/Final Kite_hre_diff.texture`, `unit_models/AttachmentSets/Final Kite_milan_diff.texture`, `unit_models/AttachmentSets/Final Kite_pisan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `lacci` (Lacci), `primaryactive0` (long spear_39, long spear_40, long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_france_diff.texture`, `unit_models/AttachmentSets/Final Kite_hre_diff.texture`, `unit_models/AttachmentSets/Final Kite_milan_diff.texture`, `unit_models/AttachmentSets/Final Kite_pisan_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `8e00a62e62e3557f23f37ae1138760a71d66687b46c0b5dc84bd02edcd6ae75d`<br>Diffuse: `a7ddc9c7124eb758490c5ac750cd3645d77c4d5f6417a2ececce308a02384d1b`<br>Attachment: `9de257f028bfc9adb4259100cb5688c2ce7cb47b56017994fbc4d90362d8f587`<br>Normal: `0a4ae256e51cd8f0c9fd40b7d80b981f80824ae060adc2763038ef46773d1b34` |
 | **出處** | `bellum_crucis@7.0`/armored_sergeants(`papal_states`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/en_smail_smail_papal_states.texture` |
-| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `lacci`: Lacci, `helmet`: Helmet 3 (+3), `head_protection`: head_protection_02, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `helmet`: Helmet 3 (+3), `head_protection`: head_protection_02, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `primaryactive0` (long spear_39, long spear_40, long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_france_diff.texture`, `unit_models/AttachmentSets/Final Kite_hre_diff.texture`, `unit_models/AttachmentSets/Final Kite_milan_diff.texture`, `unit_models/AttachmentSets/Final Kite_pisan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `lacci` (Lacci), `primaryactive0` (long spear_39, long spear_40, long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_france_diff.texture`, `unit_models/AttachmentSets/Final Kite_hre_diff.texture`, `unit_models/AttachmentSets/Final Kite_milan_diff.texture`, `unit_models/AttachmentSets/Final Kite_pisan_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `8e00a62e62e3557f23f37ae1138760a71d66687b46c0b5dc84bd02edcd6ae75d`<br>Diffuse: `16d5566aa9897f8d074df962e8d956281eb8ed130f685c531484f7f96af1da0f`<br>Attachment: `04c7a9775b774f1c1461a3e8953a9ca970d3e34c7282c69a51d7f9852886280f`<br>Normal: `0a4ae256e51cd8f0c9fd40b7d80b981f80824ae060adc2763038ef46773d1b34` |
 | **出處** | `bellum_crucis@7.0`/armored_sergeants(`pisa`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/en_smail_smail_pisan.texture` |
-| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `lacci`: Lacci, `helmet`: Helmet 3 (+3), `head_protection`: head_protection_02, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `helmet`: Helmet 3 (+3), `head_protection`: head_protection_02, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `primaryactive0` (long spear_39, long spear_40, long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_france_diff.texture`, `unit_models/AttachmentSets/Final Kite_hre_diff.texture`, `unit_models/AttachmentSets/Final Kite_milan_diff.texture`, `unit_models/AttachmentSets/Final Kite_pisan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `lacci` (Lacci), `primaryactive0` (long spear_39, long spear_40, long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_france_diff.texture`, `unit_models/AttachmentSets/Final Kite_hre_diff.texture`, `unit_models/AttachmentSets/Final Kite_milan_diff.texture`, `unit_models/AttachmentSets/Final Kite_pisan_diff.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `8e00a62e62e3557f23f37ae1138760a71d66687b46c0b5dc84bd02edcd6ae75d`<br>Diffuse: `6a94687a46dd9c5dc30f85c62e15534563f1f3a2bbb6516a5a263ed2aa27a9cb`<br>Attachment: `a0dde5d34e5da4da1510a60d25335bc94d0328f3fa40ca9f43ef0671b22eeaa2`<br>Normal: `0a4ae256e51cd8f0c9fd40b7d80b981f80824ae060adc2763038ef46773d1b34` |
 | **出處** | `bellum_crucis@7.0`/armored_sergeants(`sicily`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/en_smail_smail_sicily.texture` |
-| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `lacci`: Lacci, `helmet`: Helmet 3 (+3), `head_protection`: head_protection_02, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `helmet`: Helmet 3 (+3), `head_protection`: head_protection_02, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `primaryactive0` (long spear_39, long spear_40, long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_france_diff.texture`, `unit_models/AttachmentSets/Final Kite_hre_diff.texture`, `unit_models/AttachmentSets/Final Kite_milan_diff.texture`, `unit_models/AttachmentSets/Final Kite_pisan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `lacci` (Lacci), `primaryactive0` (long spear_39, long spear_40, long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_france_diff.texture`, `unit_models/AttachmentSets/Final Kite_hre_diff.texture`, `unit_models/AttachmentSets/Final Kite_milan_diff.texture`, `unit_models/AttachmentSets/Final Kite_pisan_diff.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `8e00a62e62e3557f23f37ae1138760a71d66687b46c0b5dc84bd02edcd6ae75d`<br>Diffuse: `41bd5e11c0f1ab5afc88c3cfc887b9ce34d6585410b14d51b966d2ddb34d120f`<br>Attachment: `b54a7317931a3e3f8b757eed681a0cc36dd8994935239bf58bfc04f5b978ed4a`<br>Normal: `0a4ae256e51cd8f0c9fd40b7d80b981f80824ae060adc2763038ef46773d1b34` |
 | **出處** | `bellum_crucis@7.0`/armored_sergeants(`slave`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/en_smail_smail_rebels.texture` |
-| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `lacci`: Lacci, `helmet`: Helmet 3 (+3), `head_protection`: head_protection_02, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `helmet`: Helmet 3 (+3), `head_protection`: head_protection_02, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `primaryactive0` (long spear_39, long spear_40, long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_france_diff.texture`, `unit_models/AttachmentSets/Final Kite_hre_diff.texture`, `unit_models/AttachmentSets/Final Kite_milan_diff.texture`, `unit_models/AttachmentSets/Final Kite_pisan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `lacci` (Lacci), `primaryactive0` (long spear_39, long spear_40, long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_france_diff.texture`, `unit_models/AttachmentSets/Final Kite_hre_diff.texture`, `unit_models/AttachmentSets/Final Kite_milan_diff.texture`, `unit_models/AttachmentSets/Final Kite_pisan_diff.texture` |
 
 ---
 
@@ -149,8 +149,8 @@
 | **精準資產 SHA256** | Mesh: `8e00a62e62e3557f23f37ae1138760a71d66687b46c0b5dc84bd02edcd6ae75d`<br>Diffuse: `5c72fe4ce8f3df65f3cc1a609f7c2fb88ac8aad4501a2f14e737f792d989f601`<br>Attachment: `37b651bda83e2f9f74ab9a9943927a2ddf66dbb3ae51b47ff924bbcb8d765230`<br>Normal: `0a4ae256e51cd8f0c9fd40b7d80b981f80824ae060adc2763038ef46773d1b34` |
 | **出處** | `bellum_crucis@7.0`/armored_sergeants(`venice`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/en_smail_smail_venice.texture` |
-| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `lacci`: Lacci, `helmet`: Helmet 3 (+3), `head_protection`: head_protection_02, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `arms`: arms_Lmail_01 (+3), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `helmet`: Helmet 3 (+3), `head_protection`: head_protection_02, `faccia`: faccia_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `primaryactive0` (long spear_39, long spear_40, long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_france_diff.texture`, `unit_models/AttachmentSets/Final Kite_hre_diff.texture`, `unit_models/AttachmentSets/Final Kite_milan_diff.texture`, `unit_models/AttachmentSets/Final Kite_pisan_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04, kitenew05), `lacci` (Lacci), `primaryactive0` (long spear_39, long spear_40, long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Kite_england_diff.texture`, `unit_models/AttachmentSets/Final Kite_france_diff.texture`, `unit_models/AttachmentSets/Final Kite_hre_diff.texture`, `unit_models/AttachmentSets/Final Kite_milan_diff.texture`, `unit_models/AttachmentSets/Final Kite_pisan_diff.texture` |
 
 ---

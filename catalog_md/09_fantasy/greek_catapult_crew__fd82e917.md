@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `fd82e917051bd0fdb4943bbf6727768c38ed9fbc1659e6be93a41dd58e28a81e`<br>Diffuse: `7ac2608c0046efc9c71d2ab58e33a6c15cc45ade60342c28d9272f3300613408`<br>Attachment: `a3742872e02cb6f10df261350dcfdca2626b48220c5451a2bf8c04a0f4b6990f`<br>Normal: `2dc18648101dfe6de0f02f4c119a655c6e64f84857764fb389ef5993f95bd193` |
 | **出處** | `thera@4.0`/greek_catapult_crew(`byzantium`), `thera@4.0`/greek_trebuchet_crew(`byzantium`) |
 | **皮膚路徑** | `unit_models/_units/roman/textures/roman_medieval_sagittarii.texture` |
-| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `hat`: Hat_01, `chain_mail_pads`: Chain_Mail_Pads_01, `sidearm`: Sidearm_01 |
+| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `hat`: Hat_01, `chain_mail_pads`: Chain_Mail_Pads_01 |
 | **動作清單** | `MTW2_Catapult` (`crew_left`, `crew_left_cover`, `crew_left_stoke_1`, `crew_left_stoke_2`, `crew_left_stoke_3cycle`, `crew_left_to_crew_stand`, `crew_right`, `crew_right_load_1` 等 13 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Legionary Sword_01)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_byzantium_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sidearm` (Sidearm_01), `primaryactive0` (Legionary Sword_01)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_byzantium_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `fd82e917051bd0fdb4943bbf6727768c38ed9fbc1659e6be93a41dd58e28a81e`<br>Diffuse: `a33636f832d0e48f607be646f1fa47ec92c16bad1fb72dde157675c1e06754ca`<br>Attachment: `a3742872e02cb6f10df261350dcfdca2626b48220c5451a2bf8c04a0f4b6990f`<br>Normal: `2dc18648101dfe6de0f02f4c119a655c6e64f84857764fb389ef5993f95bd193` |
 | **出處** | `thera@4.0`/greek_catapult_crew(`slave`), `thera@4.0`/greek_trebuchet_crew(`slave`) |
 | **皮膚路徑** | `unit_models/_units/roman/textures/slave_medieval_sagittarii.texture` |
-| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `hat`: Hat_01, `chain_mail_pads`: Chain_Mail_Pads_01, `sidearm`: Sidearm_01 |
+| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `hat`: Hat_01, `chain_mail_pads`: Chain_Mail_Pads_01 |
 | **動作清單** | `MTW2_Catapult` (`crew_left`, `crew_left_cover`, `crew_left_stoke_1`, `crew_left_stoke_2`, `crew_left_stoke_3cycle`, `crew_left_to_crew_stand`, `crew_right`, `crew_right_load_1` 等 13 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Legionary Sword_01)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_byzantium_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sidearm` (Sidearm_01), `primaryactive0` (Legionary Sword_01)<br>配件貼圖：`unit_models/AttachmentSets/Final European Light_byzantium_diff.texture` |
 
 ---

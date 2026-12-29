@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `24c3f16d98f4490642f2ad22496f6900964b3362759fe07af6fd4c58ee98474c`<br>Diffuse: `c2a976fdf6a1d823f69ced67316a2c113eaaa354dd5b72d451cc5affcb7e1636`<br>Attachment: `c0791af0db576d6050b5c943f541dea1262174271b77e1b782ad66e596be0a81`<br>Normal: `eb3b3dc975ae5b1a8486673796f6d0e9d6eb2e2b3a5eb77f6d0ec4fa84e0cc6f` |
 | **出處** | `tsardoms@3.0.15`/achaian_sergeants(`achaia`), `tsardoms@3.0.15`/achaian_sergeants(`slave`) |
 | **皮膚路徑** | `unit_models/_units/achaia/textures/achaian_sergeants.texture` |
-| **素體子網格** | `helmet`: helmet6 (+4), `face`: face3 (+2), `bag`: bag1, `legs`: legs-1 (+2), `hands`: hands_01, `body`: body_1 (+2) |
+| **素體子網格** | `helmet`: helmet6 (+4), `face`: face3 (+2), `legs`: legs-1 (+2), `hands`: hands_01, `body`: body_1 (+2) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 209 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield` (shield-1, shield-2, shield-3, shield-4, shield-5, shield-6, shield-7), `primaryactive0` (schiavonesca_01, Hammer_01, mace_01)<br>配件貼圖：`unit_models/_Units/achaia/attachments/achaian_sergeants_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bag` (bag1), `shield` (shield-1, shield-2, shield-3, shield-4, shield-5, shield-6, shield-7), `primaryactive0` (schiavonesca_01, Hammer_01, mace_01)<br>配件貼圖：`unit_models/_Units/achaia/attachments/achaian_sergeants_att.texture` |
 
 ---

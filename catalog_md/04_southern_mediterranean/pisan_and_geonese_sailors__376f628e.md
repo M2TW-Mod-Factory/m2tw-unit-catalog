@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `376f628e93e2afd588cc8ec14371eeb34cace81a116aa16a6e75cf7c6bdb8504`<br>Diffuse: `14fbf9e35b57366dc1d7149147a36cb7da54be1ad71102405b1989dd9fc9f1b9`<br>Attachment: `306ff6a9029cc94facf0aa3f7e3880c1eb4a22946096f7a5d721e44d3e877154`<br>Normal: `9e3eadc2b13bd9c00312cc47c602366b4cdf4c4501c630cd05215edd0f72482e` |
 | **出處** | `sship@0.99b3`/pisan_and_geonese_sailors(`merc`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/ks_lmail_hmail_merc2.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+2), `belt`: belt_01, `body`: body_01 (+5), `legs`: legs_01 (+2), `head`: head_01 (+4), `barbe`: barbe_01 (+3), `sangle`: sangle_01 (+1) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+2), `belt`: belt_01, `body`: body_01 (+5), `legs`: legs_01 (+2), `head`: head_01 (+4), `barbe`: barbe_01 (+3) |
 | **動作清單** | `MTW2_Fast_Javelin` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 175 項)<br>`MTW2_Fast_Swordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 207 項)<br>`MTW2_Javelin_primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle`, `stand_a_to_ready` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (javelins_01, javelins_02, javelins_03, javelins_04, javelins_05), `secondaryactive0` (axe, machette, longsword_01, longsword_02, longsword_03)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_mercs.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sangle` (sangle_01, sangle_02), `primaryactive0` (javelins_01, javelins_02, javelins_03, javelins_04, javelins_05), `secondaryactive0` (axe, machette, longsword_01, longsword_02, longsword_03)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_mercs.texture` |
 
 ---

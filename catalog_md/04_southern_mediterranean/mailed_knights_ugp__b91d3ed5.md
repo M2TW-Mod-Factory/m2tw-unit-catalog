@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `b91d3ed594778a737312783e2073e0c60bff09ebd257a8c5039a919d02cbf077`<br>Diffuse: `b8a89e2712972d5d65a9a881abf0bee8797d034d89fce39166cfed7bc4a1893e`<br>Attachment: `b968d8f5a7daccd1e1c301d9268c9f859aeee41ff8069b637a316563effd4467`<br>Normal: `4ffa5d1cf797a91f93893eae205cf8369e9bac162f1ea75b7c0b4f5d27870bf2` |
 | **出處** | `rocss_m2ex@1.00`/mailed_knights_ugp(`aragon`), `rocss_uno@1.0`/mailed_knights_ugp(`aragon`) |
 | **皮膚路徑** | `unit_models/units/mailed/textures/ministeriales_arag.texture` |
-| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2), `kite`: shil_01 (+2) |
+| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04), `kite` (shil_01, shil_02, shil_03)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `b91d3ed594778a737312783e2073e0c60bff09ebd257a8c5039a919d02cbf077`<br>Diffuse: `b19a321505032634c71d190cc56e6249ebc60713ec892615bef9117add7b0655`<br>Attachment: `d26832b58f8e799a8a33260c5cb8e12e20a10193d6ae7ed33205bc329c43f3c1`<br>Normal: `4ffa5d1cf797a91f93893eae205cf8369e9bac162f1ea75b7c0b4f5d27870bf2` |
 | **出處** | `rocss_m2ex@1.00`/mailed_knights_ugp(`jerusalem`), `rocss_uno@1.0`/mailed_knights_ugp(`jerusalem`) |
 | **皮膚路徑** | `unit_models/units/mailed/textures/ministeriales_jeru.texture` |
-| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2), `kite`: shil_01 (+2) |
+| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04), `kite` (shil_01, shil_02, shil_03)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `b91d3ed594778a737312783e2073e0c60bff09ebd257a8c5039a919d02cbf077`<br>Diffuse: `e8ec41370c2f12a606f96f2f529aa758399a896f86d9fb0f00d71aa9a5a4df41`<br>Attachment: `47c987428339bc46fb89f8a6001872584e730b795152a75249601da174b1ea73`<br>Normal: `4ffa5d1cf797a91f93893eae205cf8369e9bac162f1ea75b7c0b4f5d27870bf2` |
 | **出處** | `rocss_m2ex@1.00`/mailed_knights_ugp(`milan`), `rocss_uno@1.0`/mailed_knights_ugp(`milan`) |
 | **皮膚路徑** | `unit_models/units/mailed/textures/ministeriales_mila.texture` |
-| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2), `kite`: shil_01 (+2) |
+| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04), `kite` (shil_01, shil_02, shil_03)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `b91d3ed594778a737312783e2073e0c60bff09ebd257a8c5039a919d02cbf077`<br>Diffuse: `18b4e4fa747db4ff8647657775064ecd725ec21b7a1d86da0acd48aa518ee332`<br>Attachment: `168ea2d68e1de26d7da578a2b5c158cfe168b5448641ba815db65b4fe14e72f8`<br>Normal: `ae1547e9f84763644378e2d163e6fccaddd0e1816ed32ea0835d768f48d0c179` |
 | **出處** | `rocss_m2ex@1.00`/mailed_knights_ugp(`papal_states`), `rocss_uno@1.0`/mailed_knights_ugp(`papal_states`) |
 | **皮膚路徑** | `unit_models/units/mailed/textures/ministeriale_papa1.texture` |
-| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2), `kite`: shil_01 (+2) |
+| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04), `kite` (shil_01, shil_02, shil_03)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `b91d3ed594778a737312783e2073e0c60bff09ebd257a8c5039a919d02cbf077`<br>Diffuse: `5da6eeff6258309de1c504bf28c6c75300c178a0816588685aafe8adca918fbd`<br>Attachment: `588603553a159e6ac0f3d2c6e714e42c2dbf4f30a52e933264c6493a28c622bb`<br>Normal: `ae1547e9f84763644378e2d163e6fccaddd0e1816ed32ea0835d768f48d0c179` |
 | **出處** | `rocss_m2ex@1.00`/mailed_knights_ugp(`portugal`), `rocss_uno@1.0`/mailed_knights_ugp(`portugal`) |
 | **皮膚路徑** | `unit_models/units/mailed/textures/ministeriale_port1.texture` |
-| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2), `kite`: shil_01 (+2) |
+| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04), `kite` (shil_01, shil_02, shil_03)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
 
 ---
 
@@ -128,9 +128,9 @@
 | **精準資產 SHA256** | Mesh: `b91d3ed594778a737312783e2073e0c60bff09ebd257a8c5039a919d02cbf077`<br>Diffuse: `7df710d23dbb024bb08c3708c7b4dff8ee60d155b21265e0cbb0a5566da2ef6c`<br>Attachment: `781f1485ca1ad3295198996e6c069b5bde436c72ff23f108eda8b49a58d20122`<br>Normal: `ae1547e9f84763644378e2d163e6fccaddd0e1816ed32ea0835d768f48d0c179` |
 | **出處** | `rocss_m2ex@1.00`/mailed_knights_ugp(`sicily`), `rocss_uno@1.0`/mailed_knights_ugp(`sicily`) |
 | **皮膚路徑** | `unit_models/units/mailed/textures/ministeriale_sici1.texture` |
-| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2), `kite`: shil_01 (+2) |
+| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04), `kite` (shil_01, shil_02, shil_03)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
 
 ---
 
@@ -149,9 +149,9 @@
 | **精準資產 SHA256** | Mesh: `b91d3ed594778a737312783e2073e0c60bff09ebd257a8c5039a919d02cbf077`<br>Diffuse: `092f2991dc3d053fd429df643820e681ce5812f252ed594a599bfde624457a66`<br>Attachment: `9813eec5d281af0a7095474fad396c9c5f55d7f83c0b708078fd57cccde622a7`<br>Normal: `4ffa5d1cf797a91f93893eae205cf8369e9bac162f1ea75b7c0b4f5d27870bf2` |
 | **出處** | `rocss_m2ex@1.00`/mailed_knights_ugp(`spain`), `rocss_uno@1.0`/mailed_knights_ugp(`spain`) |
 | **皮膚路徑** | `unit_models/units/mailed/textures/ministeriales_spai.texture` |
-| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2), `kite`: shil_01 (+2) |
+| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04), `kite` (shil_01, shil_02, shil_03)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
 
 ---
 
@@ -170,8 +170,8 @@
 | **精準資產 SHA256** | Mesh: `b91d3ed594778a737312783e2073e0c60bff09ebd257a8c5039a919d02cbf077`<br>Diffuse: `616a34185996edd7c07feb7a3b7330f23984f9e666692408e334194dfcefce61`<br>Attachment: `4ad46859b1d238a5606521fc8a201e4a1f7c143f8e01296632d1d42ca63d2776`<br>Normal: `ae1547e9f84763644378e2d163e6fccaddd0e1816ed32ea0835d768f48d0c179` |
 | **出處** | `rocss_m2ex@1.00`/mailed_knights_ugp(`venice`), `rocss_uno@1.0`/mailed_knights_ugp(`venice`) |
 | **皮膚路徑** | `unit_models/units/mailed/textures/ministeriale_veni1.texture` |
-| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2), `kite`: shil_01 (+2) |
+| **素體子網格** | `helm`: Helm_06 (+6), `legs`: legs 1, `hands`: hands_02, `head`: head 1 (+2) |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 97 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (lance_04), `secondaryactive0` (sword_04), `kite` (shil_01, shil_02, shil_03)<br>配件貼圖：`unit_models/Units/mailed/textures/att_ministeriales_engl.texture`, `unit_models/Units/mailed/textures/att_ministeriales_scot.texture`, `unit_models/Units/mailed/textures/att_ministeriales_fran.texture`, `unit_models/Units/mailed/textures/att_ministeriales_jeru.texture`, `unit_models/Units/mailed/textures/att_ministeriales_germ.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `e390c678eab517039ebf0ef28f3195624904e402afef2d4b2c2b10075589d159`<br>Diffuse: `7c5a406ed84ce428146c1388608286fa6688838758daf8099281b14b3384f89e`<br>Attachment: `7c85003caecbfaf50065013c411a9a3cb89877046a848a71769ae95d89118767`<br>Normal: `8782d4acd25b9107a6b6df50f1497d7b1f05db7c4b70b8a2c892f2d40b34c981` |
 | **出處** | `fall_of_constantinople@2.0.13`/fussknechte_pikemen(`austria`), `fall_of_constantinople@2.0.13`/fussknechte_pikemen(`bavaria`), `fall_of_constantinople@2.0.13`/fussknechte_pikemen(`bohemia`), `fall_of_constantinople@2.0.13`/fussknechte_pikemen(`croatia`), `fall_of_constantinople@2.0.13`/fussknechte_pikemen(`slave`), `fall_of_constantinople@2.0.13`/fussknechte_pikemen(`wurttemberg`) ...（共 52 處） |
 | **皮膚路徑** | `unit_models/_units/austria/textures/fussknechte_pikemen.texture` |
-| **素體子網格** | `body`: body_med (+2), `bag`: bag1, `legs`: legs-1 (+2), `helmet`: kettle4 (+4), `head`: head_01 (+4), `hand`: hands |
+| **素體子網格** | `body`: body_med (+2), `legs`: legs-1 (+2), `helmet`: kettle4 (+4), `head`: head_01 (+4), `hand`: hands |
 | **動作清單** | `MTW2_Pike` (`advance`, `advance_to_combat_jog`, `advance_to_intermediate_brace_advance`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk` 等 201 項)<br>`MTW2_Pike_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (pike_01, pike_02, pike_03)<br>配件貼圖：`unit_models/_Units/austria/attachments/burg_militia_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`bag` (bag1), `primaryactive0` (pike_01, pike_02, pike_03)<br>配件貼圖：`unit_models/_Units/austria/attachments/burg_militia_att.texture` |
 
 ---

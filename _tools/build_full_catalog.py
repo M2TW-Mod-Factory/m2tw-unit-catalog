@@ -146,6 +146,13 @@ _EXTRA_EXCLUDE_GRP_PREFIXES = (
     "flask",
     "rapier",
     "ski_",
+    "lacci",
+    "sangle",
+    "arrows",
+    "bag",
+    "sidearm",
+    "kite",
+    "madeng",
 )
 _STRUCTURAL_KEEP_KEYWORDS = (
     "teeth",

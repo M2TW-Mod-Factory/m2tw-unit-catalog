@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `679a05c296e02a6a7f9f2407654aaa672e33135aaa7bf6b0e3a988b25fb4ba7d`<br>Diffuse: `e29512a52df6c59cf06d6851869c478e594c6dc9c8416423bf7c91c972b70300`<br>Attachment: `e29512a52df6c59cf06d6851869c478e594c6dc9c8416423bf7c91c972b70300`<br>Normal: `75e0a45f8e8a32af4fffb88cabffe3eef03b4006399e41adb9962e343d78e20c` |
 | **出處** | `hansoul_totalwar@1.0`/siam_bodyguard(`hungary`), `hansoul_totalwar@1.0`/siam_bodyguard(`slave`), `rise_of_tang@1.0`/siam_bodyguard(`Jin`), `rise_of_tang@1.0`/siam_bodyguard(`Qi`), `rise_of_tang@1.0`/siam_bodyguard(`Song`), `rise_of_tang@1.0`/siam_bodyguard(`Tibet`) ...（共 32 處） |
 | **皮膚路徑** | `unit_models/myanmar/textures/siam_regular.texture` |
-| **素體子網格** | `hujian`: hujian (+1), `yifu`: yifu1 (+3), `arms`: Arm4, `toukui`: toukui2, `tou`: tou (+3), `limbs`: limbs_01 (+2), `jianqiao`: jianqiao (+1), `dunpai`: dunpai (+2), `caoxie`: caoxie2, `madeng`: madeng_01 |
+| **素體子網格** | `hujian`: hujian (+1), `yifu`: yifu1 (+3), `arms`: Arm4, `toukui`: toukui2, `tou`: tou (+3), `limbs`: limbs_01 (+2), `jianqiao`: jianqiao (+1), `dunpai`: dunpai (+2), `caoxie`: caoxie2 |
 | **動作清單** | `MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 93 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (jian1)<br>配件貼圖：`unit_models/Myanmar/textures/siam_regular.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (jian1), `madeng` (madeng_01)<br>配件貼圖：`unit_models/Myanmar/textures/siam_regular.texture` |
 
 ---

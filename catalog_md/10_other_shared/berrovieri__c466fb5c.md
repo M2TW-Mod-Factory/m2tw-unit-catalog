@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `c466fb5cf1aef1d799de0a2dfec476497ed7fad780693d88be98b6a4a40acc63`<br>Diffuse: `0bdb2f5a7f544e1ba0a0587e7aae50992195b9e5e3c4d5bdbf852bce2eb2ecf5`<br>Attachment: `b8bb4b3f5980cd0468ec41addadbcbd28f3152b3430bf5c51aeeda239889139d`<br>Normal: `78895d96961a1d9dd4ca29a762411d152de9fadf83a0a35a846c0b32f195b7f3` |
 | **出處** | `bellum_crucis@7.0`/berrovieri(`aragon`), `bellum_crucis@7.0`/berrovieri(`aztecs`), `bellum_crucis@7.0`/berrovieri(`barons`), `bellum_crucis@7.0`/berrovieri(`byzantium`), `bellum_crucis@7.0`/berrovieri(`cumans`), `bellum_crucis@7.0`/berrovieri(`denmark`) ...（共 26 處） |
 | **皮膚路徑** | `unit_models/italia/textures/berrovieri_pisan.texture` |
-| **素體子網格** | `body`: Padded_body_01 (+2), `legs`: Legs_01 (+2), `arms`: Arms_01 (+3), `hands`: hands_02 (+1), `head_protection`: head_protection_02 (+1), `lacci`: Lacci, `helmet`: elmo1 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `body`: Padded_body_01 (+2), `legs`: Legs_01 (+2), `arms`: Arms_01 (+3), `hands`: hands_02 (+1), `head_protection`: head_protection_02 (+1), `helmet`: elmo1 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (cudgel_48, cudgel_49, cudgel_50, cudgel_51), `shield0` (roundshield_01, roundshield_02, roundshield_03, roundshield_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `primaryactive0` (cudgel_48, cudgel_49, cudgel_50, cudgel_51), `shield0` (roundshield_01, roundshield_02, roundshield_03, roundshield_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `c466fb5cf1aef1d799de0a2dfec476497ed7fad780693d88be98b6a4a40acc63`<br>Diffuse: `74ef098c65706667a49286a93f64fa38f917a1ed5132b0398eb25b8afeb91873`<br>Attachment: `acf3c4d7baa066b3cfc70dbf931415dbc9a0077d879c7b57211a3e2ec8ed6182`<br>Normal: `78895d96961a1d9dd4ca29a762411d152de9fadf83a0a35a846c0b32f195b7f3` |
 | **出處** | `bellum_crucis@7.0`/berrovieri(`merc`), `bellum_crucis@7.0`/berrovieri(`slave`) |
 | **皮膚路徑** | `unit_models/italia/textures/berrovieri_milano.texture` |
-| **素體子網格** | `body`: Padded_body_01 (+2), `legs`: Legs_01 (+2), `arms`: Arms_01 (+3), `hands`: hands_02 (+1), `head_protection`: head_protection_02 (+1), `lacci`: Lacci, `helmet`: elmo1 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `body`: Padded_body_01 (+2), `legs`: Legs_01 (+2), `arms`: Arms_01 (+3), `hands`: hands_02 (+1), `head_protection`: head_protection_02 (+1), `helmet`: elmo1 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (cudgel_48, cudgel_49, cudgel_50, cudgel_51), `shield0` (roundshield_01, roundshield_02, roundshield_03, roundshield_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `primaryactive0` (cudgel_48, cudgel_49, cudgel_50, cudgel_51), `shield0` (roundshield_01, roundshield_02, roundshield_03, roundshield_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Italian_genova_diff.texture`, `unit_models/AttachmentSets/Final Italian_pisan_diff.texture`, `unit_models/AttachmentSets/Final Italian_venice_diff.texture`, `unit_models/AttachmentSets/Final Italian_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Italian_sicily_diff.texture` |
 
 ---

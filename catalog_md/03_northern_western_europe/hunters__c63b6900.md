@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `c63b690014c83d996b1ee6bc5f2dd2314d9672d4a3052f3a3471e647ca3f54c3`<br>Diffuse: `d7ec2292a77914ecda92d86fee4043fba4e758e90146ef65f440ccb1a678455d`<br>Attachment: `7fa105cf6fdcb0e0148025933aafbe2b31670c754fe63be3f2931f1a4d36a548`<br>Normal: `6291e0d940dc38d7d2a17bdb281b3ccc268e4337eeceecc8f99ceb5b43f79e8f` |
 | **出處** | `sship@0.99b3`/hunters(`denmark`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_hunt_den.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `legs`: legs_01 (+3), `cape`: cape_01 (+2), `head`: head_08, `coiffe`: coiffe_01 (+7), `body`: body_01 (+5), `sangle`: sangle_02 |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `legs`: legs_01 (+3), `cape`: cape_01 (+2), `head`: head_08, `coiffe`: coiffe_01 (+7), `body`: body_01 (+5) |
 | **動作清單** | `MTW2_Fast_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 158 項)<br>`MTW2_Fast_Knifeman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_01, arrows_02, arrows_03, arrows_04), `primaryactive0` (self bow_43, self bow_44, self bow_45), `secondaryactive0` (dagger_01, dagger_02, dagger_03)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_slave.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_01, arrows_02, arrows_03, arrows_04), `primaryactive0` (self bow_43, self bow_44, self bow_45), `secondaryactive0` (dagger_01, dagger_02, dagger_03), `sangle` (sangle_02)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_slave.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `c63b690014c83d996b1ee6bc5f2dd2314d9672d4a3052f3a3471e647ca3f54c3`<br>Diffuse: `35ced61c4f24ab1aae47cb77a9706bb49289a021e6998269eab787ea3df7c275`<br>Attachment: `7fa105cf6fdcb0e0148025933aafbe2b31670c754fe63be3f2931f1a4d36a548`<br>Normal: `6291e0d940dc38d7d2a17bdb281b3ccc268e4337eeceecc8f99ceb5b43f79e8f` |
 | **出處** | `sship@0.99b3`/hunters(`france`), `sship@0.99b3`/hunters(`portugal`), `sship@0.99b3`/hunters(`turks`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_hunt_fra.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `legs`: legs_01 (+3), `cape`: cape_01 (+2), `head`: head_08, `coiffe`: coiffe_01 (+7), `body`: body_01 (+5), `sangle`: sangle_02 |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `legs`: legs_01 (+3), `cape`: cape_01 (+2), `head`: head_08, `coiffe`: coiffe_01 (+7), `body`: body_01 (+5) |
 | **動作清單** | `MTW2_Fast_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 158 項)<br>`MTW2_Fast_Knifeman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_01, arrows_02, arrows_03, arrows_04), `primaryactive0` (self bow_43, self bow_44, self bow_45), `secondaryactive0` (dagger_01, dagger_02, dagger_03)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_slave.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_01, arrows_02, arrows_03, arrows_04), `primaryactive0` (self bow_43, self bow_44, self bow_45), `secondaryactive0` (dagger_01, dagger_02, dagger_03), `sangle` (sangle_02)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_slave.texture` |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `c63b690014c83d996b1ee6bc5f2dd2314d9672d4a3052f3a3471e647ca3f54c3`<br>Diffuse: `e38076dff3478668feeabe389978a36c03e3dbdd12ed04eae6112610a4719e1f`<br>Attachment: `7fa105cf6fdcb0e0148025933aafbe2b31670c754fe63be3f2931f1a4d36a548`<br>Normal: `6291e0d940dc38d7d2a17bdb281b3ccc268e4337eeceecc8f99ceb5b43f79e8f` |
 | **出處** | `sship@0.99b3`/hunters(`aragon`), `sship@0.99b3`/hunters(`hre`), `sship@0.99b3`/hunters(`mongols`), `sship@0.99b3`/hunters(`papal_states`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_hunt_hre.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `legs`: legs_01 (+3), `cape`: cape_01 (+2), `head`: head_08, `coiffe`: coiffe_01 (+7), `body`: body_01 (+5), `sangle`: sangle_02 |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `legs`: legs_01 (+3), `cape`: cape_01 (+2), `head`: head_08, `coiffe`: coiffe_01 (+7), `body`: body_01 (+5) |
 | **動作清單** | `MTW2_Fast_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 158 項)<br>`MTW2_Fast_Knifeman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_01, arrows_02, arrows_03, arrows_04), `primaryactive0` (self bow_43, self bow_44, self bow_45), `secondaryactive0` (dagger_01, dagger_02, dagger_03)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_slave.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_01, arrows_02, arrows_03, arrows_04), `primaryactive0` (self bow_43, self bow_44, self bow_45), `secondaryactive0` (dagger_01, dagger_02, dagger_03), `sangle` (sangle_02)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_slave.texture` |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `c63b690014c83d996b1ee6bc5f2dd2314d9672d4a3052f3a3471e647ca3f54c3`<br>Diffuse: `6b73f4b672447e569f4d230085f71663e80de2b06f1886ae0bf4cfbee5c6f9aa`<br>Attachment: `7fa105cf6fdcb0e0148025933aafbe2b31670c754fe63be3f2931f1a4d36a548`<br>Normal: `6291e0d940dc38d7d2a17bdb281b3ccc268e4337eeceecc8f99ceb5b43f79e8f` |
 | **出處** | `sship@0.99b3`/hunters(`norway`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_hunt_nor.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `legs`: legs_01 (+3), `cape`: cape_01 (+2), `head`: head_08, `coiffe`: coiffe_01 (+7), `body`: body_01 (+5), `sangle`: sangle_02 |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `legs`: legs_01 (+3), `cape`: cape_01 (+2), `head`: head_08, `coiffe`: coiffe_01 (+7), `body`: body_01 (+5) |
 | **動作清單** | `MTW2_Fast_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 158 項)<br>`MTW2_Fast_Knifeman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_01, arrows_02, arrows_03, arrows_04), `primaryactive0` (self bow_43, self bow_44, self bow_45), `secondaryactive0` (dagger_01, dagger_02, dagger_03)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_slave.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_01, arrows_02, arrows_03, arrows_04), `primaryactive0` (self bow_43, self bow_44, self bow_45), `secondaryactive0` (dagger_01, dagger_02, dagger_03), `sangle` (sangle_02)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_slave.texture` |
 
 ---
 
@@ -92,8 +92,8 @@
 | **精準資產 SHA256** | Mesh: `c63b690014c83d996b1ee6bc5f2dd2314d9672d4a3052f3a3471e647ca3f54c3`<br>Diffuse: `a0333fe8d411b2522a994dd26fd73b7fe66cabaa7b904974f1f32a2e2bbb1ee5`<br>Attachment: `7fa105cf6fdcb0e0148025933aafbe2b31670c754fe63be3f2931f1a4d36a548`<br>Normal: `6291e0d940dc38d7d2a17bdb281b3ccc268e4337eeceecc8f99ceb5b43f79e8f` |
 | **出處** | `sship@0.99b3`/hunters(`scotland`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ks_kmail_kmail_hunt_sco.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `legs`: legs_01 (+3), `cape`: cape_01 (+2), `head`: head_08, `coiffe`: coiffe_01 (+7), `body`: body_01 (+5), `sangle`: sangle_02 |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `belt`: belt_01, `legs`: legs_01 (+3), `cape`: cape_01 (+2), `head`: head_08, `coiffe`: coiffe_01 (+7), `body`: body_01 (+5) |
 | **動作清單** | `MTW2_Fast_Bowman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `carry_stand`, `carry_stand_to_carry_walk` 等 158 項)<br>`MTW2_Fast_Knifeman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 176 項)<br>`MTW2_Bowman_Primary` (`default`, `stand_a_idle`)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_01, arrows_02, arrows_03, arrows_04), `primaryactive0` (self bow_43, self bow_44, self bow_45), `secondaryactive0` (dagger_01, dagger_02, dagger_03)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_slave.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`arrows` (arrows_01, arrows_02, arrows_03, arrows_04), `primaryactive0` (self bow_43, self bow_44, self bow_45), `secondaryactive0` (dagger_01, dagger_02, dagger_03), `sangle` (sangle_02)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_slave.texture` |
 
 ---

@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `7ba0eed086264e318e8758dbfcd7bde7a21fd60df4577647d6b6ea87a613831c`<br>Diffuse: `38d9ab4122f4b8744c5f6c58dce2c8edb516f0e215a7fffb73a66b90d8af60c8`<br>Attachment: `38d9ab4122f4b8744c5f6c58dce2c8edb516f0e215a7fffb73a66b90d8af60c8`<br>Normal: `806c0c76dee6b2db346e69b7a5a97f2fc3d6aed14fb2375ee0d5124b79f8b04f` |
 | **出處** | `bellum_crucis@7.0`/fanti_damar(`milan`) |
 | **皮膚路徑** | `unit_models/italia/textures/fanti_damar2_diff.texture` |
-| **素體子網格** | `lacci`: Lacci, `hands`: hands_01 (+1), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `body`: Padded_body_01 (+2), `head_protection`: head_protection_02, `helmet`: Helmet _01 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `body`: Padded_body_01 (+2), `head_protection`: head_protection_02, `helmet`: Helmet _01 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (berdiche axe_42), `shield0` (pisan_round_01, pisan_round_02, pisan_round_03, pisan_round_04, pisan_round_05)<br>配件貼圖：`unit_models/italia/textures/fanti_damar_diff.texture`, `unit_models/italia/textures/arsenalotti_diff.texture`, `unit_models/italia/textures/fanti_damar2_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (berdiche axe_42), `lacci` (Lacci), `shield0` (pisan_round_01, pisan_round_02, pisan_round_03, pisan_round_04, pisan_round_05)<br>配件貼圖：`unit_models/italia/textures/fanti_damar_diff.texture`, `unit_models/italia/textures/arsenalotti_diff.texture`, `unit_models/italia/textures/fanti_damar2_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `7ba0eed086264e318e8758dbfcd7bde7a21fd60df4577647d6b6ea87a613831c`<br>Diffuse: `0f07f784fc99badfad4b037a597b5d2063bf0ef650ac5492ac10ce84eadaddd0`<br>Attachment: `0f07f784fc99badfad4b037a597b5d2063bf0ef650ac5492ac10ce84eadaddd0`<br>Normal: `806c0c76dee6b2db346e69b7a5a97f2fc3d6aed14fb2375ee0d5124b79f8b04f` |
 | **出處** | `bellum_crucis@7.0`/fanti_damar(`pisa`) |
 | **皮膚路徑** | `unit_models/italia/textures/fanti_damar_diff.texture` |
-| **素體子網格** | `lacci`: Lacci, `hands`: hands_01 (+1), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `body`: Padded_body_01 (+2), `head_protection`: head_protection_02, `helmet`: Helmet _01 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `body`: Padded_body_01 (+2), `head_protection`: head_protection_02, `helmet`: Helmet _01 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (berdiche axe_42), `shield0` (pisan_round_01, pisan_round_02, pisan_round_03, pisan_round_04, pisan_round_05)<br>配件貼圖：`unit_models/italia/textures/fanti_damar_diff.texture`, `unit_models/italia/textures/arsenalotti_diff.texture`, `unit_models/italia/textures/fanti_damar2_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (berdiche axe_42), `lacci` (Lacci), `shield0` (pisan_round_01, pisan_round_02, pisan_round_03, pisan_round_04, pisan_round_05)<br>配件貼圖：`unit_models/italia/textures/fanti_damar_diff.texture`, `unit_models/italia/textures/arsenalotti_diff.texture`, `unit_models/italia/textures/fanti_damar2_diff.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `7ba0eed086264e318e8758dbfcd7bde7a21fd60df4577647d6b6ea87a613831c`<br>Diffuse: `8bc56bd0f6a0fb0efff9849247d559e284bbc3916832c551485bc3ca0aa0dfa2`<br>Attachment: `8bc56bd0f6a0fb0efff9849247d559e284bbc3916832c551485bc3ca0aa0dfa2`<br>Normal: `806c0c76dee6b2db346e69b7a5a97f2fc3d6aed14fb2375ee0d5124b79f8b04f` |
 | **出處** | `bellum_crucis@7.0`/fanti_damar(`venice`) |
 | **皮膚路徑** | `unit_models/italia/textures/arsenalotti_diff.texture` |
-| **素體子網格** | `lacci`: Lacci, `hands`: hands_01 (+1), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `body`: Padded_body_01 (+2), `head_protection`: head_protection_02, `helmet`: Helmet _01 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `body`: Padded_body_01 (+2), `head_protection`: head_protection_02, `helmet`: Helmet _01 (+3), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (berdiche axe_42), `shield0` (pisan_round_01, pisan_round_02, pisan_round_03, pisan_round_04, pisan_round_05)<br>配件貼圖：`unit_models/italia/textures/fanti_damar_diff.texture`, `unit_models/italia/textures/arsenalotti_diff.texture`, `unit_models/italia/textures/fanti_damar2_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (berdiche axe_42), `lacci` (Lacci), `shield0` (pisan_round_01, pisan_round_02, pisan_round_03, pisan_round_04, pisan_round_05)<br>配件貼圖：`unit_models/italia/textures/fanti_damar_diff.texture`, `unit_models/italia/textures/arsenalotti_diff.texture`, `unit_models/italia/textures/fanti_damar2_diff.texture` |
 
 ---

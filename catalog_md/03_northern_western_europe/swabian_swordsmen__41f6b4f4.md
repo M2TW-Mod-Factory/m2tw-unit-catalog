@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `41f6b4f46e7b5cd257b03f160f56be610fd725277dd02d25f92bdd5c08beeb8d`<br>Diffuse: `224eab6efdd8e697e946b1df80bc65c7817c0e3ebd41d9ae253c1f137598e3ba`<br>Attachment: `424a7fec1e7d44fca5a3826ed3e925ef8f759caab83991e65dd2a62be05f03dc`<br>Normal: `9793b1d8e93aa3ebe1ed120aefb924102bb3d940328dad27d8f8de61682ae9ee` |
 | **出處** | `sship@0.99b3`/swabian_swordsmen(`denmark`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ka_kmail_kmail_hre.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `legs`: legs_01 (+3), `body`: body_01 (+6), `sangle`: sangle_01 (+1), `belt`: belt_01, `barbe`: barbe_01 (+4), `helmet`: cap_01 (+5) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `legs`: legs_01 (+3), `body`: body_01 (+6), `belt`: belt_01, `barbe`: barbe_01 (+4), `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06, kite_shield_07, round_shield_02, round_shield_03), `primaryactive0` (2h_axe_01, 2h_axe_02, longsword_01, mace_01)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/re_attachments_mercs.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_slavehre.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sangle` (sangle_01, sangle_02), `shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06, kite_shield_07, round_shield_02, round_shield_03), `primaryactive0` (2h_axe_01, 2h_axe_02, longsword_01, mace_01)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/re_attachments_mercs.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_slavehre.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `41f6b4f46e7b5cd257b03f160f56be610fd725277dd02d25f92bdd5c08beeb8d`<br>Diffuse: `224eab6efdd8e697e946b1df80bc65c7817c0e3ebd41d9ae253c1f137598e3ba`<br>Attachment: `1d02f0c5ba6c9a14d8823bff94277e7f728456507b63cb1cdba013f80b455d15`<br>Normal: `9793b1d8e93aa3ebe1ed120aefb924102bb3d940328dad27d8f8de61682ae9ee` |
 | **出處** | `sship@0.99b3`/swabian_swordsmen(`france`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ka_kmail_kmail_hre.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `legs`: legs_01 (+3), `body`: body_01 (+6), `sangle`: sangle_01 (+1), `belt`: belt_01, `barbe`: barbe_01 (+4), `helmet`: cap_01 (+5) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `legs`: legs_01 (+3), `body`: body_01 (+6), `belt`: belt_01, `barbe`: barbe_01 (+4), `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06, kite_shield_07, round_shield_02, round_shield_03), `primaryactive0` (2h_axe_01, 2h_axe_02, longsword_01, mace_01)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/re_attachments_mercs.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_slavehre.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sangle` (sangle_01, sangle_02), `shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06, kite_shield_07, round_shield_02, round_shield_03), `primaryactive0` (2h_axe_01, 2h_axe_02, longsword_01, mace_01)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/re_attachments_mercs.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_slavehre.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `41f6b4f46e7b5cd257b03f160f56be610fd725277dd02d25f92bdd5c08beeb8d`<br>Diffuse: `224eab6efdd8e697e946b1df80bc65c7817c0e3ebd41d9ae253c1f137598e3ba`<br>Attachment: `fb9a4d5288ad5e6d3b709b39042daccfe5b7c2bd18690a014a04c302b9b22578`<br>Normal: `9793b1d8e93aa3ebe1ed120aefb924102bb3d940328dad27d8f8de61682ae9ee` |
 | **出處** | `sship@0.99b3`/swabian_swordsmen(`hre`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ka_kmail_kmail_hre.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `legs`: legs_01 (+3), `body`: body_01 (+6), `sangle`: sangle_01 (+1), `belt`: belt_01, `barbe`: barbe_01 (+4), `helmet`: cap_01 (+5) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `legs`: legs_01 (+3), `body`: body_01 (+6), `belt`: belt_01, `barbe`: barbe_01 (+4), `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06, kite_shield_07, round_shield_02, round_shield_03), `primaryactive0` (2h_axe_01, 2h_axe_02, longsword_01, mace_01)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/re_attachments_mercs.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_slavehre.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sangle` (sangle_01, sangle_02), `shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06, kite_shield_07, round_shield_02, round_shield_03), `primaryactive0` (2h_axe_01, 2h_axe_02, longsword_01, mace_01)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/re_attachments_mercs.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_slavehre.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `41f6b4f46e7b5cd257b03f160f56be610fd725277dd02d25f92bdd5c08beeb8d`<br>Diffuse: `0d0471cf82df1251b178559237ced0be1ba42f0e55bce9335f88fab77dad5545`<br>Attachment: `424a7fec1e7d44fca5a3826ed3e925ef8f759caab83991e65dd2a62be05f03dc`<br>Normal: `9793b1d8e93aa3ebe1ed120aefb924102bb3d940328dad27d8f8de61682ae9ee` |
 | **出處** | `sship@0.99b3`/swabian_swordsmen(`abbasid`), `sship@0.99b3`/swabian_swordsmen(`aragon`), `sship@0.99b3`/swabian_swordsmen(`byzantium`), `sship@0.99b3`/swabian_swordsmen(`cumans`), `sship@0.99b3`/swabian_swordsmen(`egypt`), `sship@0.99b3`/swabian_swordsmen(`england`) ...（共 28 處） |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ka_kmail_kmail_hremc.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `legs`: legs_01 (+3), `body`: body_01 (+6), `sangle`: sangle_01 (+1), `belt`: belt_01, `barbe`: barbe_01 (+4), `helmet`: cap_01 (+5) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `legs`: legs_01 (+3), `body`: body_01 (+6), `belt`: belt_01, `barbe`: barbe_01 (+4), `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06, kite_shield_07, round_shield_02, round_shield_03), `primaryactive0` (2h_axe_01, 2h_axe_02, longsword_01, mace_01)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/re_attachments_mercs.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_slavehre.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sangle` (sangle_01, sangle_02), `shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06, kite_shield_07, round_shield_02, round_shield_03), `primaryactive0` (2h_axe_01, 2h_axe_02, longsword_01, mace_01)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/re_attachments_mercs.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_slavehre.texture` |
 
 ---
 
@@ -107,8 +107,8 @@
 | **精準資產 SHA256** | Mesh: `41f6b4f46e7b5cd257b03f160f56be610fd725277dd02d25f92bdd5c08beeb8d`<br>Diffuse: `ba72b72336f691f30c0c0320b60c117e47127a6d941ccd5b1c5b8ab37091c374`<br>Attachment: `4b836d51ba881588a968827aefc97609551a7adf2b5e5dc0bd6e9c5179ca772e`<br>Normal: `9793b1d8e93aa3ebe1ed120aefb924102bb3d940328dad27d8f8de61682ae9ee` |
 | **出處** | `sship@0.99b3`/swabian_swordsmen(`slave`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ka_kmail_kmail_hrereb.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `legs`: legs_01 (+3), `body`: body_01 (+6), `sangle`: sangle_01 (+1), `belt`: belt_01, `barbe`: barbe_01 (+4), `helmet`: cap_01 (+5) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01, `legs`: legs_01 (+3), `body`: body_01 (+6), `belt`: belt_01, `barbe`: barbe_01 (+4), `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_2HSwordsman` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 223 項)<br>`MTW2_2HSwordsman_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06, kite_shield_07, round_shield_02, round_shield_03), `primaryactive0` (2h_axe_01, 2h_axe_02, longsword_01, mace_01)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/re_attachments_mercs.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_slavehre.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sangle` (sangle_01, sangle_02), `shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05, kite_shield_06, kite_shield_07, round_shield_02, round_shield_03), `primaryactive0` (2h_axe_01, 2h_axe_02, longsword_01, mace_01)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/re_attachments_mercs.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_france.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_hre.texture`, `unit_models/sandy_units/AttachmentSets/re_attachments_slavehre.texture` |
 
 ---

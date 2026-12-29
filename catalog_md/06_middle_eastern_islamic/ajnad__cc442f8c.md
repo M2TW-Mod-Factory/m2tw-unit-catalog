@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `cc442f8c4feff772bf963877362839e5231f96731e87fecca5780da9548c378a`<br>Diffuse: `d145896fc77ea23ade02553d782beba0325d1e4e544f274f094f4f100dd02a2b`<br>Attachment: `827b28ab3f537ac31f46000ddab33ce6a3fd9021e82b1ef6317aa26412386501`<br>Normal: `c6a5c7fd55eb1c7d46d1d7de9e25948f666e8a7653b1b2979392670bdc069b65` |
 | **出處** | `bellum_crucis@7.0`/ajnad(`egypt`) |
 | **皮膚路徑** | `unit_models/muslims/textures/saracen_egypt.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_02 (+2), `body`: Body 08 (+2), `lacci`: Lacci, `ciao`: Ciao_05, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01, `helmet`: Helmet_01 (+2) |
+| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_02 (+2), `body`: Body 08 (+2), `ciao`: Ciao_05, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01, `helmet`: Helmet_01 (+2) |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kiteISL_01, kiteISL_02, kiteISL_03, kiteISL_04, kiteISL_05), `primaryactive0` (mace secondary_34, mace secondary_35, mace secondary_36)<br>配件貼圖：`unit_models/AttachmentSets/final islamic_moors_diff.texture`, `unit_models/AttachmentSets/final islamic_egypt_diff.texture`, `unit_models/AttachmentSets/final islamic_turks_diff.texture`, `unit_models/AttachmentSets/final islamic_slave_diff.texture`, `unit_models/AttachmentSets/final islamic_zenghids_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `shield0` (kiteISL_01, kiteISL_02, kiteISL_03, kiteISL_04, kiteISL_05), `primaryactive0` (mace secondary_34, mace secondary_35, mace secondary_36)<br>配件貼圖：`unit_models/AttachmentSets/final islamic_moors_diff.texture`, `unit_models/AttachmentSets/final islamic_egypt_diff.texture`, `unit_models/AttachmentSets/final islamic_turks_diff.texture`, `unit_models/AttachmentSets/final islamic_slave_diff.texture`, `unit_models/AttachmentSets/final islamic_zenghids_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `cc442f8c4feff772bf963877362839e5231f96731e87fecca5780da9548c378a`<br>Diffuse: `29c34f8a3f52cec4398160e273bfd0340ac4627bc5a196527ae2f05c18b3a5f6`<br>Attachment: `c84f1348f53e6e71d398ac010de0af279a79f446cb0079d62c9fffcd5708be8f`<br>Normal: `c6a5c7fd55eb1c7d46d1d7de9e25948f666e8a7653b1b2979392670bdc069b65` |
 | **出處** | `bellum_crucis@7.0`/ajnad(`moors`) |
 | **皮膚路徑** | `unit_models/muslims/textures/saracen_turks.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_02 (+2), `body`: Body 08 (+2), `lacci`: Lacci, `ciao`: Ciao_05, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01, `helmet`: Helmet_01 (+2) |
+| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_02 (+2), `body`: Body 08 (+2), `ciao`: Ciao_05, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01, `helmet`: Helmet_01 (+2) |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kiteISL_01, kiteISL_02, kiteISL_03, kiteISL_04, kiteISL_05), `primaryactive0` (mace secondary_34, mace secondary_35, mace secondary_36)<br>配件貼圖：`unit_models/AttachmentSets/final islamic_moors_diff.texture`, `unit_models/AttachmentSets/final islamic_egypt_diff.texture`, `unit_models/AttachmentSets/final islamic_turks_diff.texture`, `unit_models/AttachmentSets/final islamic_slave_diff.texture`, `unit_models/AttachmentSets/final islamic_zenghids_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `shield0` (kiteISL_01, kiteISL_02, kiteISL_03, kiteISL_04, kiteISL_05), `primaryactive0` (mace secondary_34, mace secondary_35, mace secondary_36)<br>配件貼圖：`unit_models/AttachmentSets/final islamic_moors_diff.texture`, `unit_models/AttachmentSets/final islamic_egypt_diff.texture`, `unit_models/AttachmentSets/final islamic_turks_diff.texture`, `unit_models/AttachmentSets/final islamic_slave_diff.texture`, `unit_models/AttachmentSets/final islamic_zenghids_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `cc442f8c4feff772bf963877362839e5231f96731e87fecca5780da9548c378a`<br>Diffuse: `7982496968e2c9db154dfb538db3e74a6d6ea9cd0274b8897c04c45d12370cc8`<br>Attachment: `87e4e78df441077c7b9834626f55d1fab93ed9e327b4786feed9dd5482f90494`<br>Normal: `c6a5c7fd55eb1c7d46d1d7de9e25948f666e8a7653b1b2979392670bdc069b65` |
 | **出處** | `bellum_crucis@7.0`/ajnad(`timurids`) |
 | **皮膚路徑** | `unit_models/muslims/textures/saracen_timurids.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_02 (+2), `body`: Body 08 (+2), `lacci`: Lacci, `ciao`: Ciao_05, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01, `helmet`: Helmet_01 (+2) |
+| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_02 (+2), `body`: Body 08 (+2), `ciao`: Ciao_05, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01, `helmet`: Helmet_01 (+2) |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kiteISL_01, kiteISL_02, kiteISL_03, kiteISL_04, kiteISL_05), `primaryactive0` (mace secondary_34, mace secondary_35, mace secondary_36)<br>配件貼圖：`unit_models/AttachmentSets/final islamic_moors_diff.texture`, `unit_models/AttachmentSets/final islamic_egypt_diff.texture`, `unit_models/AttachmentSets/final islamic_turks_diff.texture`, `unit_models/AttachmentSets/final islamic_slave_diff.texture`, `unit_models/AttachmentSets/final islamic_zenghids_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `shield0` (kiteISL_01, kiteISL_02, kiteISL_03, kiteISL_04, kiteISL_05), `primaryactive0` (mace secondary_34, mace secondary_35, mace secondary_36)<br>配件貼圖：`unit_models/AttachmentSets/final islamic_moors_diff.texture`, `unit_models/AttachmentSets/final islamic_egypt_diff.texture`, `unit_models/AttachmentSets/final islamic_turks_diff.texture`, `unit_models/AttachmentSets/final islamic_slave_diff.texture`, `unit_models/AttachmentSets/final islamic_zenghids_diff.texture` |
 
 ---
 
@@ -86,8 +86,8 @@
 | **精準資產 SHA256** | Mesh: `cc442f8c4feff772bf963877362839e5231f96731e87fecca5780da9548c378a`<br>Diffuse: `29c34f8a3f52cec4398160e273bfd0340ac4627bc5a196527ae2f05c18b3a5f6`<br>Attachment: `10caebffda272afc2b6d5c3256d49ca2a16513b4a0a210210cf2b39f5cdabf58`<br>Normal: `c6a5c7fd55eb1c7d46d1d7de9e25948f666e8a7653b1b2979392670bdc069b65` |
 | **出處** | `bellum_crucis@7.0`/ajnad(`turks`) |
 | **皮膚路徑** | `unit_models/muslims/textures/saracen_turks.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_02 (+2), `body`: Body 08 (+2), `lacci`: Lacci, `ciao`: Ciao_05, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01, `helmet`: Helmet_01 (+2) |
+| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_02 (+2), `body`: Body 08 (+2), `ciao`: Ciao_05, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01, `helmet`: Helmet_01 (+2) |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kiteISL_01, kiteISL_02, kiteISL_03, kiteISL_04, kiteISL_05), `primaryactive0` (mace secondary_34, mace secondary_35, mace secondary_36)<br>配件貼圖：`unit_models/AttachmentSets/final islamic_moors_diff.texture`, `unit_models/AttachmentSets/final islamic_egypt_diff.texture`, `unit_models/AttachmentSets/final islamic_turks_diff.texture`, `unit_models/AttachmentSets/final islamic_slave_diff.texture`, `unit_models/AttachmentSets/final islamic_zenghids_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `shield0` (kiteISL_01, kiteISL_02, kiteISL_03, kiteISL_04, kiteISL_05), `primaryactive0` (mace secondary_34, mace secondary_35, mace secondary_36)<br>配件貼圖：`unit_models/AttachmentSets/final islamic_moors_diff.texture`, `unit_models/AttachmentSets/final islamic_egypt_diff.texture`, `unit_models/AttachmentSets/final islamic_turks_diff.texture`, `unit_models/AttachmentSets/final islamic_slave_diff.texture`, `unit_models/AttachmentSets/final islamic_zenghids_diff.texture` |
 
 ---

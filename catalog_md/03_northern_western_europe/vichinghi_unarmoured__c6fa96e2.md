@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `c6fa96e26818e600b6d8033dedbd59faf9357033fb420a3ecb8ca7ba3382cc0f`<br>Diffuse: `5d7334ce8fa4b8b56d8d111e1158218d6932716f93d9e4af0dc8ada6d1e2de06`<br>Attachment: `77b294a801b181a2717ac916561db6c7c64a53f1e7a97f12ce951713cb95c8e9`<br>Normal: `78b3e979657f124c314d5d059ed840f622942bc38c95d6e66dcea1a419e80710` |
 | **出處** | `bellum_crucis@7.0`/vichinghi_unarmoured(`merc`), `bellum_crucis@7.0`/vichinghi_unarmoured(`saxons`) |
 | **皮膚路徑** | `unit_models/norvegia/textures/vichinghi.texture` |
-| **素體子網格** | `arms`: arms_Lmail_01 (+1), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `attachments3`: teeth, `lacci`: Lacci, `helmet`: Helmet_01 (+2), `head`: head_short_hair_02 (+2) |
+| **素體子網格** | `arms`: arms_Lmail_01 (+1), `legs`: legs_01 (+3), `hands`: hands_01, `body`: L_mail_body_01 (+2), `attachments3`: teeth, `helmet`: Helmet_01 (+2), `head`: head_short_hair_02 (+2) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword_primary_24, sword_primary_23), `shield0` (Shield_01, Shield_02, Shield_04, Shield_05, viking patterned_50)<br>配件貼圖：`unit_models/norvegia/textures/final norman_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `primaryactive0` (sword_primary_24, sword_primary_23), `shield0` (Shield_01, Shield_02, Shield_04, Shield_05, viking patterned_50)<br>配件貼圖：`unit_models/norvegia/textures/final norman_diff.texture` |
 
 ---

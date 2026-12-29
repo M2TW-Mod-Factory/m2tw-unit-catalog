@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `ff535cc5e443d3a2a8c96a57d135fbf44733081410cb6a8b4f142085f5e55596`<br>Diffuse: `e4bcdfdc2259bf269c7d5f3d3e9ea0103216a6ed9066f6562170ea6e7f48bcb4`<br>Attachment: `8e47cdfda8868a514cad0bfe1853fcc53bd122b70127c04170b8775c39593d6c`<br>Normal: `8418eb89b47c565cf1038a8a2ea6b6fa1a26afaa0e5bdc3678e1ede123a89b04` |
 | **出處** | `bellum_crucis@7.0`/steppe_spears(`cumans`), `bellum_crucis@7.0`/steppe_spears(`slave`) |
 | **皮膚路徑** | `unit_models/russ/textures/ee_steppe_cuman.texture` |
-| **素體子網格** | `hands`: hands_01, `legs`: legs_02 (+1), `helmet`: russian_helmet_light_01 (+4), `body`: L_mail_body_01 (+2), `headprotection`: headprotection_01 (+2), `lacci`: Lacci, `barba`: barba_01 (+1), `faccia`: faccia, `o1`: o1, `o2`: o2 |
+| **素體子網格** | `hands`: hands_01, `legs`: legs_02 (+1), `helmet`: russian_helmet_light_01 (+4), `body`: L_mail_body_01 (+2), `headprotection`: headprotection_01 (+2), `barba`: barba_01 (+1), `faccia`: faccia, `o1`: o1, `o2`: o2 |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (viking patterned_59, viking patterned_60, viking patterned_61, viking patterned_62, viking patterned_63), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/final steppe_cuman_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `shield0` (viking patterned_59, viking patterned_60, viking patterned_61, viking patterned_62, viking patterned_63), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/final steppe_cuman_diff.texture` |
 
 ---

@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `73c7f689d942af27b820b262da03b3accff4f38512046c9a40aa59252e8e9b7b`<br>Diffuse: `63b621c41458e0065b0df010f37d352a3481bd497d82800aaca6393cfbcedca4`<br>Attachment: `63b621c41458e0065b0df010f37d352a3481bd497d82800aaca6393cfbcedca4`<br>Normal: `6852f23b5717a839f9b57778201047b57e658c7f0c6434e85dd93c8a48c2ecd9` |
 | **出處** | `bellum_crucis@7.0`/mercenary_german_knights(`merc`) |
 | **皮膚路徑** | `unit_models/_units/en_lmail_hmail/textures/mercenari_europa.texture` |
-| **素體子網格** | `helmet`: Helmet 1 (+2), `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: L_mail_body_01 (+2), `hands`: hands_01, `legs`: legs_01, `lacci`: Lacci |
+| **素體子網格** | `helmet`: Helmet 1 (+2), `head`: head_01 (+1), `occhio_l`: occhio_l, `occhio_r`: occhio_r, `body`: L_mail_body_01 (+2), `hands`: hands_01, `legs`: legs_01 |
 | **動作清單** | `MTW2_HR_Lance` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 67 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_Lance_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04), `primaryactive0` (light lance_1, light lance_2), `secondaryactive0` (mace secondary_43)<br>配件貼圖：`unit_models/_Units/EN_Lmail_Hmail/textures/mercenari_europa.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (kitenew01, kitenew02, kitenew03, kitenew04), `lacci` (Lacci), `primaryactive0` (light lance_1, light lance_2), `secondaryactive0` (mace secondary_43)<br>配件貼圖：`unit_models/_Units/EN_Lmail_Hmail/textures/mercenari_europa.texture` |
 
 ---

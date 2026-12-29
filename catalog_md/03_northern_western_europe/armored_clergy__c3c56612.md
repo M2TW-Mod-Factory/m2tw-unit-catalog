@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `c3c566123f948c5e10683a664a8df81a47c8e969c90bf42fbdb021b9845bc2b8`<br>Diffuse: `6bbd8fadfdb59a4a5f3651e1e1c6f3863e43e5272ef5c348f59d58cb65f0b181`<br>Attachment: `6bbd8fadfdb59a4a5f3651e1e1c6f3863e43e5272ef5c348f59d58cb65f0b181`<br>Normal: `ef2190019f09d49ea69acb6b6150d88f84e71a35f4d9e9f676c4887c435d93cf` |
 | **出處** | `bellum_crucis@7.0`/armored_clergy(`denmark`), `bellum_crucis@7.0`/armored_clergy(`saxons`), `bellum_crucis@7.0`/dismounted_clergy(`denmark`), `bellum_crucis@7.0`/dismounted_clergy(`saxons`) |
 | **皮膚路徑** | `unit_models/norvegia/textures/norse_clergy.texture` |
-| **素體子網格** | `helm`: Barrel_Helmet_01 (+2), `head`: Head02, `face`: face_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `collo`: collo, `body`: H_mail_body_01 (+4), `braccia`: braccia, `mani`: mani, `gambe`: gambe, `interno`: interno, `gambali`: gambali, `lacci`: Lacci |
+| **素體子網格** | `helm`: Barrel_Helmet_01 (+2), `head`: Head02, `face`: face_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `collo`: collo, `body`: H_mail_body_01 (+4), `braccia`: braccia, `mani`: mani, `gambe`: gambe, `interno`: interno, `gambali`: gambali |
 | **動作清單** | `MTW2_HR_Mace` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (mace primary_43, mace primary_45, mace primary_47), `shield0` (Heater_Latin_01, Heater_Latin_02, Heater_Latin_03, Heater_Latin_04, Heater_Latin_05, Heater_Latin_06, Heater_Latin_07, Heater_Latin_08, Heater_Latin_09, Heater_Latin_10)<br>配件貼圖：`unit_models/norvegia/textures/norse_clergy.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `primaryactive0` (mace primary_43, mace primary_45, mace primary_47), `shield0` (Heater_Latin_01, Heater_Latin_02, Heater_Latin_03, Heater_Latin_04, Heater_Latin_05, Heater_Latin_06, Heater_Latin_07, Heater_Latin_08, Heater_Latin_09, Heater_Latin_10)<br>配件貼圖：`unit_models/norvegia/textures/norse_clergy.texture` |
 
 ---

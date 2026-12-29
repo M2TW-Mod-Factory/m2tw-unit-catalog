@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `eb5ab4300e7a3ceaf29353211d9581652f94ff9b1fa0c8a7fbba53474cbd455a`<br>Diffuse: `27cf137f5704178a33d4be435c724bc40e05828149ea8d991f795066bf753d37`<br>Attachment: `9acf5e8f3f5c0d47de9a0011d3f29ae042b16f00b5bd77ec95d053ab6c6a34f2`<br>Normal: `aa8eee996ddff023f01070e168cc06d9cb03bcc4ed26807e5c7cf16f351a5938` |
 | **出處** | `bellum_crucis@7.0`/e_urban_militia(`aragon`) |
 | **皮膚路徑** | `unit_models/_units/csur/textures/figure_diff_aragona.texture` |
-| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+2), `helm`: helm_01, `interno`: interno, `laccio`: laccio, `collo`: collo_01 (+1) |
+| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+2), `helm`: helm_01, `interno`: interno, `collo`: collo_01 (+1) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (voulge_01, voulge_02, voulge_03)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`laccio` (laccio), `primaryactive0` (voulge_01, voulge_02, voulge_03)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `eb5ab4300e7a3ceaf29353211d9581652f94ff9b1fa0c8a7fbba53474cbd455a`<br>Diffuse: `1d4ac2f67bbb282548dff255a87ae8512cfe13e9c1b20e66f5ebdcb3301729ac`<br>Attachment: `9acf5e8f3f5c0d47de9a0011d3f29ae042b16f00b5bd77ec95d053ab6c6a34f2`<br>Normal: `aa8eee996ddff023f01070e168cc06d9cb03bcc4ed26807e5c7cf16f351a5938` |
 | **出處** | `bellum_crucis@7.0`/e_urban_militia(`portugal`) |
 | **皮膚路徑** | `unit_models/_units/csur/textures/figure_diff_portogallo.texture` |
-| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+2), `helm`: helm_01, `interno`: interno, `laccio`: laccio, `collo`: collo_01 (+1) |
+| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+2), `helm`: helm_01, `interno`: interno, `collo`: collo_01 (+1) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (voulge_01, voulge_02, voulge_03)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`laccio` (laccio), `primaryactive0` (voulge_01, voulge_02, voulge_03)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `eb5ab4300e7a3ceaf29353211d9581652f94ff9b1fa0c8a7fbba53474cbd455a`<br>Diffuse: `314de14435f402162833fbd70434763bc3120602702cc81ef118700a6f684daf`<br>Attachment: `9acf5e8f3f5c0d47de9a0011d3f29ae042b16f00b5bd77ec95d053ab6c6a34f2`<br>Normal: `aa8eee996ddff023f01070e168cc06d9cb03bcc4ed26807e5c7cf16f351a5938` |
 | **出處** | `bellum_crucis@7.0`/e_urban_militia(`sicily`) |
 | **皮膚路徑** | `unit_models/_units/csur/textures/figure_diff_normanni.texture` |
-| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+2), `helm`: helm_01, `interno`: interno, `laccio`: laccio, `collo`: collo_01 (+1) |
+| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+2), `helm`: helm_01, `interno`: interno, `collo`: collo_01 (+1) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (voulge_01, voulge_02, voulge_03)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`laccio` (laccio), `primaryactive0` (voulge_01, voulge_02, voulge_03)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `eb5ab4300e7a3ceaf29353211d9581652f94ff9b1fa0c8a7fbba53474cbd455a`<br>Diffuse: `f3eb56c38a98960e75d00dab2e5c03f643eb99fa3ca7260fe7aef43576705f0a`<br>Attachment: `9acf5e8f3f5c0d47de9a0011d3f29ae042b16f00b5bd77ec95d053ab6c6a34f2`<br>Normal: `aa8eee996ddff023f01070e168cc06d9cb03bcc4ed26807e5c7cf16f351a5938` |
 | **出處** | `bellum_crucis@7.0`/e_urban_militia(`slave`) |
 | **皮膚路徑** | `unit_models/_units/csur/textures/figure_diff_ribelli.texture` |
-| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+2), `helm`: helm_01, `interno`: interno, `laccio`: laccio, `collo`: collo_01 (+1) |
+| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+2), `helm`: helm_01, `interno`: interno, `collo`: collo_01 (+1) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (voulge_01, voulge_02, voulge_03)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`laccio` (laccio), `primaryactive0` (voulge_01, voulge_02, voulge_03)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
 
 ---
 
@@ -107,8 +107,8 @@
 | **精準資產 SHA256** | Mesh: `eb5ab4300e7a3ceaf29353211d9581652f94ff9b1fa0c8a7fbba53474cbd455a`<br>Diffuse: `7127143571137fb72dca6127022ba1db1a4316b05af7413a7f9d28c266d50ab2`<br>Attachment: `9acf5e8f3f5c0d47de9a0011d3f29ae042b16f00b5bd77ec95d053ab6c6a34f2`<br>Normal: `aa8eee996ddff023f01070e168cc06d9cb03bcc4ed26807e5c7cf16f351a5938` |
 | **出處** | `bellum_crucis@7.0`/e_urban_militia(`spain`) |
 | **皮膚路徑** | `unit_models/_units/csur/textures/figure_diff_spagna.texture` |
-| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+2), `helm`: helm_01, `interno`: interno, `laccio`: laccio, `collo`: collo_01 (+1) |
+| **素體子網格** | `body`: L_mail_body_01 (+2), `legs`: legs_01 (+3), `hands`: hands_01, `occhio_l`: occhio_l, `occhio_r`: occhio_r, `head`: head_01 (+2), `helm`: helm_01, `interno`: interno, `collo`: collo_01 (+1) |
 | **動作清單** | `MTW2_2H_Axe` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 181 項)<br>`MTW2_2H_Axe_primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (voulge_01, voulge_02, voulge_03)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`laccio` (laccio), `primaryactive0` (voulge_01, voulge_02, voulge_03)<br>配件貼圖：`unit_models/_Units/CSUR/textures/attachement_diff.texture` |
 
 ---

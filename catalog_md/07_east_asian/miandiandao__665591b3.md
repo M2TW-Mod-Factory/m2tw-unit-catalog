@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `665591b3d63f6cc17f4ec2699bb20847c68eec326b6f81567df75723dac7e8b6`<br>Diffuse: `496c507ade50957e6844e4383ce75009ceb30904b9f64e4309a7a1dbae585502`<br>Attachment: `cde1387144be4c2b3baf730ae91925957f72ff0dc6c371c499e7316845f3468a`<br>Normal: `e60884a8c1a43def2359c33924dea6a9af2daa82388eebc25edc6bc6a4432507` |
 | **出處** | `hansoul_totalwar@1.0`/miandiandao(`merc`), `hansoul_totalwar@1.0`/miandiandao(`slave`) |
 | **皮膚路徑** | `unit_models/qing/textures/miandian.texture` |
-| **素體子網格** | `lacci`: Lacci, `head`: face_03 (+5), `foot`: foot_01, `body`: body3, `plane`: Plane_01, `ling`: ling_01, `helmet`: turbin_04 (+1) |
+| **素體子網格** | `head`: face_03 (+5), `foot`: foot_01, `body`: body3, `plane`: Plane_01, `ling`: ling_01, `helmet`: turbin_04 (+1) |
 | **動作清單** | `MTW2_Fast_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_02), `shield0` (coneshield_02)<br>配件貼圖：`unit_models/qing/textures/dalibubingwuqi.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sablia_02), `lacci` (Lacci), `shield0` (coneshield_02)<br>配件貼圖：`unit_models/qing/textures/dalibubingwuqi.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `a2edbd1499d81a9feefe226c03f56b09ffdae1f3a4f692bc0e256bd77e135428`<br>Diffuse: `81a1053c6510603be033397517289fe420e03a46c5cbabb3ef622fc17829a3d2`<br>Attachment: `e030b8a8c82ace6813821e786c1aacc7223bde4bcb7ce6a14497c0ddcaff7f56`<br>Normal: `57077ee5b056bc1104be32e1cbeebab1861f9202b3d688c2f24b2456d1db4b38` |
 | **出處** | `thera@4.0`/roman_medieval_rbodyguard(`byzantium`), `thera@4.0`/roman_medieval_rbodyguard(`slave`), `thera@4.0`/roman_medieval_rbodyguard(`svea`), `thera@4.0`/roman_medieval_rbodyguard(`venice`) |
 | **皮膚路徑** | `unit_models/_units/roman/textures/roman_medieval_cataphract.texture` |
-| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `segata`: Segata_01, `arm bres`: Arm Bres_01, `sidearm`: Sidearm_01, `flaps`: Flaps_01 |
+| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `segata`: Segata_01, `arm bres`: Arm Bres_01, `flaps`: Flaps_01 |
 | **動作清單** | `MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (Scabbard_01), `cloack` (Cloack_01), `leg shields` (Leg Shields_01), `primaryactive0` (Legionary Sword_01), `shield0` (Legionary Kite Shield_01)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legio_cav_equipment.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sidearm` (Sidearm_01), `scabbard` (Scabbard_01), `cloack` (Cloack_01), `leg shields` (Leg Shields_01), `primaryactive0` (Legionary Sword_01), `shield0` (Legionary Kite Shield_01)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legio_cav_equipment.texture` |
 
 ---

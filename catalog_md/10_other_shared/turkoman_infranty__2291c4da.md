@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `2291c4da8a102902e87ae0854747594b698ec5d7682ea8ba301cb5d52094547d`<br>Diffuse: `717bd78177a9642ecd0fa54c2fb0fe91a9def3d8d518ef963772247678b7143f`<br>Attachment: `717bd78177a9642ecd0fa54c2fb0fe91a9def3d8d518ef963772247678b7143f`<br>Normal: `599b0a9b20536defce96e5e8c0b940399ce6a7111b4e8a95d4d2692cdcfd10d8` |
 | **出處** | `bellum_crucis@7.0`/turkoman_infranty(`merc`) |
 | **皮膚路徑** | `unit_models/atabeg/textures/turcomanni.texture` |
-| **素體子網格** | `helmet`: elmo_1 (+3), `faccia`: faccia1 (+1), `eyer`: eyeR, `eyel`: eyeL, `capelli`: capelli_01, `collo`: collo, `body`: padded_body_01 (+2), `hand`: hands_01, `legs`: legs_01, `lacci`: Lacci, `accessorio`: accessorio_01, `borraccia`: borraccia_01 |
+| **素體子網格** | `helmet`: elmo_1 (+3), `faccia`: faccia1 (+1), `eyer`: eyeR, `eyel`: eyeL, `capelli`: capelli_01, `collo`: collo, `body`: padded_body_01 (+2), `hand`: hands_01, `legs`: legs_01, `accessorio`: accessorio_01, `borraccia`: borraccia_01 |
 | **動作清單** | `MTW2_Fast_Mace` (`default`, `run`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (ascia_1, ascia_2), `shield0` (oval_1, oval_2, oval_3, arab round fancy_01, arab round fancy_02, arab round fancy_03, arab round fancy_04)<br>配件貼圖：`unit_models/atabeg/textures/turcomanni.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (ascia_1, ascia_2), `lacci` (Lacci), `shield0` (oval_1, oval_2, oval_3, arab round fancy_01, arab round fancy_02, arab round fancy_03, arab round fancy_04)<br>配件貼圖：`unit_models/atabeg/textures/turcomanni.texture` |
 
 ---

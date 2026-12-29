@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `35c5ba671ac7b9b83d41e12cf2a5f1efbb4179f9228dffd0ae24205261813cf6`<br>Diffuse: `83ae78c3a57908429d90148059a25b23caca3e18e869cf16ab1c9c413febfde6`<br>Attachment: `0307ea1bdc5950a4591d595cb16874b0891801dbedf778aad0dd27f702d599aa`<br>Normal: `ca44ea9050d66d0de87e5baa305f53a6da832bd99148c6f35487b4c754d58e11` |
 | **出處** | `bellum_crucis@7.0`/caval_antioch_inf(`merc`), `bellum_crucis@7.0`/caval_antioch_inf(`normans`) |
 | **皮膚路徑** | `unit_models/crociati/textures/tuniche_antioch_diff.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `legs`: legs_01 (+1), `lacci`: Lacci, `head_protection`: head_protection_01 (+1), `mantello`: mantello1 (+1), `helmet`: Helmet1 (+2), `pugnal`: Pugnal1, `body`: Body1 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
+| **素體子網格** | `hands`: hands_01 (+1), `legs`: legs_01 (+1), `head_protection`: head_protection_01 (+1), `mantello`: mantello1 (+1), `helmet`: Helmet1 (+2), `pugnal`: Pugnal1, `body`: Body1 (+2), `head`: head_01 (+2), `occhio_l`: occhio_l, `occhio_r`: occhio_r |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`swordcov` (swordcov1, swordcov2), `shield0` (hosp_shield1, hosp_shield2, hosp_shield3, hosp_shield4), `primaryactive0` (sword1, sword2, sword3)<br>配件貼圖：`unit_models/AttachmentSets/Scudi_crociatiD_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `swordcov` (swordcov1, swordcov2), `shield0` (hosp_shield1, hosp_shield2, hosp_shield3, hosp_shield4), `primaryactive0` (sword1, sword2, sword3)<br>配件貼圖：`unit_models/AttachmentSets/Scudi_crociatiD_diff.texture` |
 
 ---

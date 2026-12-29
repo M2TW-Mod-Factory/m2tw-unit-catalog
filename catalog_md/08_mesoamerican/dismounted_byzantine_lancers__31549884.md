@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `31549884d4445af74e28f9aa21a6570447deb96422beefd41e6c84860aa139ea`<br>Diffuse: `83bc2d6a2e110096ae95c3c9e0fb56c411741e78d97cdcebb8ace2247f4d2b24`<br>Attachment: `8f11b498841a0713c2e386f67354fa0a45cee78bd00fc1548d2950990fae51d1`<br>Normal: `467ab7be88a6306590d33935bc886232c8b78e2ff729d1d55ff4b82900a30727` |
 | **出處** | `bellum_crucis@7.0`/dismounted_byzantine_lancers(`aztecs`) |
 | **皮膚路徑** | `unit_models/bizantini/textures/1mtw2_es_greek_georgians.texture` |
-| **素體子網格** | `hands`: Hands01 (+1), `legs`: Legs_06 (+1), `body`: Body_04 (+2), `helmet`: helm_02 (+3), `lacci`: Lacci, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia, `barba`: barba_01 (+1), `ciao`: ciao_01 (+1) |
+| **素體子網格** | `hands`: Hands01 (+1), `legs`: Legs_06 (+1), `body`: Body_04 (+2), `helmet`: helm_02 (+3), `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia, `barba`: barba_01 (+1), `ciao`: ciao_01 (+1) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 174 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (TRIshield_01, TRIshield_02, TRIshield_03, TRIshield_04, TRIshield_05, TRIshield_06), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Greek_byzantium_diff.texture`, `unit_models/AttachmentSets/Final Greek_georgians_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (TRIshield_01, TRIshield_02, TRIshield_03, TRIshield_04, TRIshield_05, TRIshield_06), `lacci` (Lacci), `primaryactive0` (long spear_41)<br>配件貼圖：`unit_models/AttachmentSets/Final Greek_byzantium_diff.texture`, `unit_models/AttachmentSets/Final Greek_georgians_diff.texture` |
 
 ---

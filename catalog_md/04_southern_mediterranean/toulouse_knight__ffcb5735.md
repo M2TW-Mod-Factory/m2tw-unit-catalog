@@ -20,8 +20,8 @@
 | **精準資產 SHA256** | Mesh: `ffcb5735ae611eb12f261f790f65eb0a61ade60b2d6854f20c318132da674f6b`<br>Diffuse: `7745e1bdb2e1174ddee0b0c04789423a80bc55ced1e6748a002a238b355ede30`<br>Attachment: `e71d96778a076dd30bff028d49460effbb73d7001235ece2746a03d9ee19fe24`<br>Normal: `56fb0510c3e4ebbb02488589116b60362d35454f20131b21962981b09c85213e` |
 | **出處** | `rocss_m2ex@1.00`/toulouse_knight(`france`), `rocss_m2ex@1.00`/toulouse_knight(`merc`), `rocss_m2ex@1.00`/toulouse_knight(`slave`), `rocss_uno@1.0`/toulouse_knight(`france`), `rocss_uno@1.0`/toulouse_knight(`merc`), `rocss_uno@1.0`/toulouse_knight(`slave`) |
 | **皮膚路徑** | `unit_models/_units/rocm/textures/tolouse_guard_diff.texture` |
-| **素體子網格** | `legs`: legs 1, `body`: Body_01 (+1), `hands`: hands_02, `kite`: shild_01 (+2), `head`: head 3, `helm`: Helm_01 (+4) |
+| **素體子網格** | `legs`: legs 1, `body`: Body_01 (+1), `hands`: hands_02, `head`: head 3, `helm`: Helm_01 (+4) |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 77 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (Sword_01, Sword_02, Sword_03), `primaryactive0` (lance_01, lance_02, lance_03)<br>配件貼圖：`unit_models/_Units/rocm/textures/toulouse_knight_early_att.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`kite` (shild_01, shild_02, shild_03), `secondaryactive0` (Sword_01, Sword_02, Sword_03), `primaryactive0` (lance_01, lance_02, lance_03)<br>配件貼圖：`unit_models/_Units/rocm/textures/toulouse_knight_early_att.texture` |
 
 ---

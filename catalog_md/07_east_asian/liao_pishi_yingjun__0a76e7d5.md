@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `0a76e7d52e88500eedc7c4fcdd74fbfc972012bf780d47763afba329c5295c41`<br>Diffuse: `5088eb37ef6215bbbdbe63695d4bf300777c25b5395434cd4ff87b5e44ba7dca`<br>Attachment: `484281704f9b7ae525e80b29c5da1ad51e8076d7f99f581767675a32139bf982`<br>Normal: `4a6d41f4fc9d4e6174a9039248b133a25061cd5edec8d4fcd503ddb0880d1b65` |
 | **出處** | `rise_of_tang@1.0`/liao_pishi_yingjun(`Japan`), `rise_of_tang@1.0`/liao_pishi_yingjun(`Jin`), `rise_of_tang@1.0`/liao_pishi_yingjun(`Qi`), `rise_of_tang@1.0`/liao_pishi_yingjun(`Song`), `rise_of_tang@1.0`/liao_pishi_yingjun(`Tibet`), `rise_of_tang@1.0`/liao_pishi_yingjun(`XiLiao`) ...（共 32 處） |
 | **皮膚路徑** | `unit_models/_units/liao/textures/gongzhangqinjun.texture` |
-| **素體子網格** | `shenti`: shenti (+3), `limbs`: limbs, `head`: head_4 (+3), `madeng`: madeng_01, `toukui`: toukui, `pijian`: pijian (+2), `foot`: foot_01 (+1) |
+| **素體子網格** | `shenti`: shenti (+3), `limbs`: limbs, `head`: head_4 (+3), `toukui`: toukui, `pijian`: pijian (+2), `foot`: foot_01 (+1) |
 | **動作清單** | `MTW2_HR_Spear` (`attack_mid_centre_1`, `celebrate_1`, `celebrate_2`, `charge`, `charge_attack`, `charge_to_ready`, `default`, `die_backward_1` 等 81 項)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_HR_spear_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (changqiang1), `secondaryactive0` (tiebian1)<br>配件貼圖：`unit_models/_Units/liao/textures/gongzhangqinjun2.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`madeng` (madeng_01), `primaryactive0` (changqiang1), `secondaryactive0` (tiebian1)<br>配件貼圖：`unit_models/_Units/liao/textures/gongzhangqinjun2.texture` |
 
 ---

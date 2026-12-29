@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `f6b042b9269c045e560ea98a2581c62e28ce614f9d3d87b9dea70d9d216bfb0b`<br>Diffuse: `7ac2608c0046efc9c71d2ab58e33a6c15cc45ade60342c28d9272f3300613408`<br>Attachment: `e030b8a8c82ace6813821e786c1aacc7223bde4bcb7ce6a14497c0ddcaff7f56`<br>Normal: `2dc18648101dfe6de0f02f4c119a655c6e64f84857764fb389ef5993f95bd193` |
 | **出處** | `thera@4.0`/greek_ballista_crew(`byzantium`) |
 | **皮膚路徑** | `unit_models/_units/roman/textures/roman_medieval_sagittarii.texture` |
-| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `hat`: Hat_01, `chain_mail_pads`: Chain_Mail_Pads_01, `sidearm`: Sidearm_01 |
+| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `hat`: Hat_01, `chain_mail_pads`: Chain_Mail_Pads_01 |
 | **動作清單** | `MTW2_Ballista` (`crew_left`, `crew_left_stoke_1`, `crew_left_stoke_2`, `crew_left_stoke_3cycle`, `crew_left_to_crew_stand`, `crew_rear`, `crew_rear_fire_commence`, `crew_rear_fire_idle` 等 17 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Legionary Sword_01), `ballista arrow0` (ballista arrow_86)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legio_cav_equipment.texture`, `unit_models/_units/roman/attachmentsets/senat_legio_cav_equipment.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sidearm` (Sidearm_01), `primaryactive0` (Legionary Sword_01), `ballista arrow0` (ballista arrow_86)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legio_cav_equipment.texture`, `unit_models/_units/roman/attachmentsets/senat_legio_cav_equipment.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `f6b042b9269c045e560ea98a2581c62e28ce614f9d3d87b9dea70d9d216bfb0b`<br>Diffuse: `a33636f832d0e48f607be646f1fa47ec92c16bad1fb72dde157675c1e06754ca`<br>Attachment: `64be8b54f64d80876c91184d53e05ee60d99fbf12aba8415d3f2f3cc728fa3b7`<br>Normal: `2dc18648101dfe6de0f02f4c119a655c6e64f84857764fb389ef5993f95bd193` |
 | **出處** | `thera@4.0`/greek_ballista_crew(`slave`), `thera@4.0`/greek_ballista_crew(`venice`) |
 | **皮膚路徑** | `unit_models/_units/roman/textures/slave_medieval_sagittarii.texture` |
-| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `hat`: Hat_01, `chain_mail_pads`: Chain_Mail_Pads_01, `sidearm`: Sidearm_01 |
+| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `legs`: Legs_01, `boots`: Boots_01, `hat`: Hat_01, `chain_mail_pads`: Chain_Mail_Pads_01 |
 | **動作清單** | `MTW2_Ballista` (`crew_left`, `crew_left_stoke_1`, `crew_left_stoke_2`, `crew_left_stoke_3cycle`, `crew_left_to_crew_stand`, `crew_rear`, `crew_rear_fire_commence`, `crew_rear_fire_idle` 等 17 項)<br>`MTW2_Knife_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (Legionary Sword_01), `ballista arrow0` (ballista arrow_86)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legio_cav_equipment.texture`, `unit_models/_units/roman/attachmentsets/senat_legio_cav_equipment.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sidearm` (Sidearm_01), `primaryactive0` (Legionary Sword_01), `ballista arrow0` (ballista arrow_86)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legio_cav_equipment.texture`, `unit_models/_units/roman/attachmentsets/senat_legio_cav_equipment.texture` |
 
 ---

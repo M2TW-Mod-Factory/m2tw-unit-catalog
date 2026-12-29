@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `50b657ceab49a78633d32bcd3db6aa0ecd5ff77a2ee1e1e795de963025bdb0a5`<br>Diffuse: `f6130a70eb70faa72e8bb317a95b05bd1b2409487aa790380be06a924fabfc1f`<br>Attachment: `6a1f8d73093b484f35f1c98acb108a32bde47f3d5806efa3eafdb32698252fdf`<br>Normal: `3dae088f5d2b7ec78c301784bb5e193f6f6544d5c3230caa1f8d81cc11d6b97c` |
 | **出處** | `roc_lma_ix@1.0`/dismounted_bulgarian_retainers(`kievan_rus`), `roc_lma_ix@1.0`/dismounted_bulgarian_retainers(`russia`), `roc_lma_ix@1.0`/dismounted_bulgarian_retainers(`slave`), `rocss_uno@1.0`/dismounted_bulgarian_retainers(`kievan_rus`), `rocss_uno@1.0`/dismounted_bulgarian_retainers(`russia`), `rocss_uno@1.0`/dismounted_bulgarian_retainers(`slave`) |
 | **皮膚路徑** | `unit_models/_units/bulgaria/textures/bul_guardsmen.texture` |
-| **素體子網格** | `body`: body_01 (+12), `legs`: leg_01 (+1), `hands`: hands1 (+1), `belt`: belt1 (+1), `helmet`: bascinet1 (+8), `coif`: coif2, `face`: face6 (+5), `madeng`: madeng1, `md`: md1, `kemer`: kemer1 |
+| **素體子網格** | `body`: body_01 (+12), `legs`: leg_01 (+1), `hands`: hands1 (+1), `belt`: belt1 (+1), `helmet`: bascinet1 (+8), `coif`: coif2, `face`: face6 (+5), `md`: md1, `kemer`: kemer1 |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Slow_Mace` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Mace_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_byz01, teardrop_03, teardrop_06, Heater_byz02, Heater_byz03, heater1, heater2, heater3, teardrop_10, teardrop_12, teardrop_13, teardrop_11), `primaryactive0` (mace primary_01, mace primary_02, mace primary_03, mace primary_04)<br>配件貼圖：`unit_models/_Units/Bulgaria/attachments/bul_guardsmen_ats.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (Heater_byz01, teardrop_03, teardrop_06, Heater_byz02, Heater_byz03, heater1, heater2, heater3, teardrop_10, teardrop_12, teardrop_13, teardrop_11), `primaryactive0` (mace primary_01, mace primary_02, mace primary_03, mace primary_04), `madeng` (madeng1)<br>配件貼圖：`unit_models/_Units/Bulgaria/attachments/bul_guardsmen_ats.texture` |
 
 ---

@@ -23,8 +23,8 @@
 | **精準資產 SHA256** | Mesh: `b490121ae6447116c2233d8ce047306add2f6bb26163ccd45994df7c6e9afbd0`<br>Diffuse: `4c31aa4637ce1e0ade6033c1e695cdcf95c41a5820aaa8a0e5558ad6f030d2e2`<br>Attachment: `aee7cd96aca4a603124941d21407448611287b9aca5edee37c39e031874bae58`<br>Normal: `467ab7be88a6306590d33935bc886232c8b78e2ff729d1d55ff4b82900a30727` |
 | **出處** | `bellum_crucis@7.0`/byzantine_infantrybc(`byzantium`), `bellum_crucis@7.0`/byzantine_infantrybc_ug1(`byzantium`) |
 | **皮膚路徑** | `unit_models/bizantini/textures/1mtw2_es_greek_byzantium.texture` |
-| **素體子網格** | `hands`: Hands01 (+1), `legs`: Legs_06 (+1), `body`: Body_04 (+2), `helmet`: helm_02 (+3), `lacci`: Lacci, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia, `barba`: barba_01 (+1), `ciao`: ciao_01 (+1) |
+| **素體子網格** | `hands`: Hands01 (+1), `legs`: Legs_06 (+1), `body`: Body_04 (+2), `helmet`: helm_02 (+3), `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia, `barba`: barba_01 (+1), `ciao`: ciao_01 (+1) |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (TRIshield_01, TRIshield_02, TRIshield_03, TRIshield_04, TRIshield_05, TRIshield_06), `primaryactive0` (scimitar primary_11, scimitar primary_12, scimitar primary_13)<br>配件貼圖：`unit_models/AttachmentSets/Final Greek_byzantium_diff.texture`, `unit_models/AttachmentSets/Final Greek_georgians_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`shield0` (TRIshield_01, TRIshield_02, TRIshield_03, TRIshield_04, TRIshield_05, TRIshield_06), `primaryactive0` (scimitar primary_11, scimitar primary_12, scimitar primary_13), `lacci` (Lacci)<br>配件貼圖：`unit_models/AttachmentSets/Final Greek_byzantium_diff.texture`, `unit_models/AttachmentSets/Final Greek_georgians_diff.texture` |
 
 ---

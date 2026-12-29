@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `50597081b9fe75095c8046f1ddeb2f9c0d36d101a0eca77b28f5c84be25bf163`<br>Diffuse: `90479b8c5c5b2953fff0e2ad876016c9a19a7dcbdd2858240fd1855645a08dc2`<br>Attachment: `748ac3f61fbc0e01693722120c87a455a7d55cf6453863c5ae1179eca2dee3a6`<br>Normal: `e3942c5f0e82f308ca76b97403f30a1c2d8b688f7af3f72f255a2d912f5cc9c5` |
 | **出處** | `bellum_crucis@7.0`/iberic_militia(`portugal`) |
 | **皮膚路徑** | `unit_models/aragona/textures/en_iberian_padded_portugal.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `body`: Padded_body_01 (+2), `lacci`: Lacci, `mantello`: Cloaked_Body_02, `helmet`: early_helmet_01 (+1), `collo`: collo, `capelli`: capelli, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba |
+| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `body`: Padded_body_01 (+2), `mantello`: Cloaked_Body_02, `helmet`: early_helmet_01 (+1), `collo`: collo, `capelli`: capelli, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1), `primaryactive1` (sword primary_6, sword primary_7), `shield0` (roundshield_01, roundshield_02, roundshield_03, roundshield_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `primaryactive0` (sword primary_0, sword primary_1), `primaryactive1` (sword primary_6, sword primary_7), `shield0` (roundshield_01, roundshield_02, roundshield_03, roundshield_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `50597081b9fe75095c8046f1ddeb2f9c0d36d101a0eca77b28f5c84be25bf163`<br>Diffuse: `87f449636a892cef267651bfeccb44f022c132650cb67ab9da530bc521c1998f`<br>Attachment: `a819f675e64c463382c1201db612e90fada500ae9c5af020b4971836a6cd0d5c`<br>Normal: `e3942c5f0e82f308ca76b97403f30a1c2d8b688f7af3f72f255a2d912f5cc9c5` |
 | **出處** | `bellum_crucis@7.0`/iberic_militia(`spain`) |
 | **皮膚路徑** | `unit_models/aragona/textures/en_iberian_padded_spain.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `body`: Padded_body_01 (+2), `lacci`: Lacci, `mantello`: Cloaked_Body_02, `helmet`: early_helmet_01 (+1), `collo`: collo, `capelli`: capelli, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba |
+| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_01 (+3), `arms`: Arms_01 (+3), `body`: Padded_body_01 (+2), `mantello`: Cloaked_Body_02, `helmet`: early_helmet_01 (+1), `collo`: collo, `capelli`: capelli, `eyel_lo`: eyeL_lo, `eyer_lo`: eyeR_lo, `skin_lo`: skin_lo_01, `barba`: barba |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 34 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_0, sword primary_1), `primaryactive1` (sword primary_6, sword primary_7), `shield0` (roundshield_01, roundshield_02, roundshield_03, roundshield_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`lacci` (Lacci), `primaryactive0` (sword primary_0, sword primary_1), `primaryactive1` (sword primary_6, sword primary_7), `shield0` (roundshield_01, roundshield_02, roundshield_03, roundshield_04)<br>配件貼圖：`unit_models/AttachmentSets/Final Iberian_spain_diff.texture`, `unit_models/AttachmentSets/Final Iberian_portugal_diff.texture` |
 
 ---

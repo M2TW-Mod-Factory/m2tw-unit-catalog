@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `09ad6e10b33a4970c664a853f5b78061784047e7cae0cd7eb90547a2c8d86c3c`<br>Diffuse: `9c1101ebb78b7e6e094c8a19cb9257c0d043f3dbf1c6bccf36a9e2a97236bf53`<br>Attachment: `0c2ade438c616b529550bc9fd27037c0e8b39c92f914f5a2beb5fff4c662350f`<br>Normal: `75bd1ec71604a3829ba066b65e2119046e63ca6e4d6936827365b55cfd810661` |
 | **出處** | `bellum_crucis@7.0`/isl_ha_cav(`egypt`) |
 | **皮膚路徑** | `unit_models/muslims/textures/islamic_peasant_egypt.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_02 (+2), `body`: Body 08 (+2), `helmet`: hat_02 (+2), `ciao`: Ciao _02 (+1), `lacci`: Lacci, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01 |
+| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_02 (+2), `body`: Body 08 (+2), `helmet`: hat_02 (+2), `ciao`: Ciao _02 (+1), `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Spear_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_5, composite bow_6, composite bow_7), `equipment0` (side quiver_37, side quiver_38), `secondaryactive0` (long spear_39), `shieldactive0` (spear_40)<br>配件貼圖：`unit_models/AttachmentSets/final islamic_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_5, composite bow_6, composite bow_7), `equipment0` (side quiver_37, side quiver_38), `secondaryactive0` (long spear_39), `shieldactive0` (spear_40), `lacci` (Lacci)<br>配件貼圖：`unit_models/AttachmentSets/final islamic_slave_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `09ad6e10b33a4970c664a853f5b78061784047e7cae0cd7eb90547a2c8d86c3c`<br>Diffuse: `33c5865e2ece0fbb90ff9d2a8304185c8b305445080e2c4c81b9bc9e8e36a300`<br>Attachment: `0c2ade438c616b529550bc9fd27037c0e8b39c92f914f5a2beb5fff4c662350f`<br>Normal: `75bd1ec71604a3829ba066b65e2119046e63ca6e4d6936827365b55cfd810661` |
 | **出處** | `bellum_crucis@7.0`/isl_ha_cav(`moors`) |
 | **皮膚路徑** | `unit_models/muslims/textures/islamic_peasant_moors.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_02 (+2), `body`: Body 08 (+2), `helmet`: hat_02 (+2), `ciao`: Ciao _02 (+1), `lacci`: Lacci, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01 |
+| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_02 (+2), `body`: Body 08 (+2), `helmet`: hat_02 (+2), `ciao`: Ciao _02 (+1), `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Spear_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_5, composite bow_6, composite bow_7), `equipment0` (side quiver_37, side quiver_38), `secondaryactive0` (long spear_39), `shieldactive0` (spear_40)<br>配件貼圖：`unit_models/AttachmentSets/final islamic_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_5, composite bow_6, composite bow_7), `equipment0` (side quiver_37, side quiver_38), `secondaryactive0` (long spear_39), `shieldactive0` (spear_40), `lacci` (Lacci)<br>配件貼圖：`unit_models/AttachmentSets/final islamic_slave_diff.texture` |
 
 ---
 
@@ -65,8 +65,8 @@
 | **精準資產 SHA256** | Mesh: `09ad6e10b33a4970c664a853f5b78061784047e7cae0cd7eb90547a2c8d86c3c`<br>Diffuse: `72af39712330725b87c2cf7957f5fc9df98a50ddbb35d2da625e443f4c1bd951`<br>Attachment: `0c2ade438c616b529550bc9fd27037c0e8b39c92f914f5a2beb5fff4c662350f`<br>Normal: `75bd1ec71604a3829ba066b65e2119046e63ca6e4d6936827365b55cfd810661` |
 | **出處** | `bellum_crucis@7.0`/isl_ha_cav(`turks`) |
 | **皮膚路徑** | `unit_models/muslims/textures/islamic_peasant_turks.texture` |
-| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_02 (+2), `body`: Body 08 (+2), `helmet`: hat_02 (+2), `ciao`: Ciao _02 (+1), `lacci`: Lacci, `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01 |
+| **素體子網格** | `hands`: hands_01 (+1), `legs`: Legs_02 (+2), `body`: Body 08 (+2), `helmet`: hat_02 (+2), `ciao`: Ciao _02 (+1), `collo`: collo, `eyel`: eyeL, `eyer`: eyeR, `faccia`: faccia1 (+1), `barba`: barba_01 |
 | **動作清單** | `MTW2_HR_Bow` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `celebrate_1`, `celebrate_2`, `default`, `die_backward_1`, `die_backward_2` 等 59 項)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_HR_Bow_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `default`, `stand_a_idle`)<br>`MTW2_Spear_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_5, composite bow_6, composite bow_7), `equipment0` (side quiver_37, side quiver_38), `secondaryactive0` (long spear_39), `shieldactive0` (spear_40)<br>配件貼圖：`unit_models/AttachmentSets/final islamic_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (composite bow_5, composite bow_6, composite bow_7), `equipment0` (side quiver_37, side quiver_38), `secondaryactive0` (long spear_39), `shieldactive0` (spear_40), `lacci` (Lacci)<br>配件貼圖：`unit_models/AttachmentSets/final islamic_slave_diff.texture` |
 
 ---

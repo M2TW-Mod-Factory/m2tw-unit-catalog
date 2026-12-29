@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `62975a050acae9e5766f2eb46ee12136f0dca80a3e5eaa0c5d6b03dc4a64dfdf`<br>Diffuse: `2c1cfb73368e22c199d0a5546b0c750192fbab6ab93cb8327a6df8b6a2af3bc9`<br>Attachment: `0d2805c149969d1e84307736dcb06db8e511db90b1672928cd1f06eb955e9e12`<br>Normal: `c4531efd4a15c342f0ea6a1a318c5e16189d855488e6d2218b3d6760e42a475e` |
 | **出處** | `thera@4.0`/roman_centurion(`byzantium`), `thera@4.0`/roman_centurion(`hungary`), `thera@4.0`/roman_centurion(`merc`) |
 | **皮膚路徑** | `unit_models/_units/roman/textures/roman_medieval_centurion.texture` |
-| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `hands`: Hands_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `segata`: Segata_01, `sidearm`: Sidearm_01, `flaps`: Flaps_01 |
+| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `hands`: Hands_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `segata`: Segata_01, `flaps`: Flaps_01 |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (Scabbard_01), `primaryactive0` (Legionary Sword_01)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legionary_equipment.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sidearm` (Sidearm_01), `scabbard` (Scabbard_01), `primaryactive0` (Legionary Sword_01)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legionary_equipment.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `62975a050acae9e5766f2eb46ee12136f0dca80a3e5eaa0c5d6b03dc4a64dfdf`<br>Diffuse: `98c404c736e6ef27879601791eb5bcadce10ea636bf3b956678bbd10cb54335d`<br>Attachment: `0d2805c149969d1e84307736dcb06db8e511db90b1672928cd1f06eb955e9e12`<br>Normal: `c4531efd4a15c342f0ea6a1a318c5e16189d855488e6d2218b3d6760e42a475e` |
 | **出處** | `thera@4.0`/roman_centurion(`slave`), `thera@4.0`/roman_centurion(`svea`) |
 | **皮膚路徑** | `unit_models/_units/roman/textures/slave_medieval_centurion.texture` |
-| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `hands`: Hands_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `segata`: Segata_01, `sidearm`: Sidearm_01, `flaps`: Flaps_01 |
+| **素體子網格** | `head`: Head_01 (+3), `body`: Body_01, `arms`: Arms_01, `hands`: Hands_01, `legs`: Legs_01, `boots`: Boots_01, `helmet`: Helmet_01, `segata`: Segata_01, `flaps`: Flaps_01 |
 | **動作清單** | `MTW2_Swordsman` (`charge_jump_attack`, `default`, `eager_attack_centre_hi_a_punch_fail`, `eager_attack_centre_hi_a_punch_success`, `eager_attack_centre_hi_c_slashrl_fail`, `eager_attack_centre_hi_c_slashrl_success`, `eager_attack_centre_hi_c_stab_fail`, `eager_attack_centre_hi_c_stab_success` 等 30 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (Scabbard_01), `primaryactive0` (Legionary Sword_01)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legionary_equipment.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sidearm` (Sidearm_01), `scabbard` (Scabbard_01), `primaryactive0` (Legionary Sword_01)<br>配件貼圖：`unit_models/_units/roman/attachmentsets/roman_legionary_equipment.texture` |
 
 ---

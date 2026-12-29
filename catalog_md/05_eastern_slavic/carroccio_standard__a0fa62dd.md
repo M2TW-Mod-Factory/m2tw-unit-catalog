@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `a0fa62dd893ab079c956fd936420ae22853a387848d5961ffef07af22fc9164e`<br>Diffuse: `8c86dd92a3c531b2ce0c62fa8d075fb08752195e44901ea88eb3c3cb05b24c50`<br>Attachment: `b76e7953bd6dad03e833ab73652f5e42cc38578de5dfe7413b286b027293957a`<br>Normal: `9793b1d8e93aa3ebe1ed120aefb924102bb3d940328dad27d8f8de61682ae9ee` |
 | **出處** | `sship@0.99b3`/carroccio_standard(`pisa`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ka_kmail_kmail_pisa.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `body`: body_01 (+2), `sangle`: sangle_01 (+1), `belt`: belt_01, `helmet`: cap_01 (+5) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `body`: body_01 (+2), `belt`: belt_01, `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (scabbard_01, scabbard_02), `shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05), `primaryactive0` (spear_01, spear_02, spear_03, spear_04)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_pisa.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_venice.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_slave.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sangle` (sangle_01, sangle_02), `scabbard` (scabbard_01, scabbard_02), `shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05), `primaryactive0` (spear_01, spear_02, spear_03, spear_04)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_pisa.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_venice.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_slave.texture` |
 
 ---
 
@@ -44,8 +44,8 @@
 | **精準資產 SHA256** | Mesh: `a0fa62dd893ab079c956fd936420ae22853a387848d5961ffef07af22fc9164e`<br>Diffuse: `3102733db212cf8822ac770e07905cc7d89442590cbe61ecaf38143843ca10f9`<br>Attachment: `7fa105cf6fdcb0e0148025933aafbe2b31670c754fe63be3f2931f1a4d36a548`<br>Normal: `9793b1d8e93aa3ebe1ed120aefb924102bb3d940328dad27d8f8de61682ae9ee` |
 | **出處** | `sship@0.99b3`/carroccio_standard(`slave`) |
 | **皮膚路徑** | `unit_models/sandy_units/en_lmail_hmail/textures/ka_kmail_kmail_rebels.texture` |
-| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `body`: body_01 (+2), `sangle`: sangle_01 (+1), `belt`: belt_01, `helmet`: cap_01 (+5) |
+| **素體子網格** | `face`: face_01 (+4), `hands`: hands_01 (+1), `legs`: legs_01 (+3), `body`: body_01 (+2), `belt`: belt_01, `helmet`: cap_01 (+5) |
 | **動作清單** | `MTW2_Spear` (`advance`, `advance_to_combat_jog`, `advance_to_ready`, `carry_stand`, `carry_stand_to_carry_walk`, `carry_stand_to_crew_stand`, `carry_walk`, `carry_walk_to_carry_stand` 等 172 項)<br>`MTW2_Spear_primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`scabbard` (scabbard_01, scabbard_02), `shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05), `primaryactive0` (spear_01, spear_02, spear_03, spear_04)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_pisa.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_venice.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_slave.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`sangle` (sangle_01, sangle_02), `scabbard` (scabbard_01, scabbard_02), `shield0` (kite_shield_01, kite_shield_02, kite_shield_03, kite_shield_04, kite_shield_05), `primaryactive0` (spear_01, spear_02, spear_03, spear_04)<br>配件貼圖：`unit_models/sandy_units/AttachmentSets/gs_attachments_pisa.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_venice.texture`, `unit_models/sandy_units/AttachmentSets/gs_attachments_slave.texture` |
 
 ---

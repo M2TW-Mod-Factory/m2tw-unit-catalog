@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `f43ffa7c82371a20c6db1701328b8f345753949edeb70783cb22a50caf0c5954`<br>Diffuse: `3be788fa57f75363657620d45a2c55fa33fbf7667291ce16384b8686ac929fec`<br>Attachment: `eeb78a9129301a934106d053889b2061e60a26fdde92261394e50fd939bf725e`<br>Normal: `fa85e9a40d7850d2534bc5d1c54567303118671357e34e31a91d2955ce8766ee` |
 | **出處** | `bellum_crucis@7.0`/dismounted_italian_maa(`milan`) |
 | **皮膚路徑** | `unit_models/_units/en_pplate_plate/textures/mtw2_en_pplate_genova.texture` |
-| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `head`: Helmet 03 (+1), `legs`: Legs_01 (+3), `lacci`: Lacci |
+| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `head`: Helmet 03 (+1), `legs`: Legs_01 (+3) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_28, sword primary_29), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_genova_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_pisan_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_venice_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_28, sword primary_29), `lacci` (Lacci), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_genova_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_pisan_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_venice_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sicily_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `f43ffa7c82371a20c6db1701328b8f345753949edeb70783cb22a50caf0c5954`<br>Diffuse: `95e4a2f23ae1abb6f9cb3f3199de19da1f1325280b3c4cab621894018fc50feb`<br>Attachment: `5796505a79e410c29350170ae5dad45355c92458beff24c4558b618c6b3ece52`<br>Normal: `fa85e9a40d7850d2534bc5d1c54567303118671357e34e31a91d2955ce8766ee` |
 | **出處** | `bellum_crucis@7.0`/dismounted_italian_maa(`papal_states`) |
 | **皮膚路徑** | `unit_models/_units/en_pplate_plate/textures/mtw2_en_pplate_papal_states.texture` |
-| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `head`: Helmet 03 (+1), `legs`: Legs_01 (+3), `lacci`: Lacci |
+| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `head`: Helmet 03 (+1), `legs`: Legs_01 (+3) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_28, sword primary_29), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_genova_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_pisan_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_venice_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_28, sword primary_29), `lacci` (Lacci), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_genova_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_pisan_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_venice_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sicily_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `f43ffa7c82371a20c6db1701328b8f345753949edeb70783cb22a50caf0c5954`<br>Diffuse: `711972e97d4073e698aa3908c3ab8c1fa081c48ba569741f90bcc12c3a2df6d4`<br>Attachment: `69be601b5c5c23e5e6145f0923cba034de1cfd8c7018b0c24c1738a6d7629354`<br>Normal: `fa85e9a40d7850d2534bc5d1c54567303118671357e34e31a91d2955ce8766ee` |
 | **出處** | `bellum_crucis@7.0`/dismounted_italian_maa(`pisa`) |
 | **皮膚路徑** | `unit_models/_units/en_pplate_plate/textures/mtw2_en_pplate_pisan.texture` |
-| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `head`: Helmet 03 (+1), `legs`: Legs_01 (+3), `lacci`: Lacci |
+| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `head`: Helmet 03 (+1), `legs`: Legs_01 (+3) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_28, sword primary_29), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_genova_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_pisan_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_venice_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_28, sword primary_29), `lacci` (Lacci), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_genova_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_pisan_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_venice_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sicily_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `f43ffa7c82371a20c6db1701328b8f345753949edeb70783cb22a50caf0c5954`<br>Diffuse: `dac2527acd0f4e289fb43474a17b96bb5b8138071bd8748e5da35978fc1d7641`<br>Attachment: `ee7d8cf97a5baae0ac28f26b5240d36b6a47b32aa6504d2336ec048383bb17da`<br>Normal: `fa85e9a40d7850d2534bc5d1c54567303118671357e34e31a91d2955ce8766ee` |
 | **出處** | `bellum_crucis@7.0`/dismounted_italian_maa(`sicily`) |
 | **皮膚路徑** | `unit_models/_units/en_pplate_plate/textures/mtw2_en_pplate_sicily.texture` |
-| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `head`: Helmet 03 (+1), `legs`: Legs_01 (+3), `lacci`: Lacci |
+| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `head`: Helmet 03 (+1), `legs`: Legs_01 (+3) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_28, sword primary_29), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_genova_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_pisan_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_venice_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_28, sword primary_29), `lacci` (Lacci), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_genova_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_pisan_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_venice_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sicily_diff.texture` |
 
 ---
 
@@ -107,9 +107,9 @@
 | **精準資產 SHA256** | Mesh: `f43ffa7c82371a20c6db1701328b8f345753949edeb70783cb22a50caf0c5954`<br>Diffuse: `7adf8e7c8e7b3970eca22dab056e913e8e554831f526cae12101f00c459330fc`<br>Attachment: `bb0be2a96b90f1d67d822ce2d2f12296d0cc1747fa51e13036d50c334ba6e828`<br>Normal: `fa85e9a40d7850d2534bc5d1c54567303118671357e34e31a91d2955ce8766ee` |
 | **出處** | `bellum_crucis@7.0`/dismounted_italian_maa(`slave`) |
 | **皮膚路徑** | `unit_models/_units/en_pplate_plate/textures/mtw2_en_pplate_milan.texture` |
-| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `head`: Helmet 03 (+1), `legs`: Legs_01 (+3), `lacci`: Lacci |
+| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `head`: Helmet 03 (+1), `legs`: Legs_01 (+3) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_28, sword primary_29), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_genova_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_pisan_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_venice_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_28, sword primary_29), `lacci` (Lacci), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_genova_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_pisan_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_venice_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sicily_diff.texture` |
 
 ---
 
@@ -128,8 +128,8 @@
 | **精準資產 SHA256** | Mesh: `f43ffa7c82371a20c6db1701328b8f345753949edeb70783cb22a50caf0c5954`<br>Diffuse: `3da4543c30ba5121b2b49dd03671fac0791f45a52d8291367db6d9a2baf17b42`<br>Attachment: `5a7bcbb84615d8edd91bcc42fa838a6d6f22012e269d67fc7b5a9d652e4920b8`<br>Normal: `fa85e9a40d7850d2534bc5d1c54567303118671357e34e31a91d2955ce8766ee` |
 | **出處** | `bellum_crucis@7.0`/dismounted_italian_maa(`venice`) |
 | **皮膚路徑** | `unit_models/_units/en_pplate_plate/textures/mtw2_en_pplate_venice.texture` |
-| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `head`: Helmet 03 (+1), `legs`: Legs_01 (+3), `lacci`: Lacci |
+| **素體子網格** | `body`: Body 2 (+2), `arms`: Arms 1 (+3), `head`: Helmet 03 (+1), `legs`: Legs_01 (+3) |
 | **動作清單** | `MTW2_Slow_Swordsman` (`default`, `run`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`fs_test_shield` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_28, sword primary_29), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_genova_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_pisan_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_venice_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sicily_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (sword primary_28, sword primary_29), `lacci` (Lacci), `shield0` (heater pattern_79, heater pattern_80, heater pattern_81, heater pattern_82, heater pattern_83, heater pattern_84, heater pattern_85, heater pattern_86, heater pattern_87, heater pattern_88)<br>配件貼圖：`unit_models/AttachmentSets/Final Special Heads_genova_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_pisan_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_venice_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_papal_states_diff.texture`, `unit_models/AttachmentSets/Final Special Heads_sicily_diff.texture` |
 
 ---
