@@ -3,7 +3,15 @@ import Layout from '@theme/Layout';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 const PAGE_SIZE = 36;
-const IMG_CACHE_BUST = '?v=20261229t';
+const IMG_CACHE_BUST = '?v=20261229u';
+
+function formatWeaponTitle(m) {
+  const k = String(m.key || '').trim();
+  if (/^\d+$/.test(k) || (k.length <= 2 && m.mp)) {
+    return `${m.mp} · ${k}`;
+  }
+  return k;
+}
 
 const RIG_TABS = [
   {
@@ -199,6 +207,24 @@ FACTION_CULTURE_GROUPS.forEach((g) => {
   });
 });
 
+function inferMountSpecies(m) {
+  const k = String(m.key || '').toLowerCase();
+  const mp = String(m.mp || '').toLowerCase();
+  const sk = (m.skels || []).join(' ').toLowerCase();
+  const t = `${k} ${mp} ${sk}`;
+  if (/chariot/.test(t)) return 'chariot';
+  if (/deer|stag|elk|moose|reindeer/.test(t)) return 'deer';
+  if (/elephant|oliphant|mumak|mammoth|dodongo|mastodon/.test(t)) return 'elephant';
+  if (/camel|dromedary/.test(t)) return 'camel';
+  if (/spider|gohma|beetle|scorpion|moldarach|moldorm|battlecrab|orhat/.test(t)) return 'spider_insect';
+  if (/octo|broodmother/.test(t)) return 'octo';
+  if (/boar|bull|goat/.test(t)) return 'boar_bull_goat';
+  if (/wolf|hound/.test(t)) return 'wolf_hound';
+  if (/loftwing|griffon|gryphon/.test(t)) return 'flying';
+  if (/horse|pony|steed|charger|destrier|palfrey|courser|cavalry|stallion|mare|epona|barded|mailed_h|equus|cav_|kon_/.test(t)) return 'horse';
+  return 'fantasy_other';
+}
+
 function inferEntityType(m, catId) {
   if (m.entity_type === 'female' || m.entity_type === 'male' || m.entity_type === 'nonhuman') return m.entity_type;
   const labels = m.labels || [];
@@ -231,6 +257,8 @@ export default function CodexPage() {
   const bodyClustersUrl = useBaseUrl('/data/body_clusters.json');
   const weapons8ViewUrl = useBaseUrl('/data/weapons_8view_index.json');
   const weaponItemTypesUrl = useBaseUrl('/data/weapon_item_types.json');
+  const weaponFamiliesUrl = useBaseUrl('/data/weapon_families.json');
+  const weaponsDualModeUrl = useBaseUrl('/data/weapons_dual_mode_index.json');
   const dataPrefix = useBaseUrl('/data/');
   const imgPrefix = useBaseUrl('/images/');
 
@@ -263,6 +291,9 @@ export default function CodexPage() {
   const [bodyClusters, setBodyClusters] = useState({});
   const [weapons8ViewMap, setWeapons8ViewMap] = useState({});
   const [weaponItemTypeMap, setWeaponItemTypeMap] = useState({});
+  const [weaponFamilies, setWeaponFamilies] = useState([]);
+  const [weaponDualModeMap, setWeaponDualModeMap] = useState({});
+  const [selectedVariantM8, setSelectedVariantM8] = useState('');
   const [weaponPose, setWeaponPose] = useState('idle');
   const [weaponModeView, setWeaponModeView] = useState('foot');
   const [foldSameBody, setFoldSameBody] = useState(true);
@@ -335,7 +366,15 @@ export default function CodexPage() {
         setWeaponItemTypeMap(m);
       })
       .catch(() => {});
-  }, [manifestUrl, animUrl, orphanUrl, topoUrl, catTopoUrl, bodyClustersUrl, weapons8ViewUrl, weaponItemTypesUrl]);
+    fetch(weaponFamiliesUrl + v)
+      .then((r) => r.json())
+      .then((doc) => setWeaponFamilies(doc?.families || []))
+      .catch(() => {});
+    fetch(weaponsDualModeUrl + v)
+      .then((r) => r.json())
+      .then((doc) => setWeaponDualModeMap(doc?.entries || {}))
+      .catch(() => {});
+  }, [manifestUrl, animUrl, orphanUrl, topoUrl, catTopoUrl, bodyClustersUrl, weapons8ViewUrl, weaponItemTypesUrl, weaponFamiliesUrl, weaponsDualModeUrl]);
 
   useEffect(() => {
     if (mode !== 'model' || rig === 'stratmap') return;
@@ -563,7 +602,8 @@ export default function CodexPage() {
     const list = meshes.filter((m) => {
       if (rig === 'weapons' && weaponSub && (weaponItemTypeMap[m.m8]?.item_type || 'equipment') !== weaponSub) return false;
       if (modFilter && !m.skins.some((s) => s.mod === modFilter)) return false;
-      if (rig !== 'weapons' && rig !== 'siege' && entityFilter && inferEntityType(m, cat) !== entityFilter) return false;
+      if (rig === 'mount' && entityFilter && inferMountSpecies(m) !== entityFilter) return false;
+      if (rig !== 'weapons' && rig !== 'siege' && rig !== 'mount' && entityFilter && inferEntityType(m, cat) !== entityFilter) return false;
       if (rig === 'humanoid' && roleFilter && m.unit_role !== roleFilter) return false;
       if (factionFilter && !m.skins.some((s) => String(s.fac || '').toLowerCase() === factionFilter)) return false;
       if (eduFactionFilter && !(m.edu_factions || []).includes(eduFactionFilter)) return false;
@@ -681,7 +721,29 @@ export default function CodexPage() {
     return orphanAnims.filter((a) => matchAnimFilter(a, q));
   }, [orphanAnims, rig, topoFilter, animStyle, query]);
 
-  const activeList = mode === 'model' ? filteredMeshes : showOrphans ? filteredOrphans : filteredAnims;
+  const weaponFamilyByM8 = useMemo(() => {
+    const map = {};
+    weaponFamilies.forEach((f) => {
+      (f.variants || []).forEach((v) => { map[v.m8] = f; });
+    });
+    return map;
+  }, [weaponFamilies]);
+
+  const foldedWeaponList = useMemo(() => {
+    if (rig !== 'weapons' || weaponFamilies.length === 0) return filteredMeshes;
+    const seenFam = new Set();
+    const out = [];
+    for (const m of filteredMeshes) {
+      const fam = weaponFamilyByM8[m.m8];
+      if (!fam) { out.push(m); continue; }
+      if (seenFam.has(fam.family_id)) continue;
+      seenFam.add(fam.family_id);
+      out.push({ ...m, _weaponFamily: fam, _foldedHere: fam.variant_count });
+    }
+    return out;
+  }, [rig, weaponFamilies, weaponFamilyByM8, filteredMeshes]);
+
+  const activeList = mode === 'model' ? foldedWeaponList : showOrphans ? filteredOrphans : filteredAnims;
   const totalPages = Math.max(1, Math.ceil(activeList.length / PAGE_SIZE));
   const curPage = Math.min(page, totalPages);
   const pageItems = activeList.slice((curPage - 1) * PAGE_SIZE, curPage * PAGE_SIZE);
@@ -689,6 +751,7 @@ export default function CodexPage() {
   const openMesh = (m) => {
     setSelectedMesh(m);
     setSelectedHeadKey('');
+    setSelectedVariantM8(m.m8);
     const url = new URL(window.location.href);
     url.searchParams.set('cat', cat);
     url.searchParams.set('mesh', m.m8);
@@ -762,7 +825,32 @@ export default function CodexPage() {
             </select>
           )}
 
-          {mode === 'model' && rig !== 'weapons' && rig !== 'siege' && (
+          {mode === 'model' && rig === 'mount' && (
+            <select
+              className="codex-select"
+              value={entityFilter}
+              onChange={(e) => {
+                setEntityFilter(e.target.value);
+                setPage(1);
+              }}
+              title="2. 坐騎物種 / Mount Species"
+            >
+              <option value="">物種: All / 全部 ({meshes.length})</option>
+              <option value="horse">馬 / Horse ({meshes.filter((m) => inferMountSpecies(m) === 'horse').length})</option>
+              <option value="deer">鹿 / Deer ({meshes.filter((m) => inferMountSpecies(m) === 'deer').length})</option>
+              <option value="elephant">象 / Elephant ({meshes.filter((m) => inferMountSpecies(m) === 'elephant').length})</option>
+              <option value="camel">駱駝 / Camel ({meshes.filter((m) => inferMountSpecies(m) === 'camel').length})</option>
+              <option value="chariot">戰車 / Chariot ({meshes.filter((m) => inferMountSpecies(m) === 'chariot').length})</option>
+              <option value="spider_insect">蜘蛛與蟲蠍 / Spider & Insect ({meshes.filter((m) => inferMountSpecies(m) === 'spider_insect').length})</option>
+              <option value="octo">章魚與海怪 / Octo ({meshes.filter((m) => inferMountSpecies(m) === 'octo').length})</option>
+              <option value="boar_bull_goat">野豬/公牛/山羊 / Boar, Bull & Goat ({meshes.filter((m) => inferMountSpecies(m) === 'boar_bull_goat').length})</option>
+              <option value="wolf_hound">狼與犬 / Wolf & Hound ({meshes.filter((m) => inferMountSpecies(m) === 'wolf_hound').length})</option>
+              <option value="flying">飛禽與獅鷲 / Flying & Griffon ({meshes.filter((m) => inferMountSpecies(m) === 'flying').length})</option>
+              <option value="fantasy_other">其他奇幻巨獸 / Other Fantasy ({meshes.filter((m) => inferMountSpecies(m) === 'fantasy_other').length})</option>
+            </select>
+          )}
+
+          {mode === 'model' && rig !== 'weapons' && rig !== 'siege' && rig !== 'mount' && (
             <select
               className="codex-select"
               value={entityFilter}
@@ -1120,9 +1208,11 @@ export default function CodexPage() {
                       </span>
                     </div>
                     <div className="codex-card-body">
-                      <div className="codex-card-title" title={m.key}>
+                      <div className="codex-card-title" title={`${m.mp || ''} / ${m.key}`}>
                         {m.curated ? '✓ ' : ''}
-                        {m.key}
+                        {rig === 'weapons'
+                          ? (m._weaponFamily ? m._weaponFamily.display_name : formatWeaponTitle(m))
+                          : m.key}
                       </div>
                       <div className="codex-card-code">
                         {codeRange}
@@ -1562,22 +1652,45 @@ export default function CodexPage() {
                     {rig === 'weapons' && weapons8ViewMap[selectedMesh.m8] ? (
                       <div className="codex-views" style={{ flexDirection: 'column', gap: 10 }}>
                         {(() => {
-                          const it = weaponItemTypeMap[selectedMesh.m8];
-                          const w8 = weapons8ViewMap[selectedMesh.m8];
-                          const typeLabel = it ? (WEAPON_ITEM_TYPE_LABELS[it.item_type] || it.item_type) : w8.kit_group;
-                          const canToggle = Boolean(it?.has_mode_toggle);
+                          const fam = weaponFamilyByM8[selectedMesh.m8] || selectedMesh._weaponFamily;
+                          const activeM8 = (fam && selectedVariantM8 && fam.variants.some((v) => v.m8 === selectedVariantM8))
+                            ? selectedVariantM8
+                            : selectedMesh.m8;
+                          const it = weaponItemTypeMap[activeM8];
+                          const w8 = weapons8ViewMap[activeM8] || weapons8ViewMap[selectedMesh.m8];
+                          const dual = weaponDualModeMap[activeM8];
+                          const origMode = w8?.mounted ? 'mounted' : 'foot';
+                          const hasAltImages = Boolean(dual?.poses?.idle);
+                          const activeMode = (hasAltImages && weaponModeView === dual.alt_mode) ? dual.alt_mode : origMode;
+                          const typeLabel = it ? (WEAPON_ITEM_TYPE_LABELS[it.item_type] || it.item_type) : w8?.kit_group;
                           const companions = it?.companion_slots || [];
                           return (
                             <>
-                              <div style={{ fontSize: 12, opacity: 0.9, display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
-                                <span>武器種類：<strong>{typeLabel}</strong></span>
-                                <span>· 適用模式：<code>{(it?.usage_modes || [w8.mounted ? 'mounted' : 'foot']).join(' / ')}</code></span>
-                                <span>· 骨架：<code>{w8.mannequin_rig}</code></span>
-                                {canToggle && (
-                                  <span style={{ display: 'inline-flex', gap: 4, marginLeft: 4 }}>
+                              <div style={{ fontSize: 12, opacity: 0.92, display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center' }}>
+                                <span>編號：<strong>{fam ? fam.family_id : formatWeaponTitle(selectedMesh)}</strong></span>
+                                <span>· 武器種類：<strong>{typeLabel}</strong></span>
+                                {fam && fam.variants.length > 1 && (
+                                  <label style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+                                    <span>變體 ({fam.variants.length})：</span>
+                                    <select
+                                      className="codex-select"
+                                      style={{ padding: '2px 8px', fontSize: 12 }}
+                                      value={activeM8}
+                                      onChange={(e) => setSelectedVariantM8(e.target.value)}
+                                    >
+                                      {fam.variants.map((v, vi) => (
+                                        <option key={v.m8} value={v.m8}>
+                                          #{vi + 1} · {v.variant} ({v.m8})
+                                        </option>
+                                      ))}
+                                    </select>
+                                  </label>
+                                )}
+                                {hasAltImages ? (
+                                  <span style={{ display: 'inline-flex', gap: 4 }}>
                                     <button
                                       type="button"
-                                      className={`codex-tab ${weaponModeView === 'foot' ? 'active' : ''}`}
+                                      className={`codex-tab ${activeMode === 'foot' ? 'active' : ''}`}
                                       style={{ padding: '2px 8px', fontSize: 11 }}
                                       onClick={() => setWeaponModeView('foot')}
                                     >
@@ -1585,13 +1698,15 @@ export default function CodexPage() {
                                     </button>
                                     <button
                                       type="button"
-                                      className={`codex-tab ${weaponModeView === 'mounted' ? 'active' : ''}`}
+                                      className={`codex-tab ${activeMode === 'mounted' ? 'active' : ''}`}
                                       style={{ padding: '2px 8px', fontSize: 11 }}
                                       onClick={() => setWeaponModeView('mounted')}
                                     >
                                       騎乘 / Mounted
                                     </button>
                                   </span>
+                                ) : (
+                                  <span>· 模式：<code>{origMode === 'mounted' ? '騎乘 / Mounted' : '步戰 / Foot'}</code></span>
                                 )}
                               </div>
                               {companions.length > 0 && (
@@ -1604,27 +1719,30 @@ export default function CodexPage() {
                                   ))}
                                 </div>
                               )}
+                              {['idle', 'ready', 'hit'].map((poseId) => {
+                                const useAlt = hasAltImages && activeMode === dual.alt_mode;
+                                const pSrc = useAlt ? dual.poses[poseId] : w8?.poses?.[poseId];
+                                if (!pSrc) return null;
+                                const imgSrc = useAlt
+                                  ? `${imgPrefix}weapons_8view/${activeM8}_${dual.alt_mode}_${poseId}_8view.webp${IMG_CACHE_BUST}`
+                                  : `${imgPrefix}weapons_8view/${activeM8}_${poseId}_8view.webp${IMG_CACHE_BUST}`;
+                                return (
+                                  <figure key={`${activeM8}-${activeMode}-${poseId}`} style={{ margin: 0 }}>
+                                    <img
+                                      src={imgSrc}
+                                      alt={`${activeM8} ${activeMode} ${poseId} 8-view`}
+                                      loading="lazy"
+                                      style={{ cursor: 'zoom-in', width: '100%' }}
+                                      title="Click to zoom / 點擊放大"
+                                      onClick={() => { setZoomLevel(2); setZoomImg({ src: imgSrc, label: `${fam ? fam.family_id : activeM8} · ${activeMode.toUpperCase()} · ${poseId.toUpperCase()} 8-View` }); }}
+                                    />
+                                    <figcaption>{activeMode.toUpperCase()} · {poseId.toUpperCase()} · 8-View Turntable (click to zoom)</figcaption>
+                                  </figure>
+                                );
+                              })}
                             </>
                           );
                         })()}
-                        {['idle', 'ready', 'hit'].map((poseId) => {
-                          const pSrc = weapons8ViewMap[selectedMesh.m8]?.poses?.[poseId];
-                          if (!pSrc) return null;
-                          const imgSrc = `${imgPrefix}weapons_8view/${selectedMesh.m8}_${poseId}_8view.webp`;
-                          return (
-                            <figure key={poseId} style={{ margin: 0 }}>
-                              <img
-                                src={imgSrc}
-                                alt={`${s.code} ${poseId} 8-view`}
-                                loading="lazy"
-                                style={{ cursor: 'zoom-in', width: '100%' }}
-                                title="Click to zoom / 點擊放大"
-                                onClick={() => { setZoomLevel(2); setZoomImg({ src: imgSrc, label: `${s.code} · ${poseId.toUpperCase()} 8-View` }); }}
-                              />
-                              <figcaption>{poseId.toUpperCase()} · 8-View Turntable (click to zoom)</figcaption>
-                            </figure>
-                          );
-                        })}
                       </div>
                     ) : (
                     <div className="codex-views">

@@ -23,8 +23,8 @@
     0.38,
     0.7
   ],
-  "rendered_count": 48,
-  "skipped_count": 4412,
+  "rendered_count": 2052,
+  "skipped_count": 2408,
   "error_count": 1,
   "entries": [
     {
@@ -65,7 +65,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 128
+      "weapon_triangles": 108
     },
     {
       "m8": "4cab9e11",
@@ -85,7 +85,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 128
+      "weapon_triangles": 108
     },
     {
       "m8": "ab438880",
@@ -105,7 +105,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 128
+      "weapon_triangles": 108
     },
     {
       "m8": "0010f59a",
@@ -185,7 +185,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 128
+      "weapon_triangles": 108
     },
     {
       "m8": "33714349",
@@ -205,7 +205,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 128
+      "weapon_triangles": 108
     },
     {
       "m8": "fffc408a",
@@ -225,7 +225,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 128
+      "weapon_triangles": 108
     },
     {
       "m8": "cb6e59c9",
@@ -265,7 +265,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 40
+      "weapon_triangles": 38
     },
     {
       "m8": "837d2b51",
@@ -445,7 +445,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 148
+      "weapon_triangles": 144
     },
     {
       "m8": "2065b96d",
@@ -505,7 +505,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 148
+      "weapon_triangles": 692
     },
     {
       "m8": "3c3793b9",
@@ -905,7 +905,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 48
+      "weapon_triangles": 72
     },
     {
       "m8": "211f9f70",
@@ -925,7 +925,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 48
+      "weapon_triangles": 72
     },
     {
       "m8": "772c5b42",
@@ -1045,7 +1045,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 294
+      "weapon_triangles": 132
     },
     {
       "m8": "1b378dec",
@@ -1145,7 +1145,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 280
+      "weapon_triangles": 316
     },
     {
       "m8": "9fa014ea",
@@ -1185,7 +1185,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 645
+      "weapon_triangles": 621
     },
     {
       "m8": "b70f835e",
@@ -1205,7 +1205,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 645
+      "weapon_triangles": 492
     },
     {
       "m8": "6642c006",
@@ -1225,7 +1225,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 244
+      "weapon_triangles": 120
     },
     {
       "m8": "2cbba244",
@@ -1245,7 +1245,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 244
+      "weapon_triangles": 180
     },
     {
       "m8": "5c9e591c",
@@ -1265,7 +1265,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 244
+      "weapon_triangles": 612
     },
     {
       "m8": "89b8544e",
@@ -1285,7 +1285,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 244
+      "weapon_triangles": 332
     },
     {
       "m8": "5ed5fd56",
@@ -1305,7 +1305,7 @@
       "matched_groups": [
         "primaryactive"
       ],
-      "weapon_triangles": 92
+      "weapon_triangles": 60
     },
     {
       "m8": "365c81ab",
@@ -1325,7 +1325,7 @@
       "matched_groups": [
         "primaryactive"
       ],
-      "weapon_triangles": 92
+      "weapon_triangles": 60
     },
     {
       "m8": "62b760c8",
@@ -1625,7 +1625,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 122
+      "weapon_triangles": 126
     },
     {
       "m8": "e54012bd",
@@ -1645,7 +1645,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 122
+      "weapon_triangles": 126
     },
     {
       "m8": "d2f1004c",
@@ -1665,7 +1665,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 122
+      "weapon_triangles": 126
     },
     {
       "m8": "13714fe9",
@@ -1745,7 +1745,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 122
+      "weapon_triangles": 258
     },
     {
       "m8": "e0c2f602",
@@ -1765,7 +1765,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 122
+      "weapon_triangles": 258
     },
     {
       "m8": "d2e3da86",
@@ -1985,7 +1985,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 156
+      "weapon_triangles": 334
     },
     {
       "m8": "df216aa0",
@@ -2525,7 +2525,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 140
+      "weapon_triangles": 190
     },
     {
       "m8": "6aacafc0",
@@ -2545,7 +2545,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 140
+      "weapon_triangles": 176
     },
     {
       "m8": "2693d771",
@@ -2585,7 +2585,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 140
+      "weapon_triangles": 190
     },
     {
       "m8": "78af7a20",
@@ -2605,7 +2605,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 140
+      "weapon_triangles": 190
     },
     {
       "m8": "2e8ddeca",
@@ -2625,7 +2625,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 140
+      "weapon_triangles": 217
     },
     {
       "m8": "ae28c31e",
@@ -2885,7 +2885,7 @@
       "matched_groups": [
         "equipment"
       ],
-      "weapon_triangles": 54
+      "weapon_triangles": 79
     },
     {
       "m8": "7a1c9371",
@@ -2925,7 +2925,7 @@
       "matched_groups": [
         "equipment"
       ],
-      "weapon_triangles": 54
+      "weapon_triangles": 79
     },
     {
       "m8": "682581c6",
@@ -3125,7 +3125,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 1722
+      "weapon_triangles": 1569
     },
     {
       "m8": "0fcdf11c",
@@ -3165,7 +3165,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 170
+      "weapon_triangles": 182
     },
     {
       "m8": "f3cfbdfe",
@@ -3345,7 +3345,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 126
+      "weapon_triangles": 398
     },
     {
       "m8": "e4046a48",
@@ -3365,7 +3365,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 246
+      "weapon_triangles": 138
     },
     {
       "m8": "26b7abfb",
@@ -3565,7 +3565,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 336
+      "weapon_triangles": 72
     },
     {
       "m8": "2643a1fa",
@@ -3785,7 +3785,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 164
+      "weapon_triangles": 148
     },
     {
       "m8": "73d88ba1",
@@ -3805,7 +3805,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 164
+      "weapon_triangles": 148
     },
     {
       "m8": "085b83da",
@@ -3845,7 +3845,7 @@
       "matched_groups": [
         "equipment5"
       ],
-      "weapon_triangles": 188
+      "weapon_triangles": 232
     },
     {
       "m8": "1aaf7bdd",
@@ -3905,7 +3905,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 3682
+      "weapon_triangles": 4128
     },
     {
       "m8": "455e1783",
@@ -4145,7 +4145,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 264
+      "weapon_triangles": 248
     },
     {
       "m8": "bac03805",
@@ -4205,7 +4205,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 468
+      "weapon_triangles": 532
     },
     {
       "m8": "34557c36",
@@ -4465,7 +4465,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 586
+      "weapon_triangles": 104
     },
     {
       "m8": "d826c1ae",
@@ -4785,7 +4785,7 @@
       "matched_groups": [
         "equipment5"
       ],
-      "weapon_triangles": 188
+      "weapon_triangles": 84
     },
     {
       "m8": "911acf52",
@@ -4865,7 +4865,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 338
+      "weapon_triangles": 606
     },
     {
       "m8": "c6ad8877",
@@ -4905,7 +4905,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 128
+      "weapon_triangles": 324
     },
     {
       "m8": "4b0b8413",
@@ -4945,7 +4945,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 216
+      "weapon_triangles": 324
     },
     {
       "m8": "7266db03",
@@ -5005,7 +5005,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 174
+      "weapon_triangles": 68
     },
     {
       "m8": "a7b281c0",
@@ -5225,7 +5225,7 @@
       "matched_groups": [
         "equipment5"
       ],
-      "weapon_triangles": 188
+      "weapon_triangles": 300
     },
     {
       "m8": "fe77513a",
@@ -5245,7 +5245,7 @@
       "matched_groups": [
         "equipment5"
       ],
-      "weapon_triangles": 188
+      "weapon_triangles": 496
     },
     {
       "m8": "35faa297",
@@ -5425,7 +5425,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 828
+      "weapon_triangles": 760
     },
     {
       "m8": "ca6e75c8",
@@ -5445,7 +5445,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 828
+      "weapon_triangles": 750
     },
     {
       "m8": "1695a085",
@@ -5465,7 +5465,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 828
+      "weapon_triangles": 720
     },
     {
       "m8": "d2eb904d",
@@ -5485,7 +5485,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 828
+      "weapon_triangles": 830
     },
     {
       "m8": "62dfe4a5",
@@ -5525,7 +5525,7 @@
       "matched_groups": [
         "shieldpassive0"
       ],
-      "weapon_triangles": 120
+      "weapon_triangles": 64
     },
     {
       "m8": "6be958fd",
@@ -5645,7 +5645,7 @@
       "matched_groups": [
         "equipment7"
       ],
-      "weapon_triangles": 138
+      "weapon_triangles": 156
     },
     {
       "m8": "1d0aa30c",
@@ -5765,7 +5765,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 388
+      "weapon_triangles": 576
     },
     {
       "m8": "aeacd145",
@@ -5845,7 +5845,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 76
+      "weapon_triangles": 56
     },
     {
       "m8": "36ee4ae3",
@@ -5865,7 +5865,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 60
+      "weapon_triangles": 56
     },
     {
       "m8": "bdc3e002",
@@ -5885,7 +5885,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 60
+      "weapon_triangles": 52
     },
     {
       "m8": "89a9a617",
@@ -5905,7 +5905,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 86
+      "weapon_triangles": 245
     },
     {
       "m8": "b061f740",
@@ -5945,7 +5945,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 328
+      "weapon_triangles": 262
     },
     {
       "m8": "75b1b6d5",
@@ -5965,7 +5965,7 @@
       "matched_groups": [
         "equipment1"
       ],
-      "weapon_triangles": 28
+      "weapon_triangles": 38
     },
     {
       "m8": "188c4192",
@@ -6185,7 +6185,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 368
+      "weapon_triangles": 12
     },
     {
       "m8": "7509e437",
@@ -6205,7 +6205,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 328
+      "weapon_triangles": 228
     },
     {
       "m8": "c2410b0e",
@@ -6225,7 +6225,7 @@
       "matched_groups": [
         "equipment0"
       ],
-      "weapon_triangles": 106
+      "weapon_triangles": 356
     },
     {
       "m8": "908862ff",
@@ -6365,7 +6365,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 345
+      "weapon_triangles": 355
     },
     {
       "m8": "c3f66be7",
@@ -6545,7 +6545,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 1524
+      "weapon_triangles": 850
     },
     {
       "m8": "0a7a74db",
@@ -6565,7 +6565,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 1524
+      "weapon_triangles": 850
     },
     {
       "m8": "b327a141",
@@ -6645,7 +6645,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 264
+      "weapon_triangles": 750
     },
     {
       "m8": "e4dc6f58",
@@ -6845,7 +6845,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 496
+      "weapon_triangles": 392
     },
     {
       "m8": "b38bba66",
@@ -6945,7 +6945,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 384
+      "weapon_triangles": 286
     },
     {
       "m8": "0ae70cf2",
@@ -7085,7 +7085,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 481
+      "weapon_triangles": 496
     },
     {
       "m8": "1e9e5245",
@@ -7105,7 +7105,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 481
+      "weapon_triangles": 496
     },
     {
       "m8": "232e255c",
@@ -7225,7 +7225,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 412
+      "weapon_triangles": 660
     },
     {
       "m8": "94b82031",
@@ -7245,7 +7245,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 412
+      "weapon_triangles": 282
     },
     {
       "m8": "1dd89726",
@@ -7265,7 +7265,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 412
+      "weapon_triangles": 516
     },
     {
       "m8": "8d89a1f5",
@@ -7285,7 +7285,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 412
+      "weapon_triangles": 536
     },
     {
       "m8": "d8716bf1",
@@ -7305,7 +7305,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 412
+      "weapon_triangles": 388
     },
     {
       "m8": "3baf186a",
@@ -7325,7 +7325,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 412
+      "weapon_triangles": 220
     },
     {
       "m8": "cfc26ca1",
@@ -7345,7 +7345,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 412
+      "weapon_triangles": 956
     },
     {
       "m8": "58ff2b7e",
@@ -7365,7 +7365,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 412
+      "weapon_triangles": 256
     },
     {
       "m8": "97d6d5f6",
@@ -7525,7 +7525,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 692
+      "weapon_triangles": 726
     },
     {
       "m8": "6d4adac7",
@@ -7545,7 +7545,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 497
+      "weapon_triangles": 485
     },
     {
       "m8": "653f5a87",
@@ -7645,7 +7645,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 858
+      "weapon_triangles": 724
     },
     {
       "m8": "e725a9aa",
@@ -7725,7 +7725,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 56
+      "weapon_triangles": 126
     },
     {
       "m8": "d4752566",
@@ -7805,7 +7805,7 @@
       "matched_groups": [
         "shieldpassive0"
       ],
-      "weapon_triangles": 176
+      "weapon_triangles": 404
     },
     {
       "m8": "a7f31821",
@@ -8005,7 +8005,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 70
+      "weapon_triangles": 126
     },
     {
       "m8": "1180784e",
@@ -8025,7 +8025,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 70
+      "weapon_triangles": 126
     },
     {
       "m8": "ebc924a3",
@@ -8045,7 +8045,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 70
+      "weapon_triangles": 126
     },
     {
       "m8": "29ede660",
@@ -8065,7 +8065,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 70
+      "weapon_triangles": 126
     },
     {
       "m8": "48933b0a",
@@ -8165,7 +8165,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 70
+      "weapon_triangles": 232
     },
     {
       "m8": "a60e612e",
@@ -8185,7 +8185,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 70
+      "weapon_triangles": 124
     },
     {
       "m8": "b7e957cd",
@@ -8205,7 +8205,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 70
+      "weapon_triangles": 124
     },
     {
       "m8": "3647e06a",
@@ -8225,7 +8225,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 70
+      "weapon_triangles": 126
     },
     {
       "m8": "90033269",
@@ -8625,7 +8625,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 328
+      "weapon_triangles": 332
     },
     {
       "m8": "bc84906a",
@@ -8645,7 +8645,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 328
+      "weapon_triangles": 332
     },
     {
       "m8": "f7300d7c",
@@ -8665,7 +8665,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 328
+      "weapon_triangles": 332
     },
     {
       "m8": "7cd12605",
@@ -8685,7 +8685,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 328
+      "weapon_triangles": 332
     },
     {
       "m8": "3f1e8c93",
@@ -8705,7 +8705,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 328
+      "weapon_triangles": 332
     },
     {
       "m8": "2272d6b1",
@@ -8725,7 +8725,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 328
+      "weapon_triangles": 332
     },
     {
       "m8": "8c9cb549",
@@ -8745,7 +8745,7 @@
       "matched_groups": [
         "scabbard"
       ],
-      "weapon_triangles": 36
+      "weapon_triangles": 160
     },
     {
       "m8": "5eb8b044",
@@ -8945,7 +8945,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 436
+      "weapon_triangles": 1101
     },
     {
       "m8": "3853107a",
@@ -8965,7 +8965,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 692
+      "weapon_triangles": 1135
     },
     {
       "m8": "f6cd11ce",
@@ -8985,7 +8985,7 @@
       "matched_groups": [
         "equipment5"
       ],
-      "weapon_triangles": 188
+      "weapon_triangles": 240
     },
     {
       "m8": "d55a13a4",
@@ -9325,7 +9325,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 1870
+      "weapon_triangles": 1828
     },
     {
       "m8": "09b4de87",
@@ -9705,7 +9705,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 165
+      "weapon_triangles": 169
     },
     {
       "m8": "35d18ea7",
@@ -9785,7 +9785,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 1485
+      "weapon_triangles": 811
     },
     {
       "m8": "623b2b4b",
@@ -9805,7 +9805,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 1485
+      "weapon_triangles": 811
     },
     {
       "m8": "c5f2d31a",
@@ -10005,7 +10005,7 @@
       "matched_groups": [
         "equipment1"
       ],
-      "weapon_triangles": 28
+      "weapon_triangles": 38
     },
     {
       "m8": "a115af83",
@@ -10045,7 +10045,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 295
+      "weapon_triangles": 276
     },
     {
       "m8": "ddc18e2d",
@@ -10085,7 +10085,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 476
+      "weapon_triangles": 504
     },
     {
       "m8": "5d87f45e",
@@ -10125,7 +10125,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 250
+      "weapon_triangles": 278
     },
     {
       "m8": "b9b2f197",
@@ -10245,7 +10245,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 172
+      "weapon_triangles": 690
     },
     {
       "m8": "02705e37",
@@ -10465,7 +10465,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 268
+      "weapon_triangles": 126
     },
     {
       "m8": "514fbd12",
@@ -10605,7 +10605,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 126
+      "weapon_triangles": 150
     },
     {
       "m8": "fb06639c",
@@ -10665,7 +10665,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 70
+      "weapon_triangles": 268
     },
     {
       "m8": "0fcc3410",
@@ -10725,7 +10725,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 70
+      "weapon_triangles": 268
     },
     {
       "m8": "0155abaa",
@@ -10745,7 +10745,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 70
+      "weapon_triangles": 268
     },
     {
       "m8": "c8a4fb53",
@@ -10765,7 +10765,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 70
+      "weapon_triangles": 150
     },
     {
       "m8": "b20ca47c",
@@ -10785,7 +10785,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 70
+      "weapon_triangles": 126
     },
     {
       "m8": "3872adc8",
@@ -11045,7 +11045,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 232
+      "weapon_triangles": 126
     },
     {
       "m8": "e3d90833",
@@ -11105,7 +11105,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 126
+      "weapon_triangles": 244
     },
     {
       "m8": "8225e9a0",
@@ -11225,7 +11225,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 204
+      "weapon_triangles": 66
     },
     {
       "m8": "0f36bc2a",
@@ -11245,7 +11245,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 204
+      "weapon_triangles": 194
     },
     {
       "m8": "712c70d3",
@@ -11265,7 +11265,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 268
+      "weapon_triangles": 232
     },
     {
       "m8": "74399441",
@@ -11485,7 +11485,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 406
+      "weapon_triangles": 370
     },
     {
       "m8": "b63b9042",
@@ -11505,7 +11505,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 406
+      "weapon_triangles": 460
     },
     {
       "m8": "b545f1b4",
@@ -11525,7 +11525,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 406
+      "weapon_triangles": 424
     },
     {
       "m8": "f7db3522",
@@ -11585,7 +11585,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 406
+      "weapon_triangles": 380
     },
     {
       "m8": "7778dcd1",
@@ -11605,7 +11605,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 406
+      "weapon_triangles": 326
     },
     {
       "m8": "9137fdd5",
@@ -11625,7 +11625,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 406
+      "weapon_triangles": 420
     },
     {
       "m8": "f09f9e4f",
@@ -11665,7 +11665,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 406
+      "weapon_triangles": 300
     },
     {
       "m8": "7b52d48f",
@@ -11845,7 +11845,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 643
+      "weapon_triangles": 1102
     },
     {
       "m8": "9c5b4f74",
@@ -12045,7 +12045,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 126
+      "weapon_triangles": 226
     },
     {
       "m8": "4614f134",
@@ -12245,7 +12245,7 @@
       "matched_groups": [
         "equipment5"
       ],
-      "weapon_triangles": 188
+      "weapon_triangles": 216
     },
     {
       "m8": "4a466700",
@@ -12405,7 +12405,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 1976
+      "weapon_triangles": 1996
     },
     {
       "m8": "a64c4bbe",
@@ -12505,7 +12505,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 160
+      "weapon_triangles": 36
     },
     {
       "m8": "8f3e4fd8",
@@ -12585,7 +12585,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 152
+      "weapon_triangles": 2034
     },
     {
       "m8": "ebff4b92",
@@ -12925,7 +12925,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 92
+      "weapon_triangles": 206
     },
     {
       "m8": "6c6e5c28",
@@ -12945,7 +12945,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 112
+      "weapon_triangles": 92
     },
     {
       "m8": "4cbe77b3",
@@ -12985,7 +12985,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 865
+      "weapon_triangles": 557
     },
     {
       "m8": "94818e8e",
@@ -13025,7 +13025,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 880
+      "weapon_triangles": 465
     },
     {
       "m8": "f1e32976",
@@ -13045,7 +13045,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 880
+      "weapon_triangles": 450
     },
     {
       "m8": "bd822b97",
@@ -13065,7 +13065,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 88
+      "weapon_triangles": 52
     },
     {
       "m8": "584f8e4b",
@@ -13245,7 +13245,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 864
+      "weapon_triangles": 668
     },
     {
       "m8": "a617ba2a",
@@ -13365,7 +13365,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 472
+      "weapon_triangles": 596
     },
     {
       "m8": "33f0ddc8",
@@ -13405,7 +13405,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 648
+      "weapon_triangles": 248
     },
     {
       "m8": "fe138493",
@@ -13425,7 +13425,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 816
+      "weapon_triangles": 136
     },
     {
       "m8": "b279e558",
@@ -13445,7 +13445,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 152
+      "weapon_triangles": 44
     },
     {
       "m8": "c95410bf",
@@ -13805,7 +13805,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 764
+      "weapon_triangles": 1052
     },
     {
       "m8": "b471b322",
@@ -14025,7 +14025,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 371
+      "weapon_triangles": 439
     },
     {
       "m8": "59b40070",
@@ -14065,7 +14065,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 371
+      "weapon_triangles": 441
     },
     {
       "m8": "9b93afc2",
@@ -14085,7 +14085,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 371
+      "weapon_triangles": 441
     },
     {
       "m8": "4df586e5",
@@ -14385,7 +14385,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 252
+      "weapon_triangles": 12
     },
     {
       "m8": "bc2c0668",
@@ -14485,7 +14485,7 @@
       "matched_groups": [
         "equipment0"
       ],
-      "weapon_triangles": 38
+      "weapon_triangles": 50
     },
     {
       "m8": "98f15de5",
@@ -14545,7 +14545,7 @@
       "matched_groups": [
         "equipment0"
       ],
-      "weapon_triangles": 196
+      "weapon_triangles": 896
     },
     {
       "m8": "2103b84b",
@@ -14565,7 +14565,7 @@
       "matched_groups": [
         "equipment0"
       ],
-      "weapon_triangles": 196
+      "weapon_triangles": 896
     },
     {
       "m8": "1d88e76a",
@@ -14605,7 +14605,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 130
+      "weapon_triangles": 54
     },
     {
       "m8": "cdd989e9",
@@ -14785,7 +14785,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 420
+      "weapon_triangles": 242
     },
     {
       "m8": "98889f36",
@@ -14805,7 +14805,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 420
+      "weapon_triangles": 242
     },
     {
       "m8": "2765b747",
@@ -15045,7 +15045,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 336
+      "weapon_triangles": 420
     },
     {
       "m8": "2f533fd7",
@@ -15065,7 +15065,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 336
+      "weapon_triangles": 188
     },
     {
       "m8": "cb112d49",
@@ -15105,7 +15105,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 160
+      "weapon_triangles": 219
     },
     {
       "m8": "12e38f7a",
@@ -15145,7 +15145,7 @@
       "matched_groups": [
         "primaryactive1"
       ],
-      "weapon_triangles": 262
+      "weapon_triangles": 317
     },
     {
       "m8": "ef614b31",
@@ -15345,7 +15345,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 68
+      "weapon_triangles": 70
     },
     {
       "m8": "c46dbfb3",
@@ -15365,7 +15365,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 68
+      "weapon_triangles": 70
     },
     {
       "m8": "c9c74282",
@@ -15385,7 +15385,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 68
+      "weapon_triangles": 70
     },
     {
       "m8": "47aeb20e",
@@ -15405,7 +15405,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 68
+      "weapon_triangles": 70
     },
     {
       "m8": "4a8c7128",
@@ -15425,7 +15425,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 68
+      "weapon_triangles": 70
     },
     {
       "m8": "9892373f",
@@ -15445,7 +15445,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 68
+      "weapon_triangles": 70
     },
     {
       "m8": "a00b4b94",
@@ -15465,7 +15465,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 68
+      "weapon_triangles": 70
     },
     {
       "m8": "b448fdd6",
@@ -15505,7 +15505,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 68
+      "weapon_triangles": 70
     },
     {
       "m8": "ebf6ccfe",
@@ -15525,7 +15525,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 68
+      "weapon_triangles": 126
     },
     {
       "m8": "66c6b301",
@@ -15545,7 +15545,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 68
+      "weapon_triangles": 126
     },
     {
       "m8": "ca069b50",
@@ -15565,7 +15565,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 68
+      "weapon_triangles": 126
     },
     {
       "m8": "21646734",
@@ -15585,7 +15585,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 68
+      "weapon_triangles": 126
     },
     {
       "m8": "6c0f9208",
@@ -15605,7 +15605,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 68
+      "weapon_triangles": 126
     },
     {
       "m8": "7597beb7",
@@ -15625,7 +15625,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 304
+      "weapon_triangles": 68
     },
     {
       "m8": "882c8d08",
@@ -15645,7 +15645,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 304
+      "weapon_triangles": 68
     },
     {
       "m8": "6ba1de81",
@@ -15705,7 +15705,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 304
+      "weapon_triangles": 68
     },
     {
       "m8": "0591e23d",
@@ -15765,7 +15765,7 @@
       "matched_groups": [
         "shieldpassive0"
       ],
-      "weapon_triangles": 78
+      "weapon_triangles": 68
     },
     {
       "m8": "6d6eec40",
@@ -15825,7 +15825,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 74
     },
     {
       "m8": "e9fa768c",
@@ -15845,7 +15845,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 74
     },
     {
       "m8": "3db2fea2",
@@ -15865,7 +15865,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 74
     },
     {
       "m8": "dcfbe89d",
@@ -15885,7 +15885,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 74
     },
     {
       "m8": "d6d81fc3",
@@ -15905,7 +15905,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 74
     },
     {
       "m8": "13e3c1e0",
@@ -15925,7 +15925,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 74
     },
     {
       "m8": "11ef3953",
@@ -15945,7 +15945,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 74
     },
     {
       "m8": "d919c809",
@@ -15965,7 +15965,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 74
     },
     {
       "m8": "b23aa623",
@@ -15985,7 +15985,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 74
     },
     {
       "m8": "e13657b7",
@@ -16005,7 +16005,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 68
     },
     {
       "m8": "a20c80d3",
@@ -16025,7 +16025,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 68
     },
     {
       "m8": "22fbd5eb",
@@ -16045,7 +16045,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 68
     },
     {
       "m8": "3ef4e3b3",
@@ -16065,7 +16065,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 68
     },
     {
       "m8": "e86666f4",
@@ -16145,7 +16145,7 @@
       "matched_groups": [
         "equipment5"
       ],
-      "weapon_triangles": 188
+      "weapon_triangles": 491
     },
     {
       "m8": "e5a64688",
@@ -16165,7 +16165,7 @@
       "matched_groups": [
         "equipment1"
       ],
-      "weapon_triangles": 66
+      "weapon_triangles": 272
     },
     {
       "m8": "57541ccd",
@@ -16205,7 +16205,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 368
+      "weapon_triangles": 12
     },
     {
       "m8": "1526f5ad",
@@ -16285,7 +16285,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 144
+      "weapon_triangles": 176
     },
     {
       "m8": "21c5f56f",
@@ -16305,7 +16305,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 144
+      "weapon_triangles": 272
     },
     {
       "m8": "dab19f89",
@@ -16505,7 +16505,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 279
+      "weapon_triangles": 271
     },
     {
       "m8": "82685f9c",
@@ -16525,7 +16525,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 279
+      "weapon_triangles": 288
     },
     {
       "m8": "48197817",
@@ -16545,7 +16545,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 279
+      "weapon_triangles": 258
     },
     {
       "m8": "c9ba9224",
@@ -16645,7 +16645,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 315
+      "weapon_triangles": 196
     },
     {
       "m8": "1bbcec8c",
@@ -16825,7 +16825,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 332
+      "weapon_triangles": 262
     },
     {
       "m8": "96e695ef",
@@ -16865,7 +16865,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 172
+      "weapon_triangles": 188
     },
     {
       "m8": "720e8a8a",
@@ -16905,7 +16905,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 172
+      "weapon_triangles": 130
     },
     {
       "m8": "264da915",
@@ -16985,7 +16985,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 196
+      "weapon_triangles": 262
     },
     {
       "m8": "6fdd83ce",
@@ -17005,7 +17005,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 196
+      "weapon_triangles": 452
     },
     {
       "m8": "e6e36156",
@@ -17025,7 +17025,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 196
+      "weapon_triangles": 294
     },
     {
       "m8": "9d4a1f4e",
@@ -17065,7 +17065,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 245
+      "weapon_triangles": 506
     },
     {
       "m8": "9c1a2598",
@@ -17085,7 +17085,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 245
+      "weapon_triangles": 410
     },
     {
       "m8": "1f106ae8",
@@ -17105,7 +17105,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 245
+      "weapon_triangles": 506
     },
     {
       "m8": "d23bbd3c",
@@ -17365,7 +17365,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 268
+      "weapon_triangles": 232
     },
     {
       "m8": "428799c1",
@@ -17505,7 +17505,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 60
+      "weapon_triangles": 618
     },
     {
       "m8": "876540b7",
@@ -17605,7 +17605,7 @@
       "matched_groups": [
         "quiver"
       ],
-      "weapon_triangles": 1166
+      "weapon_triangles": 1310
     },
     {
       "m8": "aa3f39b4",
@@ -17625,7 +17625,7 @@
       "matched_groups": [
         "quiver"
       ],
-      "weapon_triangles": 1166
+      "weapon_triangles": 1208
     },
     {
       "m8": "8a5405b4",
@@ -17685,7 +17685,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 344
+      "weapon_triangles": 212
     },
     {
       "m8": "8b555291",
@@ -17945,7 +17945,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 160
+      "weapon_triangles": 219
     },
     {
       "m8": "bd0231e7",
@@ -17965,7 +17965,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 160
+      "weapon_triangles": 262
     },
     {
       "m8": "0ba6c60f",
@@ -17985,7 +17985,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 160
+      "weapon_triangles": 317
     },
     {
       "m8": "91106803",
@@ -18285,7 +18285,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 232
+      "weapon_triangles": 172
     },
     {
       "m8": "be05687b",
@@ -18445,7 +18445,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 240
+      "weapon_triangles": 322
     },
     {
       "m8": "c6059814",
@@ -18465,7 +18465,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 240
+      "weapon_triangles": 160
     },
     {
       "m8": "341fe5a1",
@@ -18505,7 +18505,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 240
+      "weapon_triangles": 322
     },
     {
       "m8": "8056e60a",
@@ -18525,7 +18525,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 240
+      "weapon_triangles": 322
     },
     {
       "m8": "34dec462",
@@ -18545,7 +18545,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 78
+      "weapon_triangles": 384
     },
     {
       "m8": "59a3bbf4",
@@ -18725,7 +18725,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 420
+      "weapon_triangles": 126
     },
     {
       "m8": "46d17173",
@@ -18745,7 +18745,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 420
+      "weapon_triangles": 126
     },
     {
       "m8": "922b0dfc",
@@ -18765,7 +18765,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 420
+      "weapon_triangles": 326
     },
     {
       "m8": "97a5e62a",
@@ -18905,7 +18905,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 128
+      "weapon_triangles": 100
     },
     {
       "m8": "7bbab8eb",
@@ -18925,7 +18925,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 128
+      "weapon_triangles": 84
     },
     {
       "m8": "174f75ff",
@@ -19025,7 +19025,7 @@
       "matched_groups": [
         "primaryactive"
       ],
-      "weapon_triangles": 63
+      "weapon_triangles": 73
     },
     {
       "m8": "8727d1d8",
@@ -19105,7 +19105,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 361
+      "weapon_triangles": 373
     },
     {
       "m8": "93073d3f",
@@ -19125,7 +19125,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 1564
+      "weapon_triangles": 1634
     },
     {
       "m8": "6d5dfa37",
@@ -19345,7 +19345,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 359
+      "weapon_triangles": 405
     },
     {
       "m8": "e8b6b10e",
@@ -19365,7 +19365,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 612
+      "weapon_triangles": 699
     },
     {
       "m8": "c5ae9412",
@@ -19485,7 +19485,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 56
+      "weapon_triangles": 924
     },
     {
       "m8": "3e7c27d9",
@@ -19905,7 +19905,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 86
+      "weapon_triangles": 60
     },
     {
       "m8": "33c0bc00",
@@ -19965,7 +19965,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 621
+      "weapon_triangles": 272
     },
     {
       "m8": "435a83da",
@@ -20245,7 +20245,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 56
+      "weapon_triangles": 144
     },
     {
       "m8": "0fc89be1",
@@ -20265,7 +20265,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 56
+      "weapon_triangles": 119
     },
     {
       "m8": "5291eafa",
@@ -20285,7 +20285,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 56
+      "weapon_triangles": 119
     },
     {
       "m8": "cd867afe",
@@ -20305,7 +20305,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 88
+      "weapon_triangles": 98
     },
     {
       "m8": "24517845",
@@ -20325,7 +20325,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 636
+      "weapon_triangles": 228
     },
     {
       "m8": "3f5e76a0",
@@ -20485,7 +20485,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 204
+      "weapon_triangles": 194
     },
     {
       "m8": "367fd603",
@@ -20765,7 +20765,7 @@
       "matched_groups": [
         "primaryactive"
       ],
-      "weapon_triangles": 338
+      "weapon_triangles": 336
     },
     {
       "m8": "718d4bcf",
@@ -20805,7 +20805,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 452
+      "weapon_triangles": 456
     },
     {
       "m8": "30d21ffd",
@@ -20825,7 +20825,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 452
+      "weapon_triangles": 456
     },
     {
       "m8": "4122ec8f",
@@ -20845,7 +20845,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 452
+      "weapon_triangles": 456
     },
     {
       "m8": "e44a9db5",
@@ -21125,7 +21125,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 460
+      "weapon_triangles": 400
     },
     {
       "m8": "ef163185",
@@ -21365,7 +21365,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 78
+      "weapon_triangles": 50
     },
     {
       "m8": "e4e90e12",
@@ -21385,7 +21385,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 78
+      "weapon_triangles": 50
     },
     {
       "m8": "4260fec1",
@@ -21745,7 +21745,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 78
+      "weapon_triangles": 86
     },
     {
       "m8": "c7e5c80d",
@@ -21765,7 +21765,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 78
+      "weapon_triangles": 86
     },
     {
       "m8": "199236bb",
@@ -21785,7 +21785,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 78
+      "weapon_triangles": 86
     },
     {
       "m8": "aaee9415",
@@ -21805,7 +21805,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 78
+      "weapon_triangles": 86
     },
     {
       "m8": "102b7426",
@@ -21945,7 +21945,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 172
+      "weapon_triangles": 204
     },
     {
       "m8": "236bceb3",
@@ -22025,7 +22025,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 101
+      "weapon_triangles": 144
     },
     {
       "m8": "f2576edd",
@@ -22285,7 +22285,7 @@
       "matched_groups": [
         "shield_legs"
       ],
-      "weapon_triangles": 56
+      "weapon_triangles": 48
     },
     {
       "m8": "56210314",
@@ -22305,7 +22305,7 @@
       "matched_groups": [
         "shield_legs"
       ],
-      "weapon_triangles": 56
+      "weapon_triangles": 48
     },
     {
       "m8": "a843bb6e",
@@ -22485,7 +22485,7 @@
       "matched_groups": [
         "shieldpassive0"
       ],
-      "weapon_triangles": 78
+      "weapon_triangles": 86
     },
     {
       "m8": "338543f7",
@@ -22505,7 +22505,7 @@
       "matched_groups": [
         "shieldpassive0"
       ],
-      "weapon_triangles": 78
+      "weapon_triangles": 86
     },
     {
       "m8": "24bf0815",
@@ -22525,7 +22525,7 @@
       "matched_groups": [
         "shieldpassive0"
       ],
-      "weapon_triangles": 78
+      "weapon_triangles": 86
     },
     {
       "m8": "de106ef7",
@@ -22705,7 +22705,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 456
+      "weapon_triangles": 356
     },
     {
       "m8": "74624f6d",
@@ -22725,7 +22725,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 456
+      "weapon_triangles": 356
     },
     {
       "m8": "bbb1fb3e",
@@ -22745,7 +22745,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 456
+      "weapon_triangles": 356
     },
     {
       "m8": "29f1da94",
@@ -22765,7 +22765,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 456
+      "weapon_triangles": 356
     },
     {
       "m8": "f012c097",
@@ -22785,7 +22785,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 456
+      "weapon_triangles": 356
     },
     {
       "m8": "292e4a07",
@@ -22805,7 +22805,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 456
+      "weapon_triangles": 100
     },
     {
       "m8": "0c0746b2",
@@ -22825,7 +22825,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 68
     },
     {
       "m8": "19c16621",
@@ -22845,7 +22845,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 68
     },
     {
       "m8": "0eca904f",
@@ -22865,7 +22865,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 68
     },
     {
       "m8": "3e5ec609",
@@ -22885,7 +22885,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 100
+      "weapon_triangles": 68
     },
     {
       "m8": "b573fff7",
@@ -23585,7 +23585,7 @@
       "matched_groups": [
         "shieldpassive0"
       ],
-      "weapon_triangles": 552
+      "weapon_triangles": 452
     },
     {
       "m8": "e47d71f7",
@@ -23605,7 +23605,7 @@
       "matched_groups": [
         "shieldpassive0"
       ],
-      "weapon_triangles": 552
+      "weapon_triangles": 452
     },
     {
       "m8": "b1d4458e",
@@ -23645,7 +23645,7 @@
       "matched_groups": [
         "shieldpassive0"
       ],
-      "weapon_triangles": 104
+      "weapon_triangles": 100
     },
     {
       "m8": "6572c9e5",
@@ -23745,7 +23745,7 @@
       "matched_groups": [
         "shieldpassive0"
       ],
-      "weapon_triangles": 220
+      "weapon_triangles": 252
     },
     {
       "m8": "d8a19289",
@@ -23765,7 +23765,7 @@
       "matched_groups": [
         "shieldpassive0"
       ],
-      "weapon_triangles": 220
+      "weapon_triangles": 252
     },
     {
       "m8": "cea9aa16",
@@ -23905,7 +23905,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 92
+      "weapon_triangles": 520
     },
     {
       "m8": "b0e6b2c2",
@@ -23925,7 +23925,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 1069
+      "weapon_triangles": 2028
     },
     {
       "m8": "6301a3b7",
@@ -24145,7 +24145,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 858
+      "weapon_triangles": 1084
     },
     {
       "m8": "63b0c211",
@@ -24165,7 +24165,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 858
+      "weapon_triangles": 1084
     },
     {
       "m8": "82c97010",
@@ -24445,7 +24445,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 212
+      "weapon_triangles": 2
     },
     {
       "m8": "be542090",
@@ -24725,7 +24725,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 90
+      "weapon_triangles": 248
     },
     {
       "m8": "58ed1ef2",
@@ -24765,7 +24765,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 90
+      "weapon_triangles": 56
     },
     {
       "m8": "adc791a4",
@@ -24785,7 +24785,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 90
+      "weapon_triangles": 104
     },
     {
       "m8": "520e8035",
@@ -24805,7 +24805,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 90
+      "weapon_triangles": 64
     },
     {
       "m8": "ad846ebb",
@@ -24825,7 +24825,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 90
+      "weapon_triangles": 64
     },
     {
       "m8": "11aeae66",
@@ -24845,7 +24845,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 724
+      "weapon_triangles": 1946
     },
     {
       "m8": "d698c6e2",
@@ -24885,7 +24885,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 136
+      "weapon_triangles": 90
     },
     {
       "m8": "62113eb4",
@@ -24905,7 +24905,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 104
+      "weapon_triangles": 71
     },
     {
       "m8": "6f41da93",
@@ -25045,7 +25045,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 636
+      "weapon_triangles": 350
     },
     {
       "m8": "0c9a1819",
@@ -25065,7 +25065,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 636
+      "weapon_triangles": 360
     },
     {
       "m8": "44b4f4e8",
@@ -25085,7 +25085,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 636
+      "weapon_triangles": 498
     },
     {
       "m8": "af63ebb7",
@@ -25105,7 +25105,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 636
+      "weapon_triangles": 185
     },
     {
       "m8": "6e7a12a0",
@@ -25205,7 +25205,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 977
+      "weapon_triangles": 324
     },
     {
       "m8": "de290bb3",
@@ -25365,7 +25365,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 20
+      "weapon_triangles": 88
     },
     {
       "m8": "aa0b375a",
@@ -25385,7 +25385,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 20
+      "weapon_triangles": 120
     },
     {
       "m8": "4b0cbebe",
@@ -25405,7 +25405,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 20
+      "weapon_triangles": 120
     },
     {
       "m8": "b99eebc7",
@@ -25425,7 +25425,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 20
+      "weapon_triangles": 120
     },
     {
       "m8": "c37159e4",
@@ -25445,7 +25445,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 20
+      "weapon_triangles": 88
     },
     {
       "m8": "b424a8ff",
@@ -25685,7 +25685,7 @@
       "matched_groups": [
         "equipment1"
       ],
-      "weapon_triangles": 28
+      "weapon_triangles": 34
     },
     {
       "m8": "22256fc1",
@@ -25925,7 +25925,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 168
+      "weapon_triangles": 164
     },
     {
       "m8": "53d9c34b",
@@ -26045,7 +26045,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 118
+      "weapon_triangles": 114
     },
     {
       "m8": "82d0a2ba",
@@ -26065,7 +26065,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 118
+      "weapon_triangles": 114
     },
     {
       "m8": "2ec41ba4",
@@ -26125,7 +26125,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 268
+      "weapon_triangles": 303
     },
     {
       "m8": "4bd52969",
@@ -26145,7 +26145,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 204
+      "weapon_triangles": 263
     },
     {
       "m8": "e642493d",
@@ -26185,7 +26185,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 70
+      "weapon_triangles": 83
     },
     {
       "m8": "89241938",
@@ -26345,7 +26345,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 540
+      "weapon_triangles": 388
     },
     {
       "m8": "1dfa79e7",
@@ -26425,7 +26425,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 92
+      "weapon_triangles": 48
     },
     {
       "m8": "2a8463cd",
@@ -26445,7 +26445,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 82
+      "weapon_triangles": 478
     },
     {
       "m8": "8d27daef",
@@ -26465,7 +26465,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 242
+      "weapon_triangles": 290
     },
     {
       "m8": "68161ca2",
@@ -26585,7 +26585,7 @@
       "matched_groups": [
         "scabbard"
       ],
-      "weapon_triangles": 36
+      "weapon_triangles": 148
     },
     {
       "m8": "41c8930e",
@@ -26785,7 +26785,7 @@
       "matched_groups": [
         "shieldpassive0"
       ],
-      "weapon_triangles": 230
+      "weapon_triangles": 384
     },
     {
       "m8": "257d2ad8",
@@ -26865,7 +26865,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 398
+      "weapon_triangles": 1
     },
     {
       "m8": "033478af",
@@ -26885,7 +26885,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 398
+      "weapon_triangles": 1
     },
     {
       "m8": "bb53d129",
@@ -26905,7 +26905,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 398
+      "weapon_triangles": 1
     },
     {
       "m8": "43c47495",
@@ -27465,7 +27465,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 600
+      "weapon_triangles": 562
     },
     {
       "m8": "a39c356d",
@@ -27565,7 +27565,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 326
+      "weapon_triangles": 364
     },
     {
       "m8": "53b7ed95",
@@ -27605,7 +27605,7 @@
       "matched_groups": [
         "shield"
       ],
-      "weapon_triangles": 266
+      "weapon_triangles": 242
     },
     {
       "m8": "105428ab",
@@ -27785,7 +27785,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 90
+      "weapon_triangles": 248
     },
     {
       "m8": "ef8faab4",
@@ -27825,7 +27825,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 268
+      "weapon_triangles": 355
     },
     {
       "m8": "cae26a8d",
@@ -27985,7 +27985,7 @@
       "matched_groups": [
         "equipment1"
       ],
-      "weapon_triangles": 66
+      "weapon_triangles": 216
     },
     {
       "m8": "30a9dce8",
@@ -28225,7 +28225,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 764
+      "weapon_triangles": 160
     },
     {
       "m8": "fe152607",
@@ -28365,7 +28365,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 532
+      "weapon_triangles": 136
     },
     {
       "m8": "7fbb94a7",
@@ -28385,7 +28385,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 532
+      "weapon_triangles": 126
     },
     {
       "m8": "06fbf4a3",
@@ -28405,7 +28405,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 532
+      "weapon_triangles": 208
     },
     {
       "m8": "367cc6cd",
@@ -28545,7 +28545,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 388
+      "weapon_triangles": 320
     },
     {
       "m8": "938af01e",
@@ -28565,7 +28565,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 264
+      "weapon_triangles": 754
     },
     {
       "m8": "5e12f1b4",
@@ -28585,7 +28585,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 956
+      "weapon_triangles": 370
     },
     {
       "m8": "8cb1895d",
@@ -28625,7 +28625,7 @@
       "matched_groups": [
         "primaryactive"
       ],
-      "weapon_triangles": 404
+      "weapon_triangles": 330
     },
     {
       "m8": "a0abce20",
@@ -28665,7 +28665,7 @@
       "matched_groups": [
         "primaryactive"
       ],
-      "weapon_triangles": 132
+      "weapon_triangles": 228
     },
     {
       "m8": "0246e127",
@@ -29105,7 +29105,7 @@
       "matched_groups": [
         "shield0"
       ],
-      "weapon_triangles": 196
+      "weapon_triangles": 88
     },
     {
       "m8": "40ed4928",
@@ -29145,7 +29145,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 78
+      "weapon_triangles": 88
     },
     {
       "m8": "549ec305",
@@ -29165,7 +29165,7 @@
       "matched_groups": [
         "shieldpassive0"
       ],
-      "weapon_triangles": 322
+      "weapon_triangles": 240
     },
     {
       "m8": "83db162e",
@@ -29205,7 +29205,7 @@
       "matched_groups": [
         "shieldactive0"
       ],
-      "weapon_triangles": 240
+      "weapon_triangles": 198
     },
     {
       "m8": "d4bd3fd5",
@@ -29445,7 +29445,7 @@
       "matched_groups": [
         "secondaryactive0"
       ],
-      "weapon_triangles": 858
+      "weapon_triangles": 1734
     },
     {
       "m8": "d556ff13",
@@ -29605,7 +29605,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 133
+      "weapon_triangles": 163
     },
     {
       "m8": "9a071069",
@@ -29705,7 +29705,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 620
+      "weapon_triangles": 480
     },
     {
       "m8": "e194560f",
@@ -29725,7 +29725,7 @@
       "matched_groups": [
         "primaryactive0"
       ],
-      "weapon_triangles": 620
+      "weapon_triangles": 480
     }
   ]
 }

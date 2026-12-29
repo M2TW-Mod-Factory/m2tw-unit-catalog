@@ -214,6 +214,7 @@ def append_geom(
     group_filter: callable,
     force_mannequin: bool = False,
     has_tex1: bool = False,
+    variant_names: set[str] | None = None,
 ) -> int:
     v_offset = len(out_pos) // 3
     uv = list(geom["uvs"])
@@ -224,7 +225,15 @@ def append_geom(
     for grp, items in geom["groups"].items():
         if not items or not group_filter(grp.lower()):
             continue
-        idxs = items[0]["indices"]
+        selected = None
+        if variant_names:
+            for it in items:
+                if (it.get("name") or "").strip().lower() in variant_names:
+                    selected = it
+                    break
+        if selected is None:
+            selected = items[0]
+        idxs = selected["indices"]
         kept_groups.append((grp.lower(), idxs))
 
     if not kept_groups:

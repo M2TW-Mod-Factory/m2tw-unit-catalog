@@ -319,10 +319,23 @@ def main() -> int:
                 skipped += 1
                 continue
 
+            sub_str = ((entry.get("skins") or [{}])[0].get("sub") or "").strip()
+            variant_name = sub_str.split(":", 1)[1].strip().lower() if ":" in sub_str else (entry.get("key") or "").strip().lower()
+            variant_names = {variant_name} if variant_name else None
+
+            def _pick_variant_tris(items: list[dict], vset: set[str] | None) -> int:
+                if not items:
+                    return 0
+                if vset:
+                    for it in items:
+                        if (it.get("name") or "").strip().lower() in vset:
+                            return len(it["indices"]) // 3
+                return len(items[0]["indices"]) // 3
+
             aid = select_archetype(entry, unit_skels)
             is_mounted = POSE_ARCHETYPES[aid]["mounted"]
             matched_lower = {m.lower() for m in matched}
-            w_tris = sum(len(geom["groups"][g][0]["indices"]) // 3 for g in matched if geom["groups"][g])
+            w_tris = sum(_pick_variant_tris(geom["groups"][g], variant_names) for g in matched if geom["groups"][g])
 
             pose_map: dict[str, str] = {}
             for pname in selected_poses:
@@ -360,6 +373,7 @@ def main() -> int:
                     lambda g, ms=matched_lower: g in ms,
                     force_mannequin=False,
                     has_tex1=im1 is not None,
+                    variant_names=variant_names,
                 )
                 if is_mounted:
                     proto.append_geom(
