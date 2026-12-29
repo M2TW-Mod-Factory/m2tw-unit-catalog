@@ -1,1 +1,37 @@
-[{"id":"humanoid","meshes":5640,"skins":34599,"curated":153,"size_kb":50822},{"id":"mount","meshes":261,"skins":1416,"curated":4,"size_kb":1142},{"id":"fantasy_nonhuman","meshes":1053,"skins":1919,"curated":26,"size_kb":3203},{"id":"siege","meshes":125,"skins":130,"curated":0,"size_kb":94},{"id":"weapons","meshes":1491,"skins":33579,"curated":0,"size_kb":14930}]
+[
+  {
+    "id": "humanoid",
+    "meshes": 5565,
+    "skins": 34524,
+    "curated": 153,
+    "size_kb": 50753
+  },
+  {
+    "id": "mount",
+    "meshes": 261,
+    "skins": 1416,
+    "curated": 4,
+    "size_kb": 1142
+  },
+  {
+    "id": "fantasy_nonhuman",
+    "meshes": 1053,
+    "skins": 1919,
+    "curated": 26,
+    "size_kb": 3203
+  },
+  {
+    "id": "siege",
+    "meshes": 125,
+    "skins": 130,
+    "curated": 0,
+    "size_kb": 94
+  },
+  {
+    "id": "weapons",
+    "meshes": 1491,
+    "skins": 33579,
+    "curated": 0,
+    "size_kb": 14930
+  }
+]
