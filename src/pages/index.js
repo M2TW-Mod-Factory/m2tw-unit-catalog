@@ -241,7 +241,8 @@ export default function CodexPage() {
   const [loading, setLoading] = useState(true);
   const [query, setQuery] = useState('');
   const [modFilter, setModFilter] = useState('');
-  const [entityFilter, setEntityFilter] = useState(''); // '' | 'female' | 'male' | 'nonhuman'
+  const [entityFilter, setEntityFilter] = useState('');
+  const [roleFilter, setRoleFilter] = useState(''); // '' | 'female' | 'male' | 'nonhuman'
   const [factionFilter, setFactionFilter] = useState('');
   const [labelFilter, setLabelFilter] = useState('');
   const [eraFilter, setEraFilter] = useState('');
@@ -278,7 +279,7 @@ export default function CodexPage() {
     if (q) setQuery(q);
     if (m === 'anim') setMode('anim');
 
-    const v = '?v=20261229o';
+    const v = '?v=20261229p';
     fetch(manifestUrl + v)
       .then((r) => r.json())
       .then(setManifest)
@@ -313,12 +314,13 @@ export default function CodexPage() {
     setPage(1);
     setModFilter('');
     setEntityFilter('');
+    setRoleFilter('');
     setFactionFilter('');
     setLabelFilter('');
     setEraFilter('');
     setCultureFilter('');
     setArmourFilter('');
-    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229o`)
+    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229p`)
       .then((r) => r.json())
       .then((data) => {
         if (!active) return;
@@ -401,6 +403,7 @@ export default function CodexPage() {
     setSelectedMesh(null);
     setWeaponSub('');
     setEntityFilter('');
+    setRoleFilter('');
     setFactionFilter('');
     setModFilter('');
     setAnimStyle('');
@@ -509,6 +512,7 @@ export default function CodexPage() {
       if (rig === 'weapons' && weaponSub && (m.kit_group || m.subcat) !== weaponSub) return false;
       if (modFilter && !m.skins.some((s) => s.mod === modFilter)) return false;
       if (rig !== 'weapons' && rig !== 'siege' && entityFilter && inferEntityType(m, cat) !== entityFilter) return false;
+      if (rig === 'humanoid' && roleFilter && m.unit_role !== roleFilter) return false;
       if (factionFilter && !m.skins.some((s) => String(s.fac || '').toLowerCase() === factionFilter)) return false;
       if (labelFilter && !(m.labels || []).includes(labelFilter)) return false;
       if (eraFilter && m.era !== eraFilter) return false;
@@ -595,7 +599,7 @@ export default function CodexPage() {
       }
     }
     return folded;
-  }, [meshes, query, modFilter, entityFilter, factionFilter, labelFilter, eraFilter, cultureFilter, armourFilter, curatedFilter, rig, cat, weaponSub, topoFilter, skelNameToTopo, foldSameBody, bodyClusters]);
+  }, [meshes, query, modFilter, entityFilter, roleFilter, factionFilter, labelFilter, eraFilter, cultureFilter, armourFilter, curatedFilter, rig, cat, weaponSub, topoFilter, skelNameToTopo, foldSameBody, bodyClusters]);
 
   const matchAnimFilter = (a, q) => {
     if (a.rig !== rig) return false;
@@ -719,6 +723,23 @@ export default function CodexPage() {
               <option value="female">女性 / Female</option>
               <option value="male">男性 / Male</option>
               <option value="nonhuman">非人與坐騎 / Non-Human & Mount</option>
+            </select>
+          )}
+
+          {mode === 'model' && rig === 'humanoid' && (
+            <select
+              className="codex-select"
+              value={roleFilter}
+              onChange={(e) => {
+                setRoleFilter(e.target.value);
+                setPage(1);
+              }}
+              title="角色類型 / Unit Role"
+            >
+              <option value="">角色: All / 全部角色</option>
+              <option value="soldier">一般士兵 / Soldier ({meshes.filter((m) => m.unit_role === 'soldier').length})</option>
+              <option value="general_officer">將軍與軍官 / General & Officer ({meshes.filter((m) => m.unit_role === 'general_officer').length})</option>
+              <option value="banner_bearer">旗手 / Banner Bearer ({meshes.filter((m) => m.unit_role === 'banner_bearer').length})</option>
             </select>
           )}
 
