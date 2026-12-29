@@ -81,7 +81,7 @@ const FACTION_CULTURE_GROUPS = [
   {
     id: 'c_eu',
     label: '中歐 / Central Europe',
-    factions: ['hre', 'austria', 'bavaria', 'saxony', 'bohemia', 'switzerland', 'teutonic_order', 'teutons', 'prussia', 'bayreuth', 'trier', 'wurttemberg', 'cehia', 'holy_roman_empire', 'saxons'],
+    factions: ['hre', 'austria', 'bavaria', 'lower_bavaria', 'brandenburg', 'cologne', 'mainz', 'palatinate', 'saxony', 'bohemia', 'switzerland', 'teutonic_order', 'teutons', 'prussia', 'bayreuth', 'trier', 'wurttemberg', 'cehia', 'holy_roman_empire', 'saxons'],
   },
   {
     id: 'iberia',
@@ -96,7 +96,7 @@ const FACTION_CULTURE_GROUPS = [
   {
     id: 'balkans',
     label: '拜占庭與巴爾幹 / Byzantium & Balkans',
-    factions: ['byzantium', 'kantakouzenos', 'achaia', 'athens', 'albania', 'bosnia', 'serbia', 'shadow_serbia', 'wallachia', 'moldova', 'siebenbuergen', 'bulgaria', 'croatia', 'ragusa'],
+    factions: ['byzantium', 'epirus', 'kantakouzenos', 'achaia', 'athens', 'albania', 'bosnia', 'serbia', 'shadow_serbia', 'wallachia', 'moldova', 'siebenbuergen', 'bulgaria', 'croatia', 'ragusa'],
   },
   {
     id: 'crusader',
@@ -121,7 +121,7 @@ const FACTION_CULTURE_GROUPS = [
   {
     id: 'anatolia',
     label: '土耳其 / Anatolian Turkic',
-    factions: ['turks', 'seljuks', 'rum', 'ottomans', 'ottoman', 'osmanen', 'aydin', 'karaman'],
+    factions: ['turks', 'seljuks', 'rum', 'ottomans', 'ottoman', 'osmanen', 'aydin', 'candar', 'karaman'],
   },
   {
     id: 'levant_persia',
@@ -156,7 +156,7 @@ const FACTION_CULTURE_GROUPS = [
   {
     id: 'generic',
     label: '傭兵與叛軍 / Mercenaries & Rebels',
-    factions: ['merc', 'slave'],
+    factions: ['merc', 'slave', 'all'],
   },
 ];
 
@@ -423,7 +423,8 @@ export default function CodexPage() {
     Array.from(s)
       .sort()
       .forEach((fac) => {
-        const gLabel = FACTION_TO_GROUP[fac] || '其他與奇幻 / Fantasy & Other';
+        const baseFac = fac.replace(/_shadow$/, '');
+        const gLabel = FACTION_TO_GROUP[fac] || FACTION_TO_GROUP[baseFac] || '其他與奇幻 / Fantasy & Other';
         if (!grouped[gLabel]) grouped[gLabel] = [];
         grouped[gLabel].push(fac);
       });
