@@ -221,6 +221,7 @@ export default function CodexPage() {
   const topoUrl = useBaseUrl('/data/skeleton_topologies.json');
   const catTopoUrl = useBaseUrl('/data/codex_topo_index.json');
   const bodyClustersUrl = useBaseUrl('/data/body_clusters.json');
+  const weapons8ViewUrl = useBaseUrl('/data/weapons_8view_index.json');
   const dataPrefix = useBaseUrl('/data/');
   const imgPrefix = useBaseUrl('/images/');
 
@@ -251,6 +252,8 @@ export default function CodexPage() {
   const [armourFilter, setArmourFilter] = useState('');
   const [curatedFilter, setCuratedFilter] = useState(''); // '' | 'curated' | 'uncurated'
   const [bodyClusters, setBodyClusters] = useState({});
+  const [weapons8ViewMap, setWeapons8ViewMap] = useState({});
+  const [weaponPose, setWeaponPose] = useState('idle');
   const [foldSameBody, setFoldSameBody] = useState(true);
   const [page, setPage] = useState(1);
   const [selectedMesh, setSelectedMesh] = useState(null);
@@ -280,7 +283,7 @@ export default function CodexPage() {
     if (q) setQuery(q);
     if (m === 'anim') setMode('anim');
 
-    const v = '?v=20261229q';
+    const v = '?v=20261229r';
     fetch(manifestUrl + v)
       .then((r) => r.json())
       .then(setManifest)
@@ -305,7 +308,15 @@ export default function CodexPage() {
       .then((r) => r.json())
       .then(setBodyClusters)
       .catch(() => {});
-  }, [manifestUrl, animUrl, orphanUrl, topoUrl, catTopoUrl, bodyClustersUrl]);
+    fetch(weapons8ViewUrl + v)
+      .then((r) => r.json())
+      .then((doc) => {
+        const m = {};
+        (doc?.entries || []).forEach((e) => { m[e.m8] = e; });
+        setWeapons8ViewMap(m);
+      })
+      .catch(() => {});
+  }, [manifestUrl, animUrl, orphanUrl, topoUrl, catTopoUrl, bodyClustersUrl, weapons8ViewUrl]);
 
   useEffect(() => {
     if (mode !== 'model' || rig === 'stratmap') return;
@@ -322,7 +333,7 @@ export default function CodexPage() {
     setEraFilter('');
     setCultureFilter('');
     setArmourFilter('');
-    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229q`)
+    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229r`)
       .then((r) => r.json())
       .then((data) => {
         if (!active) return;
@@ -839,31 +850,7 @@ export default function CodexPage() {
           )}
         </div>
 
-        {/* Tier 2: Model Codex vs Animation Codex */}
-        {rig !== 'weapons' && rig !== 'stratmap' && (
-          <div className="codex-tabs" style={{ marginBottom: 10 }}>
-            <button
-              type="button"
-              className={`codex-tab ${mode === 'model' ? 'active' : ''}`}
-              onClick={() => {
-                setMode('model');
-                setPage(1);
-              }}
-            >
-              Model Codex / 模型圖鑑
-            </button>
-            <button
-              type="button"
-              className={`codex-tab ${mode === 'anim' ? 'active' : ''}`}
-              onClick={() => {
-                setMode('anim');
-                setPage(1);
-              }}
-            >
-              Animation Codex / 動作圖鑑 ({filteredAnims.length})
-            </button>
-          </div>
-        )}
+        {/* Standalone Animation Codex tab removed; standard idle/ready/hit poses live on each weapon entry */}
 
 
 
@@ -1071,16 +1058,39 @@ export default function CodexPage() {
           loading ? (
             <div className="codex-loading">Loading category data...</div>
           ) : (
+            <>
+            {rig === 'weapons' && (
+              <div className="codex-tabs" style={{ marginBottom: 10 }}>
+                {[
+                  { id: 'idle', label: 'IDLE / 待機' },
+                  { id: 'ready', label: 'READY / 戰備架式' },
+                  { id: 'hit', label: 'HIT / 攻擊揮擊' },
+                ].map((p) => (
+                  <button
+                    key={p.id}
+                    type="button"
+                    className={`codex-tab ${weaponPose === p.id ? 'active' : ''}`}
+                    onClick={() => setWeaponPose(p.id)}
+                  >
+                    {p.label}
+                  </button>
+                ))}
+              </div>
+            )}
             <div className="codex-grid">
               {pageItems.map((m) => {
                 const rep = m.skins[0];
                 const codeRange =
                   m.skins.length === 1 ? rep.code : `${rep.code} ~ ${m.skins[m.skins.length - 1].code}`;
                 const topo = m.skels.length ? skelNameToTopo[m.skels[0].toLowerCase()] : null;
+                const w8 = rig === 'weapons' ? weapons8ViewMap[m.m8] : null;
+                const cardImg = w8?.poses?.[weaponPose]
+                  ? `${imgPrefix}weapons_8view/${m.m8}_${weaponPose}_8view.webp`
+                  : `${imgPrefix}${rep.cid}__front.webp`;
                 return (
                   <div key={m.msha + m.key} className="codex-card" onClick={() => openMesh(m)}>
                     <div className="codex-card-img">
-                      <img src={`${imgPrefix}${rep.cid}__front.webp`} alt={m.key} loading="lazy" />
+                      <img src={cardImg} alt={m.key} loading="lazy" />
                       <span className="codex-skin-pill">
                         {(() => {
                           const texCnt = new Set(m.skins.map((s) => s.dsha || s.csha)).size;
@@ -1108,6 +1118,7 @@ export default function CodexPage() {
                 );
               })}
             </div>
+            </>
           )
         ) : showOrphans ? (
           <div style={{ overflowX: 'auto' }}>
@@ -1529,6 +1540,31 @@ export default function CodexPage() {
                       </div>
                     </div>
 
+                    {rig === 'weapons' && weapons8ViewMap[selectedMesh.m8] ? (
+                      <div className="codex-views" style={{ flexDirection: 'column', gap: 10 }}>
+                        <div style={{ fontSize: 12, opacity: 0.85 }}>
+                          Pose Archetype: <code>{weapons8ViewMap[selectedMesh.m8].archetype_id}</code> · Rig: <code>{weapons8ViewMap[selectedMesh.m8].mannequin_rig}</code> · 8-angle turntable (0/45/90/135/180/225/270/315°)
+                        </div>
+                        {['idle', 'ready', 'hit'].map((poseId) => {
+                          const pSrc = weapons8ViewMap[selectedMesh.m8]?.poses?.[poseId];
+                          if (!pSrc) return null;
+                          const imgSrc = `${imgPrefix}weapons_8view/${selectedMesh.m8}_${poseId}_8view.webp`;
+                          return (
+                            <figure key={poseId} style={{ margin: 0 }}>
+                              <img
+                                src={imgSrc}
+                                alt={`${s.code} ${poseId} 8-view`}
+                                loading="lazy"
+                                style={{ cursor: 'zoom-in', width: '100%' }}
+                                title="Click to zoom / 點擊放大"
+                                onClick={() => { setZoomLevel(2); setZoomImg({ src: imgSrc, label: `${s.code} · ${poseId.toUpperCase()} 8-View` }); }}
+                              />
+                              <figcaption>{poseId.toUpperCase()} · 8-View Turntable (click to zoom)</figcaption>
+                            </figure>
+                          );
+                        })}
+                      </div>
+                    ) : (
                     <div className="codex-views">
                       <figure>
                         <img
@@ -1555,6 +1591,7 @@ export default function CodexPage() {
                         </figure>
                       )}
                     </div>
+                    )}
 
                     {(s.heads || headSpecStr) && (
                       <div className="codex-heads">

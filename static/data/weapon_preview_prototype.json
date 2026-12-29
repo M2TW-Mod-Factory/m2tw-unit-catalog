@@ -1,0 +1,54 @@
+[
+  {
+    "id": "proto_spear_primary_idle",
+    "title": "Primary Active — Spear (SK-01 stand_a_idle)",
+    "source_mod": "vanilla@m2tw",
+    "source_unit": "spear_militia",
+    "state": "primary_active",
+    "mannequin_rig": "SK-01",
+    "mannequin_tint_hex": "#9aa0a6",
+    "mannequin_opacity": 0.45,
+    "empty_primary": false,
+    "image": "/images/_weapon_proto/proto_spear_primary_idle.webp",
+    "triangles": 1386
+  },
+  {
+    "id": "proto_bow_primary_quiver_idle",
+    "title": "Primary Active + Companion Quiver — Longbow (SK-01 stand_a_idle)",
+    "source_mod": "vanilla@m2tw",
+    "source_unit": "longbowmen",
+    "state": "primary_active",
+    "mannequin_rig": "SK-01",
+    "mannequin_tint_hex": "#9aa0a6",
+    "mannequin_opacity": 0.45,
+    "empty_primary": false,
+    "image": "/images/_weapon_proto/proto_bow_primary_quiver_idle.webp",
+    "triangles": 1380
+  },
+  {
+    "id": "proto_bowman_secondary_only_idle",
+    "title": "Secondary Active (Primary Empty) — Sidearm Mace (SK-01 stand_a_idle)",
+    "source_mod": "vanilla@m2tw",
+    "source_unit": "longbowmen",
+    "state": "secondary_active",
+    "mannequin_rig": "SK-01",
+    "mannequin_tint_hex": "#9aa0a6",
+    "mannequin_opacity": 0.45,
+    "empty_primary": true,
+    "image": "/images/_weapon_proto/proto_bowman_secondary_only_idle.webp",
+    "triangles": 1252
+  },
+  {
+    "id": "proto_cavalry_mounted_lance_idle",
+    "title": "Mounted Kit — Feudal Knight Lance + Shield (SK-01 + SK-MNT)",
+    "source_mod": "vanilla@m2tw",
+    "source_unit": "feudal_knights",
+    "state": "mounted",
+    "mannequin_rig": "SK-01+SK-MNT",
+    "mannequin_tint_hex": "#9aa0a6",
+    "mannequin_opacity": 0.45,
+    "empty_primary": false,
+    "image": "/images/_weapon_proto/proto_cavalry_mounted_lance_idle.webp",
+    "triangles": 3530
+  }
+]
