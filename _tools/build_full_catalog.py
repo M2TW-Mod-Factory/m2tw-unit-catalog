@@ -141,6 +141,9 @@ _EXTRA_EXCLUDE_GRP_PREFIXES = (
     "cloack",
     "scabard",
     "primarryactive",
+    "stirrup",
+    "buegel",
+    "flask",
 )
 _STRUCTURAL_KEEP_KEYWORDS = (
     "teeth",
