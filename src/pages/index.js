@@ -3,7 +3,7 @@ import Layout from '@theme/Layout';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 const PAGE_SIZE = 36;
-const IMG_CACHE_BUST = '?v=20261229s';
+const IMG_CACHE_BUST = '?v=20261229t';
 
 const RIG_TABS = [
   {
