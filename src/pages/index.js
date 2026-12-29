@@ -3,7 +3,7 @@ import Layout from '@theme/Layout';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 const PAGE_SIZE = 36;
-const IMG_CACHE_BUST = '?v=20261229x';
+const IMG_CACHE_BUST = '?v=20261230a';
 
 function formatWeaponTitle(m) {
   const k = String(m.key || '').trim();

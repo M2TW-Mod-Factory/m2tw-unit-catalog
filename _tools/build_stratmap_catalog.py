@@ -12,6 +12,7 @@ from __future__ import annotations
 import hashlib
 import io
 import json
+import re
 import sqlite3
 import struct
 import subprocess
@@ -29,7 +30,6 @@ DB_PATH = "/home/kiwi/M2TW_Dev/m2ex-data-vault/db/factory.db"
 
 sys.path.insert(0, "/home/kiwi/M2TW_Dev/M2EX-Mod-Factory/packages/m2tw-mesh")
 from m2tw_mesh.cas_anim import parse_skeleton_hierarchy_bytes  # noqa: E402
-from m2tw_mesh.cas_mesh import parse_cas_skinned_bytes  # noqa: E402
 
 
 def infer_strat_role(entry_type: str, skel: str) -> str:
@@ -83,17 +83,134 @@ def parse_descr_model_strat(text: str) -> list[dict]:
     return entries
 
 
-def compute_bone_world_pos(hier_bones: list[dict]) -> list[list[float]]:
-    nb = len(hier_bones)
-    wpos: list[list[float]] = [[0.0, 0.0, 0.0] for _ in range(nb)]
-    for b in range(nb):
-        lp = hier_bones[b]["local_pos"]
-        p = hier_bones[b]["parent"]
-        if p < 0 or p >= b:
-            wpos[b] = [lp[0], lp[1], lp[2]]
-        else:
-            wpos[b] = [wpos[p][0] + lp[0], wpos[p][1] + lp[1], wpos[p][2] + lp[2]]
-    return wpos
+def compute_bone_xforms(hier_bones: list[dict]) -> list[tuple[tuple[float, float, float], tuple[float, float, float], tuple[float, float, float], tuple[float, float, float]]]:
+    """Compute exact (R^T_row0, R^T_row1, R^T_row2, world_pos) from inv_bind 3x4 matrices.
+
+    For inv_bind = [R | t], a bone-local point transforms to world space as:
+        p_world = R^T @ p_local + (-R^T @ t)
+    This is critical for posed skeletons like `princess.cas` where R != I.
+    """
+    xforms = []
+    for b in hier_bones:
+        ib = b["inv_bind"]
+        tx, ty, tz = ib[3], ib[7], ib[11]
+        wx = -(ib[0] * tx + ib[4] * ty + ib[8] * tz)
+        wy = -(ib[1] * tx + ib[5] * ty + ib[9] * tz)
+        wz = -(ib[2] * tx + ib[6] * ty + ib[10] * tz)
+        xforms.append((
+            (ib[0], ib[4], ib[8]),
+            (ib[1], ib[5], ib[9]),
+            (ib[2], ib[6], ib[10]),
+            (wx, wy, wz),
+        ))
+    return xforms
+
+
+def parse_cas_all_nodes(raw: bytes, *, rel_path: str = "") -> dict:
+    """Parse ALL rigid-attached (`has_pb == 1`) and skinned mesh nodes in a stratmap `.cas`.
+
+    Older single-node parsing stopped at the first skinned mesh node, dropping heads,
+    hats, plumes, cloaks, epaulettes, weapons, and scabbards that are stored as separate
+    rigid-attached nodes earlier in the file.
+    """
+    sr = raw.find(b"Scene Root\x00")
+    if sr < 0:
+        return {"valid": False, "error": "missing_scene_root"}
+    bones = list(re.finditer(rb"bone_[A-Za-z0-9_]+\x00", raw[sr:]))
+    nb_hint = len(bones)
+    start = (sr + bones[-1].end()) if bones else (sr + 11)
+    n = len(raw)
+
+    all_pos: list[float] = []
+    all_nrm: list[float] = []
+    all_uv: list[float] = []
+    all_bi: list[int] = []
+    all_idx: list[int] = []
+    mesh_names: list[str] = []
+    cursor = start
+    max_bi = max(1, nb_hint + 8)
+
+    for m in re.finditer(rb"([A-Za-z0-9_ -]{1,48})\x00", raw[start:]):
+        off = start + m.start()
+        if off < cursor or off < 4:
+            continue
+        nl = len(m.group(0))
+        if struct.unpack_from("<I", raw, off - 4)[0] != nl:
+            continue
+        p = off + nl
+        if p + 48 > n:
+            continue
+        has_pb = struct.unpack_from("<I", raw, p + 5)[0]
+        if has_pb == 1:
+            pb_flag, pb_idx = struct.unpack_from("<BI", raw, p + 9)
+            if pb_flag == 0 and 0 <= pb_idx <= max_bi:
+                vc, tc, huv, hvc = struct.unpack_from("<HHBB", raw, p + 42)
+                if 1 <= vc < 30000 and 1 <= tc < 40000 and huv in (0, 1) and hvc in (0, 1):
+                    data_off = p + 48
+                    pos_off = data_off
+                    nrm_off = pos_off + vc * 12
+                    idx_off = nrm_off + vc * 12
+                    mat_off = idx_off + tc * 6
+                    uv_off = mat_off + 4
+                    tail_off = uv_off + (vc * 8 if huv else 0) + (vc * 4 if hvc else 0)
+                    if tail_off <= n:
+                        idxs = struct.unpack_from(f"<{tc * 3}H", raw, idx_off)
+                        if max(idxs, default=0) < vc:
+                            pos = struct.unpack_from(f"<{vc * 3}f", raw, pos_off)
+                            nrm = struct.unpack_from(f"<{vc * 3}f", raw, nrm_off)
+                            uvs = struct.unpack_from(f"<{vc * 2}f", raw, uv_off) if huv else (0.0,) * (vc * 2)
+                            base_v = len(all_bi)
+                            all_bi.extend([pb_idx] * vc)
+                            all_pos.extend(pos)
+                            all_nrm.extend(nrm)
+                            all_uv.extend(uvs)
+                            all_idx.extend(idx + base_v for idx in idxs)
+                            mesh_names.append(m.group(1).decode("ascii", errors="ignore"))
+                            cursor = tail_off
+                            continue
+        hdr = p + 33
+        if hdr + 6 <= n:
+            vc, tc, huv, hvc = struct.unpack_from("<HHBB", raw, hdr)
+            if 10 <= vc < 30000 and 10 <= tc < 40000 and huv in (0, 1) and hvc in (0, 1):
+                b_off = hdr + 6
+                pos_off = b_off + vc * 4
+                nrm_off = pos_off + vc * 12
+                idx_off = nrm_off + vc * 12
+                mat_off = idx_off + tc * 6
+                uv_off = mat_off + 4
+                tail_off = uv_off + (vc * 8 if huv else 0) + (vc * 4 if hvc else 0)
+                if tail_off <= n:
+                    bi = struct.unpack_from(f"<{vc}I", raw, b_off)
+                    idxs = struct.unpack_from(f"<{tc * 3}H", raw, idx_off)
+                    if max(bi, default=0) < max_bi and max(idxs, default=0) < vc:
+                        pos = struct.unpack_from(f"<{vc * 3}f", raw, pos_off)
+                        nrm = struct.unpack_from(f"<{vc * 3}f", raw, nrm_off)
+                        uvs = struct.unpack_from(f"<{vc * 2}f", raw, uv_off) if huv else (0.0,) * (vc * 2)
+                        base_v = len(all_bi)
+                        all_bi.extend(bi)
+                        all_pos.extend(pos)
+                        all_nrm.extend(nrm)
+                        all_uv.extend(uvs)
+                        all_idx.extend(idx + base_v for idx in idxs)
+                        mesh_names.append(m.group(1).decode("ascii", errors="ignore"))
+                        cursor = tail_off
+
+    if not all_bi or not all_idx:
+        return {"valid": False, "error": "no_mesh_node"}
+    return {
+        "valid": True,
+        "rel_path": rel_path,
+        "mesh_name": ",".join(mesh_names),
+        "node_count": len(mesh_names),
+        "bone_count": nb_hint,
+        "vertex_count": len(all_bi),
+        "tri_count": len(all_idx) // 3,
+        "positions": all_pos,
+        "normals": all_nrm,
+        "uvs": all_uv,
+        "bone_indices": all_bi,
+        "indices": all_idx,
+    }
 
 
 def main() -> int:
@@ -140,31 +257,40 @@ def main() -> int:
             ).fetchone()
         return row[0] if row else None
 
-    # Load all vanilla strat_* skeletons
-    skel_wpos: dict[str, list[list[float]]] = {}
-    for sk_name in ("strat_assassin", "strat_diplomat", "strat_merchant", "strat_named_with_army", "strat_navy", "strat_priest", "strat_spy"):
+    # Load all vanilla strat_* skeletons + princess
+    skel_xforms: dict[str, list] = {}
+    for sk_name in (
+        "princess",
+        "strat_assassin",
+        "strat_diplomat",
+        "strat_merchant",
+        "strat_named_with_army",
+        "strat_navy",
+        "strat_priest",
+        "strat_spy",
+    ):
         s_sha = resolve_file_sha("vanilla@m2tw", f"data/animations/_skeletons/{sk_name}.cas")
         if s_sha:
             hier = parse_skeleton_hierarchy_bytes(read_blob(s_sha))
-            skel_wpos[sk_name] = compute_bone_world_pos(hier["bones"])
+            skel_xforms[sk_name] = compute_bone_xforms(hier["bones"])
 
-    default_wpos = skel_wpos.get("strat_assassin") or []
+    default_xforms = skel_xforms.get("strat_assassin") or []
 
-    def get_skel_wpos(skel_name: str, mod_id: str) -> list[list[float]]:
+    def get_skel_xforms(skel_name: str, mod_id: str) -> list:
         sl = (skel_name or "").lower()
-        if sl in skel_wpos:
-            return skel_wpos[sl]
+        if sl in skel_xforms:
+            return skel_xforms[sl]
         s_sha = resolve_file_sha(mod_id, f"data/animations/_skeletons/{sl}.cas")
         if s_sha:
             hier = parse_skeleton_hierarchy_bytes(read_blob(s_sha))
             if hier.get("bones"):
-                wp = compute_bone_world_pos(hier["bones"])
-                skel_wpos[sl] = wp
-                return wp
-        for k, wp in skel_wpos.items():
+                xf = compute_bone_xforms(hier["bones"])
+                skel_xforms[sl] = xf
+                return xf
+        for k, xf in skel_xforms.items():
             if k in sl or sl in k:
-                return wp
-        return default_wpos
+                return xf
+        return default_xforms
 
     dms_rows = cur.execute(
         "SELECT DISTINCT mod_id, sha256 FROM files WHERE lower(rel_path)='data/descr_model_strat.txt' ORDER BY 1"
@@ -191,7 +317,7 @@ def main() -> int:
             if m_sha not in parsed_cas_cache:
                 if len(parsed_cas_cache) > 256:
                     parsed_cas_cache.clear()
-                res = parse_cas_skinned_bytes(read_blob(m_sha), rel_path=d["model"])
+                res = parse_cas_all_nodes(read_blob(m_sha), rel_path=d["model"])
                 parsed_cas_cache[m_sha] = res if res.get("valid") else None
             geom = parsed_cas_cache[m_sha]
             if not geom:
@@ -235,7 +361,8 @@ def main() -> int:
 
                 front_p = IMG_DIR / f"{cid}__front.webp"
                 back_p = IMG_DIR / f"{cid}__back.webp"
-                if cid not in rendered_cids and (not front_p.exists() or not back_p.exists()):
+                force_rerender = ("--force" in sys.argv) or (geom.get("node_count", 1) > 1) or ("princess" in (d["skeleton"] or "").lower())
+                if cid not in rendered_cids and (force_rerender or not front_p.exists() or not back_p.exists()):
                     try:
                         if d_sha not in tex_cache:
                             if len(tex_cache) > 128:
@@ -245,18 +372,23 @@ def main() -> int:
                             buf = raw_t[dds_i:] if dds_i >= 0 else raw_t
                             tex_cache[d_sha] = Image.open(io.BytesIO(buf)).convert("RGBA")
                         im0 = tex_cache[d_sha]
-                        wpos = get_skel_wpos(d["skeleton"], mod_id)
+                        xforms = get_skel_xforms(d["skeleton"], mod_id)
                         pos = list(geom["positions"])
-                        nb = len(wpos)
+                        nrm = list(geom["normals"])
+                        nb = len(xforms)
                         for vi in range(geom["vertex_count"]):
                             bi = geom["bone_indices"][vi] - 1
                             if 0 <= bi < nb:
-                                wp = wpos[bi]
-                                pos[vi * 3] += wp[0]
-                                pos[vi * 3 + 1] += wp[1]
-                                pos[vi * 3 + 2] += wp[2]
+                                r0, r1, r2, wp = xforms[bi]
+                                vx, vy, vz = pos[vi * 3], pos[vi * 3 + 1], pos[vi * 3 + 2]
+                                pos[vi * 3] = r0[0] * vx + r0[1] * vy + r0[2] * vz + wp[0]
+                                pos[vi * 3 + 1] = r1[0] * vx + r1[1] * vy + r1[2] * vz + wp[1]
+                                pos[vi * 3 + 2] = r2[0] * vx + r2[1] * vy + r2[2] * vz + wp[2]
+                                nx, ny, nz = nrm[vi * 3], nrm[vi * 3 + 1], nrm[vi * 3 + 2]
+                                nrm[vi * 3] = r0[0] * nx + r0[1] * ny + r0[2] * nz
+                                nrm[vi * 3 + 1] = r1[0] * nx + r1[1] * ny + r1[2] * nz
+                                nrm[vi * 3 + 2] = r2[0] * nx + r2[1] * ny + r2[2] * nz
                         uv = geom["uvs"]
-                        nrm = geom["normals"]
                         idxs = geom["indices"]
                         base = bytearray()
                         base.extend(struct.pack("<I", geom["vertex_count"]))
