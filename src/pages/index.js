@@ -385,6 +385,9 @@ export default function CodexPage() {
     setRig(rigId);
     setSelectedMesh(null);
     setWeaponSub('');
+    setEntityFilter('');
+    setFactionFilter('');
+    setModFilter('');
     setAnimStyle('');
     setTopoFilter('');
     setShowOrphans(false);
@@ -482,9 +485,9 @@ export default function CodexPage() {
   const filteredMeshes = useMemo(() => {
     const q = query.trim().toLowerCase();
     const list = meshes.filter((m) => {
-      if (cat === '13_weapons_shields' && weaponSub && m.subcat !== weaponSub) return false;
+      if (rig === 'weapons' && weaponSub && m.subcat !== weaponSub) return false;
       if (modFilter && !m.skins.some((s) => s.mod === modFilter)) return false;
-      if (entityFilter && inferEntityType(m, cat) !== entityFilter) return false;
+      if (rig !== 'weapons' && rig !== 'siege' && entityFilter && inferEntityType(m, cat) !== entityFilter) return false;
       if (factionFilter && !m.skins.some((s) => String(s.fac || '').toLowerCase() === factionFilter)) return false;
       if (labelFilter && !(m.labels || []).includes(labelFilter)) return false;
       if (eraFilter && m.era !== eraFilter) return false;
@@ -571,7 +574,7 @@ export default function CodexPage() {
       }
     }
     return folded;
-  }, [meshes, query, modFilter, entityFilter, factionFilter, labelFilter, eraFilter, cultureFilter, armourFilter, curatedFilter, cat, weaponSub, topoFilter, skelNameToTopo, foldSameBody, bodyClusters]);
+  }, [meshes, query, modFilter, entityFilter, factionFilter, labelFilter, eraFilter, cultureFilter, armourFilter, curatedFilter, rig, cat, weaponSub, topoFilter, skelNameToTopo, foldSameBody, bodyClusters]);
 
   const matchAnimFilter = (a, q) => {
     if (a.rig !== rig) return false;
@@ -658,7 +661,30 @@ export default function CodexPage() {
             </select>
           )}
 
-          {mode === 'model' && (
+          {mode === 'model' && rig === 'weapons' && (
+            <select
+              className="codex-select"
+              value={weaponSub}
+              onChange={(e) => {
+                setWeaponSub(e.target.value);
+                setPage(1);
+              }}
+              title="2. 武器與配件類型 / Weapon & Accessory Type"
+            >
+              {WEAPON_SUBCATS.map((ws) => {
+                const cnt = ws.id
+                  ? meshes.filter((m) => m.subcat === ws.id).length
+                  : meshes.length;
+                return (
+                  <option key={ws.id || 'all'} value={ws.id}>
+                    {ws.id ? `${ws.label} (${cnt})` : `武器類型: ${ws.label} (${cnt})`}
+                  </option>
+                );
+              })}
+            </select>
+          )}
+
+          {mode === 'model' && rig !== 'weapons' && rig !== 'siege' && (
             <select
               className="codex-select"
               value={entityFilter}
@@ -744,23 +770,7 @@ export default function CodexPage() {
           </div>
         )}
 
-        {mode === 'model' && cat === '13_weapons_shields' && (
-          <div className="codex-tabs">
-            {WEAPON_SUBCATS.map((ws) => (
-              <button
-                key={ws.id || 'all'}
-                type="button"
-                className={`codex-tab ${weaponSub === ws.id ? 'active' : ''}`}
-                onClick={() => {
-                  setWeaponSub(ws.id);
-                  setPage(1);
-                }}
-              >
-                <span>{ws.label}</span>
-              </button>
-            ))}
-          </div>
-        )}
+
 
         {mode === 'anim' && (
           <div className="codex-tabs">
