@@ -144,6 +144,8 @@ _EXTRA_EXCLUDE_GRP_PREFIXES = (
     "stirrup",
     "buegel",
     "flask",
+    "rapier",
+    "ski_",
 )
 _STRUCTURAL_KEEP_KEYWORDS = (
     "teeth",

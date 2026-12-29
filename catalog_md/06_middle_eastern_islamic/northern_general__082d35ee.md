@@ -20,9 +20,9 @@
 | **精準資產 SHA256** | Mesh: `082d35ee15f53e0c2bfb53ca7fc957e27cfe104c73688e4f9bcaa671577b7812`<br>Diffuse: `ae2593ca2a168c622c39129cfb5382d9655507a644390c32f19571306fd2bc31`<br>Attachment: `be835b160766961e554f6dac1e76b7c7262635082c46a06313484bce360c5583`<br>Normal: `11de6cfd451a6741f769ba27caaf5b8adf49869ceffcb71e9c58df11ac73efa8` |
 | **出處** | `1648_thirty_years_of_war@2.0`/northern_general(`egypt`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/late_northern_general_egypt.texture` |
-| **素體子網格** | `head`: head_01, `collared`: collared, `body`: Body_03, `legs`: Legs_01, `hands`: gloves_01, `rapier`: rapier_base, `hat`: Hat_01, `buegel`: buegel |
+| **素體子網格** | `head`: head_01, `collared`: collared, `body`: Body_03, `legs`: Legs_01, `hands`: gloves_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (rapier_01)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (rapier_01), `rapier` (rapier_base), `buegel` (buegel)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture` |
 
 ---
 
@@ -38,9 +38,9 @@
 | **精準資產 SHA256** | Mesh: `082d35ee15f53e0c2bfb53ca7fc957e27cfe104c73688e4f9bcaa671577b7812`<br>Diffuse: `651094d205d3d1fea77d1bc8c409f583676ccfb52685a0082d4ee872da0b79e2`<br>Attachment: `be835b160766961e554f6dac1e76b7c7262635082c46a06313484bce360c5583`<br>Normal: `11de6cfd451a6741f769ba27caaf5b8adf49869ceffcb71e9c58df11ac73efa8` |
 | **出處** | `1648_thirty_years_of_war@2.0`/northern_general(`mongols`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/late_northern_general_mongols.texture` |
-| **素體子網格** | `head`: head_01, `collared`: collared, `body`: Body_03, `legs`: Legs_01, `hands`: gloves_01, `rapier`: rapier_base, `hat`: Hat_01, `buegel`: buegel |
+| **素體子網格** | `head`: head_01, `collared`: collared, `body`: Body_03, `legs`: Legs_01, `hands`: gloves_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (rapier_01)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (rapier_01), `rapier` (rapier_base), `buegel` (buegel)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture` |
 
 ---
 
@@ -56,9 +56,9 @@
 | **精準資產 SHA256** | Mesh: `082d35ee15f53e0c2bfb53ca7fc957e27cfe104c73688e4f9bcaa671577b7812`<br>Diffuse: `b884245ce3c4734f7a99c015b150914f7ff063e1f19ecdf05084cb60e69ca4ae`<br>Attachment: `be835b160766961e554f6dac1e76b7c7262635082c46a06313484bce360c5583`<br>Normal: `11de6cfd451a6741f769ba27caaf5b8adf49869ceffcb71e9c58df11ac73efa8` |
 | **出處** | `1648_thirty_years_of_war@2.0`/northern_general(`moors`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/late_northern_general_moors.texture` |
-| **素體子網格** | `head`: head_01, `collared`: collared, `body`: Body_03, `legs`: Legs_01, `hands`: gloves_01, `rapier`: rapier_base, `hat`: Hat_01, `buegel`: buegel |
+| **素體子網格** | `head`: head_01, `collared`: collared, `body`: Body_03, `legs`: Legs_01, `hands`: gloves_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (rapier_01)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (rapier_01), `rapier` (rapier_base), `buegel` (buegel)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture` |
 
 ---
 
@@ -74,9 +74,9 @@
 | **精準資產 SHA256** | Mesh: `082d35ee15f53e0c2bfb53ca7fc957e27cfe104c73688e4f9bcaa671577b7812`<br>Diffuse: `990f6cdd6314bea5c58d49016ec8cf1bfd831871ce9dad3973d5f19077f22c76`<br>Attachment: `be835b160766961e554f6dac1e76b7c7262635082c46a06313484bce360c5583`<br>Normal: `11de6cfd451a6741f769ba27caaf5b8adf49869ceffcb71e9c58df11ac73efa8` |
 | **出處** | `1648_thirty_years_of_war@2.0`/northern_general(`timurids`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/late_northern_general_timurids.texture` |
-| **素體子網格** | `head`: head_01, `collared`: collared, `body`: Body_03, `legs`: Legs_01, `hands`: gloves_01, `rapier`: rapier_base, `hat`: Hat_01, `buegel`: buegel |
+| **素體子網格** | `head`: head_01, `collared`: collared, `body`: Body_03, `legs`: Legs_01, `hands`: gloves_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (rapier_01)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (rapier_01), `rapier` (rapier_base), `buegel` (buegel)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture` |
 
 ---
 
@@ -92,8 +92,8 @@
 | **精準資產 SHA256** | Mesh: `082d35ee15f53e0c2bfb53ca7fc957e27cfe104c73688e4f9bcaa671577b7812`<br>Diffuse: `9e7702242f7f1680e6a3d90ae734b26368982566c0daa55e3a207e3978408fdb`<br>Attachment: `be835b160766961e554f6dac1e76b7c7262635082c46a06313484bce360c5583`<br>Normal: `11de6cfd451a6741f769ba27caaf5b8adf49869ceffcb71e9c58df11ac73efa8` |
 | **出處** | `1648_thirty_years_of_war@2.0`/northern_general(`turks`) |
 | **皮膚路徑** | `unit_models/_generals_and_captains/textures/late_northern_general_turks.texture` |
-| **素體子網格** | `head`: head_01, `collared`: collared, `body`: Body_03, `legs`: Legs_01, `hands`: gloves_01, `rapier`: rapier_base, `hat`: Hat_01, `buegel`: buegel |
+| **素體子網格** | `head`: head_01, `collared`: collared, `body`: Body_03, `legs`: Legs_01, `hands`: gloves_01, `hat`: Hat_01 |
 | **動作清單** | `MTW2_Non_Shield` (`charge`, `default`, `eager_defend_hi_slashlr_med`, `eager_defend_hi_slashrl_med`, `eager_defend_hi_stab_med`, `eager_defend_lo_slashlr`, `eager_defend_lo_slashrl`, `eager_defend_lo_stab` 等 17 項)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`)<br>`MTW2_HR_Non_Shield` (`eager_defend_lo_slashrl`, `eager_defend_mid_slashrl_light`, `eager_defend_overhead_slashrl`)<br>`MTW2_Elephant_Crew` (`celebrate_1`, `default`, `die_backward_1`, `die_forward_1`, `er_run_to_stand_a`, `er_stand_a_hf_idle_1`, `er_stand_a_hf_idle_2`, `er_stand_a_hf_idle_3` 等 16 項) |
-| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (rapier_01)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`primaryactive0` (rapier_01), `rapier` (rapier_base), `buegel` (buegel)<br>配件貼圖：`unit_models/AttachmentSets/Final General_slave_diff.texture` |
 
 ---

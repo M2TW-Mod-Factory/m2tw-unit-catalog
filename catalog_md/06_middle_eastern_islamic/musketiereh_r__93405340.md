@@ -23,9 +23,9 @@
 | **精準資產 SHA256** | Mesh: `9340534024f33c17007159966b0cf49de86b224fbd1a759e9f4131d284495d40`<br>Diffuse: `309570e134d308dd170054653755402f903563b473bf215777f0da0e059e5061`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `0f6024a45b18826a22b7dbfda1b32d309259568175f38e8d6cd2a96884661de6` |
 | **出處** | `1648_thirty_years_of_war@2.0`/musketiereh_r(`egypt`) |
 | **皮膚路徑** | `unit_models/_units/1648_late_crew/textures/1648_crew_egypt.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+1), `legs`: Legs_01 (+2), `gurt`: gurt_01, `flasks`: flasks, `buegel`: buegel, `stiefel`: Stiefel_01, `hats`: hat_01 (+2), `hands`: gloves_01 |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+1), `legs`: Legs_01 (+2), `gurt`: gurt_01, `stiefel`: Stiefel_01, `hats`: hat_01 (+2), `hands`: gloves_01 |
 | **動作清單** | `MTW2_HR_Arquebus` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `primaryactive0` (musket_01), `flasks` (flasks), `buegel` (buegel)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -44,9 +44,9 @@
 | **精準資產 SHA256** | Mesh: `9340534024f33c17007159966b0cf49de86b224fbd1a759e9f4131d284495d40`<br>Diffuse: `c7adbfb0132a882c5f9f9ad141079859b985c1774712c284312713b1d3e7b06d`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `0f6024a45b18826a22b7dbfda1b32d309259568175f38e8d6cd2a96884661de6` |
 | **出處** | `1648_thirty_years_of_war@2.0`/musketiereh_r(`mongols`) |
 | **皮膚路徑** | `unit_models/_units/1648_late_crew/textures/1648_crew_mongols.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+1), `legs`: Legs_01 (+2), `gurt`: gurt_01, `flasks`: flasks, `buegel`: buegel, `stiefel`: Stiefel_01, `hats`: hat_01 (+2), `hands`: gloves_01 |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+1), `legs`: Legs_01 (+2), `gurt`: gurt_01, `stiefel`: Stiefel_01, `hats`: hat_01 (+2), `hands`: gloves_01 |
 | **動作清單** | `MTW2_HR_Arquebus` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `primaryactive0` (musket_01), `flasks` (flasks), `buegel` (buegel)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -65,9 +65,9 @@
 | **精準資產 SHA256** | Mesh: `9340534024f33c17007159966b0cf49de86b224fbd1a759e9f4131d284495d40`<br>Diffuse: `72856a2da842c238603de99b12ebe96e9aebe1ec4647b3ca1a8d0e8dc1aab5d8`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `0f6024a45b18826a22b7dbfda1b32d309259568175f38e8d6cd2a96884661de6` |
 | **出處** | `1648_thirty_years_of_war@2.0`/musketiereh_r(`moors`) |
 | **皮膚路徑** | `unit_models/_units/1648_late_crew/textures/1648_crew_moors.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+1), `legs`: Legs_01 (+2), `gurt`: gurt_01, `flasks`: flasks, `buegel`: buegel, `stiefel`: Stiefel_01, `hats`: hat_01 (+2), `hands`: gloves_01 |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+1), `legs`: Legs_01 (+2), `gurt`: gurt_01, `stiefel`: Stiefel_01, `hats`: hat_01 (+2), `hands`: gloves_01 |
 | **動作清單** | `MTW2_HR_Arquebus` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `primaryactive0` (musket_01), `flasks` (flasks), `buegel` (buegel)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -86,9 +86,9 @@
 | **精準資產 SHA256** | Mesh: `9340534024f33c17007159966b0cf49de86b224fbd1a759e9f4131d284495d40`<br>Diffuse: `26e0e47d72ad3ace85a4912b59b4d284db1f4b26e8cb793f7287d96da5939969`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `0f6024a45b18826a22b7dbfda1b32d309259568175f38e8d6cd2a96884661de6` |
 | **出處** | `1648_thirty_years_of_war@2.0`/musketiereh_r(`timurids`) |
 | **皮膚路徑** | `unit_models/_units/1648_late_crew/textures/1648_crew_timurids.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+1), `legs`: Legs_01 (+2), `gurt`: gurt_01, `flasks`: flasks, `buegel`: buegel, `stiefel`: Stiefel_01, `hats`: hat_01 (+2), `hands`: gloves_01 |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+1), `legs`: Legs_01 (+2), `gurt`: gurt_01, `stiefel`: Stiefel_01, `hats`: hat_01 (+2), `hands`: gloves_01 |
 | **動作清單** | `MTW2_HR_Arquebus` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `primaryactive0` (musket_01), `flasks` (flasks), `buegel` (buegel)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
 
@@ -107,8 +107,8 @@
 | **精準資產 SHA256** | Mesh: `9340534024f33c17007159966b0cf49de86b224fbd1a759e9f4131d284495d40`<br>Diffuse: `7bb9ce9648077733b8d5d52d4c8521191b0dc0ae61c06b3880570bdf0caa7be2`<br>Attachment: `9c143db9b0837b9e3a4ec1bf0404386eecb2e5e28c708576b6d5e64ceec6defc`<br>Normal: `0f6024a45b18826a22b7dbfda1b32d309259568175f38e8d6cd2a96884661de6` |
 | **出處** | `1648_thirty_years_of_war@2.0`/musketiereh_r(`turks`) |
 | **皮膚路徑** | `unit_models/_units/1648_late_crew/textures/1648_crew_turks.texture` |
-| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+1), `legs`: Legs_01 (+2), `gurt`: gurt_01, `flasks`: flasks, `buegel`: buegel, `stiefel`: Stiefel_01, `hats`: hat_01 (+2), `hands`: gloves_01 |
+| **素體子網格** | `head`: head_01 (+4), `body`: Body_01 (+1), `legs`: Legs_01 (+2), `gurt`: gurt_01, `stiefel`: Stiefel_01, `hats`: hat_01 (+2), `hands`: gloves_01 |
 | **動作清單** | `MTW2_HR_Arquebus` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`)<br>`MTW2_HR_Sword` (`eager_attack_left_lo_c_slashlr_fail`, `eager_attack_left_lo_c_slashlr_success`, `eager_attack_left_lo_c_slashrl_fail`, `eager_attack_left_lo_c_slashrl_success`, `eager_attack_left_lo_c_stab_fail`, `eager_attack_left_lo_c_stab_success`, `eager_attack_left_mid_c_slashrl_fail`, `eager_attack_left_mid_c_slashrl_success` 等 20 項)<br>`MTW2_Musket_Primary` (`attack_missile_hold`, `attack_missile_ready`, `attack_missile_release`, `attack_missile_reload`, `default`, `ready`, `ready_to_stand_a`, `stand_a_idle` 等 11 項)<br>`fs_test_shield` (`default`, `stand_a_idle`)<br>`MTW2_Sword_Primary` (`default`, `stand_a_idle`) |
-| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `primaryactive0` (musket_01)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
+| **武裝清單（已隱藏）** | Mesh 內建：`secondaryactive0` (ren sword secondary_12), `primaryactive0` (musket_01), `flasks` (flasks), `buegel` (buegel)<br>配件貼圖：`unit_models/AttachmentSets/musket_equipment_diff.texture` |
 
 ---
