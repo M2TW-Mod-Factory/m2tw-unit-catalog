@@ -3,6 +3,7 @@ import Layout from '@theme/Layout';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 const PAGE_SIZE = 36;
+const IMG_CACHE_BUST = '?v=20261229s';
 
 const RIG_TABS = [
   {
@@ -55,23 +56,30 @@ const RIG_TABS = [
 ];
 
 const WEAPON_SUBCATS = [
-  { id: '', label: 'All Groups / 全部拆分群組' },
-  { id: 'primary_active', label: 'primaryactive / 主武器手持' },
-  { id: 'primary_inactive', label: 'primaryinactive / 主武器掛件' },
-  { id: 'secondary_active', label: 'secondaryactive / 副武器手持' },
-  { id: 'secondary_inactive', label: 'secondaryinactive / 副武器掛件' },
-  { id: 'shield_active', label: 'shieldactive / 手持盾' },
-  { id: 'shield_passive', label: 'shieldpassive / 背上盾' },
-  { id: 'shield_strap', label: 'shieldstrap / 盾牌綁帶與背帶' },
-  { id: 'shield_base', label: 'shield / 一般盾牌與配件' },
-  { id: 'quiver_ammo', label: 'quiver & bolts / 箭袋與弩箭筒' },
-  { id: 'scabbard_holster', label: 'scabbard & holster / 劍鞘刀鞘與槍套' },
-  { id: 'firearm_ramrod', label: 'ramrod / 火槍通條' },
-  { id: 'cannon_artillery', label: 'cannon / 火砲與砲彈' },
-  { id: 'banner_pole', label: 'banner & pole / 旗幟與旗桿' },
-  { id: 'equipment', label: 'equipment / 彈藥包與隨身配件' },
-  { id: 'other_weapon', label: 'other / 其他未分類武器' },
+  { id: '', label: 'All Types / 全部武器種類' },
+  { id: 'shield', label: '盾牌 / Shield' },
+  { id: 'sword_1h', label: '單手劍 / 1H Sword' },
+  { id: 'axe_1h', label: '單手斧 / 1H Axe' },
+  { id: 'mace_1h', label: '單手錘 / 1H Mace' },
+  { id: 'dagger', label: '匕首 / Dagger' },
+  { id: 'spear', label: '長矛 / Spear' },
+  { id: 'lance', label: '騎槍 / Lance' },
+  { id: 'polearm', label: '長柄 / Polearm' },
+  { id: 'two_hand', label: '雙手武器 / 2H Weapon' },
+  { id: 'bow', label: '弓 / Bow' },
+  { id: 'crossbow', label: '弩 / Crossbow' },
+  { id: 'firearm', label: '火器 / Firearm' },
+  { id: 'banner', label: '旗幟 / Banner' },
+  { id: 'ammo_quiver', label: '箭袋與彈藥 / Quiver & Ammo' },
+  { id: 'scabbard_holster', label: '劍鞘刀鞘與槍套 / Scabbard & Holster' },
+  { id: 'stirrup_tack', label: '馬鐙與騎具 / Stirrup & Tack' },
+  { id: 'artillery', label: '砲具 / Artillery' },
+  { id: 'equipment', label: '其他裝備 / Equipment' },
 ];
+
+const WEAPON_ITEM_TYPE_LABELS = Object.fromEntries(
+  WEAPON_SUBCATS.filter((w) => w.id).map((w) => [w.id, w.label])
+);
 
 const FACTION_CULTURE_GROUPS = [
   {
@@ -222,6 +230,7 @@ export default function CodexPage() {
   const catTopoUrl = useBaseUrl('/data/codex_topo_index.json');
   const bodyClustersUrl = useBaseUrl('/data/body_clusters.json');
   const weapons8ViewUrl = useBaseUrl('/data/weapons_8view_index.json');
+  const weaponItemTypesUrl = useBaseUrl('/data/weapon_item_types.json');
   const dataPrefix = useBaseUrl('/data/');
   const imgPrefix = useBaseUrl('/images/');
 
@@ -253,7 +262,9 @@ export default function CodexPage() {
   const [curatedFilter, setCuratedFilter] = useState(''); // '' | 'curated' | 'uncurated'
   const [bodyClusters, setBodyClusters] = useState({});
   const [weapons8ViewMap, setWeapons8ViewMap] = useState({});
+  const [weaponItemTypeMap, setWeaponItemTypeMap] = useState({});
   const [weaponPose, setWeaponPose] = useState('idle');
+  const [weaponModeView, setWeaponModeView] = useState('foot');
   const [foldSameBody, setFoldSameBody] = useState(true);
   const [page, setPage] = useState(1);
   const [selectedMesh, setSelectedMesh] = useState(null);
@@ -283,7 +294,7 @@ export default function CodexPage() {
     if (q) setQuery(q);
     if (m === 'anim') setMode('anim');
 
-    const v = '?v=20261229r';
+    const v = '?v=20261229s';
     fetch(manifestUrl + v)
       .then((r) => r.json())
       .then(setManifest)
@@ -316,7 +327,15 @@ export default function CodexPage() {
         setWeapons8ViewMap(m);
       })
       .catch(() => {});
-  }, [manifestUrl, animUrl, orphanUrl, topoUrl, catTopoUrl, bodyClustersUrl, weapons8ViewUrl]);
+    fetch(weaponItemTypesUrl + v)
+      .then((r) => r.json())
+      .then((doc) => {
+        const m = {};
+        (doc?.entries || []).forEach((e) => { m[e.m8] = e; });
+        setWeaponItemTypeMap(m);
+      })
+      .catch(() => {});
+  }, [manifestUrl, animUrl, orphanUrl, topoUrl, catTopoUrl, bodyClustersUrl, weapons8ViewUrl, weaponItemTypesUrl]);
 
   useEffect(() => {
     if (mode !== 'model' || rig === 'stratmap') return;
@@ -333,7 +352,7 @@ export default function CodexPage() {
     setEraFilter('');
     setCultureFilter('');
     setArmourFilter('');
-    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229r`)
+    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229s`)
       .then((r) => r.json())
       .then((data) => {
         if (!active) return;
@@ -542,7 +561,7 @@ export default function CodexPage() {
   const filteredMeshes = useMemo(() => {
     const q = query.trim().toLowerCase();
     const list = meshes.filter((m) => {
-      if (rig === 'weapons' && weaponSub && (m.kit_group || m.subcat) !== weaponSub) return false;
+      if (rig === 'weapons' && weaponSub && (weaponItemTypeMap[m.m8]?.item_type || 'equipment') !== weaponSub) return false;
       if (modFilter && !m.skins.some((s) => s.mod === modFilter)) return false;
       if (rig !== 'weapons' && rig !== 'siege' && entityFilter && inferEntityType(m, cat) !== entityFilter) return false;
       if (rig === 'humanoid' && roleFilter && m.unit_role !== roleFilter) return false;
@@ -633,7 +652,7 @@ export default function CodexPage() {
       }
     }
     return folded;
-  }, [meshes, query, modFilter, entityFilter, roleFilter, factionFilter, eduFactionFilter, labelFilter, eraFilter, cultureFilter, armourFilter, curatedFilter, rig, cat, weaponSub, topoFilter, skelNameToTopo, foldSameBody, bodyClusters]);
+  }, [meshes, query, modFilter, entityFilter, roleFilter, factionFilter, eduFactionFilter, labelFilter, eraFilter, cultureFilter, armourFilter, curatedFilter, rig, cat, weaponSub, weaponItemTypeMap, topoFilter, skelNameToTopo, foldSameBody, bodyClusters]);
 
   const matchAnimFilter = (a, q) => {
     if (a.rig !== rig) return false;
@@ -732,7 +751,7 @@ export default function CodexPage() {
             >
               {WEAPON_SUBCATS.map((ws) => {
                 const cnt = ws.id
-                  ? meshes.filter((m) => (m.kit_group || m.subcat) === ws.id).length
+                  ? meshes.filter((m) => (weaponItemTypeMap[m.m8]?.item_type || 'equipment') === ws.id).length
                   : meshes.length;
                 return (
                   <option key={ws.id || 'all'} value={ws.id}>
@@ -1085,8 +1104,8 @@ export default function CodexPage() {
                 const topo = m.skels.length ? skelNameToTopo[m.skels[0].toLowerCase()] : null;
                 const w8 = rig === 'weapons' ? weapons8ViewMap[m.m8] : null;
                 const cardImg = w8?.poses?.[weaponPose]
-                  ? `${imgPrefix}weapons_8view/${m.m8}_${weaponPose}_8view.webp`
-                  : `${imgPrefix}${rep.cid}__front.webp`;
+                  ? `${imgPrefix}weapons_8view/${m.m8}_${weaponPose}_8view.webp${IMG_CACHE_BUST}`
+                  : `${imgPrefix}${rep.cid}__front.webp${IMG_CACHE_BUST}`;
                 return (
                   <div key={m.msha + m.key} className="codex-card" onClick={() => openMesh(m)}>
                     <div className="codex-card-img">
@@ -1542,9 +1561,52 @@ export default function CodexPage() {
 
                     {rig === 'weapons' && weapons8ViewMap[selectedMesh.m8] ? (
                       <div className="codex-views" style={{ flexDirection: 'column', gap: 10 }}>
-                        <div style={{ fontSize: 12, opacity: 0.85 }}>
-                          Pose Archetype: <code>{weapons8ViewMap[selectedMesh.m8].archetype_id}</code> · Rig: <code>{weapons8ViewMap[selectedMesh.m8].mannequin_rig}</code> · 8-angle turntable (0/45/90/135/180/225/270/315°)
-                        </div>
+                        {(() => {
+                          const it = weaponItemTypeMap[selectedMesh.m8];
+                          const w8 = weapons8ViewMap[selectedMesh.m8];
+                          const typeLabel = it ? (WEAPON_ITEM_TYPE_LABELS[it.item_type] || it.item_type) : w8.kit_group;
+                          const canToggle = Boolean(it?.has_mode_toggle);
+                          const companions = it?.companion_slots || [];
+                          return (
+                            <>
+                              <div style={{ fontSize: 12, opacity: 0.9, display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
+                                <span>武器種類：<strong>{typeLabel}</strong></span>
+                                <span>· 適用模式：<code>{(it?.usage_modes || [w8.mounted ? 'mounted' : 'foot']).join(' / ')}</code></span>
+                                <span>· 骨架：<code>{w8.mannequin_rig}</code></span>
+                                {canToggle && (
+                                  <span style={{ display: 'inline-flex', gap: 4, marginLeft: 4 }}>
+                                    <button
+                                      type="button"
+                                      className={`codex-tab ${weaponModeView === 'foot' ? 'active' : ''}`}
+                                      style={{ padding: '2px 8px', fontSize: 11 }}
+                                      onClick={() => setWeaponModeView('foot')}
+                                    >
+                                      步戰 / Foot
+                                    </button>
+                                    <button
+                                      type="button"
+                                      className={`codex-tab ${weaponModeView === 'mounted' ? 'active' : ''}`}
+                                      style={{ padding: '2px 8px', fontSize: 11 }}
+                                      onClick={() => setWeaponModeView('mounted')}
+                                    >
+                                      騎乘 / Mounted
+                                    </button>
+                                  </span>
+                                )}
+                              </div>
+                              {companions.length > 0 && (
+                                <div style={{ fontSize: 12, padding: '6px 10px', borderRadius: 6, background: 'rgba(154,160,166,0.12)', border: '1px solid rgba(154,160,166,0.3)' }}>
+                                  <strong>綁定配套狀態（未選中/缺件以灰色替代品呈現）：</strong>{' '}
+                                  {companions.map((c, idx) => (
+                                    <code key={c} style={{ marginRight: 6 }}>
+                                      {idx > 0 ? '↔ ' : ''}{c}
+                                    </code>
+                                  ))}
+                                </div>
+                              )}
+                            </>
+                          );
+                        })()}
                         {['idle', 'ready', 'hit'].map((poseId) => {
                           const pSrc = weapons8ViewMap[selectedMesh.m8]?.poses?.[poseId];
                           if (!pSrc) return null;
@@ -1568,24 +1630,24 @@ export default function CodexPage() {
                     <div className="codex-views">
                       <figure>
                         <img
-                          src={`${imgPrefix}${s.cid}__front.webp`}
+                          src={`${imgPrefix}${s.cid}__front.webp${IMG_CACHE_BUST}`}
                           alt={`${s.code} front`}
                           loading="lazy"
                           style={{ cursor: 'zoom-in' }}
                           title="Click to zoom / 點擊放大"
-                          onClick={() => { setZoomLevel(2); setZoomImg({ src: `${imgPrefix}${s.cid}__front.webp`, label: `${s.code} · Front` }); }}
+                          onClick={() => { setZoomLevel(2); setZoomImg({ src: `${imgPrefix}${s.cid}__front.webp${IMG_CACHE_BUST}`, label: `${s.code} · Front` }); }}
                         />
                         <figcaption>{cat === '13_weapons_shields' ? '3/4 View (click to zoom)' : 'Front T-pose (click to zoom)'}</figcaption>
                       </figure>
                       {cat !== '13_weapons_shields' && (
                         <figure>
                           <img
-                            src={`${imgPrefix}${s.cid}__back.webp`}
+                            src={`${imgPrefix}${s.cid}__back.webp${IMG_CACHE_BUST}`}
                             alt={`${s.code} back`}
                             loading="lazy"
                             style={{ cursor: 'zoom-in' }}
                             title="Click to zoom / 點擊放大"
-                            onClick={() => { setZoomLevel(2); setZoomImg({ src: `${imgPrefix}${s.cid}__back.webp`, label: `${s.code} · Back` }); }}
+                            onClick={() => { setZoomLevel(2); setZoomImg({ src: `${imgPrefix}${s.cid}__back.webp${IMG_CACHE_BUST}`, label: `${s.code} · Back` }); }}
                           />
                           <figcaption>Back T-pose (click to zoom)</figcaption>
                         </figure>
