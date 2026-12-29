@@ -153,6 +153,7 @@ FACTION_CULTURE_GROUPS.forEach((g) => {
 });
 
 function inferEntityType(m, catId) {
+  if (m.entity_type === 'female' || m.entity_type === 'male' || m.entity_type === 'nonhuman') return m.entity_type;
   const labels = m.labels || [];
   if (catId === '01_female' || m.source_cat === '01_female' || labels.includes('female')) return 'female';
   if (catId === '03_fantasy_nonhuman' || m.source_cat === '03_fantasy_nonhuman' || catId === '02_mounts' || m.source_cat === '02_mounts') return 'nonhuman';
@@ -266,7 +267,7 @@ export default function CodexPage() {
   }, [manifestUrl, animUrl, orphanUrl, topoUrl, catTopoUrl, bodyClustersUrl]);
 
   useEffect(() => {
-    if (mode !== 'model') return;
+    if (mode !== 'model' || rig === 'stratmap') return;
     setLoading(true);
     setPage(1);
     setModFilter('');
@@ -276,7 +277,7 @@ export default function CodexPage() {
     setEraFilter('');
     setCultureFilter('');
     setArmourFilter('');
-    fetch(`${dataPrefix}${cat}.json?v=20261222a`)
+    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229a`)
       .then((r) => r.json())
       .then((data) => {
         setMeshes(data);
@@ -293,7 +294,7 @@ export default function CodexPage() {
         }
       })
       .catch(() => setLoading(false));
-  }, [cat, mode, dataPrefix]);
+  }, [rig, mode, dataPrefix]);
 
   const activeRigObj = RIG_TABS.find((rt) => rt.id === rig) || RIG_TABS[0];
 
@@ -644,25 +645,6 @@ export default function CodexPage() {
               {availableMods.map((mod) => (
                 <option key={mod} value={mod}>
                   {mod}
-                </option>
-              ))}
-            </select>
-          )}
-
-          {mode === 'model' && rigManifestCats.length > 1 && (
-            <select
-              className="codex-select"
-              value={cat}
-              onChange={(e) => {
-                setCat(e.target.value);
-                setSelectedMesh(null);
-                setPage(1);
-              }}
-              title="資料分桶 / Category Bucket"
-            >
-              {rigManifestCats.map((c) => (
-                <option key={c.id} value={c.id}>
-                  {c.label} ({c.meshes})
                 </option>
               ))}
             </select>
