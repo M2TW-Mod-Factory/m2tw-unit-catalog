@@ -3,7 +3,7 @@ import Layout from '@theme/Layout';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 const PAGE_SIZE = 36;
-const IMG_CACHE_BUST = '?v=20261229w';
+const IMG_CACHE_BUST = '?v=20261229x';
 
 function formatWeaponTitle(m) {
   const k = String(m.key || '').trim();
@@ -59,7 +59,7 @@ const RIG_TABS = [
     code: 'SK-STR',
     label: 'SK-STR · Stratmap / 戰略地圖專用',
     topos: ['2d59b6c276c9', 'da338ef4d2ff'],
-    cats: [],
+    cats: ['15_stratmap'],
   },
 ];
 
@@ -385,7 +385,7 @@ export default function CodexPage() {
   }, [manifestUrl, animUrl, orphanUrl, topoUrl, catTopoUrl, bodyClustersUrl, weapons8ViewUrl, weaponItemTypesUrl, weaponFamiliesUrl, weaponsDualModeUrl, mountFamiliesUrl]);
 
   useEffect(() => {
-    if (mode !== 'model' || rig === 'stratmap') return;
+    if (mode !== 'model') return;
     let active = true;
     setLoading(true);
     setMeshes([]);
@@ -490,9 +490,7 @@ export default function CodexPage() {
     setTopoFilter('');
     setShowOrphans(false);
     setPage(1);
-    if (rigId === 'stratmap') {
-      setMode('anim');
-    } else if (rigId === 'weapons') {
+    if (rigId === 'stratmap' || rigId === 'weapons') {
       setMode('model');
     }
     const rt = RIG_TABS.find((x) => x.id === rigId);
@@ -611,7 +609,8 @@ export default function CodexPage() {
       if (rig === 'weapons' && weaponSub && (weaponItemTypeMap[m.m8]?.item_type || 'equipment') !== weaponSub) return false;
       if (modFilter && !m.skins.some((s) => s.mod === modFilter)) return false;
       if (rig === 'mount' && entityFilter && inferMountSpecies(m) !== entityFilter) return false;
-      if (rig !== 'weapons' && rig !== 'siege' && rig !== 'mount' && entityFilter && inferEntityType(m, cat) !== entityFilter) return false;
+      if (rig === 'stratmap' && roleFilter && m.strat_role !== roleFilter) return false;
+      if (rig !== 'weapons' && rig !== 'siege' && rig !== 'mount' && rig !== 'stratmap' && entityFilter && inferEntityType(m, cat) !== entityFilter) return false;
       if (rig === 'humanoid' && roleFilter && m.unit_role !== roleFilter) return false;
       if (factionFilter && !m.skins.some((s) => String(s.fac || '').toLowerCase() === factionFilter)) return false;
       if (eduFactionFilter && !(m.edu_factions || []).includes(eduFactionFilter)) return false;
@@ -879,7 +878,31 @@ export default function CodexPage() {
             </select>
           )}
 
-          {mode === 'model' && rig !== 'weapons' && rig !== 'siege' && rig !== 'mount' && (
+          {mode === 'model' && rig === 'stratmap' && (
+            <select
+              className="codex-select"
+              value={roleFilter}
+              onChange={(e) => {
+                setRoleFilter(e.target.value);
+                setPage(1);
+              }}
+              title="2. 戰略角色 / Stratmap Role"
+            >
+              <option value="">戰略角色: All / 全部 ({meshes.length})</option>
+              <option value="general">將軍與領主 / General ({meshes.filter((m) => m.strat_role === 'general').length})</option>
+              <option value="captain">隊長 / Captain ({meshes.filter((m) => m.strat_role === 'captain').length})</option>
+              <option value="diplomat">外交官 / Diplomat ({meshes.filter((m) => m.strat_role === 'diplomat').length})</option>
+              <option value="assassin">刺客 / Assassin ({meshes.filter((m) => m.strat_role === 'assassin').length})</option>
+              <option value="spy">間諜 / Spy ({meshes.filter((m) => m.strat_role === 'spy').length})</option>
+              <option value="merchant">商人 / Merchant ({meshes.filter((m) => m.strat_role === 'merchant').length})</option>
+              <option value="priest">教士與主教 / Priest ({meshes.filter((m) => m.strat_role === 'priest').length})</option>
+              <option value="princess">公主 / Princess ({meshes.filter((m) => m.strat_role === 'princess').length})</option>
+              <option value="navy">艦隊與船隻 / Navy ({meshes.filter((m) => m.strat_role === 'navy').length})</option>
+              <option value="other">其他 / Other ({meshes.filter((m) => m.strat_role === 'other').length})</option>
+            </select>
+          )}
+
+          {mode === 'model' && rig !== 'weapons' && rig !== 'siege' && rig !== 'mount' && rig !== 'stratmap' && (
             <select
               className="codex-select"
               value={entityFilter}
@@ -1222,7 +1245,9 @@ export default function CodexPage() {
                 const w8 = rig === 'weapons' ? weapons8ViewMap[m.m8] : null;
                 const cardImg = w8?.poses?.[weaponPose]
                   ? `${imgPrefix}weapons_8view/${m.m8}_${weaponPose}_8view.webp${IMG_CACHE_BUST}`
-                  : `${imgPrefix}${rep.cid}__front.webp${IMG_CACHE_BUST}`;
+                  : rig === 'stratmap'
+                    ? `${imgPrefix}stratmap/${rep.cid}__front.webp${IMG_CACHE_BUST}`
+                    : `${imgPrefix}${rep.cid}__front.webp${IMG_CACHE_BUST}`;
                 return (
                   <div key={m.msha + m.key} className="codex-card" onClick={() => openMesh(m)}>
                     <div className="codex-card-img">
@@ -1806,24 +1831,24 @@ export default function CodexPage() {
                     <div className="codex-views">
                       <figure>
                         <img
-                          src={`${imgPrefix}${s.cid}__front.webp${IMG_CACHE_BUST}`}
+                          src={`${imgPrefix}${rig === 'stratmap' ? 'stratmap/' : ''}${s.cid}__front.webp${IMG_CACHE_BUST}`}
                           alt={`${s.code} front`}
                           loading="lazy"
                           style={{ cursor: 'zoom-in' }}
                           title="Click to zoom / 點擊放大"
-                          onClick={() => { setZoomLevel(2); setZoomImg({ src: `${imgPrefix}${s.cid}__front.webp${IMG_CACHE_BUST}`, label: `${s.code} · Front` }); }}
+                          onClick={() => { setZoomLevel(2); setZoomImg({ src: `${imgPrefix}${rig === 'stratmap' ? 'stratmap/' : ''}${s.cid}__front.webp${IMG_CACHE_BUST}`, label: `${s.code} · Front` }); }}
                         />
                         <figcaption>{cat === '13_weapons_shields' ? '3/4 View (click to zoom)' : 'Front T-pose (click to zoom)'}</figcaption>
                       </figure>
                       {cat !== '13_weapons_shields' && (
                         <figure>
                           <img
-                            src={`${imgPrefix}${s.cid}__back.webp${IMG_CACHE_BUST}`}
+                            src={`${imgPrefix}${rig === 'stratmap' ? 'stratmap/' : ''}${s.cid}__back.webp${IMG_CACHE_BUST}`}
                             alt={`${s.code} back`}
                             loading="lazy"
                             style={{ cursor: 'zoom-in' }}
                             title="Click to zoom / 點擊放大"
-                            onClick={() => { setZoomLevel(2); setZoomImg({ src: `${imgPrefix}${s.cid}__back.webp${IMG_CACHE_BUST}`, label: `${s.code} · Back` }); }}
+                            onClick={() => { setZoomLevel(2); setZoomImg({ src: `${imgPrefix}${rig === 'stratmap' ? 'stratmap/' : ''}${s.cid}__back.webp${IMG_CACHE_BUST}`, label: `${s.code} · Back` }); }}
                           />
                           <figcaption>Back T-pose (click to zoom)</figcaption>
                         </figure>
