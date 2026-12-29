@@ -55,15 +55,22 @@ const RIG_TABS = [
 ];
 
 const WEAPON_SUBCATS = [
-  { id: '', label: 'All Weapons / 全部' },
-  { id: 'melee', label: 'Melee / 近戰武器' },
-  { id: 'ranged', label: 'Ranged & Gunpowder / 遠程與火器' },
-  { id: 'shield', label: 'Shields / 盾牌' },
-  { id: 'quiver_ammo', label: 'Quivers & Bolts / 箭袋與弩箭筒' },
-  { id: 'scabbard_holster', label: 'Scabbards & Holsters / 劍鞘與掛具' },
-  { id: 'strap_sling', label: 'Straps & Slings / 背帶與掛繩' },
-  { id: 'banner_flag', label: 'Banners & Flags / 旗幟' },
-  { id: 'equipment', label: 'Other Equip / 其他配件' },
+  { id: '', label: 'All Groups / 全部拆分群組' },
+  { id: 'primary_active', label: 'primaryactive / 主武器手持' },
+  { id: 'primary_inactive', label: 'primaryinactive / 主武器掛件' },
+  { id: 'secondary_active', label: 'secondaryactive / 副武器手持' },
+  { id: 'secondary_inactive', label: 'secondaryinactive / 副武器掛件' },
+  { id: 'shield_active', label: 'shieldactive / 手持盾' },
+  { id: 'shield_passive', label: 'shieldpassive / 背上盾' },
+  { id: 'shield_strap', label: 'shieldstrap / 盾牌綁帶與背帶' },
+  { id: 'shield_base', label: 'shield / 一般盾牌與配件' },
+  { id: 'quiver_ammo', label: 'quiver & bolts / 箭袋與弩箭筒' },
+  { id: 'scabbard_holster', label: 'scabbard & holster / 劍鞘刀鞘與槍套' },
+  { id: 'firearm_ramrod', label: 'ramrod / 火槍通條' },
+  { id: 'cannon_artillery', label: 'cannon / 火砲與砲彈' },
+  { id: 'banner_pole', label: 'banner & pole / 旗幟與旗桿' },
+  { id: 'equipment', label: 'equipment / 彈藥包與隨身配件' },
+  { id: 'other_weapon', label: 'other / 其他未分類武器' },
 ];
 
 const FACTION_CULTURE_GROUPS = [
@@ -311,7 +318,7 @@ export default function CodexPage() {
     setEraFilter('');
     setCultureFilter('');
     setArmourFilter('');
-    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229j`)
+    fetch(`${dataPrefix}rigs/${rig}.json?v=20261229k`)
       .then((r) => r.json())
       .then((data) => {
         if (!active) return;
@@ -493,7 +500,7 @@ export default function CodexPage() {
   const filteredMeshes = useMemo(() => {
     const q = query.trim().toLowerCase();
     const list = meshes.filter((m) => {
-      if (rig === 'weapons' && weaponSub && m.subcat !== weaponSub) return false;
+      if (rig === 'weapons' && weaponSub && (m.kit_group || m.subcat) !== weaponSub) return false;
       if (modFilter && !m.skins.some((s) => s.mod === modFilter)) return false;
       if (rig !== 'weapons' && rig !== 'siege' && entityFilter && inferEntityType(m, cat) !== entityFilter) return false;
       if (factionFilter && !m.skins.some((s) => String(s.fac || '').toLowerCase() === factionFilter)) return false;
@@ -681,7 +688,7 @@ export default function CodexPage() {
             >
               {WEAPON_SUBCATS.map((ws) => {
                 const cnt = ws.id
-                  ? meshes.filter((m) => m.subcat === ws.id).length
+                  ? meshes.filter((m) => (m.kit_group || m.subcat) === ws.id).length
                   : meshes.length;
                 return (
                   <option key={ws.id || 'all'} value={ws.id}>
